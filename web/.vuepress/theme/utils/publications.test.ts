@@ -17,6 +17,7 @@ function entry(partial: Partial<PublicationEntry>): PublicationEntry {
     id: partial.id ?? `entry-${seq}`,
     title: '未命名文献',
     authors: [],
+    authorsTruncated: false,
     year: null,
     month: null,
     venue: null,

@@ -31,6 +31,13 @@ const BIB_CONTENT = `@article{beolchi2024,
   year    = {2019},
 }
 
+@article{etAl,
+  author  = {Zuber, Maria T. and Smith, David E. and Watkins, Michael M. and others},
+  title   = {Et Al Placeholder},
+  journal = {Science},
+  year    = {2013},
+}
+
 @misc{noMeta,
   author = {{Lunar Research Consortium}},
   title  = {Untitled Times},
@@ -51,7 +58,7 @@ function entryOf(entries: PublicationEntry[], id: string): PublicationEntry {
   return found;
 }
 
-const ALL_IDS = ['beolchi2024', 'legacy2019', 'andVariant', 'noMeta', 'badMonth'];
+const ALL_IDS = ['beolchi2024', 'legacy2019', 'andVariant', 'etAl', 'noMeta', 'badMonth'];
 
 function citedOf(...ids: string[]): Set<string> {
   return new Set(ids);
@@ -152,9 +159,20 @@ describe('generatePublicationsArtifact', () => {
     expect(full.formatted).toContain('[J]');
   });
 
+  test('drops et al placeholders but keeps the truncation signal', () => {
+    const { entries } = generatePublicationsArtifact(BIB_CONTENT, tmpDir, citedOf(...ALL_IDS));
+
+    const etAl = entryOf(entries, 'etAl');
+    expect(etAl.authors).toEqual(['Zuber, Maria T.', 'Smith, David E.', 'Watkins, Michael M.']);
+    expect(etAl.authorsTruncated).toBe(true);
+
+    const full = entryOf(entries, 'beolchi2024');
+    expect(full.authorsTruncated).toBe(false);
+  });
+
   test('sorts by year desc and month desc with nulls last', () => {
     const { entries } = generatePublicationsArtifact(BIB_CONTENT, tmpDir, citedOf(...ALL_IDS));
     const years = entries.map((entry) => entry.year);
-    expect(years).toEqual([2024, 2020, 2019, 2019, null]);
+    expect(years).toEqual([2024, 2020, 2019, 2019, 2013, null]);
   });
 });

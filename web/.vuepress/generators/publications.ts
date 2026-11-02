@@ -53,8 +53,10 @@ function mapEntry(entry: CitationJsEntry): PublicationEntry {
   const venue = rawVenue.replace(/\s+/g, ' ').trim() || null;
   const dateParts = entry.issued?.['date-parts']?.[0] ?? [];
 
-  // “and others” 的 et al 占位不是作者，剔除后由展示层的“等”承担
-  const authors = (entry.author ?? [])
+  // “and others” 的 et al 占位不是作者，剔除但保留“还有更多作者”的信号，
+  // 由展示层的“等”承担
+  const rawAuthors = entry.author ?? [];
+  const authors = rawAuthors
     .map((author) => {
       if (author.literal) return author.literal;
       return [author.family, author.given].filter((part) => part && part.trim() !== '').join(', ');
@@ -65,6 +67,7 @@ function mapEntry(entry: CitationJsEntry): PublicationEntry {
     id: entry.id ?? '',
     title: entry.title || '未命名文献',
     authors,
+    authorsTruncated: authors.length < rawAuthors.length,
     year: toYear(dateParts[0]),
     month: toMonth(dateParts[1]),
     venue,

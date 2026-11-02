@@ -5,6 +5,8 @@ export interface PublicationEntry {
   id: string;
   title: string;
   authors: string[];
+  /** 原始作者列表含 et al 占位或超出展示上限，展示“等”时使用。 */
+  authorsTruncated: boolean;
   year: number | null;
   month: number | null;
   venue: string | null;

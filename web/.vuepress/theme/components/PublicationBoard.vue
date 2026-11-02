@@ -499,7 +499,7 @@ function onTablistKeydown(event: KeyboardEvent) {
 
 function displayAuthors(entry: PublicationEntry): string {
   const head = entry.authors.slice(0, 3).join('、');
-  return entry.authors.length > 3 ? `${head} 等` : head;
+  return entry.authors.length > 3 || entry.authorsTruncated ? `${head} 等` : head;
 }
 
 function formatWhen(entry: PublicationEntry): string {
