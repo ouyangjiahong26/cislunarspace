@@ -117,6 +117,7 @@ function scanIndexPage(
   slug: string,
   entries: MarkdownFile[],
   index: MarkdownFile | undefined,
+  categoryIndexes: Set<string>,
   findings: GlossaryIndexFinding[],
 ): void {
   const expected = new Map<string, MarkdownFile>();
@@ -156,7 +157,13 @@ function scanIndexPage(
   for (const link of extractLinks(body)) {
     if (link.kind !== 'link' || commentedLines.has(link.line)) continue;
     const canonical = canonicalGlossaryPath(link.target);
-    if (canonical === null || !belongsToCategory(canonical, slug)) continue;
+    if (
+      canonical === null ||
+      categoryIndexes.has(canonical) ||
+      !belongsToCategory(canonical, slug)
+    ) {
+      continue;
+    }
 
     const line = link.line + lineOffset;
     const previousLine = firstLineByPath.get(canonical);
@@ -306,11 +313,13 @@ export function scanGlossaryIndex(
     states.push({ spec, entries });
   }
 
+  const categoryIndexes = new Set(categories.map((spec) => `/glossary/${spec.slug}`));
   for (const state of states) {
     scanIndexPage(
       state.spec.slug,
       state.entries,
       filesByPath.get(`${categoryDir(state.spec.slug)}README.md`),
+      categoryIndexes,
       findings,
     );
   }
