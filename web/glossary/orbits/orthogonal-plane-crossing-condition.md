@@ -42,3 +42,4 @@ permalink: /glossary/orbits/orthogonal-plane-crossing-condition/
 - 多圈螺旋转移（Multi-Revolution Spiral Transfer）
 - 三角平动点垂直轨道（Vertical Orbit at Triangular Libration Point）
 - [近直线晕轨道9:2共振（9:2 Resonant NRHO）](/glossary/orbits/nrho/)
+- [镜像构型（Mirror Configuration）](/glossary/dynamics/mirror-configuration/)

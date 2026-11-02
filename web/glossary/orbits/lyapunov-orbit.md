@@ -81,3 +81,4 @@ Lyapunov-like（类 Lyapunov）轨道：NRHO 到 DRO 外转移中，近月飞越
 - [Lissajous 轨道（Lissajous Orbit）](/glossary/orbits/lissajous-orbit/)
 - [流形连接（Manifold Connection）](/glossary/orbits/manifold-connection/)
 - [弱稳定边界转移轨道（Weak Stability Boundary Transfer Trajectory）](/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
+- [镜像构型（Mirror Configuration）](/glossary/dynamics/mirror-configuration/)
