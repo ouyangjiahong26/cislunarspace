@@ -285,6 +285,23 @@ describe('scanGlossaryIndex', () => {
     expect(result.entryCount).toBe(2);
   });
 
+  it('父分类索引链接子分类词条时不计入父分类比对', () => {
+    const categories = [
+      { slug: 'orbits', parentSlug: null },
+      { slug: 'orbits/halo', parentSlug: 'orbits' },
+    ];
+    const files = [
+      entry('glossary/orbits/dro.md', '/glossary/orbits/dro/'),
+      entry('glossary/orbits/halo/nrho.md', '/glossary/orbits/halo/nrho/'),
+      indexPage('orbits', ['/glossary/orbits/dro/', '/glossary/orbits/halo/nrho/']),
+      indexPage('orbits/halo', ['/glossary/orbits/halo/nrho/']),
+      homepage([{ slug: 'orbits', count: '2' }], 2),
+    ];
+
+    const result = scanGlossaryIndex(files, categories);
+    expect(result.findings).toEqual([]);
+  });
+
   it('跳过磁盘上没有内容的分类', () => {
     const categories = [...topLevelCategories, { slug: 'doctrine', parentSlug: null }];
     const result = scanGlossaryIndex(alignedFiles(), categories);

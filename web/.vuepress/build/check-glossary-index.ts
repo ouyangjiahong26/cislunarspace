@@ -87,8 +87,9 @@ function canonicalGlossaryPath(target: string): string | null {
 }
 
 function belongsToCategory(canonical: string, slug: string): boolean {
-  const prefix = `/glossary/${slug}`;
-  return canonical === prefix || canonical.startsWith(`${prefix}/`);
+  const prefix = `/glossary/${slug}/`;
+  if (!canonical.startsWith(prefix)) return false;
+  return !canonical.slice(prefix.length).includes('/');
 }
 
 /** 解析 frontmatter 并给出正文相对整文件的起始行偏移，与 check-links 一致。 */
