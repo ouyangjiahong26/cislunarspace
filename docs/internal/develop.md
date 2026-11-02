@@ -51,7 +51,7 @@ npm run build
 ```bash
 npm run lint    # markdownlint、ESLint 与 Prettier 检查
 npm test        # Vitest
-npm run check   # 站内链接、引用键与词条 frontmatter 校验
+npm run check   # 站内链接、引用键、词条 frontmatter、分类索引与首页计数校验
 ```
 
 `npm run check` 直接读取 markdown 源文件，不依赖构建产物。提交前至少运行与改动相关的检查，涉及站点内容或结构时三项都跑。
