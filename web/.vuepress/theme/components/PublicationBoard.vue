@@ -552,8 +552,10 @@ watch(
   },
 );
 
-watch(totalPages, (pages) => {
-  if (state.page > pages) state.page = pages;
+// 数据就绪或总页数变化时收敛页码：结果不超过一页时 totalPages 恒为 1，
+// 仅监听其变化会漏掉 URL 里 page>1 的恢复场景
+watch([totalPages, ready], ([pages, isReady]) => {
+  if (isReady && state.page > pages) state.page = pages;
 });
 </script>
 
