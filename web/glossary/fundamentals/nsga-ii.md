@@ -4,7 +4,7 @@ description: 由 Deb 等 2002 年提出的多目标进化算法。用快速非�
 keywords: 非支配排序遗传算法 II, NSGA-II, NSGA II, 非劣排序遗传算法II, 非劣排序遗传算法, Non-Dominated Sorting Genetic Algorithm II, 多目标优化, 遗传算法, 进化算法, 帕累托前沿, 拥挤度距离, 非支配排序, 精英保留, 地月空间, 态势感知
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-23
+lastUpdated: 2026-11-02
 wechatShare:
   title: 非支配排序遗传算法 II（NSGA-II）
   desc: 用非支配排序与拥挤度距离维持多目标优化的前沿分布性。
