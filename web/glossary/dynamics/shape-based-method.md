@@ -4,7 +4,7 @@ description: 形状基方法（shape-based method）用预设的解析形状函�
 keywords: 形状基方法, 形状法, 指数正弦, 逆多项式, 速度hodograph, Petropoulos, Wall-Conway, Vellutini, 小推力轨迹设计, 低推力转移, 平动点轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-02
 wechatShare:
   title: 形状基方法与速度 Hodograph（Shape-Based Method）
   desc: 用指数正弦、逆多项式、Fourier 级数等解析形状函数逼近小推力轨迹，由形状反求推力剖面。
@@ -86,6 +86,7 @@ $$
 
 ## 相关概念
 
+- [速端曲线（Hodograph）](/glossary/fundamentals/hodograph/)
 - [直接配点法（Direct Collocation）](/glossary/dynamics/differential-correction/)
 - [差分动态规划（DDP/iLQR/HDDP）](/glossary/dynamics/hddp/)
 - [控制参数化（Control Parametrization）](/glossary/dynamics/control-parametrization/)
