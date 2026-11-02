@@ -53,12 +53,13 @@ function mapEntry(entry: CitationJsEntry): PublicationEntry {
   const venue = rawVenue.replace(/\s+/g, ' ').trim() || null;
   const dateParts = entry.issued?.['date-parts']?.[0] ?? [];
 
+  // “and others” 的 et al 占位不是作者，剔除后由展示层的“等”承担
   const authors = (entry.author ?? [])
     .map((author) => {
       if (author.literal) return author.literal;
       return [author.family, author.given].filter((part) => part && part.trim() !== '').join(', ');
     })
-    .filter((name) => name.trim() !== '');
+    .filter((name) => name.trim() !== '' && name.trim().toLowerCase() !== 'others');
 
   return {
     id: entry.id ?? '',
@@ -96,22 +97,29 @@ function compareEntries(a: PublicationEntry, b: PublicationEntry): number {
 }
 
 /**
- * 从全量 BibTeX 文本生成文献发表看板数据 publications.json。
- * 只接收已读取的文本，不做文件系统探测；重复 id 是数据错误，直接抛出。
+ * 从 BibTeX 文本生成文献发表看板数据 publications.json，只保留被正文
+ * \cite 引用的条目（维护者决定，见 issue #149）。只接收已读取的文本，
+ * 不做文件系统探测；重复 id 是数据错误，在全量解析阶段直接抛出。
  */
-export function generatePublicationsArtifact(bibContent: string, outDir: string): PublicationsData {
+export function generatePublicationsArtifact(
+  bibContent: string,
+  outDir: string,
+  citedKeys: Set<string>,
+): PublicationsData {
   const seen = new Set<string>();
-  const entries = parseBibEntries(bibContent).map((raw: CitationJsEntry) => {
-    const entry = mapEntry(raw);
-    if (seen.has(entry.id)) {
-      throw new Error(`[publications] Duplicate BibTeX entry id: ${entry.id}`);
-    }
-    if (!entry.id) {
-      throw new Error('[publications] BibTeX entry without id');
-    }
-    seen.add(entry.id);
-    return entry;
-  });
+  const entries = parseBibEntries(bibContent)
+    .map((raw: CitationJsEntry) => {
+      const entry = mapEntry(raw);
+      if (!entry.id) {
+        throw new Error('[publications] BibTeX entry without id');
+      }
+      if (seen.has(entry.id)) {
+        throw new Error(`[publications] Duplicate BibTeX entry id: ${entry.id}`);
+      }
+      seen.add(entry.id);
+      return entry;
+    })
+    .filter((entry) => citedKeys.has(entry.id));
   entries.sort(compareEntries);
 
   const data: PublicationsData = { entries };

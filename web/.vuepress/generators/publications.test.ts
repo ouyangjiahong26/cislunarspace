@@ -51,6 +51,12 @@ function entryOf(entries: PublicationEntry[], id: string): PublicationEntry {
   return found;
 }
 
+const ALL_IDS = ['beolchi2024', 'legacy2019', 'andVariant', 'noMeta', 'badMonth'];
+
+function citedOf(...ids: string[]): Set<string> {
+  return new Set(ids);
+}
+
 describe('generatePublicationsArtifact', () => {
   let tmpDir: string;
 
@@ -62,24 +68,31 @@ describe('generatePublicationsArtifact', () => {
     fs.rmSync(tmpDir, { recursive: true, force: true });
   });
 
-  test('includes entries never cited by any markdown page', () => {
-    const data = generatePublicationsArtifact(BIB_CONTENT, tmpDir);
+  test('excludes entries never cited by any markdown page', () => {
+    const data = generatePublicationsArtifact(
+      BIB_CONTENT,
+      tmpDir,
+      citedOf('beolchi2024', 'legacy2019'),
+    );
 
     const ids = data.entries.map((entry) => entry.id);
-    expect(ids).toContain('noMeta');
-    expect(ids).toContain('badMonth');
-    expect(ids).toEqual(
-      expect.arrayContaining(['beolchi2024', 'legacy2019', 'andVariant', 'noMeta', 'badMonth']),
-    );
+    expect(ids).toEqual(['beolchi2024', 'legacy2019']);
+    expect(ids).not.toContain('noMeta');
+    expect(ids).not.toContain('badMonth');
 
     const outputPath = path.join(tmpDir, 'public', 'publications.json');
     expect(fs.existsSync(outputPath)).toBe(true);
     const written = JSON.parse(fs.readFileSync(outputPath, 'utf-8')) as typeof data;
-    expect(written.entries).toHaveLength(data.entries.length);
+    expect(written.entries).toHaveLength(2);
+  });
+
+  test('keeps every cited entry regardless of field completeness', () => {
+    const { entries } = generatePublicationsArtifact(BIB_CONTENT, tmpDir, citedOf(...ALL_IDS));
+    expect(entries.map((entry) => entry.id).sort()).toEqual([...ALL_IDS].sort());
   });
 
   test('maps fields and leaves missing year, month and venue as null', () => {
-    const { entries } = generatePublicationsArtifact(BIB_CONTENT, tmpDir);
+    const { entries } = generatePublicationsArtifact(BIB_CONTENT, tmpDir, citedOf(...ALL_IDS));
 
     const full = entryOf(entries, 'beolchi2024');
     expect(full.title).toBe('Multiple-Arc Optimization of Low-Thrust Earth–Moon Orbit Transfers');
@@ -104,7 +117,7 @@ describe('generatePublicationsArtifact', () => {
   });
 
   test('merges venue variants by case and ampersand into one venueKey', () => {
-    const { entries } = generatePublicationsArtifact(BIB_CONTENT, tmpDir);
+    const { entries } = generatePublicationsArtifact(BIB_CONTENT, tmpDir, citedOf(...ALL_IDS));
 
     const legacy = entryOf(entries, 'legacy2019');
     const amp = entryOf(entries, 'andVariant');
@@ -116,20 +129,22 @@ describe('generatePublicationsArtifact', () => {
   });
 
   test('nullifies month values outside 1 to 12', () => {
-    const { entries } = generatePublicationsArtifact(BIB_CONTENT, tmpDir);
+    const { entries } = generatePublicationsArtifact(BIB_CONTENT, tmpDir, citedOf(...ALL_IDS));
     const bad = entryOf(entries, 'badMonth');
     expect(bad.year).toBe(2020);
     expect(bad.month).toBeNull();
   });
 
-  test('throws on duplicate ids without writing output', () => {
-    const duplicated = `${BIB_CONTENT}\n@misc{badMonth, title = {Second Copy},}\n`;
-    expect(() => generatePublicationsArtifact(duplicated, tmpDir)).toThrow(/badMonth/);
+  test('throws on duplicate ids even when the id is uncited', () => {
+    const duplicated = `${BIB_CONTENT}\n@misc{noMeta, title = {Second Copy},}\n`;
+    expect(() => generatePublicationsArtifact(duplicated, tmpDir, citedOf('beolchi2024'))).toThrow(
+      /noMeta/,
+    );
     expect(fs.existsSync(path.join(tmpDir, 'public', 'publications.json'))).toBe(false);
   });
 
   test('reuses formatEntryGb7714 for the formatted field', () => {
-    const { entries } = generatePublicationsArtifact(BIB_CONTENT, tmpDir);
+    const { entries } = generatePublicationsArtifact(BIB_CONTENT, tmpDir, citedOf(...ALL_IDS));
     const raw = parseBibEntries(BIB_CONTENT).find((entry) => entry.id === 'beolchi2024');
     expect(raw).toBeDefined();
     const full = entryOf(entries, 'beolchi2024');
@@ -138,7 +153,7 @@ describe('generatePublicationsArtifact', () => {
   });
 
   test('sorts by year desc and month desc with nulls last', () => {
-    const { entries } = generatePublicationsArtifact(BIB_CONTENT, tmpDir);
+    const { entries } = generatePublicationsArtifact(BIB_CONTENT, tmpDir, citedOf(...ALL_IDS));
     const years = entries.map((entry) => entry.year);
     expect(years).toEqual([2024, 2020, 2019, 2019, null]);
   });

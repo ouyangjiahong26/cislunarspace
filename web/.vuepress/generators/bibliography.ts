@@ -16,7 +16,7 @@ export interface BibliographyData {
 
 const CITE_REGEX = /\\cite\{([a-zA-Z0-9-,]+)\}/g;
 
-function extractCitedKeys(files: MarkdownFile[]): Set<string> {
+export function extractCitedKeys(files: MarkdownFile[]): Set<string> {
   const keys = new Set<string>();
   for (const file of files) {
     for (const match of file.content.matchAll(CITE_REGEX)) {

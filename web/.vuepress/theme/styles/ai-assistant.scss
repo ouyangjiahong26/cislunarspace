@@ -28,7 +28,7 @@
 
 html[data-theme='dark'] .global-ai-assistant {
   /* 暗色下浮窗改用浮层底色，与页面底色拉开层次 */
-  --ai-bg: var(--c-bg-alt);
+  --ai-bg: var(--vp-c-bg-alt);
 }
 
 .global-ai-assistant *,

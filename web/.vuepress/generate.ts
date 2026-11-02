@@ -2,7 +2,7 @@ import fs from 'fs';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import { generateAiChatArtifacts } from './generators/ai-chat.ts';
-import { generateBibliographyArtifacts } from './generators/bibliography.ts';
+import { extractCitedKeys, generateBibliographyArtifacts } from './generators/bibliography.ts';
 import { generateGlossaryArtifacts, generateGlossaryDictionary } from './generators/glossary.ts';
 import { generatePublicationsArtifact } from './generators/publications.ts';
 import { walkSiteMarkdown } from './utils/markdown-walker.ts';
@@ -22,8 +22,9 @@ export function runGenerationCli(): void {
     throw new Error(`BibTeX file not found: ${bibPath}`);
   }
   const bibContent = fs.readFileSync(bibPath, 'utf-8');
+  const citedKeys = extractCitedKeys(allFiles);
   generateBibliographyArtifacts(allFiles, webRoot, __dirname, bibContent);
-  generatePublicationsArtifact(bibContent, __dirname);
+  generatePublicationsArtifact(bibContent, __dirname, citedKeys);
 }
 
 const isMain =

@@ -47,7 +47,7 @@
 
 ### 文献发表看板（Publication board）
 
-从全量 `ref.bib` 派生的只读交互表面，路由 `/research-frontiers/publications/`，数据由构建期生成器写入 `publications.json`，提供看板、表格、统计图三种视图，按出版载体、年份、月份整理。与参考文献表的区别：参考文献表只含正文中被 `\cite` 引用的条目并承担编号与锚点，看板覆盖 `ref.bib` 全部条目，不参与引用编号。
+从 `ref.bib` 中被正文引用的条目派生的只读交互表面，路由 `/research-frontiers/publications/`，数据由构建期生成器写入 `publications.json`，提供看板、表格、统计图三种视图，按出版载体、年份、月份整理。与参考文献表的区别：两者覆盖同一批被引用条目，参考文献表承担编号与锚点契约，看板提供检索、分组与统计的整理视角，不参与引用编号。
 
 ### 出版载体（Publication venue）
 

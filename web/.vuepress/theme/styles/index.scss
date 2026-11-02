@@ -740,7 +740,7 @@ h6 {
 .module-card:hover {
   border-color: var(--c-border-dark);
   box-shadow: var(--shadow-md);
-  transform: translateY(2px);
+  transform: translateY(-2px);
 }
 
 .module-card--what-is {
@@ -869,7 +869,13 @@ h6 {
   transition: opacity 0.2s;
 }
 
-/* ---- 移动端优化 ---- */
+/* ---- 移动端优化（719px 块写在 959px 之后，保证 ≤720px 时单列胜出）---- */
+@media (max-width: 959px) {
+  .module-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
 @media (max-width: 719px) {
   .vp-navbar {
     backdrop-filter: blur(8px);
@@ -890,12 +896,6 @@ h6 {
 
   [vp-content] h3 {
     font-size: 1.2rem;
-  }
-}
-
-@media (max-width: 959px) {
-  .module-grid {
-    grid-template-columns: repeat(2, 1fr);
   }
 }
 

@@ -15,6 +15,8 @@
   --chat-accent-hover: oklch(0.274 0.006 286.033);
   --chat-user-bubble: oklch(0.21 0.006 285.885);
   --chat-user-text: oklch(0.985 0 0);
+  --chat-link: #2563eb;
+  --chat-danger: #dc2626;
   --chat-sidebar-bg: oklch(0.967 0.001 286.375);
   --chat-sidebar-hover: oklch(0.141 0.005 285.823 / 5%);
   --chat-sidebar-active: oklch(0.141 0.005 285.823 / 9%);
@@ -55,6 +57,8 @@
   --chat-accent-hover: oklch(0.967 0.001 286.375);
   --chat-user-bubble: oklch(0.92 0.004 286.32);
   --chat-user-text: oklch(0.21 0.006 285.885);
+  --chat-link: #60a5fa;
+  --chat-danger: #f87171;
   --chat-sidebar-bg: oklch(0.21 0.006 285.885);
   --chat-sidebar-hover: oklch(1 0 0 / 8%);
   --chat-sidebar-active: oklch(1 0 0 / 14%);
@@ -198,7 +202,7 @@
 }
 
 .sidebar-item-delete:hover {
-  color: var(--c-danger);
+  color: var(--chat-danger);
 }
 
 .sidebar-footer {
@@ -812,7 +816,7 @@
 
 .assistant-content :deep(a),
 .user-content :deep(a) {
-  color: var(--c-link);
+  color: var(--chat-link);
   text-decoration: none;
   text-underline-offset: 2px;
   border-bottom: 1px solid transparent;
@@ -821,8 +825,8 @@
 
 .assistant-content :deep(a:hover),
 .user-content :deep(a:hover) {
-  color: var(--c-link);
-  border-bottom-color: var(--c-link);
+  color: var(--chat-link);
+  border-bottom-color: var(--chat-link);
 }
 
 .assistant-content :deep(code) {
@@ -1004,7 +1008,7 @@
 .input-too-long {
   text-align: center;
   font-size: 0.75rem;
-  color: var(--c-danger);
+  color: var(--chat-danger);
   margin: 0.25rem 0 0;
   padding: 0;
   animation: fadeOut 3s forwards;
