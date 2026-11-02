@@ -141,3 +141,5 @@ $$\bar{F}_i(\bar{X})=\bar{x}_{i+1}-\boldsymbol{\Phi}_{i+1,i}\,\bar{x}_i=\mathbf{
 - [单值矩阵（Monodromy Matrix）](/glossary/dynamics/monodromy-matrix/)
 
 - [Newton-Raphson 迭代](/glossary/dynamics/newton-raphson-method/)
+
+- [镜像构型（Mirror Configuration）](/glossary/dynamics/mirror-configuration/)
