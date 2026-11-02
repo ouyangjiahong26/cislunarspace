@@ -42,6 +42,8 @@ related:
     relation: related
   - ref: dynamics/adjoint-control-transformation
     relation: related
+  - ref: dynamics/direct-shooting
+    relation: related
 ---
 
 # 间接打靶法（Indirect Shooting）
@@ -156,3 +158,4 @@ Bang-bang 控制的切换时刻是切换函数的零点。把切换时刻作为�
 - [协态-控制变换（Adjoint-Control Transformation）](/glossary/dynamics/adjoint-control-transformation/)
 - [Bang-bang 控制（Bang-bang Control）](/glossary/dynamics/bang-bang-control/)
 - [直接法（Direct Methods）](/glossary/dynamics/direct-methods/)
+- [直接打靶法（Direct Shooting）](/glossary/dynamics/direct-shooting/)
