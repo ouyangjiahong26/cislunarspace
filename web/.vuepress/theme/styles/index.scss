@@ -916,12 +916,4 @@ h6 {
   color: var(--c-danger);
 }
 
-/* ---- 参考文献页面高亮 ---- */
-.references-item.cite-highlight {
-  background-color: rgba(250, 240, 170, 0.5);
-  transition: background-color 2s ease-out;
-}
-
-html[data-theme='dark'] .references-item.cite-highlight {
-  background-color: rgba(250, 240, 170, 0.15);
-}
+/* ---- 参考文献页面高亮：由 ReferencesList 组件自身样式负责 ---- */

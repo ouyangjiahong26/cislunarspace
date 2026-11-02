@@ -129,8 +129,8 @@ onMounted(async () => {
   word-break: break-word;
 }
 
-/* 覆盖 index.scss 中遗留的黄色高亮，深色主题同样使用中性色 */
-.references-root .references-item.cite-highlight {
+/* 引用定位高亮：中性强调色，深浅主题由变量自动适配 */
+.references-item.cite-highlight {
   background-color: color-mix(in oklab, var(--vp-c-accent) 12%, var(--c-bg-lighter));
   border-color: var(--vp-c-accent);
   box-shadow: inset 3px 0 0 var(--vp-c-accent);

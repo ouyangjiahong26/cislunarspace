@@ -46,6 +46,7 @@
             class="pub-pill"
             :class="{ 'is-active': state.view === tab.value }"
             :aria-selected="state.view === tab.value"
+            :aria-controls="`pub-panel-${tab.value}`"
             :tabindex="state.view === tab.value ? 0 : -1"
             @click="setView(tab.value)"
           >
@@ -121,7 +122,13 @@
         <button type="button" class="pub-btn" @click="clearFilters">清除筛选</button>
       </div>
 
-      <div v-else-if="state.view === 'board'" class="pub-board">
+      <div
+        v-else-if="state.view === 'board'"
+        id="pub-panel-board"
+        role="tabpanel"
+        aria-labelledby="pub-view-board"
+        class="pub-board"
+      >
         <section v-for="group in boardGroups" :key="group.key" class="pub-column">
           <header class="pub-column-head">
             <h3 class="pub-column-title">{{ group.label }}</h3>
@@ -172,7 +179,13 @@
         </section>
       </div>
 
-      <div v-else-if="state.view === 'table'" class="pub-table-area">
+      <div
+        v-else-if="state.view === 'table'"
+        id="pub-panel-table"
+        role="tabpanel"
+        aria-labelledby="pub-view-table"
+        class="pub-table-area"
+      >
         <table v-if="!isNarrow" class="pub-table">
           <thead>
             <tr>
@@ -255,7 +268,13 @@
         </nav>
       </div>
 
-      <div v-else class="pub-charts">
+      <div
+        v-else
+        id="pub-panel-charts"
+        role="tabpanel"
+        aria-labelledby="pub-view-charts"
+        class="pub-charts"
+      >
         <section class="pub-chart" aria-label="按年份发表数量">
           <h3 class="pub-chart-title">按年份发表数量</h3>
           <ul class="pub-chart-list">
@@ -288,7 +307,12 @@
                   :style="{ width: barWidth(row.count, maxMonthCount) }"
                 ></span>
               </span>
-              <button type="button" class="pub-btn" @click="viewBy('month', row.key)">
+              <button
+                v-if="row.count > 0"
+                type="button"
+                class="pub-btn"
+                @click="viewBy('month', row.key)"
+              >
                 查看文献
               </button>
             </li>
