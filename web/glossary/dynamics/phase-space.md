@@ -4,7 +4,7 @@ description: 由位置和速度（动量）坐标张成的 $2n$ 维空间，是�
 keywords: 相空间, Phase Space, 相空间通道, Phase Space Conduit, 动力系统, CR3BP, 不变流形, 零速度面, 运输管, 弱稳定边界
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-02
 wechatShare:
   title: 相空间与相空间通道
   desc: 动力系统几何基础：从六维 CR3BP 相空间到连接能量区域的运输管。
@@ -73,3 +73,5 @@ permalink: /glossary/dynamics/phase-space/
 - [庞加莱截面（Poincaré Section）](/glossary/dynamics/poincare-section/)
 
 - [低能量转移（Low-Energy Transfer）](/glossary/orbits/low-energy-transfer/)
+
+- [速端曲线（Hodograph）](/glossary/fundamentals/hodograph/)
