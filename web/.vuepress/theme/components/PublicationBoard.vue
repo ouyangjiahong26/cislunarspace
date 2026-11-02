@@ -123,7 +123,7 @@
       </div>
 
       <div
-        v-else-if="state.view === 'board'"
+        v-show="state.view === 'board' && filtered.length > 0"
         id="pub-panel-board"
         role="tabpanel"
         aria-labelledby="pub-view-board"
@@ -180,7 +180,7 @@
       </div>
 
       <div
-        v-else-if="state.view === 'table'"
+        v-show="state.view === 'table' && filtered.length > 0"
         id="pub-panel-table"
         role="tabpanel"
         aria-labelledby="pub-view-table"
@@ -269,7 +269,7 @@
       </div>
 
       <div
-        v-else
+        v-show="state.view === 'charts' && filtered.length > 0"
         id="pub-panel-charts"
         role="tabpanel"
         aria-labelledby="pub-view-charts"
