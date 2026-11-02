@@ -4,7 +4,7 @@ description: 直接法中最常用的一类：在网格上用分段低阶多项�
 keywords: 直接配点法, Direct Collocation, 直接转录, Direct Transcription, DCNLP, 缺陷约束, Defect Constraint, Hermite-Simpson, Trapezoidal, Gauss-Lobatto, 非线性规划, SQP, Ipopt
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-27
+lastUpdated: 2026-11-03
 wechatShare:
   title: 直接配点法（Direct Collocation）
   desc: 用分段多项式 + 缺陷约束把 OCP 转录为稀疏 NLP：配点格式、网加密、地月转移应用。
@@ -87,6 +87,7 @@ $$\boldsymbol{\zeta}_j = \mathbf{x}_{j+1}-\mathbf{x}_j - \frac{h_j}{6}\big[\math
 ## 相关概念
 
 - [直接法（Direct Methods）](/glossary/dynamics/direct-methods/)
+- [直接打靶（Direct Shooting）](/glossary/dynamics/direct-shooting/)
 - [配点法（Collocation）](/glossary/dynamics/collocation/)
 - [伪谱法（Pseudospectral Method）](/glossary/dynamics/pseudospectral-method/)
 - [打靶法 / 微分修正（Differential Correction）](/glossary/dynamics/differential-correction/)

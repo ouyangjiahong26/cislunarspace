@@ -4,7 +4,7 @@ description: 直接打靶优化中待求解的参数集合。两脉冲转移的�
 keywords: 参数向量, Parameter Vector, 轨道动力学, 三体问题, 平动点
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-07-31
+lastUpdated: 2026-11-03
 wechatShare:
   title: 参数向量（Parameter Vector）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -44,3 +44,4 @@ permalink: /glossary/dynamics/parameter-vector/
 - 微分代数（Differential Algebra, DA）
 - 羽流冲击（Plume Impingement）
 - 动量积分（Momentum Integral, MI）
+- [直接打靶（Direct Shooting）](/glossary/dynamics/direct-shooting/)

@@ -4,7 +4,7 @@ description: 轨迹优化直接法中最简单的一类转录方法：只参数�
 keywords: 直接打靶, Direct Shooting, Direct Single Shooting, 直接打靶法, 直接法, 轨迹优化, 控制参数化, 非线性规划, NLP, 初值问题, 终端约束, 灵敏度, 两点直接打靶
 author: 天疆说
 date: 2026-10-28
-lastUpdated: 2026-10-28
+lastUpdated: 2026-11-03
 wechatShare:
   title: 直接打靶（Direct Shooting）
   desc: 参数化控制、前向积分动力学、终端条件交给 NLP：直接法中最简单也最敏感的转录路线。
@@ -126,7 +126,7 @@ $$
 \dot{\mathbf{S}}=\frac{\partial\mathbf{f}}{\partial\mathbf{x}}\mathbf{S}+\frac{\partial\mathbf{f}}{\partial\mathbf{u}}\frac{\partial\mathbf{U}}{\partial\mathbf{p}},\qquad \mathbf{S}(t_0)=\frac{\partial\mathbf{x}_0}{\partial\mathbf{p}}.
 $$
 
-$\mathbf{S}(t_f)$ 给出终端状态对参数的导数，再与 $\partial\boldsymbol{\psi}/\partial\mathbf{x}$ 相乘得到约束雅可比。初值固定时 $\mathbf{S}(t_0)=\mathbf{0}$，初值自由时把对应的单位阵块放进 $\mathbf{S}(t_0)$。终端时间自由时，约束对 $t_f$ 的偏导还要加上 $\partial\boldsymbol{\psi}/\partial t_f+\partial\boldsymbol{\psi}/\partial\mathbf{x}\cdot\mathbf{f}(\mathbf{x}(t_f),t_f)$\cite{bettsSurveyNumericalMethods1998,bettsPracticalMethodsOptimal2010}。
+$\mathbf{S}(t_f)$ 给出终端状态对参数的导数，再与 $\partial\boldsymbol{\psi}/\partial\mathbf{x}$ 相乘得到约束雅可比。$\mathbf{x}_0$ 与 $\mathbf{p}$ 是相互独立的决策分量，$\partial\mathbf{x}_0/\partial\mathbf{p}=\mathbf{0}$，无论初值固定还是自由都有 $\mathbf{S}(t_0)=\mathbf{0}$，初值本身的敏感度由状态转移矩阵 $\boldsymbol{\Phi}(t_f,t_0)$ 单独给出。只有把自由初值并入参数向量、当作 $\mathbf{p}$ 的扩展分量对待时，才在 $\mathbf{S}(t_0)$ 对应的列放单位阵块。终端时间自由时，约束对 $t_f$ 的偏导还要加上 $\partial\boldsymbol{\psi}/\partial t_f+\partial\boldsymbol{\psi}/\partial\mathbf{x}\cdot\mathbf{f}(\mathbf{x}(t_f),t_f)$\cite{bettsSurveyNumericalMethods1998,bettsPracticalMethodsOptimal2010}。
 
 变分方程与[状态转移矩阵](/glossary/fundamentals/stm/)同源。轨道力学里的[微分修正](/glossary/dynamics/differential-correction/)用同一套矩阵把终端残差映射回初始修正量，区别只在未知量与残差的含义，见下文的分界一节。现代实现也可以对积分器做自动微分，直接得到梯度，省去手写变分方程的工作\cite{bettsPracticalMethodsOptimal2010}。
 
