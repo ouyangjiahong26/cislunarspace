@@ -11,6 +11,7 @@ import AiChat from './components/AiChat.vue';
 import ReferencesList from './components/ReferencesList.vue';
 import GlossaryDict from './components/GlossaryDict.vue';
 import SubscribeCard from './components/SubscribeCard.vue';
+import PublicationBoard from './components/PublicationBoard.vue';
 import type { PageData } from './utils/types';
 import { normalizePageMetadata } from '../utils/page-metadata';
 import { updateOgMeta } from './composables/useOgMeta';
@@ -39,11 +40,20 @@ export default defineClientConfig({
     app.component('AiChat', AiChat);
     app.component('ReferencesList', ReferencesList);
     app.component('GlossaryDict', GlossaryDict);
+    app.component('PublicationBoard', PublicationBoard);
     app.component('SubscribeCard', SubscribeCard);
   },
   setup() {
     const router = useRouter();
     const page = usePage();
+
+    // 看板等页面用 router.replace 同步筛选与页码到 URL：同路径且无锚点的
+    // 导航保持滚动位置，否则 VuePress 默认 scrollBehavior 会拉回顶部
+    const originalScrollBehavior = router.options.scrollBehavior;
+    router.options.scrollBehavior = (to, from, savedPosition) => {
+      if (!savedPosition && to.path === from.path && !to.hash) return false;
+      return originalScrollBehavior ? originalScrollBehavior(to, from, savedPosition) : false;
+    };
 
     useScrollReveal();
 
