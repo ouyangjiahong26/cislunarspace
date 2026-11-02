@@ -4,7 +4,7 @@ description: 在某一瞬时冻结摄动力后航天器遵循的开普勒椭圆�
 keywords: 吻切轨道根数, Osculating Orbital Elements, 开普勒根数, 平均根数, 拉格朗日行星方程, 高斯行星方程, 摄动理论, 吻切条件, 庞加莱截面, 轨道确定
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-02
 wechatShare:
   title: 吻切轨道根数（Osculating Orbital Elements）
   desc: 瞬时冻结摄动的开普勒根数：包含全部短/长周期变化，代表高精度实时轨迹。
@@ -78,6 +78,8 @@ $$
 - 轨道确定：由测量数据通过最小二乘或滤波方法，所解出的是某一历元的吻切根数，而不是平均根数。
 
 ## 相关概念
+
+- [速端曲线（Hodograph）](/glossary/fundamentals/hodograph/)
 
 - [高斯行星方程（Gauss Planetary Equations）](/glossary/dynamics/gauss-planetary-equations/)
 
