@@ -97,6 +97,8 @@ Tisserand 图（基于拼接二体模型的重力辅助序列设计工具）在 
 
 - [雅可比常数（Jacobi Constant）](/glossary/dynamics/jacobi-integral/)
 
+- [镜像构型（Mirror Configuration）](/glossary/dynamics/mirror-configuration/)
+
 ## 参考文献
 
 - Paskowitz M E, Scheeres D J. Geometry of quasiperiodic orbits in the Hill problem[J]. Celestial Mechanics and Dynamical Astronomy, 2006，题录待补

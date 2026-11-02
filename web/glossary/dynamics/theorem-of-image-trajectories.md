@@ -42,3 +42,4 @@ permalink: /glossary/dynamics/theorem-of-image-trajectories/
 - [伪谱凸优化（Pseudospectral Convex Optimization）](/glossary/dynamics/pseudospectral-convex-optimization/)
 - [庞加莱映射表示（Poincaré Map Representation）](/glossary/dynamics/poincare-section/)
 - [最小范数靶点法（Minimum Norm Targeting）](/glossary/dynamics/differential-correction/)
+- [镜像构型（Mirror Configuration）](/glossary/dynamics/mirror-configuration/)

@@ -134,6 +134,8 @@ $$\begin{bmatrix}\mathbf{F}_\mathbf{x} & \mathbf{F}_\lambda \\ \dot{\mathbf{x}}_
 
 - [会合坐标系（Synodic Frame）](/glossary/fundamentals/synodic-frame/)
 
+- [镜像构型（Mirror Configuration）](/glossary/dynamics/mirror-configuration/)
+
 ## 参考文献
 
 - Doedel et al., 2007, *AUTO-07P: Continuation and Bifurcation Software for Ordinary Differential Equations*, User's Guide, Concordia University, Montreal，主流延拓软件的实现与文档
