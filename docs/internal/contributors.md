@@ -2,13 +2,13 @@
 
 感谢所有为地月空间入门指南做出贡献的开发者、研究者和爱好者。
 
-贡献者列表以 [GitHub 仓库的贡献者页面](https://github.com/cislunarspace/cislunarspace/graphs/contributors) 为准。该页面按提交记录自动统计，不需要手工维护。
+贡献者列表以 [极狐 GitLab 仓库的提交统计页面](https://jihulab.com/cislunarspace/cislunarspace/-/graphs/master) 为准。该页面按提交记录自动统计，不需要手工维护。
 
 ## 贡献形式
 
 以下工作都计入贡献：
 
-1. 提交有效的 Pull Request 并被合并。
+1. 提交有效的 merge request 并被合并。
 2. 报告重要问题，并得到确认和修复。
 3. 提出有价值的建议并被采纳实施。
 4. 帮助审校知识内容，核对概念准确性与参考文献。

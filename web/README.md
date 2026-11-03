@@ -69,4 +69,4 @@ wechatShare:
 
 ## 开放协作
 
-本站内容依托开源社区持续维护。代码与文档托管在 [GitHub](https://github.com/cislunarspace/cislunarspace)，欢迎通过 Issue 与 Pull Request 参与，贡献流程见 [CONTRIBUTING.md](https://github.com/cislunarspace/cislunarspace/blob/master/CONTRIBUTING.md)。
+本站内容依托开源社区持续维护。代码与文档托管在 [极狐 GitLab](https://jihulab.com/cislunarspace/cislunarspace)，欢迎通过 Issue 与 merge request 参与，贡献流程见 [CONTRIBUTING.md](https://jihulab.com/cislunarspace/cislunarspace/-/blob/master/CONTRIBUTING.md)。

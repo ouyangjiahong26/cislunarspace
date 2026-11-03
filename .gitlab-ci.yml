@@ -4,6 +4,8 @@ workflow:
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
 
 lint:
+  # 自建 runner local-docker-lint（tag local），共享 runner 配额已耗尽，见 docs/agents/issue-tracker.md 的 CI 与 Release 一节。
+  tags: [local]
   image: node:22-bookworm
   cache:
     key:
