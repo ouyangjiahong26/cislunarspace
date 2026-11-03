@@ -4,7 +4,7 @@ description: 描述动力系统从初始状态到终端状态偏差传递关系�
 keywords: 状态转移矩阵, A 6x6 matrix describing how perturbations propagate from initial to terminal state in a dynamical system. Its four sub-blocks represent partial derivative mappings for position-to-position (A), velocity-to-position (B), position-to-velocity (C), and velocity-to-velocity (D). In differential correction, the B and D sub-blocks provide sensitivities of terminal position and velocity to initial velocity, serving as the core mathematical tool for correction computation. The STM also yields the monodromy matrix for invariant manifold computation., STM, fundamentals
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-03
 wechatShare:
   title: 状态转移矩阵
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -41,3 +41,4 @@ permalink: /glossary/fundamentals/stm/
 - 变结构滑模控制（Variable Structure Sliding Mode Control）
 - [庞特里亚金最小值原理（Pontryagin Minimum Principle）](/glossary/dynamics/pontryagins-maximum-principle/)
 - 误差函数（Error Function）
+- [直接打靶（Direct Shooting）](/glossary/dynamics/direct-shooting/)

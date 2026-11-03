@@ -4,7 +4,7 @@ description: 低推力轨迹优化中把连续推力近似为分段中点脉冲�
 keywords: Sims-Flanagan 转录, Sims-Flanagan Transcription, 低推力轨迹优化, 直接法, 打靶法, 脉冲近似, TUDAT
 author: 天疆说
 date: 2026-10-17
-lastUpdated: 2026-10-23
+lastUpdated: 2026-11-03
 wechatShare:
   title: Sims-Flanagan 转录
   desc: 分段中点脉冲近似与前后向匹配的低推力轨迹优化直接打靶转录。
@@ -74,6 +74,7 @@ Sims-Flanagan 转录适合低推力转移的初步设计与全局搜索，常用
 ## 相关概念
 
 - [直接法](/glossary/dynamics/direct-methods/)
+- [直接打靶（Direct Shooting）](/glossary/dynamics/direct-shooting/)
 - [直接配点法（Direct Collocation）](/glossary/dynamics/direct-collocation/)
 - [形状基方法与速度 Hodograph](/glossary/dynamics/shape-based-method/)
 - [低推力轨迹（Low-Thrust Trajectory）](/glossary/orbits/low-thrust-trajectory/)

@@ -4,7 +4,7 @@ description: 轨迹优化间接法的统一框架：从庞特里亚金极值原�
 keywords: 间接法, Indirect Methods, 庞特里亚金极值原理, 两点边值问题, 打靶法, 间接配点, 间接启发式, 混合直接间接, 多阶段构型, IMF, 自由变量约束法, 协态归一化, 切换点检测, 跳跃条件
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-03
 wechatShare:
   title: 间接法（Indirect Methods）
   desc: 从 PMP 到 TPBVP 再到打靶求解：轨迹优化间接法的完整框架与变体。
@@ -146,6 +146,7 @@ $$
 - [庞特里亚金最小值原理（PMP）](/glossary/dynamics/pontryagins-maximum-principle/)：间接法的数学出发点
 - [协态变量（Co-state Variables）](/glossary/dynamics/co-state-variables/)：TPBVP 的核心未知量
 - [间接打靶法（Indirect Shooting）](/glossary/dynamics/indirect-shooting/)：以协态初值为打靶变量的单次打靶路线
+- [直接打靶（Direct Shooting）](/glossary/dynamics/direct-shooting/)：以控制参数为决策量、与间接打靶对偶的直接法路线
 - [先驱向量（Primer Vector）](/glossary/dynamics/primer-vector/)：速度协态的物理化身，决定最优推力方向
 - [同伦方法（Homotopy Method）](/glossary/dynamics/homotopy-method/)：间接法求解 Bang-bang 控制的主流数值手段
 - [Bang-bang 控制（Bang-bang Control）](/glossary/dynamics/bang-bang-control/)：间接法导出的典型控制结构

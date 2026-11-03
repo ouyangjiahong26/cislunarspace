@@ -4,7 +4,7 @@ description: 把地月空间术语词典作为公开数据文件使用的说明�
 keywords: 术语词典, 数据接口, MCP, JSON, 检索, Claude Desktop, Cursor
 author: 天疆说
 date: 2026-10-22
-lastUpdated: 2026-10-22
+lastUpdated: 2026-11-03
 wechatShare:
   title: 词典数据接口与 MCP 接入
   desc: 用 HTTP 或 MCP 把站内术语词典接进自己的工具链。
@@ -32,7 +32,7 @@ permalink: /resources-tools/glossary-api/
 
 ## 数据文件
 
-地址是 `https://cislunarspace.cn/glossary-dictionary.json`，约 320 KB，当前 720 条词条，分 8 个类别。构建期从词条 markdown 生成，随站点一起发布。不需要鉴权，允许跨域读取。
+地址是 `https://cislunarspace.cn/glossary-dictionary.json`，约 320 KB，当前 737 条词条，分 8 个类别。构建期从词条 markdown 生成，随站点一起发布。不需要鉴权，允许跨域读取。
 
 顶层按类别分组：
 

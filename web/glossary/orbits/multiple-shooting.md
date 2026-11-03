@@ -4,7 +4,7 @@ description: 将整条轨迹拆分为若干小段并在节点上同时设置状�
 keywords: 多重打靶法, Multiple Shooting, 打靶法, 微分修正, 边值问题, 近直线晕轨道, 轨道设计
 author: 天疆说
 date: 2026-10-01
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-03
 wechatShare:
   title: 多重打靶法（Multiple Shooting Method）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -54,5 +54,6 @@ related:
 
 - [单次打靶微分修正器](/glossary/orbits/ssdc/)
 - [间接打靶法（Indirect Shooting）](/glossary/dynamics/indirect-shooting/)
+- [直接打靶（Direct Shooting）](/glossary/dynamics/direct-shooting/)
 - [近直线晕轨道](/glossary/orbits/nrho/)
 - [晕轨道](/glossary/orbits/halo-orbit/)
