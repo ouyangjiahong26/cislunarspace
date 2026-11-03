@@ -1,12 +1,4 @@
----
-name: Idea
-about: 记录尚未承诺实施、但具有行动可能的想法
-title: '[IDEA] '
-labels: [type/idea]
-assignees: ''
----
-
-<!-- 标题以 [IDEA] 开头（已预填），AI 生成的前面加 [AI Generated]。说清对象和目的，不写方案。 -->
+<!-- 标题以 [IDEA] 开头，AI 生成的前面加 [AI Generated]。创建时打 type/idea 与 Inbox 标签。说清对象和目的，不写方案。 -->
 <!-- 正文按 CONTRIBUTING.md 的正文写作约定写：完整叙述，细节不收折叠区，逐段回答下面的问题，不必抄问题本身。 -->
 
 现状与机会（今天缺什么，谁会受益）：
@@ -17,6 +9,8 @@ assignees: ''
 
 可能的后续工作（没有可删掉此段）：
 
-相关 issue / PR / ADR（没有可删掉此段）：
+相关 issue / MR / ADR（没有可删掉此段）：
 
 待决定（需要维护者决定的点。没有可删掉此段）：
+
+/label ~"type/idea" ~"status::inbox"

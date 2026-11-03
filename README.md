@@ -4,7 +4,7 @@
 
 一个系统梳理地月空间核心概念、轨道力学与工程实践的中文知识库
 
-[在线阅读](https://cislunarspace.cn/) | [报告问题](https://github.com/cislunarspace/cislunarspace/issues)
+[在线阅读](https://cislunarspace.cn/) | [报告问题](https://jihulab.com/cislunarspace/cislunarspace/-/issues)
 
 </div>
 
