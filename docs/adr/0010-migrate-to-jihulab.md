@@ -16,7 +16,7 @@
 3. 原面板的平台自动化（关闭到 Done、重开到 Inbox、PR 联动 In review）在 GitLab 无内置等价，改为约定动作，由维护者与 agent 在关闭、重开、提 MR 时换标签。wontfix 分诊角色由 `status::no-action` 承担，关闭前打上。
 4. Priority 用 `priority::p0` 到 `priority::p3` 标签承载。Start Date 无等价物，不迁。
 5. Discussions 停用，使用问题与想法探讨走 issue（Idea、Research 模板）。
-6. CI 从 GitHub Actions 的 lint.yml 搬到 `.gitlab-ci.yml`，同一组检查（markdownlint、prettier、eslint）。MR 流水线通过是合并门槛，合并方式 squash。
+6. CI 从 GitHub Actions 的 lint.yml 搬到 `.gitlab-ci.yml`，同一组检查（markdownlint、prettier、eslint）。MR 流水线通过是合并门槛，合并方式 squash。实例共享 runner 的免费配额在迁移当月耗尽（ci_quota_exceeded），CI 改走自建 runner local-docker-lint：注册在维护者本机，Docker executor，job 带 `tags: [local]`。代价是本机不在线时流水线排队。
 7. issue 与 MR 模板迁 `.gitlab/issue_templates/` 与 `.gitlab/merge_request_templates/`（GitLab 不读 `.github/` 下的模板），CODEOWNERS 移到仓库根目录。cislunarspace-bot 代审是 GitHub 机制，随迁移停用，代码所有者审查由维护者承担。
 
 ## 后果

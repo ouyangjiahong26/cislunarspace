@@ -146,4 +146,4 @@ VS Code，写入 `.vscode/mcp.json`：
 
 ## 反馈
 
-字段缺项、解析异常、检索排序不合理，都可以提到 [站点仓库](https://github.com/cislunarspace/cislunarspace/issues)。MCP server 本身的问题提到 [cislunarspace-mcp 仓库](https://github.com/cislunarspace/cislunarspace-mcp/issues)。
+字段缺项、解析异常、检索排序不合理，都可以提到 [站点仓库](https://jihulab.com/cislunarspace/cislunarspace/-/issues)。MCP server 本身的问题提到 [cislunarspace-mcp 仓库](https://github.com/cislunarspace/cislunarspace-mcp/issues)。

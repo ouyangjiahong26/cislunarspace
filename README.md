@@ -45,9 +45,9 @@
 
 ## 参与贡献
 
-欢迎通过 Issue 与 Pull Request 参与贡献。本仓库采用提案先行：动手写代码之前先发 Issue 提案，得到维护者回应再动手。小改动，例如错别字或修法唯一的明显 bug，可以直接提 PR。
+欢迎通过 Issue 与 merge request 参与贡献。本仓库采用提案先行：动手写代码之前先发 Issue 提案，得到维护者回应再动手。小改动，例如错别字或修法唯一的明显 bug，可以直接提 MR。
 
-贡献流程、模板、标签与推进面板见 [CONTRIBUTING.md](CONTRIBUTING.md)。使用 AI 生成 Issue 或 PR 时，按 [`AGENTS.md`](AGENTS.md) 的要求添加标识。正文与提交信息的行文约定见 `CONTRIBUTING.md` 的正文写作约定一节。
+贡献流程、模板、标签与推进看板见 [CONTRIBUTING.md](CONTRIBUTING.md)。使用 AI 生成 Issue 或 MR 时，按 [`AGENTS.md`](AGENTS.md) 的要求添加标识。正文与提交信息的行文约定见 `CONTRIBUTING.md` 的正文写作约定一节。
 
 站点为中文单语，英文版本已移除，见 [ADR-0006](docs/adr/0006-remove-english-site.md)。
 

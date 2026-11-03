@@ -17,10 +17,10 @@ glab 在 clone 内自动识别 origin。仓库外或报 404 时带全路径与�
 
 - 创建 issue：`glab issue create --title "..." --description "..." --label "type/task,status::inbox"`。labels 创建时一并给出，`status::inbox` 让它直接入板。多行正文用 `--description "$(cat <<'EOF' ... EOF)"`。
 - 读取 issue：`glab issue view <iid> --comments`，同时输出标签与状态。
-- 列出 issue：`glab issue list --state opened`，按需加 `--label`（可用逗号连多个，scoped 标签写全名如 `status::in-progress`）。
+- 列出 issue：`glab issue list`（默认 open，`-c` 只看关闭项，`-A` 全部），按需加 `--label`（可用逗号连多个，scoped 标签写全名如 `status::in-progress`）。
 - 评论 issue：`glab issue note <iid> --message "..."`。
 - 改标签：`glab issue update <iid> --label "type/task,status::backlog"`。`--label` 是全量替换，先 `view` 读当前标签再写回。scoped 标签同 scope 互斥，写入新的 `status::*` 会自动挤掉旧值。
-- 关闭：`glab issue close <iid> --comment "..."`。正常完成先把状态换成 `status::done`，不处理换 `status::no-action` 再关闭，重开换回 `status::inbox`。
+- 关闭：`glab issue close <iid>` 不带评论，先用 `glab issue note <iid> --message "..."` 发说明再关闭。正常完成先把状态换成 `status::done`，不处理换 `status::no-action` 再关闭，重开换回 `status::inbox`。
 - 正文写作风格：MR 与 Issue 正文、AI 生成的评论和 commit body 的写作约定（完整叙述回答固定问题集、平实句子、少特殊符号、细节不进折叠区）见 `CONTRIBUTING.md` 的「正文写作约定」一节。开单模板在 `.gitlab/issue_templates/`，正文内联问题集，末行 quick action 预填 type 标签与 `status::inbox`。
 
 ## 状态与优先级标签
@@ -32,10 +32,10 @@ glab 在 clone 内自动识别 origin。仓库外或报 404 时带全路径与�
 外部 MR 与 issue 走相同的标签和状态：
 
 - 读取 MR：`glab mr view <iid> --comments`，diff 用 `glab mr diff <iid>`。
-- 列出待分诊的外部 MR：`glab mr list --state opened`，作者不是项目成员的视作外部（成员列表 `glab api "projects/cislunarspace%2Fcislunarspace/members/all?per_page=100" --hostname jihulab.com`，对照 `author.username`）。
+- 列出待分诊的外部 MR：`glab mr list`（默认 open，`-c` 关闭、`-M` 已合并），作者不是项目成员的视作外部（成员列表 `glab api "projects/cislunarspace%2Fcislunarspace/members/all?per_page=100" --hostname jihulab.com`，对照 `author.username`）。
 - 评论、打标签、关闭：`glab mr note <iid> -m "..."`、`glab mr update <iid> --label "..."`、`glab mr close <iid>`。
 
-GitLab 的 issue 和 MR 共享编号空间，`#42` 可能是其中任一，先 `glab mr view 42` 再回退 `glab issue view 42`。
+GitLab 的 issue 与 MR 编号各自独立：`#42` 指 issue，`!42` 指 MR，不用猜编号空间。
 
 ## 合并
 
@@ -48,7 +48,7 @@ glab mr merge <iid> --squash --remove-source-branch --squash-message "<MR 标题
 
 ## CI 与 Release
 
-流水线在 `.gitlab-ci.yml` 定义（lint 三查：markdownlint、prettier、eslint），MR 与 master 推送都触发。常用命令：`glab ci list`、`glab ci view <pipeline-id>`、`glab ci status --branch <分支>`。流水线通过是合并门槛，平台设置已开启 only_allow_merge_if_pipeline_succeeds。
+流水线在 `.gitlab-ci.yml` 定义（lint 三查：markdownlint、prettier、eslint），MR 与 master 推送都触发。runner 用自建的 local-docker-lint（tag `local`，Docker executor，并发 4，维护者本机，二进制与配置在 `~/.local/bin/gitlab-runner` 与 `~/.config/gitlab-runner/config.toml`），job 靠 `tags: [local]` 落过去，实例共享 runner 的免费配额已耗尽不可用。常用命令：`glab ci list`、`glab ci view <pipeline-id>`、`glab ci status --branch <分支>`。流水线通过是合并门槛，平台设置已开启 only_allow_merge_if_pipeline_succeeds。
 
 本仓目前不用 Release，需要时：`glab release list`、`glab release create <tag> ...`。
 
