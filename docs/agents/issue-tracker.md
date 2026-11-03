@@ -48,7 +48,7 @@ glab mr merge <iid> --squash --remove-source-branch --squash-message "<MR 标题
 
 ## CI 与 Release
 
-流水线在 `.gitlab-ci.yml` 定义（lint 三查：markdownlint、prettier、eslint），MR 与 master 推送都触发。runner 用自建的 local-docker-lint（tag `local`，Docker executor，并发 4，维护者本机，二进制与配置在 `~/.local/bin/gitlab-runner` 与 `~/.config/gitlab-runner/config.toml`），job 靠 `tags: [local]` 落过去，实例共享 runner 的免费配额已耗尽不可用。常用命令：`glab ci list`、`glab ci view <pipeline-id>`、`glab ci status --branch <分支>`。流水线通过是合并门槛，平台设置已开启 only_allow_merge_if_pipeline_succeeds。
+流水线在 `.gitlab-ci.yml` 定义（lint 三查：markdownlint、prettier、eslint），MR 与 master 推送都触发。runner 用组级自建 runner local-docker-group（`cislunarspace` 组，tag `local`，run_untagged 为 true，Docker executor，并发 6，维护者本机，二进制与配置在 `~/.local/bin/gitlab-runner` 与 `~/.config/gitlab-runner/config.toml`，systemd 用户服务 gitlab-runner-group.service），组内所有项目的 job 都由它执行，带 `tags: [local]` 的 job 也匹配。job 容器把 docker 卷 gitlab-runner-npm-cache 挂到 `/root/.npm`，卷内是宿主 npm 缓存的副本，npm ci 复用 tarball 而不重新下载，同时设了 `NPM_CONFIG_AUDIT=false`、`NPM_CONFIG_FUND=false`、`NPM_CONFIG_PREFER_OFFLINE=true`。实例共享 runner 的免费配额已耗尽不可用。常用命令：`glab ci list`、`glab ci view <pipeline-id>`、`glab ci status --branch <分支>`。流水线通过是合并门槛，平台设置已开启 only_allow_merge_if_pipeline_succeeds。
 
 本仓目前不用 Release，需要时：`glab release list`、`glab release create <tag> ...`。
 
