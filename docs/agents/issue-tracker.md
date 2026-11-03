@@ -1,73 +1,74 @@
 
-# Issue tracker: GitHub
+# Issue tracker: 极狐 GitLab
 
-本仓库的 issue 和 PRD 存放在 GitHub Issues 中。所有操作使用 `gh` CLI。
+本仓库的 issue 和 MR 存放在极狐 GitLab（jihulab.com）的 cislunarspace/cislunarspace。所有操作使用 `glab` CLI，底层 REST API 用 `glab api` 兜底。`gh` 只认 GitHub host，对本项目不可用，不要调用。
+
+## 认证与基础量
+
+令牌在 `~/.config/jihulab/token` 或环境变量 `JIHULAB_TOKEN`，范围 `api`。首次使用先登录：
+
+```bash
+glab auth login --hostname jihulab.com --token "$(cat ~/.config/jihulab/token)"
+```
+
+glab 在 clone 内自动识别 origin。仓库外或报 404 时带全路径与环境变量：`GITLAB_HOST=jihulab.com glab issue list -R cislunarspace/cislunarspace`。API 直连形式：`glab api "projects/cislunarspace%2Fcislunarspace/<路径>" --hostname jihulab.com`（列表接口 `per_page` 上限 100，翻页看响应头 `X-Next-Page`）。
 
 ## 约定
 
-- 创建 issue：`gh issue create --title "..." --body "..."`。多行正文用 heredoc。
-- 读取 issue：`gh issue view <number> --comments`，用 `jq` 过滤评论，同时获取标签。
-- 列出 issue：`gh issue list --state open --json number,title,body,labels,comments --jq '[.[] | {number, title, body, labels: [.labels[].name], comments: [.comments[].body]}]'`，按需加 `--label` 和 `--state` 过滤。
-- 评论 issue：`gh issue comment <number> --body "..."`
-- 添加 / 移除标签：`gh issue edit <number> --add-label "..."` / `--remove-label "..."`
-- 关闭：`gh issue close <number> --comment "..."`
-- 正文写作风格：PR 与 Issue 正文、AI 生成的评论和 commit body 的写作约定（完整叙述回答固定问题集、平实句子、少特殊符号、细节不进折叠区）见 `CONTRIBUTING.md` 的「正文写作约定」一节。开单模板已内联问题集引导。
+- 创建 issue：`glab issue create --title "..." --description "..." --label "type/task,status::inbox"`。labels 创建时一并给出，`status::inbox` 让它直接入板。多行正文用 `--description "$(cat <<'EOF' ... EOF)"`。
+- 读取 issue：`glab issue view <iid> --comments`，同时输出标签与状态。
+- 列出 issue：`glab issue list --state opened`，按需加 `--label`（可用逗号连多个，scoped 标签写全名如 `status::in-progress`）。
+- 评论 issue：`glab issue note <iid> --message "..."`。
+- 改标签：`glab issue update <iid> --label "type/task,status::backlog"`。`--label` 是全量替换，先 `view` 读当前标签再写回。scoped 标签同 scope 互斥，写入新的 `status::*` 会自动挤掉旧值。
+- 关闭：`glab issue close <iid> --comment "..."`。正常完成先把状态换成 `status::done`，不处理换 `status::no-action` 再关闭，重开换回 `status::inbox`。
+- 正文写作风格：MR 与 Issue 正文、AI 生成的评论和 commit body 的写作约定（完整叙述回答固定问题集、平实句子、少特殊符号、细节不进折叠区）见 `CONTRIBUTING.md` 的「正文写作约定」一节。开单模板在 `.gitlab/issue_templates/`，正文内联问题集，末行 quick action 预填 type 标签与 `status::inbox`。
 
-- 手动入板：`gh project item-add 4 --owner cislunarspace --url <issue 的 URL>`（组织共用项目 `cislunarspace Issue Management`。普通 issue 建成后须手动加入，入板后状态自动置为 Inbox）。
+## 状态与优先级标签
 
-从 `git remote -v` 推导仓库，`gh` 在 clone 内运行时自动识别。
+状态用 scoped 标签 `status::inbox`、`status::backlog`、`status::ready`、`status::in-progress`、`status::in-review`、`status::done`、`status::no-action`，同 scope 互斥，issue 任一时刻最多一个状态。优先级用 `priority::p0` 到 `priority::p3`，可不设。语义与流转规则见 CONTRIBUTING.md 的推进看板一节。分诊角色（needs-triage 等）到标签字符串的映射见 triage-labels.md，wontfix 角色就是 `status::no-action`，关闭前打上。
 
-## Pull requests 作为分诊渠道
+## MR 作为分诊渠道
 
-PR 作为请求渠道：是。外部 PR 与 issue 走相同的标签和状态，使用 `gh pr` 等价命令：
+外部 MR 与 issue 走相同的标签和状态：
 
-- 读取 PR：`gh pr view <number> --comments`，`gh pr diff <number>` 看 diff。
-- 列出待分诊的外部 PR：`gh pr list --state open --json number,title,body,labels,author,authorAssociation,comments`，只保留 `authorAssociation` 为 `CONTRIBUTOR`、`FIRST_TIME_CONTRIBUTOR` 或 `NONE` 的（去掉 `OWNER`/`MEMBER`/`COLLABORATOR`）。
-- 评论 / 打标签 / 关闭：`gh pr comment`、`gh pr edit --add-label`/`--remove-label`、`gh pr close`。
+- 读取 MR：`glab mr view <iid> --comments`，diff 用 `glab mr diff <iid>`。
+- 列出待分诊的外部 MR：`glab mr list --state opened`，作者不是项目成员的视作外部（成员列表 `glab api "projects/cislunarspace%2Fcislunarspace/members/all?per_page=100" --hostname jihulab.com`，对照 `author.username`）。
+- 评论、打标签、关闭：`glab mr note <iid> -m "..."`、`glab mr update <iid> --label "..."`、`glab mr close <iid>`。
 
-GitHub 的 issue 和 PR 共享编号空间，所以 `#42` 可能是其中任一，用 `gh pr view 42` 确认，回退到 `gh issue view 42`。
+GitLab 的 issue 和 MR 共享编号空间，`#42` 可能是其中任一，先 `glab mr view 42` 再回退 `glab issue view 42`。
 
-## 当技能说“发布到 issue tracker”时
+## 合并
 
-创建一个 GitHub issue。
+合并前确认 `detailed_merge_status` 为 `mergeable`（流水线通过后从 `ci_still_running` 变过去），并显式给 squash 提交信息，不传时 squash 提交标题会取默认值而不是 MR 标题：
 
-## 当技能说“获取相关 ticket”时
+```bash
+glab mr update <iid> --squash-message "<MR 标题>"
+glab mr merge <iid> --squash --remove-source-branch --squash-message "<MR 标题>"
+```
 
-运行 `gh issue view <number> --comments`。
+## CI 与 Release
 
-## GitHub Project
+流水线在 `.gitlab-ci.yml` 定义（lint 三查：markdownlint、prettier、eslint），MR 与 master 推送都触发。常用命令：`glab ci list`、`glab ci view <pipeline-id>`、`glab ci status --branch <分支>`。流水线通过是合并门槛，平台设置已开启 only_allow_merge_if_pipeline_succeeds。
 
-使用 Project：是。 `/github-project`、`/triage`、`/open-pr`、`/merge-pr` 读取本节。缺字段或选项 ID 时停止，叫用户重跑 `/setup-ouyangjiahong-skills`。
+本仓目前不用 Release，需要时：`glab release list`、`glab release create <tag> ...`。
 
-| 项 | 值 |
-| --- | --- |
-| Owner | `cislunarspace` |
-| Project 编号 | `4` |
-| Project 标题 | cislunarspace Issue Management |
-| Project ID | `PVT_kwDOE3ZAg84BkgBr` |
-| Status 字段 ID | `PVTSSF_lADOE3ZAg84BkgBrzhjQaF8` |
-| Priority 字段 ID | `PVTSSF_lADOE3ZAg84BkgBrzhjQaGs` |
-| Start Date 字段 ID | `PVTF_lADOE3ZAg84BkgBrzhjQaGw`（DATE 类型，无选项） |
+## 推进看板
 
-Status 选项 ID：
+看板由 `status::*` 标签驱动，列序 inbox、backlog、ready、in-progress、in-review、done、no-action。issue 打上某列标签即在板，换标签即推进，没有单独的入板操作。看板地址 `https://jihulab.com/cislunarspace/cislunarspace/-/boards`。
 
-| 选项 | 选项 ID |
-| --- | --- |
-| `Inbox` | `f75ad846` |
-| `Backlog` | `c63ae0e5` |
-| `Ready` | `871e53fc` |
-| `In progress` | `47fc9ee4` |
-| `In review` | `7b94b6f5` |
-| `Done` | `98236657` |
-| `No action` | `58b611df` |
+## 平台侧一次性初始化清单
 
-Priority 选项 ID：
+迁移时已在平台设置完成，后续技能只核对不重做：
 
-| 选项 | 选项 ID |
-| --- | --- |
-| `P0` | `bff420ad` |
-| `P1` | `4679013b` |
-| `P2` | `380c4288` |
-| `P3` | `826b89d3` |
+- MR 设置：squash_option 为 default_on（MR 默认勾选 squash，实例 API 不接受 merge_method 修改，保持 merge，合并命令显式 `--squash` 承担约定）、only_allow_merge_if_pipeline_succeeds 为 true、remove_source_branch_after_merge 为 true。
+- 标签：`status::*` 七个、`priority::p0` 到 `priority::p3` 四个已建。
+- 看板七列按列序挂 `status::*` 标签。
+- master 分支保护开启，push 与 merge 限 Maintainer，禁强推。
 
-面板与 e2m2e、transfer-orbit-design 共用，`Repository` 字段区分来源（系统字段，技能不写）。状态与 Issue 开合的对应语义见 [CONTRIBUTING.md](../../CONTRIBUTING.md) 的 Project 流水线一节。
+## 当技能说「发布到 issue tracker」时
+
+创建一个极狐 GitLab issue，用上面的创建命令，labels 带类型标签与 `status::inbox`。
+
+## 当技能说「获取相关 ticket」时
+
+运行 `glab issue view <iid> --comments`。

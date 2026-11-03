@@ -1,12 +1,4 @@
----
-name: Feature
-about: 新增或有意改变可观察行为
-title: '[FEAT] '
-labels: [type/feature]
-assignees: ''
----
-
-<!-- 标题以 [FEAT] 开头（已预填），AI 生成的前面加 [AI Generated]。说清对象和目的，不写方案。 -->
+<!-- 标题以 [FEAT] 开头，AI 生成的前面加 [AI Generated]。说清对象和目的，不写方案。发帖前先检索站点文档与既有 issue / MR，搜得到的评论到既有帖子里。 -->
 <!-- 正文按 CONTRIBUTING.md 的正文写作约定写：完整叙述，细节不收折叠区，逐段回答下面的问题，不必抄问题本身。 -->
 
 现状是什么、为什么不够（今天的行为，谁受影响，拿证据说话）：
@@ -17,6 +9,9 @@ assignees: ''
 
 已有的想法或排查（没有可删掉此段）：
 
-相关 issue / PR / commit / ADR（没有可删掉此段）：
+相关 issue / MR / commit / ADR（没有可删掉此段）：
 
 待决定（需要维护者决定的点。没有可删掉此段）：
+
+<!-- 保留末行，创建 issue 时自动打上分类与看板初始标签。 -->
+/label ~"type/feature" ~"status::inbox"
