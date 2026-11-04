@@ -39,12 +39,22 @@ GitLab 的 issue 与 MR 编号各自独立：`#42` 指 issue，`!42` 指 MR，�
 
 ## 合并
 
-合并前确认 `detailed_merge_status` 为 `mergeable`（流水线通过后从 `ci_still_running` 变过去），并显式给 squash 提交信息，不传时 squash 提交标题会取默认值而不是 MR 标题：
+合并前确认 `detailed_merge_status` 为 `mergeable`（流水线通过后从 `ci_still_running` 变过去）。
+
+glab 1.53 的 `mr update` 不接受 `--squash-message`，传入会报 usage 错误。该参数只在 `mr merge` 上生效，squash 提交信息要一次给全。标题与正文写成一条字符串，正文的多行用 heredoc 提供：
 
 ```bash
-glab mr update <iid> --squash-message "<MR 标题>"
-glab mr merge <iid> --squash --remove-source-branch --squash-message "<MR 标题>"
+glab mr merge <iid> --squash --remove-source-branch --squash-message "$(cat <<'EOF'
+<type>(<scope>): <描述>
+
+<做了什么与为什么>
+EOF
+)"
 ```
+
+标题按仓库提交约定写，scope 可省，省略时写 `<type>: <描述>`，描述用中文。不要直接用 MR 标题，`[AI Generated]` 标记会随标题进入 squash 提交。不传 `--squash-message` 时提交信息由平台默认模板生成，不受本仓控制。
+
+项目的合并方法保持 merge，合并后 master 上仍有一条合并提交，其信息取 MR 标题与编号，`--squash-message` 只作用于 squash 提交。要让它也不再带 AI 标记，需改项目侧的合并提交信息模板，不在本文件的命令范围内。
 
 ## CI 与 Release
 
