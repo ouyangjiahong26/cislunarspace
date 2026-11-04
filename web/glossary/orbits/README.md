@@ -4,7 +4,7 @@ description: 平动点轨道族、地月转移与任务轨道设计。
 keywords: 术语词典, 任务轨道, orbits
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-10-18
+lastUpdated: 2026-11-04
 permalink: /glossary/orbits/
 wechatShare:
   title: 地月空间术语词典：任务轨道
@@ -65,6 +65,7 @@ wechatShare:
 - [地月三角平动点转移网络](/glossary/orbits/earth-moon-triangular-libration-point-transfer-network/)
 - [地月周期轨道](/glossary/orbits/cislunar-periodic-orbit/)
 - [地球返回轨道](/glossary/orbits/ero/)
+- [动力月球借力飞行](/glossary/orbits/plsb/)
 - [垂直轨道](/glossary/orbits/vertical-orbit/)
 - [基准轨道](/glossary/orbits/baseline-trajectory/)
 - [存储轨道](/glossary/orbits/storage-orbit/)

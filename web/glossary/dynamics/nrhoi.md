@@ -4,7 +4,7 @@ description: 在近直线晕轨道（NRHO）的近月点施加速度增量，将
 keywords: NRHO入轨, Near-Rectilinear Halo Orbit Insertion, NRHOI, NRHOI, dynamics
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-07-31
+lastUpdated: 2026-11-04
 wechatShare:
   title: NRHO入轨
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,9 @@ twitter:
   description: 在近直线晕轨道（NRHO）的近月点施加速度增量，将航天器从椭圆月球轨道注入NRHO的关键机动。NRHOI的大小取决于注入时机：在IDT中约217 m/s（因速度方向偏差大），在PRM中降至约50 m/s，在EPRM Type 2中可低至3 m/s。NRHOI过大时（低于50 m/s阈值），NRHO的稳定性会被破坏，导致
   image: /logo.png
 permalink: /glossary/dynamics/nrhoi/
+related:
+  - ref: orbits/plsb
+    relation: related
 ---
 
 # NRHO入轨
@@ -38,6 +41,7 @@ NRHO入轨是进入近直线晕轨道的关键机动，需要精确的轨道控�
 
 ## 相关概念
 
+- [动力月球借力飞行（PLSB）](/glossary/orbits/plsb/)
 - 非线性规划（Nonlinear Programming）
 - [零速度曲线（Zero-Velocity Curve）](/glossary/dynamics/jacobi-integral/)
 - [形状基方法（Shape-Based Method）](/glossary/dynamics/shape-based-method/)
