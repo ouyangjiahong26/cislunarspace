@@ -4,7 +4,7 @@ description: 多体动力学、平动点轨道、最优控制、数值积分与�
 keywords: 术语词典, 动力学与数学基础, dynamics
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-10-28
+lastUpdated: 2026-11-04
 permalink: /glossary/dynamics/
 wechatShare:
   title: 地月空间术语词典：动力学与数学基础
@@ -76,6 +76,7 @@ wechatShare:
 - [伪谱凸优化](/glossary/dynamics/pseudospectral-convex-optimization/)
 - [伪谱法](/glossary/dynamics/pseudospectral-method/)
 - [伪逆牛顿更新](/glossary/dynamics/pseudo-inverse-newton-update/)
+- [伪控制补偿](/glossary/dynamics/pseudo-control-hedging/)
 - [伴随控制变换](/glossary/dynamics/act/)
 - [伴随法](/glossary/dynamics/adjoint-method/)
 - [位置偏移补偿](/glossary/dynamics/position-offset-compensation/)
