@@ -4,12 +4,15 @@ description: 两个或多个航天器在特定引力场中通过轨道机动消�
 keywords: 轨道交会, Orbital Rendezvous, 轨道机动, 相对导航, 空间交会对接
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-04
 wechatShare:
   title: 轨道交会（Orbital Rendezvous）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
   image: /logo.png
 permalink: /glossary/navigation/orbital-rendezvous/
+related:
+  - ref: navigation/passive-safety
+    relation: related
 ---
 
 # 轨道交会（Orbital Rendezvous）
@@ -38,6 +41,7 @@ permalink: /glossary/navigation/orbital-rendezvous/
 - [参考轨道（Reference Orbit）](/glossary/navigation/reference-orbit/)
 - [接近段（Approach Phase）](/glossary/orbits/approach-phase/)
 - [双脉冲交会（Two-Impulse Rendezvous）](/glossary/dynamics/two-impulse-rendezvous/)
+- [被动安全（Passive Safety）](/glossary/navigation/passive-safety/)
 
 ## 参考文献
 
