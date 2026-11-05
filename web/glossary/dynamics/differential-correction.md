@@ -4,7 +4,7 @@ description: 轨道力学中求解边值问题的核心数值方法：以状态�
 keywords: 微分修正, 打靶法, differential correction, shooting method, 状态转移矩阵, 多重打靶, 两级微分修正, Newton-Raphson, 边值问题, 拼接点
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-03
+lastUpdated: 2026-11-05
 wechatShare:
   title: 微分修正与打靶法
   desc: 用状态转移矩阵把轨道边值问题线性化，再以 Newton 迭代打到目标：周期轨道与转移轨道设计的核心算法。
@@ -20,6 +20,9 @@ twitter:
   description: 轨道力学中求解边值问题的核心数值方法：以状态转移矩阵为线性化算子，通过 Newton-Raphson 迭代修正自由变量使终端约束收敛到零。
   image: /logo.png
 permalink: /glossary/dynamics/differential-correction/
+related:
+  - ref: orbits/tcm
+    relation: related
 ---
 
 # 微分修正与打靶法
@@ -145,3 +148,5 @@ $$\bar{F}_i(\bar{X})=\bar{x}_{i+1}-\boldsymbol{\Phi}_{i+1,i}\,\bar{x}_i=\mathbf{
 - [Newton-Raphson 迭代](/glossary/dynamics/newton-raphson-method/)
 
 - [镜像构型（Mirror Configuration）](/glossary/dynamics/mirror-configuration/)
+
+- [轨迹修正机动（Trajectory Correction Maneuver）](/glossary/orbits/tcm/)

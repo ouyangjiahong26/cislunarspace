@@ -132,6 +132,7 @@ wechatShare:
 - [蝌蚪轨道](/glossary/orbits/tadpole-orbit/)
 - [蝴蝶轨道](/glossary/orbits/butterfly-orbit/)
 - [超地球同步转移轨道](/glossary/orbits/sgto/)
+- [轨迹修正机动](/glossary/orbits/tcm/)
 - [轨迹截面宽度](/glossary/orbits/trajectory-section-width/)
 - [轨道相位](/glossary/orbits/tau/)
 - [轨道稳定度](/glossary/orbits/orbital-stability-index/)

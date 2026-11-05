@@ -4,7 +4,7 @@ description: 在三体摄动下将航天器保持在标称轨道附近的控制�
 keywords: 轨道维持, Station-Keeping, 驻留维持, 地月空间, NRHO, DRO, Halo轨道, 平动点, 目标点法, Floquet模式, DLQR, 脉冲驻留, 年化驻留成本, 太阳辐射压
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-27
+lastUpdated: 2026-11-05
 wechatShare:
   title: 轨道维持（Station-Keeping / Orbit Maintenance）
   desc: 在三体摄动下将航天器保持在标称轨道附近的控制操作，覆盖策略、成本与工程约束。
@@ -20,6 +20,9 @@ twitter:
   description: 在三体摄动下将航天器保持在标称轨道附近的控制操作：涵盖地月空间 NRHO/DRO/Halo 三类轨道、脉冲与连续推力两种方式、目标点 / Floquet / DLQR / x 轴控制四种策略，以及跨轨道年度成本对比数据。
   image: /logo.png
 permalink: /glossary/dynamics/station-keeping/
+related:
+  - ref: orbits/tcm
+    relation: related
 ---
 
 # 轨道维持（Station-Keeping / Orbit Maintenance）
@@ -154,3 +157,5 @@ $$
 - [太阳辐射压（Solar Radiation Pressure）](/glossary/dynamics/srp/)
 
 - [庞加莱截面（Poincaré Section）](/glossary/dynamics/poincare-section/)
+
+- [轨迹修正机动（Trajectory Correction Maneuver）](/glossary/orbits/tcm/)
