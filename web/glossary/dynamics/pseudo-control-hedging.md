@@ -4,7 +4,7 @@ description: 执行器受限时，用实际可达伪控制与指令伪控制之�
 keywords: 伪控制补偿, Pseudo-Control Hedging, PCH, 伪控制保护, 执行器饱和, 抗积分饱和, 自适应控制, 非线性动态逆, 参考模型, 地月空间
 author: 天疆说
 date: 2026-11-04
-lastUpdated: 2026-11-04
+lastUpdated: 2026-11-05
 wechatShare:
   title: 伪控制补偿（Pseudo-Control Hedging）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -31,6 +31,8 @@ related:
   - ref: dynamics/bang-bang-control
     relation: related
   - ref: navigation/lyapunov-optimal-feedback-guidance
+    relation: related
+  - ref: dynamics/single-hidden-layer-neural-network
     relation: related
 ---
 
@@ -112,3 +114,4 @@ PCH 不处理执行器之外的约束，例如敏感器延迟、通信中断与�
 - [反馈线性化（Feedback Linearization）](/glossary/dynamics/feedback-linearization/)
 - [Bang-bang 控制（Bang-bang Control）](/glossary/dynamics/bang-bang-control/)
 - [Lyapunov最优反馈制导（Lyapunov Optimal Feedback Guidance）](/glossary/navigation/lyapunov-optimal-feedback-guidance/)
+- [单隐层神经网络（Single-Hidden-Layer Neural Network）](/glossary/dynamics/single-hidden-layer-neural-network/)

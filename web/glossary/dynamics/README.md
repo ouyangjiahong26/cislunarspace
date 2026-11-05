@@ -4,7 +4,7 @@ description: 多体动力学、平动点轨道、最优控制、数值积分与�
 keywords: 术语词典, 动力学与数学基础, dynamics
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-11-04
+lastUpdated: 2026-11-05
 permalink: /glossary/dynamics/
 wechatShare:
   title: 地月空间术语词典：动力学与数学基础
@@ -119,6 +119,7 @@ wechatShare:
 - [单元估计法](/glossary/dynamics/cell-estimation-technique/)
 - [单圈xz平面穿越控制](/glossary/dynamics/single-revolution-xz-plane-crossing-control/)
 - [单步预测法](/glossary/dynamics/single-step-prediction-method/)
+- [单隐层神经网络（Single-Hidden-Layer Neural Network）](/glossary/dynamics/single-hidden-layer-neural-network/)
 - [参数向量](/glossary/dynamics/parameter-vector/)
 - [叉积控制](/glossary/dynamics/cross-product-control/)
 - [双伪距法](/glossary/dynamics/double-pseudo-range-method/)
