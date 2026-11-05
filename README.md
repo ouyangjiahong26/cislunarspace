@@ -41,7 +41,7 @@
 | [`docs/`](docs/) | 架构决策、内部协作约定与审计记录 |
 | [`scripts/`](scripts/) | 部署与内容校验脚本 |
 
-本地开发、检查与部署命令见[开发指南](docs/internal/develop.md)。领域词汇与分类法约定见 [`CONTEXT.md`](CONTEXT.md)，架构决策见 [`docs/adr/`](docs/adr/)。
+本地开发、检查与部署命令见[开发指南](docs/internal/develop.md)。领域词汇与分类法约定见 [`GLOSSARY.md`](GLOSSARY.md)，架构决策见 [`docs/adr/`](docs/adr/)。
 
 ## 参与贡献
 

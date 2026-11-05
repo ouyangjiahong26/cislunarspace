@@ -1,4 +1,4 @@
-# CONTEXT: Web（VuePress）
+# GLOSSARY：Web（VuePress）
 
 本文件记录 web 上下文域词汇：VuePress 配置、主题、插件与构建工具链。
 
@@ -31,7 +31,7 @@
 - `ai-chat.ts`：AI Chat 路由索引与上下文语料（单语）
 - `glossary.ts`：词典侧边栏数据
 - `bibliography.ts`：从 `ref.bib` 生成全站参考文献表
-- `publications.ts`：从 `ref.bib` 被正文引用的条目生成文献发表看板数据 `publications.json`（见根 CONTEXT.md 文献发表看板词条）
+- `publications.ts`：从 `ref.bib` 被正文引用的条目生成文献发表看板数据 `publications.json`（见根 GLOSSARY.md 文献发表看板词条）
 
 ### Intakes
 

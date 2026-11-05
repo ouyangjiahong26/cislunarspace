@@ -7,8 +7,8 @@
 ```text
 /
 ├── README.md
-├── CONTEXT.md              # 站点级领域词汇表
-├── CONTEXT-MAP.md          # 各上下文 CONTEXT 文件的索引
+├── GLOSSARY.md             # 站点级领域词汇表
+├── GLOSSARY-MAP.md         # 各上下文术语表文件的索引
 ├── AGENTS.md               # AI 协作准则
 ├── docs/
 │   ├── adr/                # 架构决策记录

@@ -6,7 +6,7 @@
 
 ## 写作要求
 
-所有供人阅读的文本（注释、CONTEXT.md、ADR、issue 评论、PR 描述、agent brief、分诊记录、文档、Agent 回复）应当：
+所有供人阅读的文本（注释、GLOSSARY.md、ADR、issue 评论、PR 描述、agent brief、分诊记录、文档、Agent 回复）应当：
 
 - 准确、清楚、简洁。先理解材料，再提炼结论。
 - 按逻辑组织，区分相近概念。不用空泛、夸大的修饰语。
@@ -90,4 +90,4 @@
 
 - `docs/agents/issue-tracker.md`：GitLab issue 与 merge request（`glab` CLI）的全部约定，外部 MR 也作为分诊入口，含状态与优先级标签、看板、CI、Release 命令和平台侧一次性初始化清单。消费者：`/open-pr`、`/merge-pr`、`/triage`。
 - `docs/agents/triage-labels.md`：五个分诊角色（needs-triage / needs-info / ready-for-agent / ready-for-human / wontfix）到本仓标签字符串的映射。消费者：`/triage`。wontfix 映射到 `status::no-action` 标签，关闭前打上。
-- `docs/agents/domain.md`：工程技能探索前先读根 `CONTEXT.md`（或按 `CONTEXT-MAP.md` 选上下文）与 `docs/adr/`，输出按术语表用词、与 ADR 冲突须标注。消费者：`/domain-modeling`、`/grill-with-docs`、`/tdd`、`/diagnosing-bugs`、`/triage`。
+- `docs/agents/domain.md`：工程技能探索前先读根 `GLOSSARY.md`（或按 `GLOSSARY-MAP.md` 选上下文）与 `docs/adr/`，输出按术语表用词、与 ADR 冲突须标注。消费者：`/domain-modeling`、`/grill-with-docs`、`/tdd`、`/diagnosing-bugs`、`/triage`。
