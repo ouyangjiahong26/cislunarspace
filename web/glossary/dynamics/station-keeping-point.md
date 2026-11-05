@@ -1,10 +1,10 @@
 ---
 title: 轨道保持点（Station-Keeping Point）
 description: 周期轨道上按周期执行轨道保持机动的固定点。共振 DRO 上取为每个周期的同一状态，既是修正机动的执行位置，也是下一周期的目标状态，选点依据是扰动轨迹在一个共振周期后的收敛判据。
-keywords: 轨道保持点, station-keeping point, station keeping point, stationkeeping point, SK point, 保持点, 轨道保持, 轨道维持, DRO, 轨迹修正机动, TCM
+keywords: 轨道保持点, station-keeping point, station keeping point, stationkeeping point, SK point, 保持点, 轨道保持, 轨道维持, DRO
 author: 天疆说
 date: 2026-10-23
-lastUpdated: 2026-10-23
+lastUpdated: 2026-11-05
 wechatShare:
   title: 轨道保持点（Station-Keeping Point）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -43,6 +43,8 @@ related:
   - ref: dynamics/floquet-modal-method
     relation: related
   - ref: dynamics/x-z-plane-crossing-target
+    relation: related
+  - ref: orbits/tcm
     relation: related
 ---
 
@@ -128,3 +130,4 @@ $$
 - [预测-校正制导（Predictor-Corrector Guidance）](/glossary/navigation/predictor-corrector-guidance/)
 - [Floquet 模态法](/glossary/dynamics/floquet-modal-method/)
 - [x-z 截面穿越目标（x-z Plane Crossing Target）](/glossary/dynamics/x-z-plane-crossing-target/)
+- [轨迹修正机动（Trajectory Correction Maneuver）](/glossary/orbits/tcm/)

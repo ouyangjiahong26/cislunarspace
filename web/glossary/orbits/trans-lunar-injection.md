@@ -4,7 +4,7 @@ description: 在近地停泊轨道上施加的使远地点延伸到月球附近�
 keywords: 月转移入射, trans-lunar injection, TLI, 地月转移, 转移轨道, 停泊轨道, 月球探测
 author: 天疆说
 date: 2026-10-01
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-05
 wechatShare:
   title: 月转移入射（Trans-Lunar Injection, TLI）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -33,6 +33,8 @@ related:
     relation: related
   - ref: orbits/halo-orbit
     relation: related
+  - ref: orbits/tcm
+    relation: related
 ---
 
 # 月转移入射（Trans-Lunar Injection, TLI）
@@ -57,3 +59,4 @@ related:
 - [直接转移轨道](/glossary/orbits/direct-transfer-trajectory/)
 - [短程到达](/glossary/orbits/short-reach-arrival/)
 - [晕轨道](/glossary/orbits/halo-orbit/)
+- [轨迹修正机动](/glossary/orbits/tcm/)

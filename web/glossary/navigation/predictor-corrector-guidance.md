@@ -4,7 +4,7 @@ description: 一种闭环制导策略：每个制导周期用当前状态与动�
 keywords: 预测-校正制导, 预测校正制导, predictor-corrector guidance, predictor–corrector guidance, 闭环制导, 终端约束, 轨迹跟踪制导, 轨道维持, DRO
 author: 天疆说
 date: 2026-10-23
-lastUpdated: 2026-10-23
+lastUpdated: 2026-11-05
 wechatShare:
   title: 预测-校正制导（Predictor-Corrector Guidance）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -45,6 +45,8 @@ related:
   - ref: dynamics/continuation
     relation: related
   - ref: dynamics/homotopy-method
+    relation: related
+  - ref: orbits/tcm
     relation: related
 ---
 
@@ -113,3 +115,4 @@ Huang 等 2026 在椭圆限制性三体问题下研究 2:1 共振 DRO 的保持�
 - [多步积分器（Adams-Cowell Integrator）](/glossary/dynamics/adams-cowell-integrator/)
 - [数值延拓（Numerical Continuation）](/glossary/dynamics/continuation/)
 - [同伦方法（Homotopy Method）](/glossary/dynamics/homotopy-method/)
+- [轨迹修正机动（Trajectory Correction Maneuver）](/glossary/orbits/tcm/)
