@@ -1,4 +1,4 @@
-# CONTEXT：地月空间入门指南
+# GLOSSARY：地月空间入门指南
 
 一个关于地月空间的中文知识库（单语，见 [ADR-0006](docs/adr/0006-remove-english-site.md)）。本文件记录应在 issue、ADR、测试、代码与 PR 中保持一致使用的领域词汇。如果你需要的概念不在这里，这是一个信号：要么重新斟酌术语，要么通过 `/grill-with-docs` 扩充本文件。
 

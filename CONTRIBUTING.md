@@ -87,7 +87,7 @@ AI 生成的评论遵守同样的行文约束。篇幅按内容需要，短事�
 | `kind/cleanup` | 不改行为地维护或简化（含重构） |
 | `kind/dependency` | 更新依赖，无其他主导意图 |
 
-`area/*` 标签 MR 至少一个，命名实质影响的持久领域：`area/content`（知识库章节长文与教程）、`area/glossary`（术语词典词条）、`area/references`（ref.bib 与引用键体系）、`area/web`（VuePress 站点、主题与构建管线）、`area/ai-chat`（AI 问答表面）、`area/docs`（工程文档：ADR、CONTEXT、agent 约定）、`area/infra`（CI、部署与脚本）。
+`area/*` 标签 MR 至少一个，命名实质影响的持久领域：`area/content`（知识库章节长文与教程）、`area/glossary`（术语词典词条）、`area/references`（ref.bib 与引用键体系）、`area/web`（VuePress 站点、主题与构建管线）、`area/ai-chat`（AI 问答表面）、`area/docs`（工程文档：ADR、GLOSSARY、agent 约定）、`area/infra`（CI、部署与脚本）。
 
 领域清单是开放的：现有描述确实盖不住新的持久领域时，维护者新建 `area/<kebab-case>`。不为单个 MR、临时事项或个人建域。
 
