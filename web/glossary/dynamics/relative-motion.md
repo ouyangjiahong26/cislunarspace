@@ -5,7 +5,7 @@ keywords: 相对运动, relative motion, Hill方程, Clohessy-Wiltshire方程, H
 sharingurl: 
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-06
 wechatShare:
   title: 相对运动（Relative Motion）
   desc: 一颗航天器相对于另一颗的位置速度演化：HCW、CR3BP及地月动力学。
@@ -21,6 +21,9 @@ twitter:
   description: 覆盖 Hill-Clohessy-Wiltshire 方程、CR3BP 相对运动方程（CLERM/ELERM/CNERM）及三角平动点解析解。
   image: /logo.png
 permalink: /glossary/dynamics/relative-motion/
+related:
+  - ref: dynamics/coupled-attitude-orbit-dynamics
+    relation: related
 ---
 # 相对运动（Relative Motion）
 
@@ -111,3 +114,5 @@ $$
 - [线性化（Linearization）](/glossary/fundamentals/linearization/)
 
 - [单值矩阵（Monodromy Matrix）](/glossary/dynamics/monodromy-matrix/)
+
+- [姿轨耦合动力学（Coupled Attitude-Orbit Dynamics）](/glossary/dynamics/coupled-attitude-orbit-dynamics/)

@@ -4,7 +4,7 @@ description: 地月空间轨道动力学的基础数学模型：在会合坐标�
 keywords: 圆形限制性三体问题, CR3BP, CRTBP, 限制性三体问题, R3BP, 会合坐标系, 雅可比常数, 零速度曲面, 质量参数, 无量纲化, 平动点, 周期轨道, 地月空间动力学
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-28
+lastUpdated: 2026-11-06
 wechatShare:
   title: 圆形限制性三体问题（CR3BP）详解
   desc: 地月空间动力学的基础模型：从定义到运动方程，从雅可比常数到周期轨道数值求解。
@@ -25,6 +25,9 @@ aliases:
   - Circular Restricted Three-Body Problem (CRTBP)
   - CR3BP
   - CRTBP
+related:
+  - ref: dynamics/coupled-attitude-orbit-dynamics
+    relation: related
 ---
 
 # 圆形限制性三体问题
@@ -178,3 +181,5 @@ CR3BP 的若干重要扩展变体保留基础框架、在特定方向上增加�
 - [不变流形](/glossary/dynamics/invariant-manifold/)
 
 - [延拓](/glossary/dynamics/continuation/)
+
+- [姿轨耦合动力学（Coupled Attitude-Orbit Dynamics）](/glossary/dynamics/coupled-attitude-orbit-dynamics/)

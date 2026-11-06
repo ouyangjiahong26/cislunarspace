@@ -4,7 +4,7 @@ description: 引力加速度对位置的偏导数矩阵，又称引力梯度张�
 keywords: 重力梯度矩阵, Gravity Gradient Matrix, 引力梯度张量, 雅可比矩阵, 状态转移矩阵, 轨道摄动, 线性化, 初值向量
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-06
 wechatShare:
   title: 重力梯度矩阵（Gravity Gradient Matrix）
   desc: 引力加速度对位置的偏导数矩阵，轨道线性化分析的基本工具。
@@ -20,6 +20,9 @@ twitter:
   description: 引力加速度对位置的偏导数矩阵，又称引力梯度张量，是轨道摄动线性化、状态转移矩阵、初值向量方程和相对运动分析中的基本工具。
   image: /logo.png
 permalink: /glossary/fundamentals/gravity-gradient-matrix/
+related:
+  - ref: dynamics/coupled-attitude-orbit-dynamics
+    relation: related
 ---
 
 # 重力梯度矩阵（Gravity Gradient Matrix）
@@ -95,6 +98,8 @@ $$\text{tr}(\mathbf{G}) = G_{xx} + G_{yy} + G_{zz} = 0$$
 - [初值向量（Primer Vector）](/glossary/dynamics/primer-vector/)
 
 - [J2 摄动](/glossary/dynamics/non-spherical-gravity-perturbation/)
+
+- [姿轨耦合动力学（Coupled Attitude-Orbit Dynamics）](/glossary/dynamics/coupled-attitude-orbit-dynamics/)
 
 ## 参考文献
 

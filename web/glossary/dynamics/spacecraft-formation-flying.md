@@ -5,7 +5,7 @@ keywords: 航天器编队飞行, spacecraft formation flying, 编队保持, 编�
 sharingurl: 
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-06
 wechatShare:
   title: 航天器编队飞行（Spacecraft Formation Flying）
   desc: 多颗航天器以预设相对几何构型协同飞行：平动点编队、DRO编队、地月动力学。
@@ -21,6 +21,9 @@ twitter:
   description: 多颗航天器以预设的相对几何构型协同飞行的任务模式：按参考系构型分类、按尺度分类、自然编队与控制编队、平动点特殊性、地月空间应用。
   image: /logo.png
 permalink: /glossary/dynamics/spacecraft-formation-flying/
+related:
+  - ref: dynamics/coupled-attitude-orbit-dynamics
+    relation: related
 ---
 # 航天器编队飞行（Spacecraft Formation Flying）
 
@@ -113,3 +116,5 @@ Barden 与 Howell 在 1998 年以及 Barden、Howell 与 Lo 在 1996 年的工�
 - [远距逆行轨道（DRO）](/glossary/programs/dro/)
 
 - [近直线晕轨道（NRHO）](/glossary/orbits/nrho/)
+
+- [姿轨耦合动力学（Coupled Attitude-Orbit Dynamics）](/glossary/dynamics/coupled-attitude-orbit-dynamics/)
