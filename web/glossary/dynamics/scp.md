@@ -4,7 +4,7 @@ description: 把非凸最优控制问题在参考解处逐次线性化、配合�
 keywords: 序列凸规划, Sequential Convex Programming, SCP, Successive Convexification, 凸优化, Convex Optimization, 二阶锥规划, SOCP, 信赖域, Trust Region, 损失无损凸化, Lossless Convexification, 虚拟控制, Virtual Control, 内点法, 动力下降制导, Powered Descent
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-04
+lastUpdated: 2026-11-06
 wechatShare:
   title: 序列凸规划（SCP）
   desc: 线性化、信赖域与无损凸化结合，把问题化为一串 SOCP 子问题：实时轨迹优化的核心工具。
@@ -22,6 +22,8 @@ twitter:
 permalink: /glossary/dynamics/scp/
 related:
   - ref: navigation/passive-safety
+    relation: related
+  - ref: dynamics/coupled-attitude-orbit-dynamics
     relation: related
 ---
 
@@ -109,3 +111,4 @@ Acikmese 和 Ploen 在 2007 年的关键 Lemma 证明：在一定条件下，松
 - [CR3BP](/glossary/dynamics/cr3bp/)
 - [同伦法（Homotopy Method）](/glossary/dynamics/homotopy-method/)
 - [被动安全（Passive Safety）](/glossary/navigation/passive-safety/)
+- [姿轨耦合动力学（Coupled Attitude-Orbit Dynamics）](/glossary/dynamics/coupled-attitude-orbit-dynamics/)
