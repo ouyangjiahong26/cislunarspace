@@ -381,6 +381,7 @@ wechatShare:
 - [Sims-Flanagan 转录](/glossary/dynamics/sims-flanagan-transcription/)
 - [轨道保持点（Station-Keeping Point）](/glossary/dynamics/station-keeping-point/)
 - [李雅普诺夫稳定性（Lyapunov Stability）](/glossary/dynamics/lyapunov-stability/)
+- [李雅普诺夫模型预测控制（Lyapunov-Based Model Predictive Control）](/glossary/dynamics/lbmpc/)
 - [物理信息机器学习（Physics-Informed Machine Learning）](/glossary/dynamics/piml/)
 - [间接打靶法（Indirect Shooting）](/glossary/dynamics/indirect-shooting/)
 - [直接打靶（Direct Shooting）](/glossary/dynamics/direct-shooting/)

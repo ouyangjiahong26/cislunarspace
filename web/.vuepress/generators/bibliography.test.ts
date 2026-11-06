@@ -2,7 +2,7 @@ import { describe, expect, test, beforeEach, afterEach } from 'vitest';
 import fs from 'fs';
 import path from 'path';
 import os from 'os';
-import { generateBibliographyArtifacts } from './bibliography';
+import { formatEntryGb7714, generateBibliographyArtifacts } from './bibliography';
 
 describe('generateBibliographyArtifacts', () => {
   let tmpDir: string;
@@ -24,6 +24,7 @@ describe('generateBibliographyArtifacts', () => {
   publisher = {Microcosm Press},
   year      = {2001},
   edition   = {2nd},
+  note      = {Manuscript AISR-D-26-02966, submitted},
 }
 `;
     fs.mkdirSync(path.join(tmpDir, '.vuepress'), { recursive: true });
@@ -51,7 +52,21 @@ describe('generateBibliographyArtifacts', () => {
     expect(data.entries.vallado2001.number).toBe(1);
     expect(data.entries.vallado2001.formatted).toContain('Vallado');
     expect(data.entries.vallado2001.formatted).toContain('2001');
+    expect(data.entries.vallado2001.formatted).toContain('Manuscript AISR-D-26-02966, submitted');
     expect(data.citedBy.vallado2001).toContain('test-page.md');
+  });
+
+  test('appends note field for unpublished works', () => {
+    const formatted = formatEntryGb7714({
+      title: 'Multi-Agent Neural Trajectory Generation',
+      author: [{ family: 'Ren', given: 'He' }],
+      type: 'article-journal',
+      'container-title': 'Advances in Space Research',
+      issued: { 'date-parts': [[2026]] },
+      note: 'Manuscript AISR-D-26-02966, submitted',
+    });
+
+    expect(formatted).toContain('2026. Manuscript AISR-D-26-02966, submitted.');
   });
 
   test('sorts entries alphabetically by author surname', () => {
