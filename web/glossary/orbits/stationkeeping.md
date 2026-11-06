@@ -4,7 +4,7 @@ description: 抵偿导航误差、执行误差与环境摄动，使航天器长�
 keywords: 轨道保持, stationkeeping, 位置保持, 轨道维持, 平动点轨道, 晕轨道, NRHO, DRO, Lissajous 轨道
 author: 天疆说
 date: 2026-10-01
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-06
 wechatShare:
   title: 轨道保持（Stationkeeping）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -36,6 +36,8 @@ related:
     relation: related
   - ref: orbits/distant-retrograde-orbit-dro
     relation: related
+  - ref: dynamics/lbmpc
+    relation: related
 ---
 
 # 轨道保持（Stationkeeping）
@@ -62,3 +64,4 @@ related:
 - [近直线晕轨道（NRHO）](/glossary/orbits/nrho/)
 - [李萨如轨道（Lissajous Orbit）](/glossary/orbits/lissajous-orbit/)
 - [远距离逆行轨道（Distant Retrograde Orbit, DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
+- [李雅普诺夫模型预测控制（Lyapunov-Based Model Predictive Control）](/glossary/dynamics/lbmpc/)

@@ -67,6 +67,7 @@ export function formatEntryGb7714(entry: any): string {
   const typeCode = getDocTypeCode(entry.type);
   const year = entry.issued?.['date-parts']?.[0]?.[0] || entry.year || '';
   const publisher = entry.publisher || '';
+  const note = entry.note || '';
   const journal = entry['container-title'] || '';
   const volume = entry.volume || '';
   const issue = entry.issue || '';
@@ -91,6 +92,10 @@ export function formatEntryGb7714(entry: any): string {
 
   if (year) {
     result += `, ${year}`;
+  }
+
+  if (note) {
+    result += `. ${note}`;
   }
 
   result += '.';

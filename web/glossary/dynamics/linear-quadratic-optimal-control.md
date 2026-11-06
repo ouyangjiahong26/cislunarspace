@@ -4,7 +4,7 @@ description: 线性二次型调节器（LQR）是线性系统在二次型性能�
 keywords: 线性二次型最优控制, LQR, Riccati方程, 矩阵Riccati方程, 次优控制, 非线性调节, ZEM/ZEV制导, Francis-Byrnes-Isidori方程, SDRE, 平动点轨道保持
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-06
 wechatShare:
   title: 线性二次型最优控制与 Riccati 方程（LQR and Riccati Equation）
   desc: 线性系统在二次型性能指标下的最优反馈控制：Riccati 方程、权矩阵选取、输出调节、ZEM/ZEV 制导。
@@ -20,6 +20,9 @@ twitter:
   description: 线性二次型调节器（LQR）是线性系统在二次型性能指标下最优反馈控制的闭式解，其增益通过求解矩阵 Riccati 方程得到。本词条覆盖 LQR 的数学结构、Riccati 方程、权矩阵选取、输出调节、次优控制与 ZEM/ZEV 制导。
   image: /logo.png
 permalink: /glossary/dynamics/linear-quadratic-optimal-control/
+related:
+  - ref: dynamics/lbmpc
+    relation: related
 ---
 
 # 线性二次型最优控制与 Riccati 方程（LQR and Riccati Equation）
@@ -95,6 +98,7 @@ $$
 - [最优滑模控制（Optimal Sliding Mode Control, OSMC）](/glossary/dynamics/osmc/)
 - [混合差分动态规划（Hybrid Differential Dynamic Programming, HDDP）](/glossary/dynamics/hddp/)
 - [变分方程（Variational Equations）](/glossary/dynamics/variational-equations/)
+- [李雅普诺夫模型预测控制（Lyapunov-Based Model Predictive Control）](/glossary/dynamics/lbmpc/)
 
 ## 参考文献
 
