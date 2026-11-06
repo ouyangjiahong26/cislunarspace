@@ -1,23 +1,23 @@
 ---
 title: 庞加莱截面（Poincaré Section / Surface of Section）
-description: 连续动力系统相空间中用于降维与可视化的低维子流形。与雅可比常数等能量积分联用可将 CR3BP 等保守系统的有效维数降低 2 维。覆盖位置超平面（y=0、x=1−μ）、事件型截面（近星点 ρ̇=0, ρ̈>0）与伪弧长超平面等构造，及其在平动点轨道族辨识、转移初值筛选中的应用。
-keywords: 庞加莱截面, Poincaré Section, Surface of Section, SOS, 相空间降维, 雅可比常数, 近星点截面, 平动点轨道, 不变流形, 地月空间
+description: 连续动力系统相空间中用于降维与可视化的低维子流形。与雅可比常数等能量积分联用可将 CR3BP 等保守系统的有效维数降低 2 维。覆盖位置超平面（y=0、x=1−μ）、事件型截面（近星点 ρ̇=0, ρ̈>0）与伪弧长超平面等构造，及其在平动点轨道族辨识、转移初值筛选、天基态势感知搜索面中的应用。
+keywords: 庞加莱截面, Poincaré Section, Surface of Section, SOS, 相空间降维, 雅可比常数, 近星点截面, 平动点轨道, 不变流形, 庞加莱搜索面, 天基态势感知, 地月空间
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-06
 wechatShare:
   title: 庞加莱截面（Poincaré Section / Surface of Section）
   desc: 连续动力系统相空间的低维子流形。与雅可比常数联用降维 2 维。
   image: /logo.png
 og:
   title: 庞加莱截面（Poincaré Section）详解 | 术语定义
-  description: 连续动力系统相空间中用于降维与可视化的低维子流形。与雅可比常数等能量积分联用可将 CR3BP 等保守系统的有效维数降低 2 维。覆盖位置超平面、事件型截面与伪弧长超平面等构造，及其在平动点轨道族辨识、转移初值筛选中的应用。
+  description: 连续动力系统相空间中用于降维与可视化的低维子流形。与雅可比常数等能量积分联用可将 CR3BP 等保守系统的有效维数降低 2 维。覆盖位置超平面、事件型截面与伪弧长超平面等构造，及其在平动点轨道族辨识、转移初值筛选、天基态势感知搜索面中的应用。
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: 庞加莱截面（Poincaré Section）详解 | 术语定义
-  description: 连续动力系统相空间中用于降维与可视化的低维子流形。与雅可比常数等能量积分联用可将 CR3BP 等保守系统的有效维数降低 2 维。覆盖位置超平面、事件型截面与伪弧长超平面等构造，及其在平动点轨道族辨识、转移初值筛选中的应用。
+  description: 连续动力系统相空间中用于降维与可视化的低维子流形。与雅可比常数等能量积分联用可将 CR3BP 等保守系统的有效维数降低 2 维。覆盖位置超平面、事件型截面与伪弧长超平面等构造，及其在平动点轨道族辨识、转移初值筛选、天基态势感知搜索面中的应用。
   image: /logo.png
 permalink: /glossary/dynamics/poincare-section/
 ---
@@ -87,6 +87,8 @@ $$\Sigma = \{\mathbf{x}\mid (\mathbf{x}-\mathbf{x}_0)\cdot\mathbf{n}=0\}$$
 - 捕获与逃逸分析：近星点截面上 transit 与 non-transit 点的边界由 Lyapunov 轨道的不变流形管刻画\cite{conleyLowEnergyTransit1968}，见 Koon 等 2000\cite{koonHeteroclinicConnectionsPeriodic2000}。
 
 - 轨道辨识与编目：将观测状态投影到截面地图上，可像查字典一样辨识未知航天器所在轨道族，绕过混沌环境中直接数值积分的困难。
+
+- 态势感知搜索面：把庞加莱搜索面（Poincaré search map，PSM）布置在平动点等轨迹汇聚的高流通位置，以穿越点集合代表全部可能轨迹，把体搜索降为面搜索\cite{wrightApplicationsPoincareSearch2024}。BAE Space Mission Systems 的 AMOS 2024 工作在地月之间靠近 $L_1$ 的 7.97 至 8.15 倍 GEO 半径处设面，捕获直接转移、低能流形、周期轨道三类穿越点，9 颗卫星的构型在最有利观测日 0.35 小时内覆盖全部穿越点的 90%，全部穿越点的容量（实际可观测比例）峰值为 96.07%，霍曼型直接转移的容量峰值达 100%，其最差观测日仍有 99.39%。该工作的周期族清单把 [DRO](/glossary/orbits/distant-retrograde-orbit-dro/) 按整支绕月逆行族列入，周期 0.15 至 28 天，含近月的小尺度成员，宽于本站词条按远距离尺度给出的定义。但在由周期族生成流形管时，因 DRO 与南蜻蜓族（Southern Dragonfly）无法生成成形的流形管而将两者剔除，只保留其余周期族。
 
 ## 相关概念
 
