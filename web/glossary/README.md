@@ -26,7 +26,7 @@ wechatShare:
 | [动力学与数学基础](/glossary/dynamics/) | 372 | 多体动力学、平动点轨道、最优控制、数值积分与轨道确定方法。 |
 | [任务轨道](/glossary/orbits/) | 156 | 平动点轨道族、地月转移与任务轨道设计。 |
 | [导航技术与系统](/glossary/navigation/) | 69 | 导航、制导与控制，含导航星座、测量体制与自主导航。 |
-| [天文观测技术](/glossary/observation/) | 23 | 观测设备、月球重力场模型与空间态势观测。 |
+| [天文观测技术](/glossary/observation/) | 24 | 观测设备、月球重力场模型与空间态势观测。 |
 | [通信](/glossary/communication/) | 10 | 地月中继、星间链路与通信体制。 |
 | [计划与项目](/glossary/programs/) | 17 | 各国地月探测计划、任务与在役设施。 |
 | [其他技术](/glossary/other/) | 10 | 通用工具软件与未归入其他分类的概念。 |

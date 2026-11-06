@@ -20,6 +20,9 @@ twitter:
   description: 连续动力系统相空间中用于降维与可视化的低维子流形。与雅可比常数等能量积分联用可将 CR3BP 等保守系统的有效维数降低 2 维。覆盖位置超平面、事件型截面与伪弧长超平面等构造，及其在平动点轨道族辨识、转移初值筛选、天基态势感知搜索面中的应用。
   image: /logo.png
 permalink: /glossary/dynamics/poincare-section/
+related:
+  - ref: observation/space-threat-assessment
+    relation: related
 ---
 
 # 庞加莱截面（Poincaré Section / Surface of Section）
@@ -103,6 +106,7 @@ $$\Sigma = \{\mathbf{x}\mid (\mathbf{x}-\mathbf{x}_0)\cdot\mathbf{n}=0\}$$
 - [中心流形（Central Manifold）](/glossary/dynamics/center-manifold/)
 
 - [延拓（Continuation）](/glossary/dynamics/continuation/)
+- [空间目标威胁评估（Space Threat Assessment）](/glossary/observation/space-threat-assessment/)
 
 ## 参考文献
 
