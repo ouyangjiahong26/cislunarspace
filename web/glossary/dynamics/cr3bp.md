@@ -28,6 +28,8 @@ aliases:
 related:
   - ref: dynamics/r3bp
     relation: broader
+  - ref: dynamics/pcr3bp
+    relation: related
   - ref: dynamics/coupled-attitude-orbit-dynamics
     relation: related
   - ref: fundamentals/apsidal-precession
@@ -130,7 +132,7 @@ CR3BP 的五个平动点 $L_1$--$L_5$ 是令 $\ddot{x} = \ddot{y} = \ddot{z} = \
 
 ### 平面 CR3BP
 
-若约束航天器运动在主天体轨道平面内（$z=\dot{z}=0$），系统退化为 平面圆型限制性三体问题（Planar CR3BP, PCR3BP），相空间从六维降为四维。PCR3BP 保留了 CR3BP 的全部核心动力学特征（平动点、不变流形、混沌），但因其四维相空间，可通过二维庞加莱截面直观呈现相空间结构，这是三维 CR3BP 无法直接做到的。在 PCR3BP 的庞加莱截面上，不变曲线对应（准）周期轨道，KAM 环面保持稳定，混沌海指示双曲区域。
+若约束航天器运动在主天体轨道平面内（$z=\dot{z}=0$），系统退化为[平面圆形限制性三体问题](/glossary/dynamics/pcr3bp/)（Planar CR3BP, PCR3BP），相空间从六维降为四维。PCR3BP 保留了 CR3BP 的全部核心动力学特征（平动点、不变流形、混沌），但因其四维相空间，可通过二维庞加莱截面直观呈现相空间结构，这是三维 CR3BP 无法直接做到的。在 PCR3BP 的庞加莱截面上，不变曲线对应（准）周期轨道，KAM 环面保持稳定，混沌海指示双曲区域。
 
 ### 三维 CR3BP
 
