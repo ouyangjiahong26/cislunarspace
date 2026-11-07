@@ -4,7 +4,7 @@ description: 圆型限制性三体问题中绕月球逆行运行的一族平面�
 keywords: 远距离逆行轨道, Distant Retrograde Orbit, DRO, SPDRO, QPDRO, 共振DRO, 轨道设计, 周期轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-06
+lastUpdated: 2026-11-07
 wechatShare:
   title: 远距离逆行轨道（Distant Retrograde Orbit, DRO）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -39,6 +39,8 @@ DRO 是圆型限制性三体问题（CR3BP）中绕次主天体逆行运行的�
 
 DRO 最突出的性质是线性稳定：受扰后航天器在 DRO 附近的 KAM 不变环面上作准周期运动，设计得当可驻留数十年乃至数百年 \cite{demeyerTransferDistantRetrograde2007,welchMissionConsiderationsTransfers2015a}。在含太阳摄动的四体模型中，DRO 不再严格周期，以准周期形态长期有界存在 \cite{zhouDesignCircumlunarGlobal2024}。
 
+CR3BP 中的线性稳定判据建立在周期轨道上，模型层级一变，同一轨道的稳定性指数可以差几个量级。Roberts 与 Bettinger 2024 给出，地月 L2 南族晕轨道在 CR3BP 下稳定性指数为 1.03，改用计及太阳引力的双圆限制性四体问题（BCR4BP）后升到 2,172 \cite{robertsPreliminaryAnalysisDesirable2024}。这里的指数取面内稳定与不稳定乘子的平均，含 1/2 因子，不对乘子取绝对值，口径见[稳定性指数](/glossary/dynamics/stability-index/)。DRO 在星历模型中退化为准周期轨道，单值矩阵与稳定性指数不再直接适用，长期行为只能按有界性判断。
+
 ## 稳定性与邻域结构
 
 CR3BP 中的 DRO 不是孤立的周期轨道，而是一个稳定区域的核心 \cite{scottCalculatingTransferFamilies2010}，日地系语境的结构结论可互鉴：
@@ -58,6 +60,7 @@ CR3BP 中的 DRO 不是孤立的周期轨道，而是一个稳定区域的核心
 - 长期 DRO：计及太阳引力后周期轨道不再有保证，能在任务完成前保持有界的轨道称长期 DRO。期望保持有界的时长称 DRO 寿命 T。给定 T 后，决定有界性的是太阳初始相位角 ψ_S，其可行集合即发射窗口。寿命越长窗口越窄。长期 DRO 及其雅可比值都是准周期的 \cite{minghuTransferLongTerm2014}。
 - DRO 带（DRO zone）：长期 DRO 在寿命内雅可比值有上下限 J_max、J_min。DRO 带定义为该寿命内轨道主要集中的有界区域，实用上由雅可比值分别等于 J_max、J_min 的两条理想 DRO 围成 \cite{minghuTransferLongTerm2014}。
 - phase-free DRO：允许航天器在旋转系任何太阳相位角下进入 DRO 的简化假设，用于研究任意历元的入轨转移。它是转移设计的建模手段，不是新轨道类型 \cite{wangMechanismCharacteristicsAnalysis2025}（借自 Parrish et al. 2019）。
+- 轨道闭合差距：拟周期解的收敛质量以轨道闭合差距衡量，量的是改进轨道首末位置之差，原文记作 dr = R1 − R_final。陈昱桔 2024 对一年期拟周期 DRO（24 个周期、96 个拼接点）比较两种两级微分修正：自适应两级微分修正得到轨道闭合差距 26,143.21 km、耗时 1,366.46 s，等间隔选点的传统方法为 39,974.56 km、1,875.05 s \cite{ChenYuJieMianXiangDiYueKongJianTaiShiGanZhiDeDROGuiDaoSheJiYuKongZhiYanJiu2024}。
 
 ## 参数化
 
