@@ -93,4 +93,4 @@ $$
 - [Gooding 方法与 Lambert 求解器](/glossary/dynamics/goodings-method/)
 - [不变流形（Invariant Manifold）](/glossary/dynamics/invariant-manifold/)
 - [零速度面（Zero-Velocity Surface）](/glossary/dynamics/zero-velocity-surface/)
-- [流管（Flow Tube）](/glossary/dynamics/flow-tube/)
+- [不变流形管（Invariant Manifold Tube）](/glossary/dynamics/flow-tube/)

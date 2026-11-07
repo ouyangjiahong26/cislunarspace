@@ -113,4 +113,6 @@ CR3BP 中，周期轨道的全部稳定（或不稳定）流形在相空间中�
 
 - [弱稳定边界（WSB）](/glossary/dynamics/wsb/)
 
+- [不变流形管（Invariant Manifold Tube）](/glossary/dynamics/flow-tube/)
+
 - [中心流形](/glossary/dynamics/center-manifold/)
