@@ -4,7 +4,7 @@ description: 轨道摄动的完整框架：从 Cowell 公式 $\ddot{\mathbf{r}} 
 keywords: 轨道摄动, orbital perturbations, Cowell 公式, 特殊摄动, 一般摄动, Encke 方法, Gauss 摄动方程, 变参数法, 第三体摄动, 月球偏心率摄动, 相对论修正, cislunar 摄动源, 摄动量级
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-07
 wechatShare:
   title: 轨道摄动（Orbital Perturbations）
   desc: 从 Cowell 公式到摄动量级排序：轨道摄动的完整框架。
@@ -20,6 +20,9 @@ twitter:
   description: 轨道摄动的完整框架：从 Cowell 公式出发，分类讨论保守/非保守摄动，覆盖特殊摄动法（Cowell/Encke）与一般摄动法（Gauss/Lagrange），按轨道区给出摄动量级排序与选模依据。
   image: /logo.png
 permalink: /glossary/fundamentals/orbital-perturbations/
+related:
+  - ref: fundamentals/apsidal-precession
+    relation: related
 ---
 
 # 轨道摄动（Orbital Perturbations）
@@ -172,6 +175,8 @@ $$
 - [会合坐标系](/glossary/fundamentals/synodic-frame/)
 
 - [雅可比常数](/glossary/dynamics/jacobi-integral/)
+
+- [拱线进动（Precession of the Line of Apsides）](/glossary/fundamentals/apsidal-precession/)
 
 ## 参考文献
 

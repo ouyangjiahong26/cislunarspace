@@ -4,7 +4,7 @@ description: 参考系与坐标、轨道几何、数学工具与优化基础概�
 keywords: 术语词典, 基础概念, fundamentals
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-11-02
+lastUpdated: 2026-11-07
 permalink: /glossary/fundamentals/
 wechatShare:
   title: 地月空间术语词典：基础概念
@@ -34,6 +34,7 @@ wechatShare:
 - [兰伯特问题](/glossary/fundamentals/lamberts-problem/)
 - [共线拉格朗日点](/glossary/fundamentals/collinear-lagrange-point/)
 - [共轭点、极值曲线与二阶最优性条件](/glossary/fundamentals/conjugate-point/)
+- [拱线进动（Precession of the Line of Apsides）](/glossary/fundamentals/apsidal-precession/)
 - [切比雪夫多项式](/glossary/fundamentals/chebyshev-polynomial/)
 - [动态参考目录](/glossary/fundamentals/dynamic-reference-catalog/)
 - [变分方程](/glossary/fundamentals/variational-equation/)

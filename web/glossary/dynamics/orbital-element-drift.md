@@ -4,7 +4,7 @@ description: 在非球形引力场、第三体引力等摄动力作用下，航�
 keywords: 轨道根数漂移, Orbital Element Drift, 环月轨道, 升交点赤经漂移, 近地点旋转, 月球非球形引力, 第三体摄动, 停泊轨道设计
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-07
 wechatShare:
   title: 轨道根数漂移（Orbital Element Drift）
   desc: 摄动力作用下轨道根数的长期变化：环月轨道设计的关键约束。
@@ -20,6 +20,9 @@ twitter:
   description: 摄动力作用下轨道根数的长期变化：环月轨道设计的核心约束。
   image: /logo.png
 permalink: /glossary/dynamics/orbital-element-drift/
+related:
+  - ref: fundamentals/apsidal-precession
+    relation: related
 ---
 
 # 轨道根数漂移（Orbital Element Drift）
@@ -86,3 +89,5 @@ permalink: /glossary/dynamics/orbital-element-drift/
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
 
 - [远距离逆行轨道（DRO）](/glossary/programs/dro/)
+
+- [拱线进动（Precession of the Line of Apsides）](/glossary/fundamentals/apsidal-precession/)
