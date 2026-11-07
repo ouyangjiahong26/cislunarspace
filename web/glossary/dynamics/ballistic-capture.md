@@ -23,6 +23,8 @@ permalink: /glossary/dynamics/ballistic-capture/
 related:
   - ref: dynamics/weak-capture
     relation: related
+  - ref: dynamics/ballistic-escape
+    relation: related
 ---
 
 # 弹道捕获（Ballistic Capture）
@@ -140,6 +142,8 @@ Giancotti 等\cite{giancottiLunarCaptureTrajectories2012} 利用圆柱同构映�
 - [Halo 轨道（Halo Orbit）](/glossary/orbits/halo-orbit/)
 
 - [弱捕获（Weak Capture）](/glossary/dynamics/weak-capture/)
+
+- [弹道逃逸（Ballistic Escape）](/glossary/dynamics/ballistic-escape/)
 
 ## 参考文献
 
