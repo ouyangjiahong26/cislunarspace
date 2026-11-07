@@ -357,6 +357,7 @@ wechatShare:
 - [阿诺德扩散](/glossary/dynamics/arnold-diffusion/)
 - [阿诺德环面](/glossary/dynamics/arnold-tori/)
 - [限制区](/glossary/dynamics/restricted-region/)
+- [限制性三体问题](/glossary/dynamics/r3bp/)
 - [雅可比分解](/glossary/dynamics/jacobi-decomposition/)
 - [雅可比积分](/glossary/dynamics/jacobi-integral/)
 - [零向量](/glossary/dynamics/null-vector/)

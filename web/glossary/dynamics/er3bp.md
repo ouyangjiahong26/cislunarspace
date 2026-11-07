@@ -20,6 +20,9 @@ twitter:
   description: CR3BP 的椭圆轨道推广：主天体椭圆轨道导致系统非自治、失去雅可比积分，讨论脉动归一化、时变会合系和 Floquet 稳定性分析。
   image: /logo.png
 permalink: /glossary/dynamics/er3bp/
+related:
+  - ref: dynamics/r3bp
+    relation: broader
 ---
 
 # 椭圆限制性三体问题

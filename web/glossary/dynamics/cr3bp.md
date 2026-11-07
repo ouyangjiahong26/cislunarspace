@@ -26,6 +26,8 @@ aliases:
   - CR3BP
   - CRTBP
 related:
+  - ref: dynamics/r3bp
+    relation: broader
   - ref: dynamics/coupled-attitude-orbit-dynamics
     relation: related
 ---
@@ -38,7 +40,7 @@ related:
 
 ## 定义与分层
 
-圆形限制性三体问题（Circular Restricted Three-Body Problem，CR3BP 或 CRTBP）是地月空间轨道动力学中应用最广泛的数学模型\cite{szebehelyTheoryOrbitRestricted1967}。它属于限制性三体问题（Restricted Three-Body Problem, R3BP）族，R3BP 是经典三体问题的一个特殊情形，作两条根本简化\cite{szebehelyTheoryOrbitRestricted1967,valladoFundamentalsAstrodynamicsApplications2022}：
+圆形限制性三体问题（Circular Restricted Three-Body Problem，CR3BP 或 CRTBP）是地月空间轨道动力学中应用最广泛的数学模型\cite{szebehelyTheoryOrbitRestricted1967}。它属于[限制性三体问题](/glossary/dynamics/r3bp/)（Restricted Three-Body Problem, R3BP）族，R3BP 是经典三体问题的一个特殊情形，作两条根本简化\cite{szebehelyTheoryOrbitRestricted1967,valladoFundamentalsAstrodynamicsApplications2022}：
 
 1. 限制性假设：第三体（航天器）质量可忽略，受两个主天体引力作用但不反作用于主天体。
 2. 唯引力假设：仅考虑质点引力，无其他力。
@@ -163,6 +165,8 @@ CR3BP 的若干重要扩展变体保留基础框架、在特定方向上增加�
 - 受摄 CR3BP（Perturbed CR3BP）：在方程中加入 $J_2$、太阳辐射压、第三体引力等摄动项，用作高保真模型的中间步骤。
 
 ## 相关概念
+
+- [限制性三体问题](/glossary/dynamics/r3bp/)
 
 - [会合坐标系](/glossary/fundamentals/synodic-frame/)
 
