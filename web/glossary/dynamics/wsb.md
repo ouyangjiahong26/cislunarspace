@@ -4,7 +4,7 @@ description: 弱稳定边界（Weak Stability Boundary, WSB）是由太阳引力
 keywords: 弱稳定边界, Weak Stability Boundary, WSB, 弹道捕获, ballistic capture, 弱稳定区, WSR, 弱不稳定, 低能转移, Hiten, Belbruno
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-07
 wechatShare:
   title: 弱稳定性与弱稳定边界（Weak Stability Boundary, WSB）
   desc: 太阳引力摄动下的地月弹道捕获区域与弱稳定性现象的完整阐述。
@@ -20,6 +20,9 @@ twitter:
   description: 太阳引力摄动下的地月弹道捕获区域：从 Belbruno 定义、Hiten 验证，到三类弱稳定现象与不变流形的对比。
   image: /logo.png
 permalink: /glossary/dynamics/wsb/
+related:
+  - ref: dynamics/weak-capture
+    relation: related
 ---
 
 # 弱稳定性与弱稳定边界（Weak Stability Boundary, WSB）
@@ -104,3 +107,5 @@ WSB 定理与不变流形理论是看待低能转移的两种互补框架。不�
 - [庞加莱映射（Poincaré Map）](/glossary/dynamics/poincare-map/)
 
 - [Floquet模态法与轨道保持](/glossary/dynamics/floquet-modal-method/)
+
+- [弱捕获（Weak Capture）](/glossary/dynamics/weak-capture/)
