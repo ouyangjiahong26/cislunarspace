@@ -4,7 +4,7 @@ description: 月球绕地球公转轨道的偏心率（约 0.0549），使地月
 keywords: 月球轨道偏心率, Lunar Orbit Eccentricity, 椭圆限制性三体问题, ER3BP, 地月距离变化, 偏心率灵敏度分析, 转移轨道设计
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-07
 wechatShare:
   title: 月球轨道偏心率（Lunar Orbit Eccentricity）
   desc: $e \approx 0.0549$：椭圆轨道对地月转移设计的定量影响。
@@ -20,6 +20,9 @@ twitter:
   description: $e \approx 0.0549$：椭圆轨道对地月转移设计的定量影响。
   image: /logo.png
 permalink: /glossary/fundamentals/lunar-orbit-eccentricity/
+related:
+  - ref: fundamentals/apsidal-precession
+    relation: related
 ---
 
 # 月球轨道偏心率（Lunar Orbit Eccentricity）
@@ -65,6 +68,8 @@ Kulik et al. (2023) 将方法应用于日地 Halo 轨道附近的相对运动，
 - [低能量转移（Low-Energy Transfer）](/glossary/orbits/low-energy-transfer/)
 
 - [状态转移矩阵（STM）](/glossary/fundamentals/stm/)
+
+- [拱线进动（Precession of the Line of Apsides）](/glossary/fundamentals/apsidal-precession/)
 
 ## 参考文献
 
