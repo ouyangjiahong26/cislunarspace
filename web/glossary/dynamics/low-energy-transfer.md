@@ -103,6 +103,8 @@ IPS 的实际应用包括 NASA 的 Genesis 任务（利用日地 $L_1$ 流形往
 
 - [不变流形（Invariant Manifold）](/glossary/dynamics/invariant-manifold/)
 
+- [不变流形管（Invariant Manifold Tube）](/glossary/dynamics/flow-tube/)
+
 - [稳定流形（Stable Manifold）](/glossary/dynamics/invariant-manifold/)
 
 - [不稳定流形（Unstable Manifold）](/glossary/dynamics/invariant-manifold/)
