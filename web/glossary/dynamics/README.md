@@ -4,7 +4,7 @@ description: 多体动力学、平动点轨道、最优控制、数值积分与�
 keywords: 术语词典, 动力学与数学基础, dynamics
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-11-06
+lastUpdated: 2026-11-07
 permalink: /glossary/dynamics/
 wechatShare:
   title: 地月空间术语词典：动力学与数学基础
@@ -390,3 +390,4 @@ wechatShare:
 - [配点法（Collocation）](/glossary/dynamics/collocation/)
 - [Floquet 乘子（Floquet Multiplier）](/glossary/dynamics/floquet-multiplier/)
 - [姿轨耦合动力学（Coupled Attitude-Orbit Dynamics）](/glossary/dynamics/coupled-attitude-orbit-dynamics/)
+- [弱捕获（Weak Capture）](/glossary/dynamics/weak-capture/)
