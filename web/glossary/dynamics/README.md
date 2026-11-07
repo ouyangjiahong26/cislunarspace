@@ -175,6 +175,7 @@ wechatShare:
 - [带谐项](/glossary/dynamics/zonal-harmonic/)
 - [平动点](/glossary/dynamics/libration-point/)
 - [平均化方法](/glossary/dynamics/averaging-method/)
+- [平面圆形限制性三体问题](/glossary/dynamics/pcr3bp/)
 - [平稳性条件](/glossary/dynamics/stationarity-condition/)
 - [序列凸规划](/glossary/dynamics/scp/)
 - [库斯塔恩海莫-斯蒂费尔变换](/glossary/dynamics/ks-transformation/)
