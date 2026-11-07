@@ -23,6 +23,8 @@ permalink: /glossary/dynamics/resonance-transition/
 related:
   - ref: dynamics/weak-capture
     relation: related
+  - ref: dynamics/ballistic-escape
+    relation: related
 ---
 
 # 共振跃迁（Resonance Transition / Resonance Hopping）
@@ -78,6 +80,8 @@ related:
 - [轨道共振（Orbital Resonance）](/glossary/dynamics/orbital-resonance/)
 
 - [弱捕获（Weak Capture）](/glossary/dynamics/weak-capture/)
+
+- [弹道逃逸（Ballistic Escape）](/glossary/dynamics/ballistic-escape/)
 
 ## 参考文献
 

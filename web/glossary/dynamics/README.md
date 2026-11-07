@@ -186,6 +186,7 @@ wechatShare:
 - [引力非对称性](/glossary/dynamics/gravitational-asymmetry/)
 - [弱稳定性与弱稳定边界](/glossary/dynamics/wsb/)
 - [弹道捕获](/glossary/dynamics/ballistic-capture/)
+- [弹道逃逸](/glossary/dynamics/ballistic-escape/)
 - [弹道系数](/glossary/dynamics/bc/)
 - [形状基方法与速度 Hodograph](/glossary/dynamics/shape-based-method/)
 - [形状基法](/glossary/dynamics/inverse-polynomial-shape-function/)

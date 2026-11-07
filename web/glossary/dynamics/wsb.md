@@ -23,6 +23,8 @@ permalink: /glossary/dynamics/wsb/
 related:
   - ref: dynamics/weak-capture
     relation: related
+  - ref: dynamics/ballistic-escape
+    relation: related
 ---
 
 # 弱稳定性与弱稳定边界（Weak Stability Boundary, WSB）
@@ -109,3 +111,5 @@ WSB 定理与不变流形理论是看待低能转移的两种互补框架。不�
 - [Floquet模态法与轨道保持](/glossary/dynamics/floquet-modal-method/)
 
 - [弱捕获（Weak Capture）](/glossary/dynamics/weak-capture/)
+
+- [弹道逃逸（Ballistic Escape）](/glossary/dynamics/ballistic-escape/)
