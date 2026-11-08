@@ -34,6 +34,7 @@ wechatShare:
 - [两次机动转移设计](/glossary/orbits/two-maneuver-transfer-design/)
 - [两段式转移](/glossary/orbits/two-phase-transfer/)
 - [中心椭圆弧](/glossary/orbits/central-elliptical-arc/)
+- [椭圆月球冻结轨道](/glossary/orbits/elfo/)
 - [伪春分点轨道根数](/glossary/orbits/pseudo-equinoctial-orbital-elements/)
 - [低推力轨迹](/glossary/orbits/low-thrust-trajectory/)
 - [低推力轨道转移](/glossary/orbits/low-thrust-orbit-transfer/)
