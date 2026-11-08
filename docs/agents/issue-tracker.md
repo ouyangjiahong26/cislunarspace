@@ -39,7 +39,7 @@ GitLab 的 issue 与 MR 编号各自独立：`#42` 指 issue，`!42` 指 MR，�
 
 ## 合并
 
-合并前确认 `detailed_merge_status` 为 `mergeable`（流水线通过后从 `ci_still_running` 变过去）。
+合并前确认 `detailed_merge_status` 为 `mergeable`（流水线通过后从 `ci_still_running` 变过去）。合并前还要等待 bot 审查结论，审查未完成时不要合并。结论可以合并时继续等流水线，结论为需要修改时先改再重推，不必等流水线。审查意见读 `merge_requests/<iid>/notes`，批准状态读 `merge_requests/<iid>/approvals`。
 
 glab 1.53 的 `mr update` 不接受 `--squash-message`，传入会报 usage 错误。该参数只在 `mr merge` 上生效，squash 提交信息要一次给全。标题与正文写成一条字符串，正文的多行用 heredoc 提供：
 
