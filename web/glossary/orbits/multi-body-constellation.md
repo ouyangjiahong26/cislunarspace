@@ -4,7 +4,7 @@ description: 多颗卫星部署在环月轨道与平动点轨道等多种轨道�
 keywords: 星座, Constellation, 多体星座, 月球南极覆盖, 全月面覆盖, 近月空间星座
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-08
 wechatShare:
   title: 星座（Multi-Body Constellation）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,9 @@ twitter:
   description: 多颗卫星部署在环月轨道与平动点轨道等多种轨道上，协同提供月面覆盖、中继通信与导航定位的星座系统。典型设计含南极双星接力连续覆盖与全月面混合轨道覆盖方案。
   image: /logo.png
 permalink: /glossary/orbits/multi-body-constellation/
+related:
+  - ref: orbits/elfo
+    relation: related
 ---
 
 # 星座（Multi-Body Constellation）
@@ -60,3 +63,4 @@ permalink: /glossary/orbits/multi-body-constellation/
 - [晕轨道（Halo Orbit）](/glossary/orbits/halo-orbit/)
 - [近直线晕轨道（NRHO）](/glossary/orbits/nrho/)
 - [远距离逆行轨道（Distant Retrograde Orbit, DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
+- [椭圆月球冻结轨道（Elliptical Lunar Frozen Orbit, ELFO）](/glossary/orbits/elfo/)

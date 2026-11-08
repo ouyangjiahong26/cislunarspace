@@ -23,6 +23,8 @@ permalink: /glossary/dynamics/orbital-element-drift/
 related:
   - ref: fundamentals/apsidal-precession
     relation: related
+  - ref: orbits/elfo
+    relation: related
 ---
 
 # 轨道根数漂移（Orbital Element Drift）
@@ -91,3 +93,5 @@ related:
 - [远距离逆行轨道（DRO）](/glossary/programs/dro/)
 
 - [拱线进动（Precession of the Line of Apsides）](/glossary/fundamentals/apsidal-precession/)
+
+- [椭圆月球冻结轨道（Elliptical Lunar Frozen Orbit, ELFO）](/glossary/orbits/elfo/)
