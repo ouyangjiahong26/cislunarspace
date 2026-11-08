@@ -32,7 +32,7 @@ Issue 分五类，各有一套模板，按要提交的内容选择：
 
 Fork 并建分支，改动完成后在 `web/` 下本地跑 `npm run lint` 与 `npm test`。涉及站点内容或结构的改动再跑 `npm run check`（链接、引用键、词条 frontmatter、分类索引与首页计数校验）。然后在极狐 GitLab 开 MR 指向 `master`。MR 标题带意图标签（见上方标题约定）并回应 Issue 标题，`Closes #NN` 置顶（合并即自动关闭 Issue，终态换牌见推进看板一节），正文按模板内联的问题集与[正文写作约定](#正文写作约定)完整填写。与 Issue 方案不一致的落法单独一段交代原因，说不清对账的，Closes 改 Refs。一个 MR 只做一件事。正文过关再等合并：评审按写作约定核对正文是否回答完整、行文是否可读，缺项的 MR 由作者在合并前补正。
 
-面向 `master` 的 MR 由维护者按 CODEOWNERS 审查并批准，流水线通过是合并门槛，合并方式 squash（合并参数见 `docs/agents/issue-tracker.md`）。cislunarspace-bot 代审是 GitHub 机制，随迁移停用。
+面向 `master` 的 MR 由维护者按 CODEOWNERS 审查并批准，流水线通过是合并门槛，合并方式 squash（合并参数见 `docs/agents/issue-tracker.md`）。提交后除等待流水线外还要等待 cislunarspace-bot 自动审查，审查结论可合并时继续等流水线，结论为需要修改时先改再重推，不必等流水线。
 
 ## 推进看板
 
