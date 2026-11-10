@@ -80,6 +80,15 @@ const navbarChildren: TaxonomyNode[] = [
     parentId: NAVBAR_ROOT_ID,
     meta: { href: 'https://github.com/cislunarspace/cislunarspace' },
   },
+  {
+    id: 'navbar/account',
+    kind: 'external-link',
+    label: '账户',
+    path: null,
+    order: 120,
+    parentId: NAVBAR_ROOT_ID,
+    meta: { href: 'https://login.cislunarspace.cn/account' },
+  },
 ];
 
 // ── Wayfinding subtree ───────────────────────────────────────────────────────
