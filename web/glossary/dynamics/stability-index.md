@@ -43,6 +43,8 @@ related:
     relation: related
   - ref: orbits/bifurcation
     relation: related
+  - ref: orbits/vertical-critical-orbit
+    relation: related
 ---
 
 # 稳定性指数（Stability Index）
@@ -139,3 +141,4 @@ Kapolka 等 2026 在地月 CR3BP 里判一条跨月周期轨道为不稳定，�
 - [近直线晕轨道（NRHO）](/glossary/orbits/nrho/)
 - [状态转移矩阵（State Transition Matrix）](/glossary/fundamentals/stm/)
 - [分岔（Bifurcation）](/glossary/orbits/bifurcation/)
+- [垂直临界轨道（Vertical Critical Orbit）](/glossary/orbits/vertical-critical-orbit/)

@@ -41,6 +41,8 @@ related:
     relation: related
   - ref: orbits/bifurcation
     relation: related
+  - ref: orbits/vertical-critical-orbit
+    relation: related
 ---
 
 # Floquet 乘子（Floquet Multiplier）
@@ -121,3 +123,4 @@ Howell 与 Campbell 1999 在圆型限制性三体问题中延拓晕轨道族，�
 - [Floquet模态法与平动点轨道保持](/glossary/dynamics/floquet-modal-method/)
 - [晕轨道（Halo Orbit）](/glossary/orbits/halo-orbit/)
 - [分岔（Bifurcation）](/glossary/orbits/bifurcation/)
+- [垂直临界轨道（Vertical Critical Orbit）](/glossary/orbits/vertical-critical-orbit/)
