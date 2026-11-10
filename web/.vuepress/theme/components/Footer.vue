@@ -4,7 +4,8 @@
       <div class="footer-container">
         <div class="footer-branding">
           <div class="footer-logo">
-            <img src="/logo.png" :alt="branding.nameZh" class="logo-img" />
+            <img src="/logo.png" :alt="branding.nameZh" class="logo-img logo-img-light" />
+            <img src="/logo-dark.png" :alt="branding.nameZh" class="logo-img logo-img-dark" />
             <div class="logo-text">
               <span class="logo-name">{{ branding.nameZh }}</span>
               <span class="logo-tagline">{{ branding.tagline }}</span>
@@ -143,6 +144,20 @@ const currentYear = computed(() => String(new Date().getFullYear()));
   height: 2.5rem;
   object-fit: contain;
   flex-shrink: 0;
+}
+
+.logo-img-dark {
+  display: none;
+}
+
+[data-theme='dark'] {
+  .logo-img-light {
+    display: none;
+  }
+
+  .logo-img-dark {
+    display: block;
+  }
 }
 
 .logo-text {

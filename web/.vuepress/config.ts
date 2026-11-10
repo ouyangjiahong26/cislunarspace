@@ -95,6 +95,7 @@ export default defineUserConfig({
 
   theme: theme({
     logo: '/logo.png',
+    logoDark: '/logo-dark.png',
     navbar,
     sidebar,
     sidebarDepth: 0,
