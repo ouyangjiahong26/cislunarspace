@@ -54,6 +54,6 @@ McGehee 在 1969 年的学位论文中研究了限制性三体问题的同宿轨
 
 ## 相关概念
 
-- [异宿轨道转移（Heteroclinic Transfer）](/glossary/dynamics/heteroclinic-orbit-transfer/)
+- [异宿轨道转移（Heteroclinic Orbit Transfer）](/glossary/dynamics/heteroclinic-orbit-transfer/)
 - [远距离逆行轨道（Distant Retrograde Orbit, DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
 - [Lyapunov 轨道（Lyapunov Orbit）](/glossary/orbits/lyapunov-orbit/)
