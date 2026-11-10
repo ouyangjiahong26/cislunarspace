@@ -20,6 +20,9 @@ twitter:
   description: 圆型限制性三体问题中共线平动点附近的平面周期轨道族，存在性由李雅普诺夫中心定理保证。轨道不稳定并带有不变流形，是低能转移、弱稳定边界拼接与暂时捕获研究的基础结构。
   image: /logo.png
 permalink: /glossary/orbits/lyapunov-orbit/
+related:
+  - ref: orbits/vertical-critical-orbit
+    relation: related
 ---
 
 # Lyapunov 轨道（Lyapunov Orbit）
@@ -82,3 +85,4 @@ Lyapunov-like（类 Lyapunov）轨道：NRHO 到 DRO 外转移中，近月飞越
 - [流形连接（Manifold Connection）](/glossary/orbits/manifold-connection/)
 - [弱稳定边界转移轨道（Weak Stability Boundary Transfer Trajectory）](/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
 - [镜像构型（Mirror Configuration）](/glossary/dynamics/mirror-configuration/)
+- [垂直临界轨道（Vertical Critical Orbit）](/glossary/orbits/vertical-critical-orbit/)

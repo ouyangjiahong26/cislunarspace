@@ -20,6 +20,9 @@ twitter:
   description: 共线平动点附近以面外（z 向）振荡为主的周期轨道族，又称垂直 Lyapunov 轨道。双对称、y-z 投影呈 8 字形，大幅值成员弯向月球两极，是极区覆盖与平动点间转移的候选轨道。
   image: /logo.png
 permalink: /glossary/orbits/vertical-orbit/
+related:
+  - ref: orbits/vertical-critical-orbit
+    relation: related
 ---
 
 # 垂直轨道（Vertical Orbit）
@@ -68,3 +71,4 @@ Moulton 1920 年已指出垂直轨道的存在（Grebow 2008 引）\cite{grebowM
 - [晕轨道（Halo Orbit）](/glossary/orbits/halo-orbit/)
 - [Lissajous 轨道（Lissajous Orbit）](/glossary/orbits/lissajous-orbit/)
 - [蝴蝶轨道（Butterfly Orbit）](/glossary/orbits/butterfly-orbit/)
+- [垂直临界轨道（Vertical Critical Orbit）](/glossary/orbits/vertical-critical-orbit/)
