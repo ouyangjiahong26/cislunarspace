@@ -22,7 +22,7 @@
 
 ### Taxonomy Module
 
-统一分类法模块位于 `web/.vuepress/taxonomy/`，持有全部分类法数据并向每个站点表面提供类型化视图。见 [ADR-0001](https://jihulab.com/cislunarspace/cislunarspace/-/blob/master/docs/adr/0001-unified-taxonomy-module.md)。单语模型（`path: string | null`、`label: string`）见 [ADR-0006](https://jihulab.com/cislunarspace/cislunarspace/-/blob/master/docs/adr/0006-remove-english-site.md)。
+统一分类法模块位于 `web/.vuepress/taxonomy/`，持有全部分类法数据并向每个站点表面提供类型化视图。见 [ADR-0001](https://jihulab.com/cislunarspace/cislunarspace/-/blob/master/docs/adr/0001-unified-taxonomy-module.md)。单语模型（`path: string | null`、`label: string`）见 [ADR-0006](https://jihulab.com/cislunarspace/cislunarspace/-/blob/master/docs/adr/0006-remove-english-site.md)。首页内部工作台由 `adapters/portal.ts` 从 `portal` 子树派生分组索引。
 
 ### Generators
 

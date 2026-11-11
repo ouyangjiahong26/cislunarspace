@@ -12,6 +12,12 @@
 
 分类法中的一个条目。携带稳定的 `id`，一个 `kind`（开放枚举：section、group、page、index、glossary-category、navbar-link、external-link……），`label`，`path`，同级 `order` 与 `parentId`。定义于 `web/.vuepress/taxonomy/types.ts`。
 
+### 内部工作台（Portal）
+
+已登录成员从主站首页进入内部系统的统一入口。索引由分类法的 `portal` 根节点提供，按“常用工作台”与“知识库”分组，首页只负责渲染。`portal` 使用现有的 `group` 节点，不是新的 `NodeKind`。
+
+_Avoid_: 站点索引（会与分类法中的 `index` 混淆）
+
 ### 身份（NodeId）
 
 `TaxonomyNode` 的稳定字符串 id（如 `research-frontiers/directions/orbit-design`）。由规范 zh slug 链派生。重命名 slug 会产生新 id 并附带一条重定向（id 永不无声复用）。重命名 label 不改变 id。
