@@ -4,12 +4,15 @@ description: 航天器在轨道全寿命周期内，用于克服自然引力摄�
 keywords: 轨道维持代价, Orbit Maintenance Cost, 轨道保持, 摄动控制, 站位保持
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 轨道维持代价（Orbit Maintenance Cost）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
   image: /logo.png
 permalink: /glossary/orbits/orbit-maintenance-cost/
+related:
+  - ref: orbits/llo
+    relation: related
 ---
 
 # 轨道维持代价（Orbit Maintenance Cost）
@@ -36,6 +39,7 @@ permalink: /glossary/orbits/orbit-maintenance-cost/
 - [月球同步共振（Lunar Synodic Resonance, LSR）](/glossary/orbits/lsr/)
 - [GRAIL重力场模型（GRAIL Gravity Field Model）](/glossary/observation/grgm660prim/)
 - [相切（Tangential）](/glossary/orbits/tangential/)
+- [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
 
 ## 参考文献
 

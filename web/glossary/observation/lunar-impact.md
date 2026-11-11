@@ -4,7 +4,7 @@ description: 碎片撞击月球表面的事件。论文分析了不同轨道（N
 keywords: 月球碰撞, Lunar Impact, 天文观测, 空间态势感知, 目标跟踪, 可见性分析
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 月球碰撞（Lunar Impact）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -40,6 +40,6 @@ permalink: /glossary/observation/lunar-impact/
 ## 相关概念
 
 - [流形传播（Manifold Propagation）](/glossary/dynamics/invariant-manifold/)
-- 低月球轨道（Low Lunar Orbit, LLO）
+- [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
 - [平动点引力不对称（Gravitational Asymmetry at Libration Points）](/glossary/fundamentals/gravitational-asymmetry-at-libration-points/)
 - 复合周期轨道（Complex Periodic Orbit）
