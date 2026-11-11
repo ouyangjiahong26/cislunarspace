@@ -4,7 +4,7 @@ description: 一种通过将坐标与频率同时展开为小参数幂级数以�
 keywords: Lindstedt-Poincaré 方法, Lindstedt-Poincaré Method, 摄动方法, 长期项, Halo 轨道解析解, Richardson 1980, 平动点轨道, 频率展开
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: Lindstedt-Poincaré 方法（Lindstedt-Poincaré Method）
   desc: 一种将坐标与频率同时展开为小参数幂级数以消除长期项的摄动方法。
@@ -20,6 +20,9 @@ twitter:
   description: 一种通过将坐标与频率同时展开为小参数幂级数以消除长期项的摄动方法，能得到一致有效的周期/准周期解。是构造 CR3BP 平动点附近 Halo、Lissajous、准 Halo、垂直 Lyapunov 轨道解析近似的标准工具，为数值微分修正提供初值。
   image: /logo.png
 permalink: /glossary/fundamentals/lindstedt-poincare-method/
+related:
+  - ref: dynamics/gmos-algorithm
+    relation: related
 ---
 
 # Lindstedt-Poincaré 方法（Lindstedt-Poincaré Method）
@@ -91,6 +94,8 @@ Lindstedt-Poincaré 近似通常不是最终产物，其作用是为数值精化
 - [中心流形（Central Manifold）](/glossary/dynamics/center-manifold/)
 
 - [小分母（Small Denominator）](/glossary/fundamentals/small-denominator/)
+
+- [GMOS 算法（GMOS Algorithm）](/glossary/dynamics/gmos-algorithm/)
 
 ## 参考文献
 

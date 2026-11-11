@@ -4,7 +4,7 @@ description: 多体动力学、平动点轨道、最优控制、数值积分与�
 keywords: 术语词典, 动力学与数学基础, dynamics
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-11-07
+lastUpdated: 2026-11-12
 permalink: /glossary/dynamics/
 wechatShare:
   title: 地月空间术语词典：动力学与数学基础
@@ -36,6 +36,7 @@ wechatShare:
 - [Francis-Byrnes-Isidori方程](/glossary/dynamics/francis-byrnes-isidori-equations/)
 - [Gauss行星方程](/glossary/dynamics/gauss-planetary-equations/)
 - [Gooding 方法与轨道边值问题数值求解器](/glossary/dynamics/goodings-method/)
+- [GMOS 算法（GMOS Algorithm）](/glossary/dynamics/gmos-algorithm/)
 - [Halo轨道计算](/glossary/dynamics/halo-orbit-computation/)
 - [Hill 区域与 Hill 问题](/glossary/dynamics/hill-region-and-hill-problem/)
 - [Hénon f族轨道](/glossary/dynamics/hnon-f-family-orbits/)

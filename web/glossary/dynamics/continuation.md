@@ -4,7 +4,7 @@ description: 含参数非线性方程组 F(x,λ)=0 解曲线的跟踪方法：�
 keywords: 数值延拓, numerical continuation, 弧长延拓, pseudo-arclength, 预测校正, 自然参数延拓, 牛顿延拓, 轨道族, CR3BP, 分岔
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-12
 wechatShare:
   title: 数值延拓（Numerical Continuation）
   desc: 跟踪 F(x,λ)=0 解曲线的标准方法。周期轨道族系统化计算的核心工具。
@@ -20,6 +20,9 @@ twitter:
   description: 含参数非线性方程组 F(x,λ)=0 解曲线的跟踪方法：从已知解出发逐步改变参数，以前一步解为初值求解相邻解，从而扫出整条解分支。地月空间动力学中是周期轨道族系统化计算的标准工具。
   image: /logo.png
 permalink: /glossary/dynamics/continuation/
+related:
+  - ref: dynamics/gmos-algorithm
+    relation: related
 ---
 
 # 数值延拓（Numerical Continuation）
@@ -135,6 +138,8 @@ $$\begin{bmatrix}\mathbf{F}_\mathbf{x} & \mathbf{F}_\lambda \\ \dot{\mathbf{x}}_
 - [会合坐标系（Synodic Frame）](/glossary/fundamentals/synodic-frame/)
 
 - [镜像构型（Mirror Configuration）](/glossary/dynamics/mirror-configuration/)
+
+- [GMOS 算法（GMOS Algorithm）](/glossary/dynamics/gmos-algorithm/)
 
 ## 参考文献
 

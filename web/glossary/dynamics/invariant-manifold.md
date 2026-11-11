@@ -4,7 +4,7 @@ description: 圆型限制性三体问题中平动点周期轨道的稳定与不�
 keywords: 不变流形, Invariant Manifold, 稳定流形, 不稳定流形, Stable Manifold, Unstable Manifold, 流形管, 单值矩阵, 低能转移, 平动点轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-12
 wechatShare:
   title: 不变流形（Invariant Manifold）
   desc: 三体问题中流形管、稳定/不稳定流形与低能转移设计的核心几何工具。
@@ -20,6 +20,9 @@ twitter:
   description: 圆型限制性三体问题中平动点周期轨道的稳定与不稳定不变流形：定义、单值矩阵计算、流形管与分支、参数化、工程近似与地月/日地系统实例。
   image: /logo.png
 permalink: /glossary/dynamics/invariant-manifold/
+related:
+  - ref: dynamics/gmos-algorithm
+    relation: related
 ---
 
 # 不变流形
@@ -116,3 +119,5 @@ CR3BP 中，周期轨道的全部稳定（或不稳定）流形在相空间中�
 - [不变流形管（Invariant Manifold Tube）](/glossary/dynamics/flow-tube/)
 
 - [中心流形](/glossary/dynamics/center-manifold/)
+
+- [GMOS 算法（GMOS Algorithm）](/glossary/dynamics/gmos-algorithm/)
