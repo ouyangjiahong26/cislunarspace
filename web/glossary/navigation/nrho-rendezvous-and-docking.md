@@ -4,7 +4,7 @@ description: 从地球轨道或其他位置出发，与运行在近直线晕轨�
 keywords: 近直线晕轨道交会对接, NRHO Rendezvous and Docking, 导航, 定轨, 制导, 滤波器
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-04
+lastUpdated: 2026-11-12
 wechatShare:
   title: 近直线晕轨道交会对接（NRHO Rendezvous and Docking）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -22,6 +22,8 @@ twitter:
 permalink: /glossary/navigation/nrho-rendezvous-and-docking/
 related:
   - ref: navigation/passive-safety
+    relation: related
+  - ref: orbits/llo
     relation: related
 ---
 
@@ -43,7 +45,7 @@ related:
 
 ## 相关概念
 
-- 低月球轨道（Low Lunar Orbit, LLO）
+- [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
 - 复合周期轨道（Complex Periodic Orbit）
 - 轨道转移级（Orbital Transfer Stage）
 - [Halo轨道插入（Halo Orbit Insertion, HOI）](/glossary/orbits/hoi/)

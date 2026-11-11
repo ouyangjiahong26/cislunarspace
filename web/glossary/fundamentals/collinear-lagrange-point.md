@@ -4,7 +4,7 @@ description: 限制性三体问题中三个与两个天体共线的平动点。�
 keywords: 共线拉格朗日点, Collinear Lagrange Point, 基础概念, 坐标系, 轨道根数, 物理量
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 共线拉格朗日点（Collinear Lagrange Point）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -41,6 +41,6 @@ permalink: /glossary/fundamentals/collinear-lagrange-point/
 ## 相关概念
 
 - [流形传播（Manifold Propagation）](/glossary/dynamics/invariant-manifold/)
-- 低月球轨道（Low Lunar Orbit, LLO）
+- [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
 - 复合周期轨道（Complex Periodic Orbit）
 - 轨道转移级（Orbital Transfer Stage）

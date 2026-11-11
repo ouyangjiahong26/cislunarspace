@@ -4,7 +4,7 @@ description: 环绕月球运行、可由绕月二体初值（顺行逆行均可�
 keywords: 月心轨道, Moon-Centered Orbit, DRO, DPO, LoPO, 低月轨道, 月球停泊轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 月心轨道（Moon-Centered Orbit）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,9 @@ twitter:
   description: 环绕月球运行、可由绕月二体初值（顺行逆行均可）延拓得到的周期轨道类，含 DRO、DPO、LoPO 三族（对应 Hénon f/g/g′族）。工程上的低月轨道/月球停泊轨道是低能转移的常用终点。
   image: /logo.png
 permalink: /glossary/orbits/moon-centered-orbit/
+related:
+  - ref: orbits/llo
+    relation: related
 ---
 
 # 月心轨道（Moon-Centered Orbit）
@@ -42,7 +45,7 @@ permalink: /glossary/orbits/moon-centered-orbit/
 
 ## 工程成员：低月轨道与月球停泊轨道
 
-工程上常用的月心轨道是低月轨道（LLO）/月球停泊轨道，属二体近圆轨道而非三体轨道族。典型用法：取距月面 100 km 的近月圆轨道为停泊轨道。与之相切的大幅值 L1 Lyapunov 轨道，在切点（x 轴上）经一次切向减速脉冲即可直接进入停泊轨道 \cite{ZhengYueJiYuDaFuZhiLyapunovGuiDaoWenDingLiuXingDeDiYueZhuanYiFangFa2023}，该机制构成一条流形连接近地与近月轨道的地月低能转移（见[低能转移](/glossary/orbits/low-energy-transfer/)）。
+工程上常用的月心轨道是[低月球轨道（LLO）](/glossary/orbits/llo/)/月球停泊轨道，属二体近圆轨道而非三体轨道族。典型用法：取距月面 100 km 的近月圆轨道为停泊轨道。与之相切的大幅值 L1 Lyapunov 轨道，在切点（x 轴上）经一次切向减速脉冲即可直接进入停泊轨道 \cite{ZhengYueJiYuDaFuZhiLyapunovGuiDaoWenDingLiuXingDeDiYueZhuanYiFangFa2023}，该机制构成一条流形连接近地与近月轨道的地月低能转移（见[低能转移](/glossary/orbits/low-energy-transfer/)）。
 
 ## 月球周期轨道与流形相交的转移构造
 
@@ -67,3 +70,4 @@ Giancotti 2012 在平面 CR3BP 中引入圆柱同构映射，把给定雅可比�
 - [准卫星轨道（Quasi-Satellite Orbit, QSO）](/glossary/orbits/qso-quasi-satellite-orbit/)
 - [Lyapunov 轨道（Lyapunov Orbit）](/glossary/orbits/lyapunov-orbit/)
 - [低能转移（Low-Energy Transfer）](/glossary/orbits/low-energy-transfer/)
+- [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)

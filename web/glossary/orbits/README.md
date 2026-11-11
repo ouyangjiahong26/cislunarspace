@@ -4,7 +4,7 @@ description: 平动点轨道族、地月转移与任务轨道设计。
 keywords: 术语词典, 任务轨道, orbits
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-11-04
+lastUpdated: 2026-11-12
 permalink: /glossary/orbits/
 wechatShare:
   title: 地月空间术语词典：任务轨道
@@ -39,6 +39,7 @@ wechatShare:
 - [低推力轨迹](/glossary/orbits/low-thrust-trajectory/)
 - [低推力轨道转移](/glossary/orbits/low-thrust-orbit-transfer/)
 - [低能转移](/glossary/orbits/low-energy-transfer/)
+- [低月球轨道](/glossary/orbits/llo/)
 - [借力转移](/glossary/orbits/gravity-assist-swingby/)
 - [倾角变化](/glossary/orbits/inclination-change/)
 - [入轨点](/glossary/orbits/the-location-on-a-halo-orbit-where-the-spacecraft-transitions-from-the-transfer-trajectory-onto-the-/)

@@ -4,7 +4,7 @@ description: 环月的高偏心、高倾角椭圆轨道，月球 J2、C22 与地
 keywords: 椭圆月球冻结轨道, Elliptical Lunar Frozen Orbit, ELFO, 冻结轨道, 月球星座, 天都试验星, 参数偏置, 轨道设计
 author: 天疆说
 date: 2026-11-08
-lastUpdated: 2026-11-08
+lastUpdated: 2026-11-12
 wechatShare:
   title: 椭圆月球冻结轨道（Elliptical Lunar Frozen Orbit, ELFO）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -36,6 +36,8 @@ related:
   - ref: dynamics/orbital-element-drift
     relation: related
   - ref: navigation/lunar-global-positioning-satellite-constellation
+    relation: related
+  - ref: orbits/llo
     relation: related
 ---
 
@@ -95,6 +97,7 @@ ELFO 是绕月球运行的一类高偏心、高倾角椭圆轨道，近月点较
 - [轨道保持（Stationkeeping）](/glossary/orbits/stationkeeping/)
 - [轨道要素漂移（Orbital Element Drift）](/glossary/dynamics/orbital-element-drift/)
 - [月球全球定位卫星星座（Lunar Global Positioning Satellite Constellation）](/glossary/navigation/lunar-global-positioning-satellite-constellation/)
+- [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
 
 ## 参考文献
 

@@ -4,7 +4,7 @@ description: 地月空间交会任务中，在地月转移段结束与近距操�
 keywords: 调相机动, Phasing Maneuver, 导航, 定轨, 制导, 滤波器
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 调相机动（Phasing Maneuver）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -42,7 +42,7 @@ permalink: /glossary/navigation/phasing-maneuver/
 ## 相关概念
 
 - [流形传播（Manifold Propagation）](/glossary/dynamics/invariant-manifold/)
-- 低月球轨道（Low Lunar Orbit, LLO）
+- [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
 - [平动点引力不对称（Gravitational Asymmetry at Libration Points）](/glossary/fundamentals/gravitational-asymmetry-at-libration-points/)
 - 复合周期轨道（Complex Periodic Orbit）
 

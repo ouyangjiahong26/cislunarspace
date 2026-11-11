@@ -4,7 +4,7 @@ description: 运行在环月轨道上的卫星组成的星座系统，为月面�
 keywords: 月球全球定位卫星星座, Lunar Global Positioning Satellite Constellation, 导航, 定轨, 制导, 滤波器
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-08
+lastUpdated: 2026-11-12
 wechatShare:
   title: 月球全球定位卫星星座
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -22,6 +22,8 @@ twitter:
 permalink: /glossary/navigation/lunar-global-positioning-satellite-constellation/
 related:
   - ref: orbits/elfo
+    relation: related
+  - ref: orbits/llo
     relation: related
 ---
 
@@ -43,7 +45,7 @@ related:
 ## 相关概念
 
 - [流形传播（Manifold Propagation）](/glossary/dynamics/invariant-manifold/)
-- 低月球轨道（Low Lunar Orbit, LLO）
+- [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
 - 复合周期轨道（Complex Periodic Orbit）
 - 轨道转移级（Orbital Transfer Stage）
 - [椭圆月球冻结轨道（Elliptical Lunar Frozen Orbit, ELFO）](/glossary/orbits/elfo/)
