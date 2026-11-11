@@ -41,10 +41,11 @@ export interface TaxonomyNode {
   /** Parent node id, or null for roots. */
   parentId: NodeId | null;
   /**
-   * Adapter-specific metadata:
-   *   - `meta.href` for external-link navbar items
-   *   - `meta.collapsible` for sidebar groups
-   *   - `meta.indexLink: true` for an index-page sibling within a sidebar group
+   * 适配器专用元数据：
+   *   - `meta.href`：external-link 条目的目标地址
+   *   - `meta.description`：portal 条目的用途说明
+   *   - `meta.collapsible`：sidebar 分组是否可折叠
+   *   - `meta.indexLink: true`：sidebar 分组内与索引页同级
    */
   meta?: Record<string, unknown>;
 }
