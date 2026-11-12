@@ -4,7 +4,7 @@ description: 把微分方程与最优控制问题离散为代数方程的一类�
 keywords: 配点法, Collocation, collocation method, 配点, 配点节点, 缺陷约束, Defect Constraint, 正交配点, 谱配点, 直接配点, 间接配点, 梯形格式, Hermite-Simpson, Gauss-Lobatto, 非线性规划, NLP
 author: 天疆说
 date: 2026-10-28
-lastUpdated: 2026-10-28
+lastUpdated: 2026-11-12
 wechatShare:
   title: 配点法（Collocation）
   desc: 用配点与插值多项式把连续问题转成代数方程：格式、精度、稀疏结构与工程用法。
@@ -98,7 +98,7 @@ Hermite-Simpson 格式在段内引入中点状态 $\mathbf{x}_{j+1/2}$，用三�
 
 $$\boldsymbol{\zeta}_j=\mathbf{x}_{j+1}-\mathbf{x}_j-\frac{h_j}{6}\big[\mathbf{f}_j+4\mathbf{f}_{j+1/2}+\mathbf{f}_{j+1}\big]=\mathbf{0},$$
 
-其中 $\mathbf{f}_{j+1/2}=\mathbf{f}(\mathbf{x}_{j+1/2},\mathbf{u}_{j+1/2},t_{j+1/2})$。精度 3 阶，是 Hargraves 与 Paris 原文及 OTIS 等工具的默认格式\cite{hargravesDirectTrajectoryOptimization1987}。[Hermite-Simpson 词条](/glossary/dynamics/hermite-simpson-method/)给出中点状态与显式、隐式两种写法的细节。
+其中 $\mathbf{f}_{j+1/2}=\mathbf{f}(\mathbf{x}_{j+1/2},\mathbf{u}_{j+1/2},t_{j+1/2})$。精度 3 阶，是 Hargraves 与 Paris 原文及 [OTIS](/glossary/other/otis/) 等工具的默认格式\cite{hargravesDirectTrajectoryOptimization1987}。[Hermite-Simpson 词条](/glossary/dynamics/hermite-simpson-method/)给出中点状态与显式、隐式两种写法的细节。
 
 ### 5 阶 Gauss-Lobatto
 

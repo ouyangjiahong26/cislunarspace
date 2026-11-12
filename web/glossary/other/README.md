@@ -27,3 +27,4 @@ wechatShare:
 - [自适应退步搜索](/glossary/other/a-search-strategy-that-automatically-halves-the-velocity-correction-and-backtracks-when-differential/)
 - [蒙特卡洛打靶仿真](/glossary/other/monte-carlo-shooting-simulation/)
 - [通用任务分析工具](/glossary/other/gmat/)
+- [隐式仿真轨迹优化软件](/glossary/other/otis/)

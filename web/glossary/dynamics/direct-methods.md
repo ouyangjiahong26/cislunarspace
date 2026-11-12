@@ -4,7 +4,7 @@ description: 轨迹优化的一大类数值方法。把无限维最优控制问�
 keywords: 直接法, Direct Method, 直接转录, Direct Transcription, 非线性规划, NLP, 轨迹优化, 最优控制, SQP, 内点法, Ipopt, SNOPT, 卡罗需-库恩-塔克, KKT, 协态映射
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-28
+lastUpdated: 2026-11-12
 wechatShare:
   title: 直接法
   desc: 把最优控制问题转录为非线性规划求解：分支、数学细节、工程取舍。
@@ -71,7 +71,7 @@ $$\min_{\mathbf{X}} F(\mathbf{X})\quad \text{s.t.}\quad \mathbf{c}_l\leq\mathbf{
 - Ipopt：原对偶内点法，开源，对大规模非凸 NLP 鲁棒，见 Wächter 与 Biegler 2006。
 - CasADi：符号计算 + 自动微分框架，可调用上述求解器。在伪谱配点中广泛使用\cite{bensonDirectTrajectoryOptimization2006}。
 
-伪谱配点常用 Patterson 与 Rao 2014 的 GPOPS-II、DIDO（Ross）、SOCS（Betts）、OTIS（Hargraves & Paris）等专门的轨迹优化软件作为前端，内部再调用上述求解器\cite{pattersonGPOPSIIMATLABSoftware2014}。
+伪谱配点常用 Patterson 与 Rao 2014 的 GPOPS-II、DIDO（Ross）、SOCS（Betts）、[OTIS](/glossary/other/otis/)（Hargraves and Paris）等专门的轨迹优化软件作为前端，内部再调用上述求解器\cite{pattersonGPOPSIIMATLABSoftware2014}。
 
 ## KKT 与协态的对应
 
