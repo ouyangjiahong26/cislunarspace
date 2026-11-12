@@ -62,6 +62,7 @@ wechatShare:
 - [三角平动点](/glossary/dynamics/l4-l5/)
 - [三角平动点](/glossary/dynamics/triangular-libration-point/)
 - [三阶Richardson展开](/glossary/dynamics/third-order-richardson-expansion/)
+- [摄动 Lambert 问题](/glossary/dynamics/perturbed-lambert-problem/)
 - [不变流形](/glossary/dynamics/invariant-manifold/)
 - [不变流形管](/glossary/dynamics/flow-tube/)
 - [两点边值问题](/glossary/dynamics/tpbvp/)
