@@ -23,6 +23,8 @@ permalink: /glossary/other/leo/
 related:
   - ref: other/geo
     relation: related
+  - ref: other/meo
+    relation: related
 ---
 
 # 低地球轨道（Low Earth Orbit, LEO）
@@ -82,6 +84,7 @@ LEO 不仅是航天活动的起点，更是地月空间基础设施的关键节�
 - 转移轨道（Transfer Orbit）
 - 有动力月球借力（PLF）
 - [地球静止轨道（Geostationary Orbit, GEO）](/glossary/other/geo/)
+- [中地球轨道（Medium Earth Orbit, MEO）](/glossary/other/meo/)
 
 ## 参考文献
 

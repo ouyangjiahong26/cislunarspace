@@ -29,6 +29,8 @@ aliases:
 related:
   - ref: other/leo
     relation: related
+  - ref: other/meo
+    relation: related
   - ref: orbits/sgto
     relation: related
   - ref: orbits/two-phase-transfer
@@ -68,6 +70,7 @@ related:
 ## 相关概念
 
 - [低地球轨道（Low Earth Orbit, LEO）](/glossary/other/leo/)
+- [中地球轨道（Medium Earth Orbit, MEO）](/glossary/other/meo/)
 - [超地球同步转移轨道（Super-Geostationary Transfer Orbit, sGTO）](/glossary/orbits/sgto/)
 - [两段式转移（Two-Phase Transfer）](/glossary/orbits/two-phase-transfer/)
 - [南北控制（North-South Control）](/glossary/orbits/north-south-control/)

@@ -27,6 +27,8 @@ related:
     relation: transfer
   - ref: fundamentals/launch-window
     relation: related
+  - ref: other/meo
+    relation: related
 ---
 
 # 远距离逆行轨道（Distant Retrograde Orbit, DRO）
@@ -113,3 +115,4 @@ CR3BP 中的 DRO 不是孤立的周期轨道，而是一个稳定区域的核心
 - [空间目标威胁评估（Space Threat Assessment）](/glossary/observation/space-threat-assessment/)
 - [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
 - [两级微分修正（Two-Level Differential Correction）](/glossary/dynamics/two-level-differential-correction/)
+- [中地球轨道（Medium Earth Orbit, MEO）](/glossary/other/meo/)
