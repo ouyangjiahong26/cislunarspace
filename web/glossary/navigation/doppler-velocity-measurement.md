@@ -35,6 +35,8 @@ related:
     relation: related
   - ref: navigation/lunar-high-latitude-region
     relation: related
+  - ref: communication/deep-space-network
+    relation: related
 ---
 
 # 多普勒测速（Doppler Velocity Measurement）
@@ -96,3 +98,4 @@ $$\dot{\rho} = -\frac{c}{2}\frac{\Delta f}{k f_T}.$$
 - [秩亏（Deficient Rank）](/glossary/navigation/deficient-rank/)
 - [联络导航（Liaison Navigation）](/glossary/navigation/liaison-navigation/)
 - [月球高纬度区域（Lunar High-Latitude Region）](/glossary/navigation/lunar-high-latitude-region/)
+- [深空网络（Deep Space Network）](/glossary/communication/deep-space-network/)

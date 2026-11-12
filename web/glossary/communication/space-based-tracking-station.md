@@ -32,6 +32,8 @@ related:
     relation: related
   - ref: observation/dynamics-based-statistical-orbit-determination
     relation: related
+  - ref: communication/deep-space-network
+    relation: related
 ---
 
 # 天基测控站（Space-based Tracking Station）
@@ -62,3 +64,4 @@ related:
 - [L2点中继通信（L2 Point Relay Communication）](/glossary/communication/l2-point-relay-communication/)
 - [自主定轨（Autonomous Orbit Determination）](/glossary/navigation/aod/)
 - [动力学统计定轨（Dynamics-Based Statistical Orbit Determination）](/glossary/observation/dynamics-based-statistical-orbit-determination/)
+- [深空网络（Deep Space Network）](/glossary/communication/deep-space-network/)

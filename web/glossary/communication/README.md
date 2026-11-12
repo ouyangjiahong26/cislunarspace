@@ -27,3 +27,4 @@ wechatShare:
 - [月球通信中继](/glossary/communication/lunar-communications-relay/)
 - [混合通信导航星座](/glossary/communication/hybrid-communication-navigation-constellation/)
 - [天基测控站](/glossary/communication/space-based-tracking-station/)
+- [深空网络](/glossary/communication/deep-space-network/)

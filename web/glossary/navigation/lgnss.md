@@ -43,5 +43,5 @@ related:
 
 - 几何精度衰减因子（Geometric Dilution of Precision）
 - 甚长基线干涉测量（Very Long Baseline Interferometry）
-- 深空网络（Deep Space Network）
+- [深空网络（Deep Space Network）](/glossary/communication/deep-space-network/)
 - [定位导航授时（PNT）](/glossary/navigation/pnt/)
