@@ -25,7 +25,6 @@ aliases:
   - Moonlight
   - 月光倡议
   - 月光计划
-  - 月球通信与导航服务
 related:
   - ref: communication/lunar-communications-relay
     relation: related
