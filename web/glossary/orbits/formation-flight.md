@@ -4,7 +4,7 @@ description: 多颗航天器保持特定相对构型协同飞行的任务模式�
 keywords: 编队飞行, Formation Flight, 绕飞编队, 三角平动点, DRO, 相对运动
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 编队飞行（Formation Flight）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -79,3 +79,4 @@ Catlin & McLaughlin 2007 在 CR3BP 下推导地月 L4 附近的相对运动，�
 - [远距离逆行轨道（Distant Retrograde Orbit, DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
 - [星座（Multi-Body Constellation）](/glossary/orbits/multi-body-constellation/)
 - [晕轨道（Halo Orbit）](/glossary/orbits/halo-orbit/)
+- [展开映射（Expansion Maps）](/glossary/dynamics/expansion-maps/)

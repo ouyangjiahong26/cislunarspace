@@ -23,6 +23,8 @@ permalink: /glossary/orbits/lissajous-orbit/
 related:
   - ref: dynamics/multiple-poincare-sections
     relation: related
+  - ref: dynamics/expansion-maps
+    relation: related
 ---
 
 # 李萨如轨道（Lissajous Orbit）
@@ -75,3 +77,4 @@ related:
 - [准周期轨道（Quasi-Periodic Orbit, QPO）](/glossary/orbits/qpo/)
 - [弱稳定边界转移轨道（Weak Stability Boundary Transfer Trajectory）](/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
 - [多重庞加莱截面（Multiple Poincaré Sections）](/glossary/dynamics/multiple-poincare-sections/)
+- [展开映射（Expansion Maps）](/glossary/dynamics/expansion-maps/)
