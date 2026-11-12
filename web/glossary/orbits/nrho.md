@@ -77,7 +77,7 @@ NRHO 段的稳定指数在 1~1.69 之间，含线性稳定与 mildly unstable �
 ## 应用
 
 - Gateway 与 CAPSTONE：L2 南族 9:2 会合共振 NRHO 是 Gateway 空间站的标称轨道 \cite{zimovan-spreenDynamicalStructuresNearby2022}。CAPSTONE 于 2022 年进入该轨道并在轨运行，验证导航与轨道保持 \cite{JinShouCongJiYuNRHODeYueQiuQuanQiuDingWeiXiTongXingZuoYanJiu2025}。
-- 月球导航星座：以 L1/L2 南北族 NRHO（按近月点半径 2000~16000 km 参数化）构建月球全球定位星座，最优构型为四轨 16 星，极区 GDOP 优于同规模晕轨道星座 \cite{JinShouCongJiYuNRHODeYueQiuQuanQiuDingWeiXiTongXingZuoYanJiu2025}。共振导航星座研究中，L2 北/南族 NRHO（记 L2NH/L2SH，族周期约 1.37~3.42 个时间单位）在近地区、月球区、综合区三个目标区的最优构型 Rank 1/2 中全部出现。综合区最优为 L2NH-L2SH 与 L4/L5 垂直轨道的组合 \cite{heDesignCislunarNavigation2025}。
+- 月球导航星座：以 L1/L2 南北族 NRHO（按近月点半径 2000~16000 km 参数化）构建月球全球定位星座，最优构型为四轨 16 星，极区[几何精度因子（GDOP）](/glossary/navigation/dilution-of-precision/)优于同规模晕轨道星座 \cite{JinShouCongJiYuNRHODeYueQiuQuanQiuDingWeiXiTongXingZuoYanJiu2025}。共振导航星座研究中，L2 北/南族 NRHO（记 L2NH/L2SH，族周期约 1.37~3.42 个时间单位）在近地区、月球区、综合区三个目标区的最优构型 Rank 1/2 中全部出现。综合区最优为 L2NH-L2SH 与 L4/L5 垂直轨道的组合 \cite{heDesignCislunarNavigation2025}。
 - 伴飞与编队：Gateway 周围的准周期不变环面（QPT）可作为 Orion 伴飞的天然有界区域，以模型预测控制在环面上做相位重构 \cite{capannoloModelPredictiveControl2023}。
 
 ## 到达与离开

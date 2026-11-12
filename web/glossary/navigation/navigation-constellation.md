@@ -25,6 +25,8 @@ related:
     relation: related
   - ref: navigation/vlbi
     relation: related
+  - ref: navigation/dilution-of-precision
+    relation: related
 ---
 
 # 导航星座（Navigation Constellation）
@@ -43,7 +45,7 @@ related:
 
 ## 相关概念
 
-- 位置精度因子（Position Dilution of Precision）
+- [精度衰减因子（Dilution of Precision, DOP）](/glossary/navigation/dilution-of-precision/)
 - [甚长基线干涉测量（Very Long Baseline Interferometry）](/glossary/navigation/vlbi/)
 - 轨道预报（Orbit Prediction）
 - 初值点（Initial Epoch Point）

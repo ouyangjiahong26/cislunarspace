@@ -38,7 +38,7 @@ permalink: /glossary/navigation/northern-and-southern-nrho-families/
 
 ## 相关概念
 
-- 位置精度因子（Position Dilution of Precision）
+- [精度衰减因子（Dilution of Precision, DOP）](/glossary/navigation/dilution-of-precision/)
 - [甚长基线干涉测量（Very Long Baseline Interferometry）](/glossary/navigation/vlbi/)
 - 轨道预报（Orbit Prediction）
 - 初值点（Initial Epoch Point）

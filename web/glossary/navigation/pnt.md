@@ -40,6 +40,8 @@ related:
     relation: related
   - ref: navigation/reference-orbit
     relation: related
+  - ref: navigation/dilution-of-precision
+    relation: related
 ---
 
 # 定位导航授时（PNT）
@@ -54,7 +56,7 @@ related:
 
 ## 三个分量的关系
 
-定位的精度由观测量精度、观测几何、时空基准共同决定，几何精度因子衡量星座构型对定位误差的放大程度。导航在定位结果之上闭环求解航路，要求位置速度估计与动力学模型在同一参考系中一致，参考轨道选取与滤波线性化方式直接影响导引精度。授时在系统层面建立、维持并传递时间基准，卫星导航依靠星间或星地链路估计钟差。时间同步误差按光速折算为测距误差，1 ns 对应约 0.3 m，授时精度因此与测距体制的系统误差直接相关\cite{wangLunarNavigationSatellite2025}。
+定位的精度由观测量精度、观测几何、时空基准共同决定，[几何精度因子](/glossary/navigation/dilution-of-precision/)衡量星座构型对定位误差的放大程度。导航在定位结果之上闭环求解航路，要求位置速度估计与动力学模型在同一参考系中一致，参考轨道选取与滤波线性化方式直接影响导引精度。授时在系统层面建立、维持并传递时间基准，卫星导航依靠星间或星地链路估计钟差。时间同步误差按光速折算为测距误差，1 ns 对应约 0.3 m，授时精度因此与测距体制的系统误差直接相关\cite{wangLunarNavigationSatellite2025}。
 
 ## 地月空间的约束
 
@@ -78,3 +80,4 @@ PNT 服务的性能通常从定位精度、授时精度、可用性、连续性�
 - [时间同步精度（Time Synchronization Accuracy）](/glossary/navigation/time-synchronization-accuracy/)
 - [高精度地月时空基准](/glossary/navigation/high-precision-cislunar-space-time-benchmark/)
 - [参考轨道（Reference Orbit）](/glossary/navigation/reference-orbit/)
+- [精度衰减因子（Dilution of Precision, DOP）](/glossary/navigation/dilution-of-precision/)

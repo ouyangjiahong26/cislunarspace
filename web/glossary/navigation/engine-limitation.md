@@ -4,7 +4,7 @@ description: 推力器物理性能对控制指令的限制，包括最小推力�
 keywords: 发动机约束, Engine Limitation
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 发动机约束（Engine Limitation）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -39,5 +39,5 @@ permalink: /glossary/navigation/engine-limitation/
 ## 相关概念
 
 - 月面接收机（Lunar Surface Receiver）
-- 几何精度因子（Geometric Dilution of Precision, GDOP）
+- [精度衰减因子（Dilution of Precision, DOP）](/glossary/navigation/dilution-of-precision/)
 - [星间测距（Satellite-to-Satellite Tracking, SST）](/glossary/navigation/inter-satellite-ranging/)
