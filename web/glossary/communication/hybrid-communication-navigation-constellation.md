@@ -10,6 +10,9 @@ wechatShare:
   desc: 通信导航一体化月球空间星座设计。
   image: /logo.png
 permalink: /glossary/communication/hybrid-communication-navigation-constellation/
+related:
+  - ref: programs/moonlight-initiative
+    relation: related
 ---
 
 # 混合通信导航星座
@@ -27,3 +30,4 @@ permalink: /glossary/communication/hybrid-communication-navigation-constellation
 - [天基自主定轨](/glossary/navigation/aod/)
 - [星间通视](/glossary/communication/inter-satellite-visibility/)
 - [异构中继星座](/glossary/communication/heterogeneous-relay-constellation/)
+- [月球照明计划（Moonlight Initiative）](/glossary/programs/moonlight-initiative/)
