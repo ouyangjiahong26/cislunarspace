@@ -42,4 +42,4 @@ permalink: /glossary/navigation/two-step-optimization-algorithm/
 
 - 星间跟踪（Satellite-to-Satellite Tracking, SST）
 - 最近接近矢量（Closest Approach Vector, CAV）
-- 天基测控站（Space-based Tracking Station）
+- [天基测控站（Space-based Tracking Station）](/glossary/communication/space-based-tracking-station/)
