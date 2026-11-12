@@ -41,3 +41,4 @@ DRO稳定区与P3DRO黏附区共同构成的稳定屏障，阻止航天器偏离
 - 三体问题（Three-Body Problem）
 - 最优控制（Optimal Control）
 - 轨迹优化（Trajectory Optimization）
+- [拟周期远距离逆行轨道（Quasi-Periodic Distant Retrograde Orbit, QPDRO）](/glossary/orbits/quasi-periodic-dro/)

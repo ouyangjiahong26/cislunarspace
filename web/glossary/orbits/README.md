@@ -175,3 +175,4 @@ wechatShare:
 - [日地系统（Sun-Earth System）](/glossary/orbits/sun-earth-system/)
 - [月转移入射（Trans-Lunar Injection, TLI）](/glossary/orbits/trans-lunar-injection/)
 - [零速度面（Zero-Velocity Surface）](/glossary/orbits/zero-velocity-surface/)
+- [拟周期远距离逆行轨道（Quasi-Periodic Distant Retrograde Orbit, QPDRO）](/glossary/orbits/quasi-periodic-dro/)

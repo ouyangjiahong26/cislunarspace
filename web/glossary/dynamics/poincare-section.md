@@ -116,6 +116,7 @@ $$P(X^{(k)})=X^{(k+1\bmod m)},\qquad P^m(X^{(k)})=X^{(k)},\qquad k=0,1,\dots,m-1
 - [中心流形（Central Manifold）](/glossary/dynamics/center-manifold/)
 
 - [延拓（Continuation）](/glossary/dynamics/continuation/)
+- [拟周期远距离逆行轨道（Quasi-Periodic Distant Retrograde Orbit, QPDRO）](/glossary/orbits/quasi-periodic-dro/)
 - [空间目标威胁评估（Space Threat Assessment）](/glossary/observation/space-threat-assessment/)
 
 - [共振轨道族（Resonant Orbit Family）](/glossary/orbits/resonant-orbit-family/)

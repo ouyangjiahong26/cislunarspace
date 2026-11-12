@@ -72,6 +72,7 @@ QPT（Quasi-Periodic Invariant Tori）是 CRTBP 中由拟周期非共振轨道�
 - [弱稳定边界（WSB）](/glossary/dynamics/wsb/)
 
 - [GMOS 算法（GMOS Algorithm）](/glossary/dynamics/gmos-algorithm/)
+- [拟周期远距离逆行轨道（Quasi-Periodic Distant Retrograde Orbit, QPDRO）](/glossary/orbits/quasi-periodic-dro/)
 
 ## 参考文献
 
