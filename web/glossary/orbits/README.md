@@ -172,6 +172,7 @@ wechatShare:
 - [自由返回轨道（Free-Return Trajectory）](/glossary/orbits/free-return-trajectory/)
 - [同宿轨道（Homoclinic Orbit）](/glossary/orbits/homoclinic-orbit/)
 - [多重打靶法（Multiple Shooting Method）](/glossary/orbits/multiple-shooting/)
+- [多圈转移](/glossary/orbits/multi-revolution-transfer/)
 - [拟晕轨道（Quasi-Halo Orbit）](/glossary/orbits/quasi-halo-orbit/)
 - [太阳帆（Solar Sail）](/glossary/orbits/solar-sail/)
 - [轨道保持（Stationkeeping）](/glossary/orbits/stationkeeping/)

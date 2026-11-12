@@ -33,6 +33,8 @@ related:
     relation: related
   - ref: dynamics/gmos-algorithm
     relation: related
+  - ref: orbits/multi-revolution-transfer
+    relation: related
 ---
 
 # 多重打靶法（Multiple Shooting Method）
@@ -62,3 +64,4 @@ related:
 - [晕轨道](/glossary/orbits/halo-orbit/)
 
 - [GMOS 算法（GMOS Algorithm）](/glossary/dynamics/gmos-algorithm/)
+- [多圈转移（Multi-Revolution Transfer）](/glossary/orbits/multi-revolution-transfer/)

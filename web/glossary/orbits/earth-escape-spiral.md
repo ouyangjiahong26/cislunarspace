@@ -23,6 +23,8 @@ permalink: /glossary/orbits/earth-escape-spiral/
 related:
   - ref: dynamics/ballistic-escape
     relation: related
+  - ref: orbits/multi-revolution-transfer
+    relation: related
 ---
 
 # 逃逸螺旋（Earth-Escape Spiral）
@@ -42,6 +44,6 @@ related:
 ## 相关概念
 
 - 真近点角（True Anomaly）
-- 多圈螺旋转移（Multi-Revolution Spiral Transfer）
+- [多圈转移（Multi-Revolution Transfer）](/glossary/orbits/multi-revolution-transfer/)
 - [正交穿平面条件（Orthogonal Plane-Crossing Condition）](/glossary/orbits/orthogonal-plane-crossing-condition/)
 - [弹道逃逸（Ballistic Escape）](/glossary/dynamics/ballistic-escape/)
