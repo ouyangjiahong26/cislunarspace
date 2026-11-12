@@ -34,6 +34,8 @@ related:
     relation: related
   - ref: fundamentals/apsidal-precession
     relation: related
+  - ref: dynamics/space-manifold-dynamics
+    relation: related
 ---
 
 # 圆形限制性三体问题
@@ -193,3 +195,4 @@ CR3BP 的若干重要扩展变体保留基础框架、在特定方向上增加�
 - [姿轨耦合动力学（Coupled Attitude-Orbit Dynamics）](/glossary/dynamics/coupled-attitude-orbit-dynamics/)
 
 - [拱线进动（Precession of the Line of Apsides）](/glossary/fundamentals/apsidal-precession/)
+- [空间流形动力学（Space Manifold Dynamics）](/glossary/dynamics/space-manifold-dynamics/)

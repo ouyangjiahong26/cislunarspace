@@ -39,5 +39,5 @@ permalink: /glossary/dynamics/hyperbolic-character-of-collinear-points/
 ## 相关概念
 
 - [保守系统（Conservative System）](/glossary/dynamics/conservative-system/)
-- 空间流形动力学（Space Manifold Dynamics, SMD）
+- [空间流形动力学（Space Manifold Dynamics, SMD）](/glossary/dynamics/space-manifold-dynamics/)
 - [RSW坐标系（Radial-Transverse-Normal Frame, RSW Frame）](/glossary/dynamics/orbital-coordinate-frames/)

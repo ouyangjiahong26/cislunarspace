@@ -249,6 +249,7 @@ wechatShare:
 - [正则坐标与正则变换](/glossary/dynamics/canonical-variables/)
 - [流函数法](/glossary/dynamics/stream-function-method/)
 - [流形段](/glossary/dynamics/manifold-segment/)
+- [空间流形动力学](/glossary/dynamics/space-manifold-dynamics/)
 - [测量雅可比矩阵](/glossary/dynamics/measurement-jacobian/)
 - [混合法](/glossary/dynamics/mixed-method-hybrid-method/)
 - [混沌海](/glossary/dynamics/chaotic-sea/)
