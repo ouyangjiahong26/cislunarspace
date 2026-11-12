@@ -4,7 +4,7 @@ description: 交会对接的第二个阶段，追踪航天器与目标距离从1
 keywords: 近距离逼近, Close-Range Rendezvous, 导航, 定轨, 星间链路
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-04
+lastUpdated: 2026-11-12
 wechatShare:
   title: 近距离逼近（Close-Range Rendezvous）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -22,6 +22,8 @@ twitter:
 permalink: /glossary/navigation/close-range-rendezvous/
 related:
   - ref: navigation/passive-safety
+    relation: related
+  - ref: navigation/rendezvous-interoperability-standard
     relation: related
 ---
 
@@ -48,3 +50,4 @@ related:
 - 星地联合定轨（Ground-Space Joint Orbit Determination）
 - [地月空间卫星导航系统（Cislunar Space Satellite Navigation System）](/glossary/navigation/cislunar-space-satellite-navigation-system/)
 - [被动安全（Passive Safety）](/glossary/navigation/passive-safety/)
+- [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
