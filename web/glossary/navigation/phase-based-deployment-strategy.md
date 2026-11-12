@@ -4,7 +4,7 @@ description: 分三个阶段建设平动点轨道通信导航星座的策略：�
 keywords: 三阶段部署策略, Phase-Based Deployment Strategy, 地月空间导航, PNT服务, 轨道确定
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-13
+lastUpdated: 2026-11-12
 wechatShare:
   title: 三阶段部署策略（Phase-Based Deployment Strategy）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -42,4 +42,4 @@ permalink: /glossary/navigation/phase-based-deployment-strategy/
 
 - 地月空间导航系统（Cislunar Space Navigation System）
 - [Lyapunov最优反馈制导（Lyapunov Optimal Feedback Guidance）](/glossary/navigation/lyapunov-optimal-feedback-guidance/)
-- 六分仪（Sextant）
+- [六分仪（Sextant）](/glossary/navigation/sextant/)

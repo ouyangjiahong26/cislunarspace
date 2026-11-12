@@ -4,7 +4,7 @@ description: 仅利用光学观测的视线方向（方位角与俯仰角，或�
 keywords: 纯角度定轨, Angles-Only Orbit Determination, 仅测角定轨, 初轨确定, 可接受域, 弱可观测性, 地月空间态势感知
 author: 天疆说
 date: 2026-10-23
-lastUpdated: 2026-11-06
+lastUpdated: 2026-11-12
 wechatShare:
   title: 纯角度定轨（Angles-Only Orbit Determination）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -70,3 +70,4 @@ $$\alpha = \arctan \frac{\rho_y}{\rho_x}, \qquad \beta = \arctan \frac{\rho_z}{\
 - [多解现象（Multiple Solutions Phenomenon）](/glossary/navigation/multiple-solutions-phenomenon/)
 - [O-C 残差（OC Residual）](/glossary/navigation/oc-residual/)
 - [空间目标威胁评估（Space Threat Assessment）](/glossary/observation/space-threat-assessment/)
+- [六分仪（Sextant）](/glossary/navigation/sextant/)
