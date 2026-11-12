@@ -37,6 +37,8 @@ related:
     relation: related
   - ref: dynamics/floquet-modal-method
     relation: related
+  - ref: dynamics/modal-decomposition
+    relation: related
   - ref: orbits/halo-orbit
     relation: related
   - ref: orbits/bifurcation
@@ -123,6 +125,7 @@ Howell 与 Campbell 1999 在圆型限制性三体问题中延拓晕轨道族，�
 - [李雅普诺夫稳定性（Lyapunov Stability）](/glossary/dynamics/lyapunov-stability/)
 - [李雅普诺夫指数（Lyapunov Exponent）](/glossary/dynamics/lyapunov-exponent/)
 - [Floquet模态法与平动点轨道保持](/glossary/dynamics/floquet-modal-method/)
+- [模态分解（Modal Decomposition）](/glossary/dynamics/modal-decomposition/)
 - [晕轨道（Halo Orbit）](/glossary/orbits/halo-orbit/)
 - [分岔（Bifurcation）](/glossary/orbits/bifurcation/)
 - [垂直临界轨道（Vertical Critical Orbit）](/glossary/orbits/vertical-critical-orbit/)

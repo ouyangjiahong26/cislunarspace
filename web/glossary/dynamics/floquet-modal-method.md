@@ -21,6 +21,8 @@ twitter:
   image: /logo.png
 permalink: /glossary/dynamics/floquet-modal-method/
 related:
+  - ref: dynamics/modal-decomposition
+    relation: related
   - ref: dynamics/geometric-configuration-invariant
     relation: related
 ---
@@ -95,6 +97,8 @@ Folta et al.（2010）详细介绍了这一方法在 ARTEMIS（地月 $L_1$/$L_2
 ## 相关概念
 
 - [单值矩阵与Floquet稳定性分析](/glossary/dynamics/monodromy-matrix/)
+
+- [模态分解（Modal Decomposition）](/glossary/dynamics/modal-decomposition/)
 
 - [状态转移矩阵（STM）](/glossary/fundamentals/stm/)
 

@@ -149,6 +149,7 @@ wechatShare:
 - [地月转移轨道设计要素](/glossary/dynamics/cislunar-transfer-design-elements/)
 - [垂直Lyapunov轨道族](/glossary/dynamics/vertical-lyapunov-orbit/)
 - [基础解集](/glossary/dynamics/fundamental-solution-set/)
+- [模态分解（Modal Decomposition）](/glossary/dynamics/modal-decomposition/)
 - [增广拉格朗日法](/glossary/dynamics/augmented-lagrangian-method/)
 - [复共线性](/glossary/dynamics/multicollinearity/)
 - [复合粒子群算法](/glossary/dynamics/cpso/)
