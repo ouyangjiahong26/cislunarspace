@@ -159,6 +159,7 @@ wechatShare:
 - [逃逸螺旋](/glossary/orbits/earth-escape-spiral/)
 - [长程解与短程解](/glossary/orbits/long-way-and-short-way-solutions/)
 - [长路径转移轨道](/glossary/orbits/long-path-transfer-orbit/)
+- [间接转移](/glossary/orbits/indirect-transfer/)
 - [零消耗转移轨道](/glossary/orbits/zero-cost-transfer-trajectory/)
 - [非开普勒轨道](/glossary/orbits/non-keplerian-orbit/)
 - [非转移轨道](/glossary/orbits/non-transit-orbit/)

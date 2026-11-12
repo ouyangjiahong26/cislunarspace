@@ -4,7 +4,7 @@ description: 转移滑行段为消除发射入轨误差、机动执行误差、�
 keywords: 轨迹修正机动, TCM, trajectory correction maneuver, midcourse correction, 中途修正, 地月转移, NRHO, 交会, 蒙特卡洛
 author: 天疆说
 date: 2026-11-04
-lastUpdated: 2026-11-05
+lastUpdated: 2026-11-12
 wechatShare:
   title: 轨迹修正机动（Trajectory Correction Maneuver）
   desc: 地月转移途中修正发射误差、执行误差、导航误差与建模误差的小速度增量机动，与入轨机动和轨道维持的分工。
@@ -44,6 +44,8 @@ related:
   - ref: orbits/capstone
     relation: related
   - ref: dynamics/station-keeping-point
+    relation: related
+  - ref: orbits/indirect-transfer
     relation: related
 ---
 
@@ -87,7 +89,7 @@ CAPSTONE 的 BLT 转移给出了一个完整实例，各次机动的时机与已
 
 这条时间线体现两个约束。第一次修正要等测控弧段收敛，不能一入轨就修正。末段修正要按目标点倒排，并给执行与确认留出时间，CAPSTONE 把末次修正放在入轨前 5 天 \cite{agasidCapstoneMissionOverview2023}。
 
-短转移把同样的时间线压到几天。间接转移在近月点完成动力月球借力（Powered Lunar Swing-By, PLSB）后，到 NRHO 入轨只有约一天，TCM 必须落在这段窗口内，才能把航天器拉回标称入轨点。窗口越短，修正越依赖入轨后不久的轨道确定，间隔拉长会迅速增大所需速度增量 \cite{kikuchiOffNominalTrajectoryDesign2024}。
+短转移把同样的时间线压到几天。[间接转移](/glossary/orbits/indirect-transfer/)在近月点完成动力月球借力（Powered Lunar Swing-By, PLSB）后，到 NRHO 入轨只有约一天，TCM 必须落在这段窗口内，才能把航天器拉回标称入轨点。窗口越短，修正越依赖入轨后不久的轨道确定，间隔拉长会迅速增大所需速度增量 \cite{kikuchiOffNominalTrajectoryDesign2024}。
 
 ## 典型量级
 
@@ -142,6 +144,7 @@ Nakamura 等针对 HTV-X 向 Gateway 的物流补给，设计地球到 NRHO 的�
 
 ## 相关概念
 
+- [间接转移（Indirect Transfer）](/glossary/orbits/indirect-transfer/)
 - [月转移入射（Trans-Lunar Injection, TLI）](/glossary/orbits/trans-lunar-injection/)
 - [近直线晕轨道（Near-Rectilinear Halo Orbit, NRHO）](/glossary/orbits/nrho/)
 - [Halo轨道插入（Halo Orbit Insertion, HOI）](/glossary/orbits/hoi/)
