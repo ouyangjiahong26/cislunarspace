@@ -34,6 +34,8 @@ related:
     relation: related
   - ref: dynamics/multiple-poincare-sections
     relation: related
+  - ref: orbits/dynamical-substitute
+    relation: related
 ---
 
 # 拟晕轨道（Quasi-Halo Orbit）
@@ -61,3 +63,4 @@ related:
 - [Lissajous 轨道](/glossary/orbits/lissajous-orbit/)
 - [准周期轨道](/glossary/orbits/qpo/)
 - [多重庞加莱截面（Multiple Poincaré Sections）](/glossary/dynamics/multiple-poincare-sections/)
+- [动力学替代轨道（Dynamical Substitute）](/glossary/orbits/dynamical-substitute/)
