@@ -1,10 +1,10 @@
 ---
 title: 双圆限制性四体问题
 description: 在 CR3BP 框架上叠加第四个天体（如太阳）摄动的近似四体模型。覆盖双圆问题（BCP）的自洽性缺陷与 BCR4BP 的连贯模型、平面与空间变体、改进双圆模型、全历表限制性四体问题（FER4BP），以及在弱稳定边界转移、行星际高速公路和地月转移中的应用。
-keywords: 双圆限制性四体问题, BCR4BP, 双圆问题, Bicircular Problem, BCP, 四体问题, 限制性四体问题, 行星际高速公路, 弱稳定边界, 地月转移
+keywords: 双圆限制性四体问题, BCR4BP, 双圆问题, Bicircular Problem, BCP, Bi-circular model, BCM, 双圆模型, 四体问题, 限制性四体问题, 行星际高速公路, 弱稳定边界, 地月转移
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-12
 wechatShare:
   title: 双圆限制性四体问题（BCR4BP）详解
   desc: 超越 CR3BP：如何在三体模型中加入太阳摄动，从双圆问题到全历表模型。
@@ -20,6 +20,11 @@ twitter:
   description: 在 CR3BP 框架上叠加第四个天体摄动的近似四体模型，覆盖双圆问题、BCR4BP、平面与空间变体及其在地月弱稳定转移中的应用。
   image: /logo.png
 permalink: /glossary/dynamics/bcr4bp/
+aliases:
+  - Bi-circular model (BCM)
+  - Bi-Circular Model
+  - BCM
+  - 双圆模型
 ---
 
 # 双圆限制性四体问题
