@@ -23,6 +23,8 @@ permalink: /glossary/navigation/inter-satellite-ranging/
 related:
   - ref: navigation/doppler-velocity-measurement
     relation: related
+  - ref: navigation/ground-space-joint-orbit-determination
+    relation: related
 ---
 
 # 星间测距（Inter-Satellite Ranging）
@@ -44,3 +46,4 @@ related:
 - [运行轨道库（Operational Orbit Library）](/glossary/orbits/operational-orbit-library/)
 - 月球自由返回轨道（Lunar Free-Return Orbit, LFO）
 - 临界轨道（Critical Orbit）
+- [星地联合定轨（Ground-Space Joint Orbit Determination）](/glossary/navigation/ground-space-joint-orbit-determination/)
