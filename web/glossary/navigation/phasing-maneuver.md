@@ -20,6 +20,9 @@ twitter:
   description: 地月空间交会任务中，在地月转移段结束与近距操作段开始之间执行的轨道机动。目标飞行器运行在NRHO等周期轨道上，追踪器到达月球附近时可能与其存在相位差。调相机动的作用就是消除这个相位差，使追踪器能进入目标飞行器的邻近区域。论文提出两种实现路径：利用Halo轨道自然动力学的二脉冲方案，和利用不变流形的三脉冲低能方案。
   image: /logo.png
 permalink: /glossary/navigation/phasing-maneuver/
+related:
+  - ref: fundamentals/launch-window
+    relation: related
 ---
 
 # 调相机动（Phasing Maneuver）
@@ -41,6 +44,7 @@ permalink: /glossary/navigation/phasing-maneuver/
 
 ## 相关概念
 
+- [发射窗口（Launch Window）](/glossary/fundamentals/launch-window/)
 - [流形传播（Manifold Propagation）](/glossary/dynamics/invariant-manifold/)
 - [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
 - [平动点引力不对称（Gravitational Asymmetry at Libration Points）](/glossary/fundamentals/gravitational-asymmetry-at-libration-points/)

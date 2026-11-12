@@ -4,7 +4,7 @@ description: 参考系与坐标、轨道几何、数学工具与优化基础概�
 keywords: 术语词典, 基础概念, fundamentals
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-11-07
+lastUpdated: 2026-11-12
 permalink: /glossary/fundamentals/
 wechatShare:
   title: 地月空间术语词典：基础概念
@@ -45,6 +45,7 @@ wechatShare:
 - [增强地月模型](/glossary/fundamentals/augmented-earth-moon-model/)
 - [多体动力学环境](/glossary/fundamentals/multi-body-dynamical-environment/)
 - [多圆锥截线法](/glossary/fundamentals/multi-conic-method/)
+- [发射窗口（Launch Window）](/glossary/fundamentals/launch-window/)
 - [天平动点](/glossary/fundamentals/libration-point/)
 - [小分母](/glossary/fundamentals/small-denominator/)
 - [岁差章动矩阵](/glossary/fundamentals/precession-nutation-matrix/)
