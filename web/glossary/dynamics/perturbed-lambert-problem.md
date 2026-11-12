@@ -1,7 +1,7 @@
 ---
 title: 摄动 Lambert 问题（Perturbed Lambert Problem）
 description: 在中心引力叠加第三体引力与非球形摄动的力模型下，给定两端点位置与飞行时间求连接轨道的两点边值问题。没有解析解，用数值打靶与微分改正求解。
-keywords: 摄动 Lambert 问题, 受摄 Lambert 问题, Perturbed Lambert Problem, perturbed Lambert, 摄动 Lambert, 受摄 Lambert, 打靶法, 微分改正, 两点边值问题, DRO 多脉冲转移
+keywords: 摄动 Lambert 问题, 受摄 Lambert 问题, Perturbed Lambert Problem, perturbed Lambert, 摄动 Lambert, 受摄 Lambert, Modified Lambert transfer, modified Lambert, 打靶法, 微分改正, 两点边值问题, DRO 多脉冲转移
 author: 天疆说
 date: 2026-11-12
 lastUpdated: 2026-11-12
@@ -24,6 +24,8 @@ aliases:
   - Perturbed Lambert problem
   - perturbed Lambert
   - Perturbational Lambert Problem
+  - Modified Lambert transfer
+  - modified Lambert transfer
   - 摄动 Lambert 问题
   - 受摄 Lambert 问题
   - 受摄 Lambert
@@ -65,6 +67,8 @@ related:
 
 标准做法是打靶。先用二体 Lambert 解或零脉冲作为初值，再在完整力模型下从起点积分到末端，比较末端位置与目标位置的偏差，用 [微分改正](/glossary/dynamics/differential-correction/) 修正初速度，直到偏差落入容差 \cite{BaoYinHeXiDiYueKongJianDROHangBanHuaWangFanZhuanYiDuoMaiChongGuiJiYouHua2025}。每次迭代包含一次数值积分，雅可比矩阵可用有限差分或变分方程得到。初值离真解较远时，可先用 [同伦方法](/glossary/dynamics/homotopy-method/) 把动力学从二体连续变形到完整模型，再逐步收敛。
 
+以二体 Lambert 解为初值、经完整力模型下的打靶与微分改正得到的转移弧，文献中也称 Modified Lambert transfer。Liang 等在基于 p:q 共振循环轨道的地月空间在轨基础设施方案里，用这一做法构造地月停泊轨道与共振循环轨道之间定飞行时间的转移弧段：初值取二体经典解，在[双圆模型](/glossary/dynamics/bcr4bp/)中用多重打靶精化，位置偏差由微分改正消除 \cite{liangCislunarInorbitInfrastructure2020}。
+
 Criscola 等用函数连接理论构造解析满足边界条件的约束泛函，把问题化为对自由函数的求解，不依赖打靶迭代 \cite{criscolaApplicationTheoryFunctional2024}。这类直接解法与打靶法互补，前者依赖基函数与配点，后者依赖初值与积分精度。
 
 ## 收敛性
@@ -90,4 +94,5 @@ DRO 航班化往返转移的多脉冲优化是典型用例。优化器从 LEO �
 ## 参考文献
 
 - 宝音贺西, 张楠, 武迪. 地月空间 DRO 航班化往返转移多脉冲轨迹优化. 飞控与探测, 2025, 网络首发.
+- Liang, Y., Xu, M., Peng, K., Xu, S. A Cislunar In-Orbit Infrastructure Based on p:q Resonant Cycler Orbits. Acta Astronautica, 2020, 170: 539-551.
 - Criscola, F., Canales, D., Mortari, D. Application of the Theory of Functional Connections to the Perturbed Lambert's Problem. Celestial Mechanics and Dynamical Astronomy, 2024, 136(5): 36-59.
