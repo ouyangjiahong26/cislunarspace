@@ -40,5 +40,5 @@ permalink: /glossary/orbits/north-south-control/
 
 - [异宿轨道转移（Heteroclinic Orbit Transfer）](/glossary/dynamics/heteroclinic-orbit-transfer/)
 - 月球借力（Lunar Flyby）
-- 地球同步轨道（Geosynchronous Orbit, GEO）
+- 地球同步轨道（Geosynchronous Orbit, GSO）
 - 部署轨迹（Deployment Trajectory）
