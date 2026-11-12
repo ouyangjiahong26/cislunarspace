@@ -25,6 +25,8 @@ related:
     relation: related
   - ref: orbits/llo
     relation: related
+  - ref: programs/moonlight-initiative
+    relation: related
 ---
 
 # 月球全球定位卫星星座
@@ -49,3 +51,4 @@ related:
 - 复合周期轨道（Complex Periodic Orbit）
 - 轨道转移级（Orbital Transfer Stage）
 - [椭圆月球冻结轨道（Elliptical Lunar Frozen Orbit, ELFO）](/glossary/orbits/elfo/)
+- [月球照明计划（Moonlight Initiative）](/glossary/programs/moonlight-initiative/)

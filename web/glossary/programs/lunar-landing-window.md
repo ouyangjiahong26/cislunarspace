@@ -23,6 +23,8 @@ permalink: /glossary/programs/lunar-landing-window/
 related:
   - ref: fundamentals/launch-window
     relation: related
+  - ref: programs/moonlight-initiative
+    relation: related
 ---
 
 # 登月窗口（Lunar Landing Window）
@@ -44,5 +46,5 @@ related:
 - [发射窗口（Launch Window）](/glossary/fundamentals/launch-window/)
 - [轨道选择评估（Orbit Selection Evaluation）](/glossary/programs/orbit-selection-evaluation/)
 - 载人登月飞行模式（Human Lunar Exploration Flight Mode）
-- 月球照明计划（Moonlight Initiative）
+- [月球照明计划（Moonlight Initiative）](/glossary/programs/moonlight-initiative/)
 - 归一化处理（normalization）

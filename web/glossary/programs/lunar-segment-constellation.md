@@ -20,6 +20,9 @@ twitter:
   description: 月球全球导航与通信星座中覆盖月面的部分。该段部署在L1和L2稳定Halo轨道上，卫星经优化分布后使月面任意位置至少可见四颗星，GDOP不超过25。论文设计的20星方案可对约98%月面用户提供连续定位服务。
   image: /logo.png
 permalink: /glossary/programs/lunar-segment-constellation/
+related:
+  - ref: programs/moonlight-initiative
+    relation: related
 ---
 
 # 月球段星座（Lunar Segment Constellation）
@@ -42,3 +45,4 @@ permalink: /glossary/programs/lunar-segment-constellation/
 - 在轨服务（On-Orbit Servicing）
 - 追踪器（Chaser）
 - 搭乘部署（Ride-share）
+- [月球照明计划（Moonlight Initiative）](/glossary/programs/moonlight-initiative/)

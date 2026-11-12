@@ -33,3 +33,4 @@ wechatShare:
 - [轨道选择评估](/glossary/programs/orbit-selection-evaluation/)
 - [近地轨道服务站](/glossary/programs/leo/)
 - [远距离逆行轨道服务站](/glossary/programs/dro/)
+- [月球照明计划（Moonlight Initiative）](/glossary/programs/moonlight-initiative/)
