@@ -1,7 +1,12 @@
 ---
 title: 航天器编队飞行（Spacecraft Formation Flying）
 description: 多颗航天器以预设的相对几何构型协同飞行的任务模式：固定或时变的距离与方位，为干涉测量、深空成像、通信中继等统一目标服务。区别于星座（覆盖驱动）和集群（无精确相对构型约束）。
-keywords: 航天器编队飞行, spacecraft formation flying, 编队保持, 编队重构, 相对运动, 平动点编队, DRO编队, 惯性系固定编队, 自然编队, 极近距离编队, LQR编队控制
+keywords: 航天器编队飞行, spacecraft formation flying, 编队保持, 编队重构, 相对运动, 平动点编队, DRO编队, 惯性系固定编队, 自然编队, 极近距离编队, LQR编队控制, 螺旋式编队, 螺旋编队, Helix Formation, helix formation
+aliases:
+  - 螺旋式编队
+  - 螺旋编队
+  - Helix Formation
+  - helix formation
 sharingurl: 
 author: 天疆说
 date: 2026-07-31
@@ -25,6 +30,8 @@ related:
   - ref: dynamics/coupled-attitude-orbit-dynamics
     relation: related
   - ref: dynamics/geometric-configuration-invariant
+    relation: related
+  - ref: orbits/formation-flight
     relation: related
 ---
 # 航天器编队飞行（Spacecraft Formation Flying）
@@ -58,6 +65,14 @@ Marchand 和 Howell 按相对构型在哪个参考系中定义，将编队分为
 - 近距编队：千米量级，是平动点干涉测量任务（TPF、Darwin、MAXIM等）的典型编队尺度。可利用光学或射频相对导航实现厘米至米级相对定位。
 
 - 松散编队（loose formation）：千千米量级，成员间动力学差异足够大，不要求精确相对构型，依赖自然漂移在任务时间尺度内约束间距。
+
+## 螺旋式编队构型
+
+螺旋式编队（Helix formation）用相对轨道根数的两个分量合成三维相对运动。成员之间用不同升交点造成面外分离，用不同偏心率造成径向分离，叠加后相对位置在沿轨道前进的同时绕参考轨道旋转，在主星当地轨道系里描出一段螺旋\cite{kriegerTanDEMXSatelliteFormation2007}。TanDEM-X 采用这种构型，两星的轨道互不相交，构型具有被动安全性\cite{kriegerTanDEMXSatelliteFormation2007}。
+
+螺旋式编队的有效垂直基线随纬度与入射角连续变化，可以在指定纬度与入射角处取到需要的基线\cite{kriegerTanDEMXSatelliteFormation2007}。基线随时间变化提供基线多样性，多基线组合由不同圈次或不同构型的观测叠加得到，这是分布式 SAR 干涉测量与植被高度反演的常用做法\cite{kriegerTanDEMXSatelliteFormation2007}。多星螺旋式编队把这一几何推广到多颗成员，各成员沿同一螺旋分布，基线组合随之增加。
+
+地月空间文献中尚未见到把螺旋式编队用于平动点或 NRHO 任务的实例。螺旋式编队的参考价值在于权衡方式：基线多样性与被动安全都由构型几何给出，不依赖持续控制。平动点编队的相对运动由 CR3BP 的时变线性化动力学与本征结构主导，不能直接套用二体的相对轨道根数，但把不同方向的分量组合成三维相对构型、并让成员轨迹互不相交的设计思路可以参考。
 
 ## 自然编队与控制编队
 
@@ -122,3 +137,5 @@ Barden 与 Howell 在 1998 年以及 Barden、Howell 与 Lo 在 1996 年的工�
 - [姿轨耦合动力学（Coupled Attitude-Orbit Dynamics）](/glossary/dynamics/coupled-attitude-orbit-dynamics/)
 
 - [几何构型不变量（Geometric Configuration Invariant）](/glossary/dynamics/geometric-configuration-invariant/)
+
+- [编队飞行（Formation Flight）](/glossary/orbits/formation-flight/)
