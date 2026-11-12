@@ -23,6 +23,8 @@ permalink: /glossary/dynamics/invariant-manifold/
 related:
   - ref: dynamics/gmos-algorithm
     relation: related
+  - ref: dynamics/finite-time-lyapunov-exponent
+    relation: related
 ---
 
 # 不变流形
@@ -121,3 +123,4 @@ CR3BP 中，周期轨道的全部稳定（或不稳定）流形在相空间中�
 - [中心流形](/glossary/dynamics/center-manifold/)
 
 - [GMOS 算法（GMOS Algorithm）](/glossary/dynamics/gmos-algorithm/)
+- [有限时间李雅普诺夫指数（Finite-Time Lyapunov Exponent）](/glossary/dynamics/finite-time-lyapunov-exponent/)

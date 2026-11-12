@@ -20,6 +20,9 @@ twitter:
   description: 用状态转移矩阵构造有限时间柯西-格林应变张量，由其最大奇异值定义 FTLE。FTLE 场的脊线揭示拉格朗日相干结构。覆盖定义、与单值矩阵/庞加莱截面方法的区别、计算流程，以及地月/木卫系流分析中的应用。
   image: /logo.png
 permalink: /glossary/dynamics/cauchy-green-tensor-method/
+related:
+  - ref: dynamics/finite-time-lyapunov-exponent
+    relation: related
 ---
 
 # 柯西-格林张量方法（Cauchy-Green Tensor Method）
@@ -86,5 +89,6 @@ $$
 - [状态转移矩阵（State Transition Matrix）](/glossary/fundamentals/stm/)
 - [单值矩阵（Monodromy Matrix）](/glossary/dynamics/monodromy-matrix/)
 - [不变流形（Invariant Manifold）](/glossary/dynamics/invariant-manifold/)
+- [有限时间李雅普诺夫指数（Finite-Time Lyapunov Exponent）](/glossary/dynamics/finite-time-lyapunov-exponent/)
 - [庞加莱截面（Poincaré Section）](/glossary/dynamics/poincare-section/)
 - [天平动点（Libration Point）](/glossary/fundamentals/libration-point/)

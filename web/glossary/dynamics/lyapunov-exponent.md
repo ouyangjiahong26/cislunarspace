@@ -4,7 +4,7 @@ description: 衡量相邻轨迹分离或收敛速率的指标。给出渐近李�
 keywords: 李雅普诺夫指数, Lyapunov exponent, 李雅普诺夫特征指数, Lyapunov characteristic exponent, LCE, 特征指数, 最大李雅普诺夫指数, 有限时间李雅普诺夫指数, FTLE, 局部李雅普诺夫指数, LLE, 快速李雅普诺夫指标, FLI, 混沌, 轨道稳定性
 author: 天疆说
 date: 2026-10-23
-lastUpdated: 2026-10-23
+lastUpdated: 2026-11-12
 wechatShare:
   title: 李雅普诺夫指数（Lyapunov Exponent）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -37,6 +37,8 @@ related:
   - ref: dynamics/characteristic-multiplier
     relation: related
   - ref: dynamics/cauchy-green-tensor-method
+    relation: related
+  - ref: dynamics/finite-time-lyapunov-exponent
     relation: related
   - ref: orbits/lyapunov-orbit
     relation: related
@@ -141,5 +143,6 @@ $$\lambda_R=\frac{1}{\tilde{T}_{\mathrm{DRO}}}\ln\frac{\left\|\mathbf{R}_R-\math
 - [单值矩阵与Floquet稳定性分析（Monodromy Matrix）](/glossary/dynamics/monodromy-matrix/)
 - [特征乘子（Characteristic Multiplier）](/glossary/dynamics/characteristic-multiplier/)
 - [柯西-格林张量方法（Cauchy-Green Tensor Method）](/glossary/dynamics/cauchy-green-tensor-method/)
+- [有限时间李雅普诺夫指数（Finite-Time Lyapunov Exponent）](/glossary/dynamics/finite-time-lyapunov-exponent/)
 - [Lyapunov 轨道（Lyapunov Orbit）](/glossary/orbits/lyapunov-orbit/)
 - [轨道保持（Stationkeeping）](/glossary/orbits/stationkeeping/)
