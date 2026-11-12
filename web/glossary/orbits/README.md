@@ -68,6 +68,7 @@ wechatShare:
 - [地月周期轨道](/glossary/orbits/cislunar-periodic-orbit/)
 - [地球返回轨道](/glossary/orbits/ero/)
 - [动力月球借力飞行](/glossary/orbits/plsb/)
+- [动力学替代轨道](/glossary/orbits/dynamical-substitute/)
 - [垂直临界轨道](/glossary/orbits/vertical-critical-orbit/)
 - [垂直轨道](/glossary/orbits/vertical-orbit/)
 - [基准轨道](/glossary/orbits/baseline-trajectory/)

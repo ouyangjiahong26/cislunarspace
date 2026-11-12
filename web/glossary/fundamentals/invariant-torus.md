@@ -25,6 +25,8 @@ related:
     relation: related
   - ref: dynamics/multiple-poincare-sections
     relation: related
+  - ref: orbits/dynamical-substitute
+    relation: related
 ---
 
 # 不变环面与准周期轨道（Invariant Torus & Quasi-Periodic Tori）
@@ -77,6 +79,8 @@ QPT（Quasi-Periodic Invariant Tori）是 CRTBP 中由拟周期非共振轨道�
 - [拟周期远距离逆行轨道（Quasi-Periodic Distant Retrograde Orbit, QPDRO）](/glossary/orbits/quasi-periodic-dro/)
 
 - [多重庞加莱截面（Multiple Poincaré Sections）](/glossary/dynamics/multiple-poincare-sections/)
+
+- [动力学替代轨道（Dynamical Substitute）](/glossary/orbits/dynamical-substitute/)
 
 ## 参考文献
 
