@@ -39,6 +39,6 @@ permalink: /glossary/fundamentals/control-regularization/
 ## 相关概念
 
 - Cholesky因子分解（Cholesky Factorization）
-- SPICE 星历工具包（SPICE, SpiceyPy）
+- [SPICE 星历工具包（Spacecraft Planet Instrument C-matrix Events）](/glossary/other/spice/)
 - 抛物线轨道（Parabolic Orbit）
 - 地外行星（Exterior Planet）

@@ -20,6 +20,9 @@ twitter:
   description: 以月球为中心天体，将地球、太阳、木星等作为摄动天体纳入动力学方程，并采用 NAIF SPICE 软件和 DE438 星历文件提供天体瞬时位置的高保真轨道动力学模型。相比 CR3BP 的解析简化，历表模型能真实反映多体引力和太阳辐射压等摄动效应。
   image: /logo.png
 permalink: /glossary/dynamics/ephemeris-based-n-body-model/
+related:
+  - ref: other/spice
+    relation: related
 ---
 
 # 日月地三体历表模型（Ephemeris-Based N-Body Model）
@@ -30,7 +33,7 @@ permalink: /glossary/dynamics/ephemeris-based-n-body-model/
 
 ## 定义
 
-以月球为中心天体，将地球、太阳、木星等作为摄动天体纳入动力学方程，并采用 NAIF SPICE 软件和 DE438 星历文件提供天体瞬时位置的高保真轨道动力学模型。相比 CR3BP 的解析简化，历表模型能真实反映多体引力和太阳辐射压等摄动效应。
+以月球为中心天体，将地球、太阳、木星等作为摄动天体纳入动力学方程，并采用 NAIF 的 [SPICE 星历工具包（Spacecraft Planet Instrument C-matrix Events）](/glossary/other/spice/)和 DE438 星历文件提供天体瞬时位置的高保真轨道动力学模型。相比 CR3BP 的解析简化，历表模型能真实反映多体引力和太阳辐射压等摄动效应。
 
 ## 应用价值
 
@@ -38,6 +41,7 @@ permalink: /glossary/dynamics/ephemeris-based-n-body-model/
 
 ## 相关概念
 
+- [SPICE 星历工具包（Spacecraft Planet Instrument C-matrix Events）](/glossary/other/spice/)
 - 偏转角（Deflection Angle）
 - [时间最优转移（Time-Optimal Transfer）](/glossary/dynamics/fuel-optimal/)
 - 双程测距求和组合（Summation Combination of Dual One-Way Ranging）
