@@ -35,6 +35,10 @@ related:
     relation: related
   - ref: navigation/lunar-global-positioning-satellite-constellation
     relation: related
+  - ref: programs/lunar-landing-window
+    relation: related
+  - ref: programs/orbit-selection-evaluation
+    relation: related
 ---
 
 # 月球照明计划（Moonlight Initiative）
@@ -65,3 +69,5 @@ LCNS 星座按 2024 年的公开规划由 4 个航天器组成，运行在半长
 - [混合通信导航星座](/glossary/communication/hybrid-communication-navigation-constellation/)
 - [月球段星座（Lunar Segment Constellation）](/glossary/programs/lunar-segment-constellation/)
 - [月球全球定位卫星星座](/glossary/navigation/lunar-global-positioning-satellite-constellation/)
+- [登月窗口（Lunar Landing Window）](/glossary/programs/lunar-landing-window/)
+- [轨道选择评估（Orbit Selection Evaluation）](/glossary/programs/orbit-selection-evaluation/)
