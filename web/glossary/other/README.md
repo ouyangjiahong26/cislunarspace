@@ -4,7 +4,7 @@ description: 通用工具软件与未归入其他分类的概念。
 keywords: 术语词典, 其他技术, other
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-10-18
+lastUpdated: 2026-11-12
 permalink: /glossary/other/
 wechatShare:
   title: 地月空间术语词典：其他技术
@@ -19,6 +19,7 @@ wechatShare:
 - [Floquet 模态法](/glossary/other/floquet-mode/)
 - [GEO离轨策略](/glossary/other/geo-deorbiting-strategy/)
 - [GEO降轨](/glossary/other/geo-deorbiting/)
+- [地球静止轨道](/glossary/other/geo/)
 - [低地球轨道](/glossary/other/leo/)
 - [系统工具包](/glossary/other/stk/)
 - [地月空间星座](/glossary/other/cislunar-space-constellation/)

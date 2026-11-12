@@ -4,7 +4,7 @@ description: 卫星定点保持中的纬度方向控制策略。通过在轨道�
 keywords: 南北控制, North-South Control, 轨道设计, 转移轨道, 周期轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 南北控制（North-South Control）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,9 @@ twitter:
   description: 卫星定点保持中的纬度方向控制策略。通过在轨道面法向施加小推力修正轨道倾角，从而控制航天器相对轨道面的法向漂移。文中三角平动点保持的法向推力取为4×10⁻⁹(i_Moon - i) \cite{LiuLinDiYueXiZhongTanCeQiDingDianZaiSanJiaoPingDongDianFuJinDeWeiZhiPiaoYiJiQiKongZhiWenTi2008}。
   image: /logo.png
 permalink: /glossary/orbits/north-south-control/
+related:
+  - ref: other/geo
+    relation: related
 ---
 
 # 南北控制（North-South Control）
@@ -42,3 +45,4 @@ permalink: /glossary/orbits/north-south-control/
 - 月球借力（Lunar Flyby）
 - 地球同步轨道（Geosynchronous Orbit, GSO）
 - 部署轨迹（Deployment Trajectory）
+- [地球静止轨道（Geostationary Orbit, GEO）](/glossary/other/geo/)

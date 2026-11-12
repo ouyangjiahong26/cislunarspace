@@ -4,12 +4,15 @@ description: 将地球静止轨道寿命末期废弃航天器转移至地月空�
 keywords: GEO降轨, GEO Deorbiting
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: GEO降轨（GEO Deorbiting）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
   image: /logo.png
 permalink: /glossary/other/geo-deorbiting/
+related:
+  - ref: other/geo
+    relation: related
 ---
 
 # GEO降轨（GEO Deorbiting）
@@ -36,6 +39,7 @@ GEO降轨（GEO Deorbiting，又称地球静止轨道离轨处置）指通过推
 - [借力转移（Gravity Assist / Swingby）](/glossary/orbits/gravity-assist-swingby/)
 - [轨道维持代价（Orbit Maintenance Cost）](/glossary/orbits/orbit-maintenance-cost/)
 - [通用任务分析工具（General Mission Analysis Tool, GMAT）](/glossary/other/gmat/)
+- [地球静止轨道（Geostationary Orbit, GEO）](/glossary/other/geo/)
 
 ## 参考文献
 
