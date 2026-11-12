@@ -4,7 +4,7 @@ description: 航天器不依赖地面测控站，仅利用星间测距数据和�
 keywords: 自主定轨, Autonomous Orbit Determination, AOD, 导航, 定轨, GNSS, 卡尔曼滤波
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 自主定轨（Autonomous Orbit Determination）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -42,3 +42,4 @@ permalink: /glossary/navigation/aod/
 - 精度因子（Dilution of Precision, DOP）
 - 方向余弦矩阵（Direction Cosine Matrix）
 - 精密定轨（Precision Orbit Determination）
+- [六分仪（Sextant）](/glossary/navigation/sextant/)

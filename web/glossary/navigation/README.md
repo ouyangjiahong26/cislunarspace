@@ -4,7 +4,7 @@ description: 导航、制导与控制，含导航星座、测量体制与自主�
 keywords: 术语词典, 导航技术与系统, navigation
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-11-04
+lastUpdated: 2026-11-12
 permalink: /glossary/navigation/
 wechatShare:
   title: 地月空间术语词典：导航技术与系统
@@ -85,3 +85,4 @@ wechatShare:
 - [极短弧（Very Short Arc）](/glossary/navigation/very-short-arc/)
 - [预测-校正制导](/glossary/navigation/predictor-corrector-guidance/)
 - [被动安全（Passive Safety）](/glossary/navigation/passive-safety/)
+- [六分仪（Sextant）](/glossary/navigation/sextant/)
