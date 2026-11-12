@@ -45,6 +45,8 @@ related:
     relation: transfer
   - ref: orbits/indirect-transfer
     relation: related
+  - ref: orbits/ballistic-lunar-transfer
+    relation: related
 ---
 
 # 近直线晕轨道（Near-Rectilinear Halo Orbit, NRHO）
@@ -108,3 +110,4 @@ NRHO 段的稳定指数在 1~1.69 之间，含线性稳定与 mildly unstable �
 - [弱稳定边界转移轨道（Weak Stability Boundary Transfer Trajectory）](/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
 - [轨迹修正机动（Trajectory Correction Maneuver）](/glossary/orbits/tcm/)
 - [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
+- [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)

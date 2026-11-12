@@ -23,6 +23,8 @@ permalink: /glossary/orbits/weak-stability-boundary-transfer-trajectory/
 related:
   - ref: orbits/indirect-transfer
     relation: related
+  - ref: orbits/ballistic-lunar-transfer
+    relation: related
 ---
 
 # 弱稳定边界转移轨道
@@ -78,3 +80,4 @@ Hiten（1991 年 10 月到达月球，中途机动实际压到零，首个 WSB/�
 - [弹道捕获（Ballistic Capture）](/glossary/orbits/ballistic-capture/)
 - [Lyapunov 轨道（Lyapunov Orbit）](/glossary/orbits/lyapunov-orbit/)
 - [远距离逆行轨道（Distant Retrograde Orbit, DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
+- [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)

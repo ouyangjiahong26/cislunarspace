@@ -47,6 +47,8 @@ related:
     relation: related
   - ref: orbits/indirect-transfer
     relation: related
+  - ref: orbits/ballistic-lunar-transfer
+    relation: related
 ---
 
 # 轨迹修正机动（Trajectory Correction Maneuver）
@@ -70,13 +72,13 @@ TCM 要消除的偏差有四个来源。
 - 导航误差。地基测控或星上自主导航给出的状态估计有误差，TCM 的计算输入本身不精确 \cite{gellerRobustCislunarTrajectory}。
 - 动力学建模误差。太阳引力、太阳辐射压、月球非球形引力等摄动在模型中的截断与参数误差，使预报轨迹与真实轨迹分离 \cite{gellerRobustCislunarTrajectory}。
 
-Geller 等把这些误差源放进同一个稳健优化框架，同时优化 TCM 的位置与光学导航的调度，使总速度增量的散布最小 \cite{gellerRobustCislunarTrajectory}。Parrish 等对弹道式月球转移（Ballistic Lunar Transfer, BLT）到 NRHO 的机动布置、跟踪节奏与统计速度增量需求做蒙特卡洛，给出不同导航状态误差下的修正预算 \cite{parrishBallisticLunarTransfers2020}。两项工作说明 TCM 的设计变量不只是单次速度增量，还包括在哪一天修正、隔多久跟踪一次。
+Geller 等把这些误差源放进同一个稳健优化框架，同时优化 TCM 的位置与光学导航的调度，使总速度增量的散布最小 \cite{gellerRobustCislunarTrajectory}。Parrish 等对[弹道式月球转移（Ballistic Lunar Transfer, BLT）](/glossary/orbits/ballistic-lunar-transfer/)到 NRHO 的机动布置、跟踪节奏与统计速度增量需求做蒙特卡洛，给出不同导航状态误差下的修正预算 \cite{parrishBallisticLunarTransfers2020}。两项工作说明 TCM 的设计变量不只是单次速度增量，还包括在哪一天修正、隔多久跟踪一次。
 
 ## 典型时机
 
 TCM 的时间线由导航收敛与目标点约束共同决定。通常的次序是，发射入轨后先等测控弧段把状态确定下来，再打第一次修正，之后按导航更新间隔布置中途修正，末段把剩余误差压到入轨或交会接口的容差内。
 
-CAPSTONE 的 BLT 转移给出了一个完整实例，各次机动的时机与已公布的速度增量如下 \cite{agasidCapstoneMissionOverview2023}。
+CAPSTONE 的 [BLT 转移](/glossary/orbits/ballistic-lunar-transfer/)给出了一个完整实例，各次机动的时机与已公布的速度增量如下 \cite{agasidCapstoneMissionOverview2023}。
 
 | 机动 | 作用 | 时机 | 速度增量 |
 | :--- | :--- | :--- | ---: |
@@ -153,3 +155,4 @@ Nakamura 等针对 HTV-X 向 Gateway 的物流补给，设计地球到 NRHO 的�
 - [预测-校正制导（Predictor-Corrector Guidance）](/glossary/navigation/predictor-corrector-guidance/)
 - [CAPSTONE 任务（CAPSTONE Mission）](/glossary/orbits/capstone/)
 - [轨道保持点（Station-Keeping Point）](/glossary/dynamics/station-keeping-point/)
+- [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)

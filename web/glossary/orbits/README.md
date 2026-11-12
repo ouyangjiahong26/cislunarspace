@@ -84,6 +84,7 @@ wechatShare:
 - [弱稳定区转移](/glossary/orbits/wsrt/)
 - [弱稳定边界转移轨道](/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
 - [弹道捕获](/glossary/orbits/ballistic-capture/)
+- [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)
 - [径向振幅](/glossary/orbits/ax/)
 - [循环轨道](/glossary/orbits/cycler/)
 - [快速转移轨迹](/glossary/orbits/fast-transfer-trajectory/)

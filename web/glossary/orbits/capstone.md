@@ -34,6 +34,8 @@ related:
     relation: related
   - ref: orbits/tcm
     relation: related
+  - ref: orbits/ballistic-lunar-transfer
+    relation: related
 ---
 
 # CAPSTONE 任务（CAPSTONE Mission）
@@ -62,3 +64,4 @@ CAPSTONE 把近直线晕轨道从纸面设计推向在轨验证，其导航与�
 - [晕轨道](/glossary/orbits/halo-orbit/)
 - [地月离轨处置](/glossary/orbits/cislunar-disposal/)
 - [轨迹修正机动](/glossary/orbits/tcm/)
+- [弹道月球转移](/glossary/orbits/ballistic-lunar-transfer/)

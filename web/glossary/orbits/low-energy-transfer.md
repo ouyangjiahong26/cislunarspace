@@ -20,6 +20,9 @@ twitter:
   description: 相对 Hohmann 转移省能、耗时更长的地月转移轨道统称。省能机理有三条技术路线：不变流形、弱稳定边界与弹道捕获，文献中的低能判据有总 ΔV、瞬时偏心率、到达端二体能量三种。
   image: /logo.png
 permalink: /glossary/orbits/low-energy-transfer/
+related:
+  - ref: orbits/ballistic-lunar-transfer
+    relation: related
 ---
 
 # 低能转移（Low-Energy Transfer）
@@ -83,3 +86,4 @@ permalink: /glossary/orbits/low-energy-transfer/
 - [弹道捕获（Ballistic Capture）](/glossary/orbits/ballistic-capture/)
 - [Lyapunov 轨道（Lyapunov Orbit）](/glossary/orbits/lyapunov-orbit/)
 - [流形连接（Manifold Connection）](/glossary/orbits/manifold-connection/)
+- [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)
