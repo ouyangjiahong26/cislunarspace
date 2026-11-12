@@ -25,6 +25,8 @@ related:
     relation: related
   - ref: orbits/llo
     relation: related
+  - ref: navigation/rendezvous-interoperability-standard
+    relation: related
 ---
 
 # 近直线晕轨道交会对接（NRHO Rendezvous and Docking）
@@ -50,3 +52,4 @@ related:
 - 轨道转移级（Orbital Transfer Stage）
 - [Halo轨道插入（Halo Orbit Insertion, HOI）](/glossary/orbits/hoi/)
 - [被动安全（Passive Safety）](/glossary/navigation/passive-safety/)
+- [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)

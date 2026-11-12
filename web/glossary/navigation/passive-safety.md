@@ -10,7 +10,7 @@ aliases:
   - 被动安全轨迹
 author: 天疆说
 date: 2026-11-04
-lastUpdated: 2026-11-04
+lastUpdated: 2026-11-12
 wechatShare:
   title: 被动安全（Passive Safety）
   desc: 地月空间交会轨迹在失去轨控后仍不撞上目标的安全判据。
@@ -37,6 +37,8 @@ related:
     relation: related
   - ref: dynamics/scp
     relation: related
+  - ref: navigation/rendezvous-interoperability-standard
+    relation: related
 ---
 
 # 被动安全（Passive Safety）
@@ -61,7 +63,7 @@ $$x(t)\notin\bigcup_{\tau\in[0,t_{\mathrm{s}}]}\mathcal{B}_t(\tau)$$
 
 即初始状态不属于任何一个后向可达集\cite{elangoSuccessiveConvexificationPassivelysafe2025}。
 
-典型工程判据取 $t_{\mathrm{s}}=24\ \mathrm{h}$。交会对接互操作标准（International Rendezvous System Interoperability Standard, IRSIS）的初始设计值取半径 10 km 的交会球、1 km 的逼近球（Approach Sphere）、200 m 的安全球（Keep-Out Sphere），并要求航天器在进入逼近球之前，所有滑行轨迹至少 24 h 不进入逼近球\cite{internationalRendezvousSystemInteroperability2019}。JAXA 的 HTV-X 月球门户补给任务研究沿用这一判据：从 NRHO 插入到距 Gateway 500 m 的最终逼近开始之前，任一计划机动之后 24 h 的自由漂移轨迹都不得进入禁止集\cite{nakamuraRendezvousTrajectoryDesign2023}。
+典型工程判据取 $t_{\mathrm{s}}=24\ \mathrm{h}$。[交会对接互操作标准（International Rendezvous System Interoperability Standards, IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)的初始设计值取半径 10 km 的交会球、1 km 的逼近球（Approach Sphere）、200 m 的安全球（Keep-Out Sphere），并要求航天器在接近起始机动之前，所有滑行轨迹至少 24 h 不进入逼近球\cite{internationalRendezvousSystemInteroperability2019}。JAXA 的 HTV-X 月球门户补给任务研究沿用这一判据：从 NRHO 插入到距 Gateway 500 m 的最终逼近开始之前，任一计划机动之后 24 h 的自由漂移轨迹都不得进入禁止集\cite{nakamuraRendezvousTrajectoryDesign2023}。
 
 ## 与主动安全的区别
 
@@ -80,3 +82,4 @@ $$x(t)\notin\bigcup_{\tau\in[0,t_{\mathrm{s}}]}\mathcal{B}_t(\tau)$$
 - [近距离逼近（Close-Range Rendezvous）](/glossary/navigation/close-range-rendezvous/)
 - [接近段（Approach Phase）](/glossary/orbits/approach-phase/)
 - [序列凸规划（Successive Convex Programming）](/glossary/dynamics/scp/)
+- [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)

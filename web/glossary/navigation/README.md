@@ -86,3 +86,4 @@ wechatShare:
 - [预测-校正制导](/glossary/navigation/predictor-corrector-guidance/)
 - [被动安全（Passive Safety）](/glossary/navigation/passive-safety/)
 - [六分仪（Sextant）](/glossary/navigation/sextant/)
+- [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
