@@ -395,3 +395,4 @@ wechatShare:
 - [Floquet 乘子（Floquet Multiplier）](/glossary/dynamics/floquet-multiplier/)
 - [姿轨耦合动力学（Coupled Attitude-Orbit Dynamics）](/glossary/dynamics/coupled-attitude-orbit-dynamics/)
 - [弱捕获（Weak Capture）](/glossary/dynamics/weak-capture/)
+- [有限时间李雅普诺夫指数（Finite-Time Lyapunov Exponent）](/glossary/dynamics/finite-time-lyapunov-exponent/)

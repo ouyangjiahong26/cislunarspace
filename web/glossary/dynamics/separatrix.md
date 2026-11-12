@@ -4,7 +4,7 @@ description: 在圆型限制性三体问题的二维相空间中，流形管将�
 keywords: 分界线, Separatrix, 轨道动力学, 控制理论, 数值仿真
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-07-31
+lastUpdated: 2026-11-12
 wechatShare:
   title: 分界线（Separatrix）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,9 @@ twitter:
   description: 在圆型限制性三体问题的二维相空间中，流形管将运动划分为两类：穿越轨道（穿过管内、连接平动点两侧区域）和非穿越轨道（留在管外、无法穿越）。这条管面就是分界线，是理解平动点附近相空间拓扑结构的关键。
   image: /logo.png
 permalink: /glossary/dynamics/separatrix/
+related:
+  - ref: dynamics/finite-time-lyapunov-exponent
+    relation: related
 ---
 
 # 分界线（Separatrix）
@@ -42,3 +45,4 @@ permalink: /glossary/dynamics/separatrix/
 - [相对论效应修正（Relativistic Correction）](/glossary/fundamentals/orbital-perturbations/)
 - [直接飞越转移（Direct Fly-By Transfer, DFBT）](/glossary/dynamics/cislunar-transfer-design-elements/)
 - [安全转移编队（Safe Transfer Formation）](/glossary/dynamics/spacecraft-formation-flying/)
+- [有限时间李雅普诺夫指数（Finite-Time Lyapunov Exponent）](/glossary/dynamics/finite-time-lyapunov-exponent/)
