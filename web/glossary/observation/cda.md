@@ -4,7 +4,7 @@ description: 对地月空间内物体进行探测、跟踪、编目和意图评�
 keywords: 地月空间域感知, Cislunar Domain Awareness, CDA, observation
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-06
+lastUpdated: 2026-11-12
 wechatShare:
   title: 地月空间域感知（Cislunar Domain Awareness）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -23,6 +23,8 @@ permalink: /glossary/observation/cda/
 related:
   - ref: observation/space-threat-assessment
     relation: related
+  - ref: observation/space-domain-awareness
+    relation: broader
 ---
 
 # 地月空间域感知（Cislunar Domain Awareness）
@@ -45,4 +47,5 @@ related:
 - 可观测性度量（Observability Metric, Gamma）
 - 漫反射率（Diffuse Reflectance, a_diff）
 - 镜面反射率（Specular Reflectance, a_spec）
+- [空间态势感知（Space Domain Awareness, SDA）](/glossary/observation/space-domain-awareness/)
 - [空间目标威胁评估（Space Threat Assessment）](/glossary/observation/space-threat-assessment/)
