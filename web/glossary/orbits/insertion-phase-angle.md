@@ -20,6 +20,9 @@ twitter:
   description: 在旋转坐标系中，从y轴正方向到目标DRO位置向量的夹角，用于确定入轨点在DRO上的具体位置。
   image: /logo.png
 permalink: /glossary/orbits/insertion-phase-angle/
+related:
+  - ref: orbits/multi-revolution-transfer
+    relation: related
 ---
 
 # 入轨相位角（Insertion Phase Angle）
@@ -39,6 +42,6 @@ permalink: /glossary/orbits/insertion-phase-angle/
 ## 相关概念
 
 - 真近点角（True Anomaly）
-- 多圈螺旋转移（Multi-Revolution Spiral Transfer）
 - [正交穿平面条件（Orthogonal Plane-Crossing Condition）](/glossary/orbits/orthogonal-plane-crossing-condition/)
 - 三角平动点垂直轨道（Vertical Orbit at Triangular Libration Point）
+- [多圈转移（Multi-Revolution Transfer）](/glossary/orbits/multi-revolution-transfer/)

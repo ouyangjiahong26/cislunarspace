@@ -20,6 +20,9 @@ twitter:
   description: 利用连续小推力发动机实现的轨道机动，与化学脉冲推力相比所需推进剂更少但飞行时间更长。
   image: /logo.png
 permalink: /glossary/orbits/low-thrust-orbit-transfer/
+related:
+  - ref: orbits/multi-revolution-transfer
+    relation: related
 ---
 
 # 低推力轨道转移（Low-thrust Orbit Transfer）
@@ -42,3 +45,4 @@ permalink: /glossary/orbits/low-thrust-orbit-transfer/
 - [弱稳定边界弹道转移（Weak Stability Boundary-like Ballistic Transfer, WSB-like）](/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
 - 平面月球轨道（Planar Lunar Orbit, PLO）
 - [单次打靶微分修正器（Single-shooting Differential Corrector）](/glossary/orbits/ssdc/)
+- [多圈转移（Multi-Revolution Transfer）](/glossary/orbits/multi-revolution-transfer/)
