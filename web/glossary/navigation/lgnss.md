@@ -23,6 +23,8 @@ permalink: /glossary/navigation/lgnss/
 related:
   - ref: navigation/pnt
     relation: related
+  - ref: navigation/vlbi
+    relation: related
 ---
 
 # 月球全球导航卫星系统（Lunar Global Navigation Satellite System）
@@ -42,6 +44,6 @@ related:
 ## 相关概念
 
 - 几何精度衰减因子（Geometric Dilution of Precision）
-- 甚长基线干涉测量（Very Long Baseline Interferometry）
+- [甚长基线干涉测量（Very Long Baseline Interferometry）](/glossary/navigation/vlbi/)
 - [深空网络（Deep Space Network）](/glossary/communication/deep-space-network/)
 - [定位导航授时（PNT）](/glossary/navigation/pnt/)
