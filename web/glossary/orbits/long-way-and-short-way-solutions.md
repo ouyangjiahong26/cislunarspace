@@ -40,5 +40,5 @@ Lambert 问题在无奇异情况下存在的两个可行解。短程解的转移
 
 - [异宿轨道转移（Heteroclinic Orbit Transfer）](/glossary/dynamics/heteroclinic-orbit-transfer/)
 - 月球借力（Lunar Flyby）
-- 地球同步轨道（Geosynchronous Orbit, GEO）
+- 地球同步轨道（Geosynchronous Orbit, GSO）
 - 部署轨迹（Deployment Trajectory）
