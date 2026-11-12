@@ -25,6 +25,8 @@ related:
     relation: related
   - ref: other/meo
     relation: related
+  - ref: other/heo
+    relation: related
 ---
 
 # 轨道摄动（Orbital Perturbations）
@@ -181,6 +183,7 @@ $$
 - [拱线进动（Precession of the Line of Apsides）](/glossary/fundamentals/apsidal-precession/)
 
 - [中地球轨道（Medium Earth Orbit, MEO）](/glossary/other/meo/)
+- [高地球轨道（High Earth Orbit, HEO）](/glossary/other/heo/)
 
 ## 参考文献
 

@@ -36,6 +36,8 @@ related:
     relation: related
   - ref: navigation/gnss-sidelobe-signal-navigation
     relation: related
+  - ref: other/heo
+    relation: related
 ---
 
 # 中地球轨道（Medium Earth Orbit, MEO）
@@ -66,6 +68,7 @@ related:
 
 - [低地球轨道（Low Earth Orbit, LEO）](/glossary/other/leo/)
 - [地球静止轨道（Geostationary Orbit, GEO）](/glossary/other/geo/)
+- [高地球轨道（High Earth Orbit, HEO）](/glossary/other/heo/)
 - [轨道摄动（Orbital Perturbations）](/glossary/fundamentals/orbital-perturbations/)
 - [远距离逆行轨道（Distant Retrograde Orbit, DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
 - [GNSS旁瓣信号导航（GNSS Sidelobe Signal Navigation）](/glossary/navigation/gnss-sidelobe-signal-navigation/)

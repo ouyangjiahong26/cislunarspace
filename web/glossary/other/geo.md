@@ -39,6 +39,8 @@ related:
     relation: related
   - ref: other/geo-deorbiting
     relation: related
+  - ref: other/heo
+    relation: related
 ---
 
 # 地球静止轨道（Geostationary Orbit, GEO）
@@ -71,6 +73,7 @@ related:
 
 - [低地球轨道（Low Earth Orbit, LEO）](/glossary/other/leo/)
 - [中地球轨道（Medium Earth Orbit, MEO）](/glossary/other/meo/)
+- [高地球轨道（High Earth Orbit, HEO）](/glossary/other/heo/)
 - [超地球同步转移轨道（Super-Geostationary Transfer Orbit, sGTO）](/glossary/orbits/sgto/)
 - [两段式转移（Two-Phase Transfer）](/glossary/orbits/two-phase-transfer/)
 - [南北控制（North-South Control）](/glossary/orbits/north-south-control/)
