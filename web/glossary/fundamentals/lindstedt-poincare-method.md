@@ -23,6 +23,8 @@ permalink: /glossary/fundamentals/lindstedt-poincare-method/
 related:
   - ref: dynamics/gmos-algorithm
     relation: related
+  - ref: dynamics/multiple-poincare-sections
+    relation: related
 ---
 
 # Lindstedt-Poincaré 方法（Lindstedt-Poincaré Method）
@@ -96,6 +98,8 @@ Lindstedt-Poincaré 近似通常不是最终产物，其作用是为数值精化
 - [小分母（Small Denominator）](/glossary/fundamentals/small-denominator/)
 
 - [GMOS 算法（GMOS Algorithm）](/glossary/dynamics/gmos-algorithm/)
+
+- [多重庞加莱截面（Multiple Poincaré Sections）](/glossary/dynamics/multiple-poincare-sections/)
 
 ## 参考文献
 

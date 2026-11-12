@@ -4,7 +4,7 @@ description: "由庞加莱截面首次回归导出的离散映射 P: Σ 到 Σ�
 keywords: 庞加莱映射, 庞加莱图, Poincaré Map, First Return Map, 近星点图, periapse map, Tisserand-Poincaré 图, 不动点, 单值矩阵, heteroclinic, homoclinic
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-12
 wechatShare:
   title: 庞加莱映射（Poincaré Map / Poincaré Return Map）
   desc: "由庞加莱截面首次回归导出的离散映射 P: Σ 到 Σ。把连续流的周期/准周期/混沌分析转化为离散动力学问题。"
@@ -20,6 +20,9 @@ twitter:
   description: "由庞加莱截面首次回归导出的离散映射 P: Σ 到 Σ，把连续流的周期/准周期/混沌分析转化为离散动力学问题。覆盖平面与空间 CR3BP 中映射的维度与不动点稳定性、高维映射的字形可视化、近星点图与 Tisserand-Poincaré 图等专门化映射，及其在 heteroclinic/homoclinic 连接、转移设计中的应用。"
   image: /logo.png
 permalink: /glossary/dynamics/poincare-map/
+related:
+  - ref: dynamics/multiple-poincare-sections
+    relation: related
 ---
 
 # 庞加莱映射（Poincaré Map / Poincaré Return Map）
@@ -86,6 +89,8 @@ Tisserand 图（基于拼接二体模型的重力辅助序列设计工具）在 
 ## 相关概念
 
 - [庞加莱截面（Poincaré Section）](/glossary/dynamics/poincare-section/)
+
+- [多重庞加莱截面（Multiple Poincaré Sections）](/glossary/dynamics/multiple-poincare-sections/)
 
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
 

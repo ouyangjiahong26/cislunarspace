@@ -4,7 +4,7 @@ description: 共线平动点附近中心流形上的准周期轨道，由一个�
 keywords: 李萨如轨道, Lissajous Orbit, 准周期轨道, quasi-halo, ARTEMIS, 平动点轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 李萨如轨道（Lissajous Orbit）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,9 @@ twitter:
   description: 共线平动点附近中心流形上的准周期轨道，由一个面内振动和一个不同频率的面外振动叠加而成，面内/面外振幅为两个自由参数。ARTEMIS 任务的 L1/L2 轨道即属此类。
   image: /logo.png
 permalink: /glossary/orbits/lissajous-orbit/
+related:
+  - ref: dynamics/multiple-poincare-sections
+    relation: related
 ---
 
 # 李萨如轨道（Lissajous Orbit）
@@ -71,3 +74,4 @@ permalink: /glossary/orbits/lissajous-orbit/
 - [Lyapunov 轨道（Lyapunov Orbit）](/glossary/orbits/lyapunov-orbit/)
 - [准周期轨道（Quasi-Periodic Orbit, QPO）](/glossary/orbits/qpo/)
 - [弱稳定边界转移轨道（Weak Stability Boundary Transfer Trajectory）](/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
+- [多重庞加莱截面（Multiple Poincaré Sections）](/glossary/dynamics/multiple-poincare-sections/)

@@ -23,6 +23,8 @@ permalink: /glossary/dynamics/continuation/
 related:
   - ref: dynamics/gmos-algorithm
     relation: related
+  - ref: dynamics/multiple-poincare-sections
+    relation: related
 ---
 
 # 数值延拓（Numerical Continuation）
@@ -130,6 +132,8 @@ $$\begin{bmatrix}\mathbf{F}_\mathbf{x} & \mathbf{F}_\lambda \\ \dot{\mathbf{x}}_
 - [微分修正（Differential Correction）](/glossary/dynamics/differential-correction/)
 
 - [庞加莱截面（Poincaré Section）](/glossary/dynamics/poincare-section/)
+
+- [多重庞加莱截面（Multiple Poincaré Sections）](/glossary/dynamics/multiple-poincare-sections/)
 
 - [雅可比积分（Jacobi Integral）](/glossary/dynamics/jacobi-integral/)
 
