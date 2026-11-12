@@ -4,7 +4,7 @@ description: 以目标状态、机动能力与可达域为输入，输出威胁�
 keywords: 空间目标威胁评估, Space Threat Assessment, 威胁评估, 威胁等级, 可拦截时间, 攻防代价比, 安全间距, 碰撞概率, 可达域, 非合作目标, 地月空间
 author: 天疆说
 date: 2026-11-06
-lastUpdated: 2026-11-06
+lastUpdated: 2026-11-12
 wechatShare:
   title: 空间目标威胁评估（Space Threat Assessment）
   desc: 从观测、编目、可达域到威胁度量的评估链条与四类量化判据。
@@ -36,6 +36,8 @@ related:
   - ref: observation/valuable-region
     relation: related
   - ref: observation/cda
+    relation: related
+  - ref: observation/space-domain-awareness
     relation: related
 ---
 
@@ -126,7 +128,7 @@ $$P_c = \int_{\lVert \delta \boldsymbol{r} \rVert \le R} p(\delta \boldsymbol{r}
 
 威胁评估与空间域感知、编目、机动检测共用观测数据与动力学模型，输出却不同。混用这些概念会使任务需求与系统指标失焦。
 
-空间域感知（space domain awareness，常称态势感知）是探测、跟踪、编目、表征与意图评估的能力集合，产出是对空间环境的描述 \cite{fowlerObservabilityMetricsSpacebased2023}。威胁评估是空间域感知下游的决策层，产出是对特定保护对象的威胁判断。空间域感知做得好，不等于威胁评估自动成立，后者还需要保护对象模型、防御资源模型与判据体系。
+空间域感知（space domain awareness，常称态势感知）是威胁评估的上游，产出是对空间环境的描述，定义见[空间态势感知（Space Domain Awareness, SDA）](/glossary/observation/space-domain-awareness/)。威胁评估是空间域感知下游的决策层，产出是对特定保护对象的威胁判断。空间域感知做得好，不等于威胁评估自动成立，后者还需要保护对象模型、防御资源模型与判据体系。
 
 编目（cataloging）是持续维护目标目录的过程，内容包括身份、轨道、物理属性与状态历史。编目为威胁评估提供输入，但不判断目标是否构成威胁。编目精度决定威胁评估的不确定性下限，编目中断会使威胁等级无法更新 \cite{chenResearchObservationMechanism2025}。
 
@@ -151,3 +153,4 @@ $$P_c = \int_{\lVert \delta \boldsymbol{r} \rVert \le R} p(\delta \boldsymbol{r}
 - [纯角度定轨（Angles-Only Orbit Determination）](/glossary/navigation/angles-only-orbit-determination/)
 - [有价值区域（Valuable Region）](/glossary/observation/valuable-region/)
 - [地月空间域感知（Cislunar Domain Awareness）](/glossary/observation/cda/)
+- [空间态势感知（Space Domain Awareness, SDA）](/glossary/observation/space-domain-awareness/)
