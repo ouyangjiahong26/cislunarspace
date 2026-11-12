@@ -4,7 +4,7 @@ description: 近直线晕轨道按轨道平面法向分量分为北族和南族�
 keywords: 定位, 导航, 轨道确定, 星座
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: NRHO南北族轨道（Northern and Southern NRHO Families）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -39,6 +39,6 @@ permalink: /glossary/navigation/northern-and-southern-nrho-families/
 ## 相关概念
 
 - 位置精度因子（Position Dilution of Precision）
-- 甚长基线干涉测量（Very Long Baseline Interferometry）
+- [甚长基线干涉测量（Very Long Baseline Interferometry）](/glossary/navigation/vlbi/)
 - 轨道预报（Orbit Prediction）
 - 初值点（Initial Epoch Point）

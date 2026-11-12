@@ -23,6 +23,8 @@ permalink: /glossary/navigation/navigation-constellation/
 related:
   - ref: navigation/pnt
     relation: related
+  - ref: navigation/vlbi
+    relation: related
 ---
 
 # 导航星座（Navigation Constellation）
@@ -42,7 +44,7 @@ related:
 ## 相关概念
 
 - 位置精度因子（Position Dilution of Precision）
-- 甚长基线干涉测量（Very Long Baseline Interferometry）
+- [甚长基线干涉测量（Very Long Baseline Interferometry）](/glossary/navigation/vlbi/)
 - 轨道预报（Orbit Prediction）
 - 初值点（Initial Epoch Point）
 - [定位导航授时（PNT）](/glossary/navigation/pnt/)

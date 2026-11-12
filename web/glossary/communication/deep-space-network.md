@@ -34,6 +34,8 @@ related:
     relation: related
   - ref: navigation/laod
     relation: related
+  - ref: navigation/vlbi
+    relation: related
 ---
 
 # 深空网络（Deep Space Network）
@@ -80,3 +82,4 @@ Gateway 的近直线晕轨道定轨以深空网络跟踪为基线。近直线晕
 - [多普勒测速（Doppler Velocity Measurement）](/glossary/navigation/doppler-velocity-measurement/)
 - [深空导航星座（deep space navigation constellation）](/glossary/navigation/deep-space-navigation-constellation/)
 - [联合自主定轨](/glossary/navigation/laod/)
+- [甚长基线干涉测量（Very Long Baseline Interferometry）](/glossary/navigation/vlbi/)
