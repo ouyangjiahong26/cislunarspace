@@ -25,6 +25,8 @@ related:
     relation: related
   - ref: navigation/doppler-velocity-measurement
     relation: related
+  - ref: navigation/ground-space-joint-orbit-determination
+    relation: related
 ---
 
 # 秩亏（Deficient Rank）
@@ -47,3 +49,4 @@ related:
 - [多普勒测速（Doppler Velocity Measurement）](/glossary/navigation/doppler-velocity-measurement/)
 - 天文测角量（Astronometric Angle Measurement）
 - [交会对接互操作标准（International Rendezvous System Interoperability Standards, IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
+- [星地联合定轨（Ground-Space Joint Orbit Determination）](/glossary/navigation/ground-space-joint-orbit-determination/)

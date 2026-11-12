@@ -23,6 +23,8 @@ permalink: /glossary/navigation/cislunar-space-satellite-navigation-system/
 related:
   - ref: navigation/pnt
     relation: related
+  - ref: navigation/ground-space-joint-orbit-determination
+    relation: related
 ---
 
 # 地月空间卫星导航系统
@@ -45,6 +47,6 @@ related:
 ## 相关概念
 
 - [轨道振幅（Orbital Amplitude）](/glossary/navigation/orbital-amplitude/)
-- 星地联合定轨（Ground-Space Joint Orbit Determination）
+- [星地联合定轨（Ground-Space Joint Orbit Determination）](/glossary/navigation/ground-space-joint-orbit-determination/)
 - 链路数量（Link Quantity）
 - [定位导航授时（PNT）](/glossary/navigation/pnt/)

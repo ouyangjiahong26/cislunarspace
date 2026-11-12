@@ -25,6 +25,8 @@ related:
     relation: related
   - ref: navigation/rendezvous-interoperability-standard
     relation: related
+  - ref: navigation/ground-space-joint-orbit-determination
+    relation: related
 ---
 
 # 近距离逼近（Close-Range Rendezvous）
@@ -47,7 +49,7 @@ related:
 ## 相关概念
 
 - [轨道振幅（Orbital Amplitude）](/glossary/navigation/orbital-amplitude/)
-- 星地联合定轨（Ground-Space Joint Orbit Determination）
+- [星地联合定轨（Ground-Space Joint Orbit Determination）](/glossary/navigation/ground-space-joint-orbit-determination/)
 - [地月空间卫星导航系统（Cislunar Space Satellite Navigation System）](/glossary/navigation/cislunar-space-satellite-navigation-system/)
 - [被动安全（Passive Safety）](/glossary/navigation/passive-safety/)
 - [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
