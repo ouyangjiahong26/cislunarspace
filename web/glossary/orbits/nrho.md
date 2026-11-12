@@ -43,6 +43,8 @@ related:
     relation: related
   - ref: orbits/llo
     relation: transfer
+  - ref: orbits/indirect-transfer
+    relation: related
 ---
 
 # 近直线晕轨道（Near-Rectilinear Halo Orbit, NRHO）
@@ -78,7 +80,7 @@ NRHO 段的稳定指数在 1~1.69 之间，含线性稳定与 mildly unstable �
 
 ## 到达与离开
 
-- NRHOI（入轨机动）：进入 NRHO 的入轨机动。对比两种方案 \cite{kikuchiComparisonTransferTrajectory2024}：间接转移（IDT）的 NRHOI 在真近点角 160° 处施加，含大量非速度方向分量，约 240 m/s。近月点交会法（PRM）在近月点沿速度方向施加，仅约 55 m/s。PRM 先经近月点制动进入长椭圆绕月轨道等待约两周，待轨道面与 NRHO 对齐后一次入轨并直接与 Gateway 交会。
+- NRHOI（入轨机动）：进入 NRHO 的入轨机动。对比两种方案 \cite{kikuchiComparisonTransferTrajectory2024}：[间接转移（IDT）](/glossary/orbits/indirect-transfer/)的 NRHOI 在真近点角 160° 处施加，含大量非速度方向分量，约 240 m/s。近月点交会法（PRM）在近月点沿速度方向施加，仅约 55 m/s。PRM 先经近月点制动进入长椭圆绕月轨道等待约两周，待轨道面与 NRHO 对齐后一次入轨并直接与 Gateway 交会。
 - 地球↔NRHO：IDT 约 5.8 天/593 m/s（含 TLI），PRM 约 18.3 天/545 m/s，WSB 转移 >100 天但仅 60~100 m/s \cite{kikuchiComparisonTransferTrajectory2024}。sGTO↔南族 L2 NRHO 低推力转移把稳定流形当长滑行弧，93 天/1541 m/s 量级 \cite{singhLowthrustTransfersSouthern2021}。
 - NRHO↔DRO：双脉冲转移利用对称性简化搜索，经近月飞掠与 Lyapunov 样轨道可压到 184~248 m/s \cite{wangTransfersNRHOsDROs2021}。借邻域分岔族的流形约 20 天、200 m/s 量级且全程避食 \cite{zimovan-spreenDynamicalStructuresNearby2022}。
 - Gateway↔他处：高保真星历模型下 Gateway（9:2 NRHO）↔低月轨约 36 天、↔LEO 约 144~153 天的双向低推力转移 \cite{pozziOptimalLowthrustOrbit2025}。
@@ -97,6 +99,7 @@ NRHO 段的稳定指数在 1~1.69 之间，含线性稳定与 mildly unstable �
 
 ## 相关概念
 
+- [间接转移（Indirect Transfer）](/glossary/orbits/indirect-transfer/)
 - [动力月球借力飞行（PLSB）](/glossary/orbits/plsb/)
 - [晕轨道（Halo Orbit）](/glossary/orbits/halo-orbit/)
 - [Lissajous 轨道（Lissajous Orbit）](/glossary/orbits/lissajous-orbit/)

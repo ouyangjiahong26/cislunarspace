@@ -4,7 +4,7 @@ description: 在月球借力飞越的近月点附近施加一次速度增量的�
 keywords: 动力月球借力飞行, Powered Lunar Swing-By, PLSB, 近月点制动, 地月转移, NRHO入轨, orbits
 author: 天疆说
 date: 2026-11-04
-lastUpdated: 2026-11-04
+lastUpdated: 2026-11-12
 wechatShare:
   title: 动力月球借力飞行（Powered Lunar Swing-By）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -34,6 +34,8 @@ related:
     relation: broader
   - ref: orbits/nrho
     relation: related
+  - ref: orbits/indirect-transfer
+    relation: related
 ---
 
 # 动力月球借力飞行（Powered Lunar Swing-By）
@@ -52,7 +54,7 @@ related:
 
 设近月点半径为 $r_p$，制动前近月点速度为 $v_p$，则相对月球的双曲线超速度为 $v_\infty=\sqrt{v_p^2-2\mu_M/r_p}$，其中 $\mu_M$ 为月球引力常数。近月点处 $v_p$ 最大，切向脉冲对标量能量 $\mathcal{E}=v_p^2/2-\mu_M/r_p$ 的能量变化 $\Delta\mathcal{E}\approx v_p\Delta v$ 也最大，这是 PLSB 能量效率高于远处机动的来源。制动使 $v_p$ 降为 $v_p-\Delta v$，双曲线偏心率 $e=1+r_p v_\infty^2/\mu_M$ 随之减小，转向角 $\delta=2\arcsin(1/e)$ 增大。制动足够大时 $v_\infty$ 消失，月心轨道由双曲线变为椭圆，航天器被月球捕获。若脉冲方向相反，则提高 $v_\infty$，改变出射方向与地心轨道能量，增减取决于飞越几何。
 
-PLSB 的脉冲沿速度方向施加时，全部用于改变速度大小，不产生无用的方向偏转。JAXA 的 NRHO 转移设计利用这一点：PRM 中 PLSB 与 NRHO 入轨（NRHOI）都只含速度方向分量，而间接转移（IDT）的 NRHOI 含较大的非速度方向分量，代价更高\cite{kikuchiExtendedPeriluneRendezvous2024}。
+PLSB 的脉冲沿速度方向施加时，全部用于改变速度大小，不产生无用的方向偏转。JAXA 的 NRHO 转移设计利用这一点：PRM 中 PLSB 与 NRHO 入轨（NRHOI）都只含速度方向分量，而[间接转移（IDT）](/glossary/orbits/indirect-transfer/)的 NRHOI 含较大的非速度方向分量，代价更高\cite{kikuchiExtendedPeriluneRendezvous2024}。
 
 ## 在 NRHO 转移中的作用
 
@@ -71,6 +73,7 @@ PLSB 与 NRHO 入轨（NRHOI）的分工在于，PLSB 发生在月球借力段�
 
 ## 相关概念
 
+- [间接转移（Indirect Transfer）](/glossary/orbits/indirect-transfer/)
 - [扩展近月交会法](/glossary/orbits/eprm/)
 - [NRHO入轨](/glossary/dynamics/nrhoi/)
 - [月球飞越与月球引力辅助](/glossary/dynamics/lunar-flyby/)
