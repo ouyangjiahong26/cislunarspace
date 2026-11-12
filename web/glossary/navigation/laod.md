@@ -23,6 +23,8 @@ permalink: /glossary/navigation/laod/
 related:
   - ref: navigation/ground-space-joint-orbit-determination
     relation: related
+  - ref: communication/deep-space-network
+    relation: related
 ---
 
 # 联合自主定轨
@@ -43,5 +45,5 @@ related:
 
 - 几何精度衰减因子（Geometric Dilution of Precision）
 - 甚长基线干涉测量（Very Long Baseline Interferometry）
-- 深空网络（Deep Space Network）
+- [深空网络（Deep Space Network）](/glossary/communication/deep-space-network/)
 - [星地联合定轨（Ground-Space Joint Orbit Determination）](/glossary/navigation/ground-space-joint-orbit-determination/)
