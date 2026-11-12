@@ -78,3 +78,4 @@ McCarthy 与 Howell 用 GMOS 计算地月圆型限制性三体问题中共线平
 - [Lindstedt-Poincaré 方法（Lindstedt-Poincaré Method）](/glossary/fundamentals/lindstedt-poincare-method/)
 - [延拓（Continuation）](/glossary/dynamics/continuation/)
 - [不变流形（Invariant Manifold）](/glossary/dynamics/invariant-manifold/)
+- [拟周期远距离逆行轨道（Quasi-Periodic Distant Retrograde Orbit, QPDRO）](/glossary/orbits/quasi-periodic-dro/)
