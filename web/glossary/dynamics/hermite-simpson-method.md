@@ -72,7 +72,7 @@ NLP 解算器需要约束和目标函数的一阶导数（雅可比矩阵 $\math
 
 ## 代表性软件
 
-- OTIS（Optimal Trajectories by Implicit Simulation）：Hargraves and Paris（1987）原创，采用 Hermite-Simpson 缺陷 + NPSOL。后集成 SOCS（Sparse Optimal Control Software）。
+- [OTIS](/glossary/other/otis/)（Optimal Trajectories by Implicit Simulation）：Hargraves and Paris（1987）原创，采用 Hermite-Simpson 缺陷 + NPSOL。后集成 SOCS（Sparse Optimal Control Software）。
 
 - GPOPS-II：MATLAB 平台 hp 自适应伪谱法（Rao et al.）\cite{pattersonGPOPSIIMATLABSoftware2014}。
 

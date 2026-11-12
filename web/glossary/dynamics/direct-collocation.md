@@ -4,7 +4,7 @@ description: 直接法中最常用的一类：在网格上用分段低阶多项�
 keywords: 直接配点法, Direct Collocation, 直接转录, Direct Transcription, DCNLP, 缺陷约束, Defect Constraint, Hermite-Simpson, Trapezoidal, Gauss-Lobatto, 非线性规划, SQP, Ipopt
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-03
+lastUpdated: 2026-11-12
 wechatShare:
   title: 直接配点法（Direct Collocation）
   desc: 用分段多项式 + 缺陷约束把 OCP 转录为稀疏 NLP：配点格式、网加密、地月转移应用。
@@ -46,7 +46,7 @@ $$\boldsymbol{\zeta}_j = \mathbf{x}_{j+1}-\mathbf{x}_j - \frac{h_j}{2}\big[\math
 
 - Hermite-Simpson（分离型 HSS）：在段内引入中点状态 $\mathbf{x}_{j+1/2}$，用三次 Hermite 多项式插值。中点处施加 Simpson 缺陷约束
 $$\boldsymbol{\zeta}_j = \mathbf{x}_{j+1}-\mathbf{x}_j - \frac{h_j}{6}\big[\mathbf{f}_j+4\mathbf{f}_{j+1/2}+\mathbf{f}_{j+1}\big] = \mathbf{0},$$
-其中 $\mathbf{f}_{j+1/2}=\mathbf{f}(\mathbf{x}_{j+1/2},\mathbf{u}_{j+1/2},t_{j+1/2})$，中点状态由 Hermite 插值给出。精度 3 阶。是 Hargraves-Paris 原文及 OTIS 等工具的默认格式。
+其中 $\mathbf{f}_{j+1/2}=\mathbf{f}(\mathbf{x}_{j+1/2},\mathbf{u}_{j+1/2},t_{j+1/2})$，中点状态由 Hermite 插值给出。精度 3 阶。是 Hargraves-Paris 原文及 [OTIS](/glossary/other/otis/) 等工具的默认格式。
 
 - 5 阶 Gauss-Lobatto（Herman-Conway）：每段三个配点（含两端），用 5 次多项式插值。精度 5 阶，对快速变化动力学（如旋转-平移耦合的 6DOF）尤其有用，但每段变量更多\cite{Herman1996}。
 
