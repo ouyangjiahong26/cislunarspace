@@ -325,6 +325,7 @@ wechatShare:
 - [自适应轨迹设计目录](/glossary/dynamics/atd/)
 - [航天器局部轨道坐标系](/glossary/dynamics/orbital-coordinate-frames/)
 - [航天器编队飞行](/glossary/dynamics/spacecraft-formation-flying/)
+- [展开映射（Expansion Maps）](/glossary/dynamics/expansion-maps/)
 - [航迹角γ](/glossary/dynamics/flight-path-angle/)
 - [节点](/glossary/dynamics/node/)
 - [蒙特卡洛轨迹射击法](/glossary/dynamics/monte-carlo-trajectory-shooting/)

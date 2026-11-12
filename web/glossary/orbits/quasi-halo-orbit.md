@@ -36,6 +36,8 @@ related:
     relation: related
   - ref: orbits/dynamical-substitute
     relation: related
+  - ref: dynamics/expansion-maps
+    relation: related
 ---
 
 # 拟晕轨道（Quasi-Halo Orbit）
@@ -62,5 +64,6 @@ related:
 - [晕轨道](/glossary/orbits/halo-orbit/)
 - [Lissajous 轨道](/glossary/orbits/lissajous-orbit/)
 - [准周期轨道](/glossary/orbits/qpo/)
+- [展开映射（Expansion Maps）](/glossary/dynamics/expansion-maps/)
 - [多重庞加莱截面（Multiple Poincaré Sections）](/glossary/dynamics/multiple-poincare-sections/)
 - [动力学替代轨道（Dynamical Substitute）](/glossary/orbits/dynamical-substitute/)
