@@ -41,4 +41,4 @@ permalink: /glossary/orbits/thrust-magnitude-continuation/
 - 接近操作（Proximity Operations）
 - [Lyapunov周期轨道（Lyapunov Periodic Orbit）](/glossary/orbits/lyapunov-orbit/)
 - 偏转角（Deflection Angle）
-- 双程测距求和组合（Summation Combination of Dual One-Way Ranging）
+- [双程测距求和组合（Summation Combination of Dual One-Way Ranging）](/glossary/navigation/bidirectional-inter-satellite-ranging/)

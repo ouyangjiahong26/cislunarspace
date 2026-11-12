@@ -40,5 +40,5 @@ Halo轨道维持的两种基本策略之一，由Farquhar和Breakwell提出。�
 
 - 偏转角（Deflection Angle）
 - [时间最优转移（Time-Optimal Transfer）](/glossary/dynamics/fuel-optimal/)
-- 双程测距求和组合（Summation Combination of Dual One-Way Ranging）
+- [双程测距求和组合（Summation Combination of Dual One-Way Ranging）](/glossary/navigation/bidirectional-inter-satellite-ranging/)
 - 地图投影（Map Projection）
