@@ -47,7 +47,7 @@ related:
 
 ## 相关概念
 
-- 几何精度衰减因子（Geometric Dilution of Precision）
+- [精度衰减因子（Dilution of Precision, DOP）](/glossary/navigation/dilution-of-precision/)
 - [甚长基线干涉测量（Very Long Baseline Interferometry）](/glossary/navigation/vlbi/)
 - [深空网络（Deep Space Network）](/glossary/communication/deep-space-network/)
 - [星地联合定轨（Ground-Space Joint Orbit Determination）](/glossary/navigation/ground-space-joint-orbit-determination/)

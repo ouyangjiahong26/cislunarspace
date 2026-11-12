@@ -4,7 +4,7 @@ description: 一种用于多圈小推力转移的近最优控制策略。基于�
 keywords: 次优反馈控制, Sub-Optimal Feedback Control, SOFC, 导航, 定轨, GNSS, 卡尔曼滤波
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 次优反馈控制（Sub-Optimal Feedback Control）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -40,7 +40,7 @@ permalink: /glossary/navigation/sofc/
 
 - [自主定轨（Autonomous Orbit Determination）](/glossary/navigation/aod/)
 - [月球全球定位系统（Lunar Global Positioning System, LGPS）](/glossary/navigation/lgps/)
-- 精度因子（Dilution of Precision, DOP）
+- [精度衰减因子（Dilution of Precision, DOP）](/glossary/navigation/dilution-of-precision/)
 - 方向余弦矩阵（Direction Cosine Matrix）
 
 ## 参考文献
