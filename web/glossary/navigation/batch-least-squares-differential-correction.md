@@ -20,6 +20,9 @@ twitter:
   description: 利用加权最小二乘法将位置观测与轨道初轨相结合，通过迭代求解轨道状态估值的微分修正方法。
   image: /logo.png
 permalink: /glossary/navigation/batch-least-squares-differential-correction/
+related:
+  - ref: navigation/orbit-improvement
+    relation: related
 ---
 
 # 批最小二乘微分修正

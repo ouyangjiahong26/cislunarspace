@@ -25,7 +25,7 @@ wechatShare:
 | [基础概念](/glossary/fundamentals/) | 89 | 参考系与坐标、轨道几何、数学工具与优化基础概念。 |
 | [动力学与数学基础](/glossary/dynamics/) | 387 | 多体动力学、平动点轨道、最优控制、数值积分与轨道确定方法。 |
 | [任务轨道](/glossary/orbits/) | 164 | 平动点轨道族、地月转移与任务轨道设计。 |
-| [导航技术与系统](/glossary/navigation/) | 76 | 导航、制导与控制，含导航星座、测量体制与自主导航。 |
+| [导航技术与系统](/glossary/navigation/) | 77 | 导航、制导与控制，含导航星座、测量体制与自主导航。 |
 | [天文观测技术](/glossary/observation/) | 25 | 观测设备、月球重力场模型与空间态势观测。 |
 | [通信](/glossary/communication/) | 12 | 地月中继、星间链路与通信体制。 |
 | [计划与项目](/glossary/programs/) | 18 | 各国地月探测计划、任务与在役设施。 |

@@ -23,6 +23,8 @@ permalink: /glossary/dynamics/differential-correction/
 related:
   - ref: orbits/tcm
     relation: related
+  - ref: navigation/orbit-improvement
+    relation: related
 ---
 
 # 微分修正与打靶法
