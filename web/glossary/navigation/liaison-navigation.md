@@ -23,6 +23,8 @@ permalink: /glossary/navigation/liaison-navigation/
 related:
   - ref: navigation/rendezvous-interoperability-standard
     relation: related
+  - ref: navigation/doppler-velocity-measurement
+    relation: related
 ---
 
 # 联络导航（Liaison Navigation）
@@ -42,7 +44,7 @@ related:
 ## 相关概念
 
 - [秩亏（Deficient Rank）](/glossary/navigation/deficient-rank/)
-- 多普勒测速（Doppler velocity measurement）
+- [多普勒测速（Doppler Velocity Measurement）](/glossary/navigation/doppler-velocity-measurement/)
 - 天文测角量（Astronometric Angle Measurement）
 - [交会对接互操作标准（International Rendezvous System Interoperability Standards, IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
 

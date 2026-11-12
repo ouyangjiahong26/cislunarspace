@@ -34,6 +34,7 @@ wechatShare:
 - [地月拉格朗日点导航](/glossary/navigation/libration-point-navigation/)
 - [地月空间卫星导航系统](/glossary/navigation/cislunar-space-satellite-navigation-system/)
 - [地月质心旋转坐标系](/glossary/navigation/earth-moon-barycenter-rotating-frame/)
+- [多普勒测速](/glossary/navigation/doppler-velocity-measurement/)
 - [多解现象](/glossary/navigation/multiple-solutions-phenomenon/)
 - [导航星座](/glossary/navigation/navigation-constellation/)
 - [导航更新间隔](/glossary/navigation/navigation-update-interval/)
