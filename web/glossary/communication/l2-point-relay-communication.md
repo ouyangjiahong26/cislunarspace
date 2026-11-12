@@ -20,6 +20,9 @@ twitter:
   description: 利用地月L2点附近轨道上的中继卫星，实现地球与月球背面之间的连续通信。L2点Halo轨道卫星不被月球遮挡，可保持对地和对月背面的双向通信，是支持月球背面着陆任务的关键通信架构。
   image: /logo.png
 permalink: /glossary/communication/l2-point-relay-communication/
+related:
+  - ref: communication/space-based-tracking-station
+    relation: related
 ---
 
 # L2点中继通信（L2 Point Relay Communication）
@@ -39,5 +42,5 @@ permalink: /glossary/communication/l2-point-relay-communication/
 ## 相关概念
 
 - 月球中继卫星系统（Lunar Relay Satellite System, LRSS）
-- 天基测控站（Space-based Tracking Station）
+- [天基测控站（Space-based Tracking Station）](/glossary/communication/space-based-tracking-station/)
 - 双向相干多普勒（Two-Way Coherent Doppler）

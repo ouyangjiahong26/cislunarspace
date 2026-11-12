@@ -20,6 +20,9 @@ twitter:
   description: 航天器不依赖地面测控站，仅利用星间测距数据和轨道动力学模型自主确定自身轨道的技术。在围绕单一天体的系统中，仅用星间测距存在旋转对称性导致的秩亏问题，无法定轨。在三体问题中，第三体强引力摄动破坏了力场的旋转对称性，使信息矩阵恢复满秩，从而可仅凭星间测距完成定轨。
   image: /logo.png
 permalink: /glossary/navigation/aod/
+related:
+  - ref: communication/space-based-tracking-station
+    relation: related
 ---
 
 # 自主定轨（Autonomous Orbit Determination）
@@ -43,3 +46,4 @@ permalink: /glossary/navigation/aod/
 - 方向余弦矩阵（Direction Cosine Matrix）
 - 精密定轨（Precision Orbit Determination）
 - [六分仪（Sextant）](/glossary/navigation/sextant/)
+- [天基测控站（Space-based Tracking Station）](/glossary/communication/space-based-tracking-station/)
