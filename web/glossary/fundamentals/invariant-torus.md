@@ -21,6 +21,8 @@ twitter:
   image: /logo.png
 permalink: /glossary/fundamentals/invariant-torus/
 related:
+  - ref: dynamics/modal-decomposition
+    relation: related
   - ref: dynamics/gmos-algorithm
     relation: related
   - ref: dynamics/multiple-poincare-sections
@@ -64,6 +66,8 @@ QPT（Quasi-Periodic Invariant Tori）是 CRTBP 中由拟周期非共振轨道�
 ## 相关概念
 
 - [中心流形](/glossary/dynamics/center-manifold/)
+
+- [模态分解（Modal Decomposition）](/glossary/dynamics/modal-decomposition/)
 
 - [KAM 定理](/glossary/dynamics/kam-theory/)
 
