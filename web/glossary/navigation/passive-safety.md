@@ -39,6 +39,8 @@ related:
     relation: related
   - ref: navigation/rendezvous-interoperability-standard
     relation: related
+  - ref: navigation/collision-avoidance-maneuver
+    relation: related
 ---
 
 # 被动安全（Passive Safety）
@@ -67,7 +69,7 @@ $$x(t)\notin\bigcup_{\tau\in[0,t_{\mathrm{s}}]}\mathcal{B}_t(\tau)$$
 
 ## 与主动安全的区别
 
-主动安全依靠故障检测、闭环制导、碰撞规避机动，在故障发生后重新规划并点火，把航天器带离目标。它要求推进系统、导航链路、决策环节仍然可用。被动安全把安全性前置到轨迹设计阶段，不依赖故障后的任何动作，因此覆盖推进完全失效或航天器失联的情形\cite{bucchioniOpenLoopSafe2020}。工程上两者互补，远距离段以被动安全为主，安全球内的最终逼近则依靠接近走廊与主动中止保护\cite{bucchioniFullySafeRendezvous2022}。
+主动安全依靠故障检测、闭环制导、[碰撞规避机动（Collision Avoidance Maneuver, CAM）](/glossary/navigation/collision-avoidance-maneuver/)，在故障发生后重新规划并点火，把航天器带离目标。它要求推进系统、导航链路、决策环节仍然可用。被动安全把安全性前置到轨迹设计阶段，不依赖故障后的任何动作，因此覆盖推进完全失效或航天器失联的情形\cite{bucchioniOpenLoopSafe2020}。工程上两者互补，远距离段以被动安全为主，安全球内的最终逼近则依靠接近走廊与主动中止保护\cite{bucchioniFullySafeRendezvous2022}。
 
 ## 交会轨迹设计中的用法
 
@@ -83,3 +85,4 @@ $$x(t)\notin\bigcup_{\tau\in[0,t_{\mathrm{s}}]}\mathcal{B}_t(\tau)$$
 - [接近段（Approach Phase）](/glossary/orbits/approach-phase/)
 - [序列凸规划（Successive Convex Programming）](/glossary/dynamics/scp/)
 - [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
+- [碰撞规避机动（Collision Avoidance Maneuver, CAM）](/glossary/navigation/collision-avoidance-maneuver/)

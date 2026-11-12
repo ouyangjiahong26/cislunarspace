@@ -15,6 +15,8 @@ related:
     relation: related
   - ref: navigation/rendezvous-interoperability-standard
     relation: related
+  - ref: navigation/collision-avoidance-maneuver
+    relation: related
 ---
 
 # 轨道交会（Orbital Rendezvous）
@@ -45,6 +47,7 @@ related:
 - [双脉冲交会（Two-Impulse Rendezvous）](/glossary/dynamics/two-impulse-rendezvous/)
 - [被动安全（Passive Safety）](/glossary/navigation/passive-safety/)
 - [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
+- [碰撞规避机动（Collision Avoidance Maneuver, CAM）](/glossary/navigation/collision-avoidance-maneuver/)
 
 ## 参考文献
 

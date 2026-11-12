@@ -39,6 +39,8 @@ related:
     relation: related
   - ref: observation/space-domain-awareness
     relation: related
+  - ref: navigation/collision-avoidance-maneuver
+    relation: related
 ---
 
 # 空间目标威胁评估（Space Threat Assessment）
@@ -154,3 +156,4 @@ $$P_c = \int_{\lVert \delta \boldsymbol{r} \rVert \le R} p(\delta \boldsymbol{r}
 - [有价值区域（Valuable Region）](/glossary/observation/valuable-region/)
 - [地月空间域感知（Cislunar Domain Awareness）](/glossary/observation/cda/)
 - [空间态势感知（Space Domain Awareness, SDA）](/glossary/observation/space-domain-awareness/)
+- [碰撞规避机动（Collision Avoidance Maneuver, CAM）](/glossary/navigation/collision-avoidance-maneuver/)
