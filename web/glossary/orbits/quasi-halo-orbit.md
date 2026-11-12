@@ -4,7 +4,7 @@ description: 围绕晕轨道天平动的准周期平动点轨道，属 Lissajous
 keywords: 拟晕轨道, quasi-halo orbit, 准晕轨道, 晕轨道, Lissajous 轨道, 准周期轨道, 平动点
 author: 天疆说
 date: 2026-10-01
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 拟晕轨道（Quasi-Halo Orbit）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -32,6 +32,8 @@ related:
     relation: related
   - ref: orbits/qpo
     relation: related
+  - ref: dynamics/multiple-poincare-sections
+    relation: related
 ---
 
 # 拟晕轨道（Quasi-Halo Orbit）
@@ -58,3 +60,4 @@ related:
 - [晕轨道](/glossary/orbits/halo-orbit/)
 - [Lissajous 轨道](/glossary/orbits/lissajous-orbit/)
 - [准周期轨道](/glossary/orbits/qpo/)
+- [多重庞加莱截面（Multiple Poincaré Sections）](/glossary/dynamics/multiple-poincare-sections/)

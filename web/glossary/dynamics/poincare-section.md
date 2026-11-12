@@ -4,7 +4,7 @@ description: 连续动力系统相空间中用于降维与可视化的低维子�
 keywords: 庞加莱截面, Poincaré Section, Surface of Section, SOS, 相空间降维, 雅可比常数, 近星点截面, 平动点轨道, 不变流形, 庞加莱搜索面, 天基态势感知, 共振轨道, 横向性, 地月空间
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-06
+lastUpdated: 2026-11-12
 wechatShare:
   title: 庞加莱截面（Poincaré Section / Surface of Section）
   desc: 连续动力系统相空间的低维子流形。与雅可比常数联用降维 2 维，共振轨道在截面上呈多点循环。
@@ -22,6 +22,8 @@ twitter:
 permalink: /glossary/dynamics/poincare-section/
 related:
   - ref: observation/space-threat-assessment
+    relation: related
+  - ref: dynamics/multiple-poincare-sections
     relation: related
 ---
 
@@ -106,6 +108,8 @@ $$P(X^{(k)})=X^{(k+1\bmod m)},\qquad P^m(X^{(k)})=X^{(k)},\qquad k=0,1,\dots,m-1
 ## 相关概念
 
 - [庞加莱映射（Poincaré Map）](/glossary/dynamics/poincare-map/)
+
+- [多重庞加莱截面（Multiple Poincaré Sections）](/glossary/dynamics/multiple-poincare-sections/)
 
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
 

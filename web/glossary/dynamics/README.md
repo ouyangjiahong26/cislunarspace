@@ -158,6 +158,7 @@ wechatShare:
 - [多段轨迹优化](/glossary/dynamics/multi-arc-trajectory-optimization/)
 - [多脉冲级联制导](/glossary/dynamics/misg/)
 - [多重打靶差分动态规划](/glossary/dynamics/mddp/)
+- [多重庞加莱截面](/glossary/dynamics/multiple-poincare-sections/)
 - [多面体表示](/glossary/dynamics/polyhedral-representation/)
 - [大气阻力摄动](/glossary/dynamics/atmospheric-drag/)
 - [大规模探索法](/glossary/dynamics/massive-exploration/)
