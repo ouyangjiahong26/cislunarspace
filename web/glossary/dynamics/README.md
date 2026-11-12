@@ -197,6 +197,7 @@ wechatShare:
 - [形状基法](/glossary/dynamics/inverse-polynomial-shape-function/)
 - [影响球](/glossary/dynamics/soi/)
 - [微分修正与打靶法](/glossary/dynamics/differential-correction/)
+- [两级微分修正](/glossary/dynamics/two-level-differential-correction/)
 - [微分修正算法](/glossary/dynamics/an-iterative-method-that-maps-terminal-constraint-residuals-back-to-initial-velocity-corrections-via/)
 - [微重力机动](/glossary/dynamics/microgravity-mobility/)
 - [投影泛函](/glossary/dynamics/projection-functional/)

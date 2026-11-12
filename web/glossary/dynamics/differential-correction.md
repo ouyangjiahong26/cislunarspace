@@ -4,7 +4,7 @@ description: 轨道力学中求解边值问题的核心数值方法：以状态�
 keywords: 微分修正, 打靶法, differential correction, shooting method, 状态转移矩阵, 多重打靶, 两级微分修正, Newton-Raphson, 边值问题, 拼接点
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-05
+lastUpdated: 2026-11-12
 wechatShare:
   title: 微分修正与打靶法
   desc: 用状态转移矩阵把轨道边值问题线性化，再以 Newton 迭代打到目标：周期轨道与转移轨道设计的核心算法。
@@ -85,13 +85,7 @@ $$\bar{F}_i(\bar{X})=\bar{x}_{i+1}-\boldsymbol{\Phi}_{i+1,i}\,\bar{x}_i=\mathbf{
 
 ## Howell-Pernicka 两级修正
 
-准周期轨道（Lissajous、quasi-halo、拟周期 DRO）在 CR3BP 中不严格闭合，单层微分修正难以同时消除位置和速度残差\cite{howell1987numerical}。Howell 和 Pernicka 在 1987、1990、1993 年的两级修正（two-level corrector，文献中又称 two-level targeter / TLT）把迭代分成两层：
-
-- 内层（位置连续）：固定各拼接点位置，只修正各点速度，消除位置不连续。
-
-- 外层（速度连续）：调整拼接点位置与各段时间，消除速度不连续。
-
-两层嵌套迭代直至位置和速度同时连续。这是计算 Lissajous 与 quasi-halo 轨道族、以及把这类轨道过渡到星历模型的标准算法。后续工作中，Pavlak 和 Howell 在 2012 年用多重打靶把它推广到长基线轨迹的连续化拼接。Wang 等 2024 的 Orion 飞船自主地球返回制导在两层结构基础上加入任务约束，演化为带约束的两级靶点器。
+准周期轨道（Lissajous、quasi-halo、拟周期 DRO）在 CR3BP 中不严格闭合，单层微分修正难以同时消除位置和速度残差\cite{howell1987numerical}。Howell 与 Pernicka 1987 年提出的两级修正把迭代分成两层：第一层固定拼接点位置，修正各段初速度与到达时间，消除位置不连续，允许速度跳变。第二层调整拼接点位置与各段飞行时间，消除速度不连续。两层交替直至轨迹闭合。该方法在文献中也称两级靶点器（two-level targeter，TLT），完整流程、收敛阈值、拼接点选取与自适应变体见[两级微分修正](/glossary/dynamics/two-level-differential-correction/)。
 
 ## 收敛行为与陷阱
 
@@ -132,6 +126,8 @@ $$\bar{F}_i(\bar{X})=\bar{x}_{i+1}-\boldsymbol{\Phi}_{i+1,i}\,\bar{x}_i=\mathbf{
 - [状态转移矩阵（STM）](/glossary/fundamentals/stm/)
 
 - [拼接点（Patch Point）](/glossary/dynamics/patch-point/)
+
+- [两级微分修正（Two-Level Differential Correction）](/glossary/dynamics/two-level-differential-correction/)
 
 - [两点边值问题（TPBVP）](/glossary/dynamics/tpbvp/)
 
