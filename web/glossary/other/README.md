@@ -22,6 +22,7 @@ wechatShare:
 - [地球静止轨道](/glossary/other/geo/)
 - [低地球轨道](/glossary/other/leo/)
 - [中地球轨道](/glossary/other/meo/)
+- [高地球轨道](/glossary/other/heo/)
 - [系统工具包](/glossary/other/stk/)
 - [地月空间星座](/glossary/other/cislunar-space-constellation/)
 - [自适应轨迹设计](/glossary/other/atd/)

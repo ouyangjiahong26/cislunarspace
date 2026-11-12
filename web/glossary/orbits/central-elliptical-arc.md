@@ -40,4 +40,4 @@ permalink: /glossary/orbits/central-elliptical-arc/
 
 - 轨道面共面约束（Coplanar Orbital Plane Constraint）
 - [利萨如轨道（Lissajous Orbit）](/glossary/orbits/lissajous-orbit/)
-- 高地球轨道（High Earth Orbit, HEO）
+- [高地球轨道（High Earth Orbit, HEO）](/glossary/other/heo/)
