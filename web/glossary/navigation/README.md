@@ -88,3 +88,4 @@ wechatShare:
 - [被动安全（Passive Safety）](/glossary/navigation/passive-safety/)
 - [六分仪（Sextant）](/glossary/navigation/sextant/)
 - [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
+- [定位导航授时（PNT）](/glossary/navigation/pnt/)

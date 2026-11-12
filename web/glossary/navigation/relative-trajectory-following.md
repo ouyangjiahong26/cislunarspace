@@ -4,7 +4,7 @@ description: 一种 DRO 编队轨道保持算法的思路：基于目标点法�
 keywords: 相对轨迹跟踪, Relative Trajectory Following, , 导航, 定位, 轨道确定, 滤波, 测控
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 相对轨迹跟踪（Relative Trajectory Following）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -40,5 +40,5 @@ permalink: /glossary/navigation/relative-trajectory-following/
 
 - 碰撞规避机动（Collision Avoidance Maneuver）
 - 状态估计（State Estimation）
-- 地月空间PNT服务（Positioning, Navigation and Timing Service in Cislunar Space, PNT）
+- [地月空间 PNT 服务（Positioning, Navigation and Timing, PNT）](/glossary/navigation/pnt/)
 - 历表参数压缩（Ephemeris Parameter Compression）
