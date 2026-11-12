@@ -40,5 +40,5 @@ permalink: /glossary/dynamics/augmented-lagrangian-method/
 
 - [Hill 模型（Hill Model）](/glossary/dynamics/hill-region-and-hill-problem/)
 - [惯性坐标系固定编队（Formation Fixed Relative to Inertial Frame）](/glossary/dynamics/spacecraft-formation-flying/)
-- [受摄Lambert问题（Perturbational Lambert Problem）](/glossary/fundamentals/lamberts-problem/)
+- [摄动 Lambert 问题（Perturbed Lambert Problem）](/glossary/dynamics/perturbed-lambert-problem/)
 - 探测器定位（Probe Targeting）

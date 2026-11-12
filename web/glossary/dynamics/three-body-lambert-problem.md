@@ -83,6 +83,8 @@ permalink: /glossary/dynamics/three-body-lambert-problem/
 
 - [兰伯特问题（Lambert's Problem）](/glossary/fundamentals/lamberts-problem/)
 
+- [摄动 Lambert 问题（Perturbed Lambert Problem）](/glossary/dynamics/perturbed-lambert-problem/)
+
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
 
 - [雅可比常数（Jacobi Constant）](/glossary/dynamics/jacobi-integral/)
