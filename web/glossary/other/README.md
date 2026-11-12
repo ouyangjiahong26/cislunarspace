@@ -29,3 +29,4 @@ wechatShare:
 - [蒙特卡洛打靶仿真](/glossary/other/monte-carlo-shooting-simulation/)
 - [通用任务分析工具](/glossary/other/gmat/)
 - [隐式仿真轨迹优化软件](/glossary/other/otis/)
+- [SPICE 星历工具包](/glossary/other/spice/)
