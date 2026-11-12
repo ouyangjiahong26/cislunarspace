@@ -4,12 +4,15 @@ description: 高轨及地月空间航天器跨越高空地球遮挡边缘接收�
 keywords: GNSS旁瓣信号导航, GNSS Sidelobe Signal Navigation, 自主导航, 旁瓣信号, 地月空间PNT
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: GNSS旁瓣信号导航（GNSS Sidelobe Signal Navigation）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
   image: /logo.png
 permalink: /glossary/navigation/gnss-sidelobe-signal-navigation/
+related:
+  - ref: other/geo
+    relation: related
 ---
 
 # GNSS旁瓣信号导航（GNSS Sidelobe Signal Navigation）
@@ -20,11 +23,11 @@ permalink: /glossary/navigation/gnss-sidelobe-signal-navigation/
 
 ## 定义
 
-GNSS旁瓣信号导航（GNSS Sidelobe Signal Navigation）是指运行在地球同步轨道（GEO）以上、月球轨道乃至地月平动点空间区域的高轨航天器，利用星载超高灵敏度导航接收机，越过地球遮挡边缘捕获并跟踪地球中高轨导航卫星群（如 GPS、北斗、Galileo 等）发射天线波束主瓣外侧旁瓣（Sidelobe）微弱射频辐射信号，从而解算自身绝对三维位置、速度及星载时钟偏差的深空自主导航技术。
+GNSS旁瓣信号导航（GNSS Sidelobe Signal Navigation）是指运行在地球静止轨道（Geostationary Orbit, GEO）以上、月球轨道乃至地月平动点空间区域的高轨航天器，利用星载超高灵敏度导航接收机，越过地球遮挡边缘捕获并跟踪地球中高轨导航卫星群（如 GPS、北斗、Galileo 等）发射天线波束主瓣外侧旁瓣（Sidelobe）微弱射频辐射信号，从而解算自身绝对三维位置、速度及星载时钟偏差的深空自主导航技术。
 
 ## 物理机制与工程价值
 
-常规 GNSS 卫星的天线主瓣主要指向地球表面及低地球轨道（高度小于 3000-6000 km），其半主瓣角一般在 20 度以内。当航天器运行至地球同步轨道乃至地月空间（距地球数万至数十万公里）时，地球遮挡了大部分对侧主瓣信号\cite{CuiZhiYingJiYuHEOXingZuoZengQiangDeDiYueKongJianBeiDouGNSSDingWeiXingNengFenXi2025}。
+常规 GNSS 卫星的天线主瓣主要指向地球表面及低地球轨道（高度小于 3000-6000 km），其半主瓣角一般在 20 度以内。当航天器运行至地球静止轨道乃至地月空间（距地球数万至数十万公里）时，地球遮挡了大部分对侧主瓣信号\cite{CuiZhiYingJiYuHEOXingZuoZengQiangDeDiYueKongJianBeiDouGNSSDingWeiXingNengFenXi2025}。
 
 GNSS旁瓣信号导航的物理特征与工程价值包括：
 
@@ -40,6 +43,7 @@ GNSS旁瓣信号导航的物理特征与工程价值包括：
 - [深空导航星座（Deep-Space Navigation Constellation）](/glossary/navigation/deep-space-navigation-constellation/)
 - [无迹卡尔曼滤波（UKF）](/glossary/fundamentals/ukf/)
 - [双向对发星间测距（Bidirectional Inter-Satellite Ranging）](/glossary/navigation/bidirectional-inter-satellite-ranging/)
+- [地球静止轨道（Geostationary Orbit, GEO）](/glossary/other/geo/)
 
 ## 参考文献
 
