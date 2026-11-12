@@ -399,3 +399,4 @@ wechatShare:
 - [姿轨耦合动力学（Coupled Attitude-Orbit Dynamics）](/glossary/dynamics/coupled-attitude-orbit-dynamics/)
 - [弱捕获（Weak Capture）](/glossary/dynamics/weak-capture/)
 - [有限时间李雅普诺夫指数（Finite-Time Lyapunov Exponent）](/glossary/dynamics/finite-time-lyapunov-exponent/)
+- [几何构型不变量（Geometric Configuration Invariant）](/glossary/dynamics/geometric-configuration-invariant/)

@@ -4,7 +4,7 @@ description: 周期轨道稳定性分析的核心数学工具：单值矩阵是�
 keywords: 单值矩阵, Monodromy Matrix, Floquet乘子, Floquet理论, Floquet multiplier, 周期轨道稳定性, 鞍点结构, Lyapunov指数, 状态转移矩阵, 特征值分解, 平动点, CR3BP, center-saddle
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-12
 wechatShare:
   title: 单值矩阵与Floquet稳定性分析（Monodromy Matrix and Floquet Stability）
   desc: 周期轨道稳定性分析的核心框架，从单值矩阵到Floquet乘子的系统阐述。
@@ -20,6 +20,9 @@ twitter:
   description: 周期轨道稳定性分析的核心框架：从单值矩阵、Floquet 乘子到稳定与不稳定模态，覆盖特征向量指示的不变流形方向与Lyapunov指数型发散。
   image: /logo.png
 permalink: /glossary/dynamics/monodromy-matrix/
+related:
+  - ref: dynamics/geometric-configuration-invariant
+    relation: related
 ---
 
 # 单值矩阵与Floquet稳定性分析
@@ -121,6 +124,8 @@ Conley（1968）的平衡区域（equilibrium region）理论揭示了共线平�
 - [希尔区域（Hill Region）](/glossary/dynamics/hill-region-and-hill-problem/)
 
 - [KAM理论与长期稳定性](/glossary/dynamics/kam-theory/)
+
+- [几何构型不变量（Geometric Configuration Invariant）](/glossary/dynamics/geometric-configuration-invariant/)
 
 ## 参考文献
 

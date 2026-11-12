@@ -4,7 +4,7 @@ description: 哈密顿系统中相空间体积在时间演化下保持不变的�
 keywords: 积分不变量, Integral Invariant, 轨道动力学, 三体问题, 平动点
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-07-31
+lastUpdated: 2026-11-12
 wechatShare:
   title: 积分不变量（Integral Invariant）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,9 @@ twitter:
   description: 哈密顿系统中相空间体积在时间演化下保持不变的特性，是刘维尔定理的体现。
   image: /logo.png
 permalink: /glossary/dynamics/integral-invariant/
+related:
+  - ref: dynamics/geometric-configuration-invariant
+    relation: related
 ---
 
 # 积分不变量（Integral Invariant）
@@ -44,3 +47,4 @@ permalink: /glossary/dynamics/integral-invariant/
 - [零速度面（Zero-Velocity Surface）](/glossary/dynamics/zero-velocity-surface/)
 - [零向量（Null Vector）](/glossary/dynamics/null-vector/)
 - [圆形限制性三体问题（Circular Restricted Three-Body Problem）](/glossary/dynamics/cr3bp/)
+- [几何构型不变量（Geometric Configuration Invariant）](/glossary/dynamics/geometric-configuration-invariant/)
