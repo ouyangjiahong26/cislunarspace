@@ -4,7 +4,7 @@ description: 圆型限制性三体问题（CR3BP）在会合坐标系下迄今�
 keywords: 雅可比积分, 雅可比常数, Jacobi Integral, Jacobi Constant, Jacobi Energy, C_J, 伪势能, 等效势能, CR3BP, 零速度曲面, 蒂塞朗参数, 地月空间
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-07
+lastUpdated: 2026-11-12
 wechatShare:
   title: 雅可比积分（Jacobi Integral / Jacobi Constant）
   desc: CR3BP 中唯一守恒量，C = 2Ω − v²。C 越大能量越低，决定航天器在地月空间的可达区域。
@@ -27,6 +27,9 @@ aliases:
   - Jacobi energy
   - 雅可比常数
   - 雅可比能量
+related:
+  - ref: dynamics/geometric-configuration-invariant
+    relation: related
 ---
 
 # 雅可比积分（Jacobi Integral / Jacobi Constant）
@@ -139,3 +142,5 @@ CR3BP 数值积分中，C 应严格守恒。其在积分过程中的实际漂移
 - [Halo 轨道](/glossary/orbits/halo-orbit/)
 
 - [庞加莱截面](/glossary/dynamics/poincare-section/)
+
+- [几何构型不变量（Geometric Configuration Invariant）](/glossary/dynamics/geometric-configuration-invariant/)

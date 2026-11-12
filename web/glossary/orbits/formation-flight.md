@@ -20,6 +20,9 @@ twitter:
   description: 多颗航天器保持特定相对构型协同飞行的任务模式。三体环境下以线性化相对运动方程与 Floquet 分解分析有界性，典型构型有三角平动点的并行/圆编队与 DRO 上的伴飞/绕飞编队。
   image: /logo.png
 permalink: /glossary/orbits/formation-flight/
+related:
+  - ref: dynamics/geometric-configuration-invariant
+    relation: related
 ---
 
 # 编队飞行（Formation Flight）
@@ -80,3 +83,4 @@ Catlin & McLaughlin 2007 在 CR3BP 下推导地月 L4 附近的相对运动，�
 - [星座（Multi-Body Constellation）](/glossary/orbits/multi-body-constellation/)
 - [晕轨道（Halo Orbit）](/glossary/orbits/halo-orbit/)
 - [展开映射（Expansion Maps）](/glossary/dynamics/expansion-maps/)
+- [几何构型不变量（Geometric Configuration Invariant）](/glossary/dynamics/geometric-configuration-invariant/)
