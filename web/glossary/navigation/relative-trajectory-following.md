@@ -20,6 +20,9 @@ twitter:
   description: 一种 DRO 编队轨道保持算法的思路：基于目标点法思想，在近月点处施加修正脉冲，利用状态转移矩阵预测下一目标点处的相对位置偏差，通过求解线性方程组计算速度增量，使副星在下一目标点处严格回归参考轨迹。该方法不依赖主星实时状态信息，使用方便，在参考轨迹跟踪精度方面略有优势。
   image: /logo.png
 permalink: /glossary/navigation/relative-trajectory-following/
+related:
+  - ref: navigation/collision-avoidance-maneuver
+    relation: related
 ---
 
 # 相对轨迹跟踪（Relative Trajectory Following）
@@ -38,7 +41,7 @@ permalink: /glossary/navigation/relative-trajectory-following/
 
 ## 相关概念
 
-- 碰撞规避机动（Collision Avoidance Maneuver）
+- [碰撞规避机动（Collision Avoidance Maneuver, CAM）](/glossary/navigation/collision-avoidance-maneuver/)
 - 状态估计（State Estimation）
 - [地月空间 PNT 服务（Positioning, Navigation and Timing, PNT）](/glossary/navigation/pnt/)
 - 历表参数压缩（Ephemeris Parameter Compression）

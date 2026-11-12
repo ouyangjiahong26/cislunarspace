@@ -89,3 +89,4 @@ wechatShare:
 - [六分仪（Sextant）](/glossary/navigation/sextant/)
 - [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
 - [定位导航授时（PNT）](/glossary/navigation/pnt/)
+- [碰撞规避机动（Collision Avoidance Maneuver, CAM）](/glossary/navigation/collision-avoidance-maneuver/)
