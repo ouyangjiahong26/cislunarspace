@@ -401,3 +401,4 @@ wechatShare:
 - [弱捕获（Weak Capture）](/glossary/dynamics/weak-capture/)
 - [有限时间李雅普诺夫指数（Finite-Time Lyapunov Exponent）](/glossary/dynamics/finite-time-lyapunov-exponent/)
 - [几何构型不变量（Geometric Configuration Invariant）](/glossary/dynamics/geometric-configuration-invariant/)
+- [拉普拉斯方法（Laplace Method）](/glossary/dynamics/laplace-method/)

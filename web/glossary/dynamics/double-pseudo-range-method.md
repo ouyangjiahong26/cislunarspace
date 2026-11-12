@@ -20,6 +20,9 @@ twitter:
   description: 一种初轨确定方法。假定已知首尾两个观测时刻目标到测站的伪距，即可由测角数据确定目标在这两个时刻的位置矢量。再用首末位置矢量求解转移弧段（兰伯特问题），计算中间时刻的理论观测角。以理论值与实测值的残差最小为目标，迭代修正伪距从而完成定轨。
   image: /logo.png
 permalink: /glossary/dynamics/double-pseudo-range-method/
+related:
+  - ref: dynamics/laplace-method
+    relation: related
 ---
 
 # 双伪距法（Double Pseudo-Range Method）
@@ -42,3 +45,4 @@ permalink: /glossary/dynamics/double-pseudo-range-method/
 - 动力一致性（Dynamical Consistency）
 - 组合协方差（Combined Covariance）
 - [尼霍罗舍夫估计（Nekhorosev Estimates）](/glossary/dynamics/nekhorosev-estimates/)
+- [拉普拉斯方法（Laplace Method）](/glossary/dynamics/laplace-method/)

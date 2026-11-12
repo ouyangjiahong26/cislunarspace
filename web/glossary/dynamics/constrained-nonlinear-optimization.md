@@ -41,4 +41,4 @@ permalink: /glossary/dynamics/constrained-nonlinear-optimization/
 - 月球飞越法（Lunar Fly-by Method）
 - 可达集（Reachability Set）
 - 最大能量逃逸轨迹（Maximum-Energy Escape Trajectory）
-- 拉普拉斯方法（Laplace Method）
+- [拉普拉斯方法（Laplace Method）](/glossary/dynamics/laplace-method/)

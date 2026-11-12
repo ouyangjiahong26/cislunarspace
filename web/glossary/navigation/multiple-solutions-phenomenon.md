@@ -20,6 +20,9 @@ twitter:
   description: 在地月空间初轨确定中，基于三次光学观测和圆型限制性三体问题动力学，初始轨道确定问题最多可获得四个解，而非二体问题中的三个。
   image: /logo.png
 permalink: /glossary/navigation/multiple-solutions-phenomenon/
+related:
+  - ref: dynamics/laplace-method
+    relation: related
 ---
 
 # 多解现象（Multiple Solutions Phenomenon）
@@ -42,3 +45,4 @@ permalink: /glossary/navigation/multiple-solutions-phenomenon/
 - 自由空间损耗（Free Space Loss）
 - 绕飞段（Flyby Phase）
 - 求和线性组合（Sum Linear Combination）
+- [拉普拉斯方法（Laplace Method）](/glossary/dynamics/laplace-method/)
