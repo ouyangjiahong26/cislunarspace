@@ -23,6 +23,8 @@ permalink: /glossary/dynamics/low-energy-transfer/
 related:
   - ref: dynamics/ballistic-escape
     relation: related
+  - ref: dynamics/space-manifold-dynamics
+    relation: related
 ---
 
 # 低能转移（Low-Energy Transfer）
@@ -43,9 +45,9 @@ related:
 
 - 自由转移（free transfer）：强调利用稳定流形管道实现零燃料漂移\cite{renk2010exploration}。
 
-- 动力系统方法（dynamical systems approach）：指利用不变流形、异宿/同宿连接等进行轨道设计的方法论\cite{perozziSpaceManifoldDynamics2010}。
-
 - 引力高速公路（gravitational superhighway）：形象化地描述由不变流形管交织成的低能传输通道网络。
+
+动力系统方法（dynamical systems approach）不是低能转移的同义词，而是范围更大的方法论，即[空间流形动力学](/glossary/dynamics/space-manifold-dynamics/)，低能转移是其主要应用之一\cite{perozziSpaceManifoldDynamics2010}。
 
 ## 不变流形管道
 
@@ -126,6 +128,8 @@ IPS 的实际应用包括 NASA 的 Genesis 任务（利用日地 $L_1$ 流形往
 - [会合坐标系（Synodic Frame）](/glossary/fundamentals/synodic-frame/)
 
 - [Halo 轨道（Halo Orbit）](/glossary/orbits/halo-orbit/)
+
+- [空间流形动力学（Space Manifold Dynamics）](/glossary/dynamics/space-manifold-dynamics/)
 
 ## 参考文献
 
