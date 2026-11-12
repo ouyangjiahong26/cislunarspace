@@ -4,7 +4,7 @@ description: 允许执行登月任务的时间窗口，由地面发射窗口、�
 keywords: 登月窗口, Lunar Landing Window, 任务设计, 载人航天, 系统方案
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 登月窗口（Lunar Landing Window）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,9 @@ twitter:
   description: 允许执行登月任务的时间窗口，由地面发射窗口、转移轨道设计约束和环月交会条件共同确定。对于部署在三体周期轨道上的空间站，由于会合坐标系下空间站位置固定且三体系统为自治系统，基于月球借力的转移地面发射窗口具有任意性。
   image: /logo.png
 permalink: /glossary/programs/lunar-landing-window/
+related:
+  - ref: fundamentals/launch-window
+    relation: related
 ---
 
 # 登月窗口（Lunar Landing Window）
@@ -30,7 +33,7 @@ permalink: /glossary/programs/lunar-landing-window/
 
 ## 定义
 
-允许执行登月任务的时间窗口，由地面发射窗口、转移轨道设计约束和环月交会条件共同确定。对于部署在三体周期轨道上的空间站，由于会合坐标系下空间站位置固定且三体系统为自治系统，基于月球借力的转移地面发射窗口具有任意性 \cite{CengHaoMianXiangZaiRenYueQiuTanCeDeSanTiZhouQiGuiDaoYingYongFangAnFenXi2022}。
+允许执行登月任务的时间窗口，由地面[发射窗口（Launch Window）](/glossary/fundamentals/launch-window/)、转移轨道设计约束和环月交会条件共同确定。对于部署在三体周期轨道上的空间站，由于会合坐标系下空间站位置固定且三体系统为自治系统，基于月球借力的转移地面发射窗口具有任意性 \cite{CengHaoMianXiangZaiRenYueQiuTanCeDeSanTiZhouQiGuiDaoYingYongFangAnFenXi2022}。
 
 ## 应用价值
 
@@ -38,6 +41,7 @@ permalink: /glossary/programs/lunar-landing-window/
 
 ## 相关概念
 
+- [发射窗口（Launch Window）](/glossary/fundamentals/launch-window/)
 - [轨道选择评估（Orbit Selection Evaluation）](/glossary/programs/orbit-selection-evaluation/)
 - 载人登月飞行模式（Human Lunar Exploration Flight Mode）
 - 月球照明计划（Moonlight Initiative）

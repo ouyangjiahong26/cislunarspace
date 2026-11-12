@@ -4,7 +4,7 @@ description: 圆型限制性三体问题中共线平动点（L1/L2/L3）附近�
 keywords: 晕轨道, Halo Orbit, 平动点轨道, NRHO, Lissajous, 轨道设计, 周期轨道, 不变流形
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-28
+lastUpdated: 2026-11-12
 wechatShare:
   title: 晕轨道（Halo Orbit）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -71,7 +71,7 @@ CR3BP 的力场关于 xy 平面对称，而单条晕轨道关于 xy 平面并不
 - 流形转移（Gordon 2008、彭坤 2016） \cite{gordon2008transfers,PengKunJiYuBuBianLiuXingDeDiYueL2DianHaloGuiDaoZhuanYiGuiDaoSheJi2016}：Gordon 2008 在月球近旁施加流形入轨机动进入 L2 低幅值晕轨道稳定流形，入轨机动最小 0.282 km/s。彭坤 2016 反向从 100 km 环月轨道出发，利用稳定流形靠近月球的特性实现近零消耗的入轨。
 - 南北族间转移（Du 2023） \cite{duTwoTrajectoryConfigurations2023}：L2 北↔南晕轨道低推力转移，以 Lyapunov 同宿连接为初值拼出异宿连接的流形构型全面占优（推力 10 mN 仍可行，38.5 天、1.7 kg 燃料）。异宿连接只在特定雅可比常数区间存在 \cite{haapalaFrameworkConstructingTransfers2016}。
 - 异系统晕轨道间转移（Kakoi 2014、李宸硕 2024、Canalias 2008） \cite{kakoiAccessMarsEarth2014,LiChenShuoJiYuRuoWenDingBianJieLiLunDeDiNengDiYueZhuanYiGuiDaoSheJi2024,canaliasComputingNaturalTransfers2008}：地月系与日地系晕轨道之间可实现机动自由（maneuver-free）转移：两个三体系统的双曲流形在庞加莱截面上位置匹配，多重打靶细化后耦合点机动一般小于 100 m/s，最好情形为零。
-- 晕轨道穿越（徐明 2010） \cite{XuMingDiYueDiNengZhuanYiDeFaShengTiaoJianJiGuiJiGouZao2010}：经 LL1/LL2 晕轨道穿越比经平动点穿越多一维设计自由度（晕轨道相位），发射窗口更多，但能量更高、消耗更大。LL2 晕轨道穿越用于构造 WSB 转移时，窗口由太阳相位 β 与晕轨道相位 τ 张成。
+- 晕轨道穿越（徐明 2010） \cite{XuMingDiYueDiNengZhuanYiDeFaShengTiaoJianJiGuiJiGouZao2010}：经 LL1/LL2 晕轨道穿越比经平动点穿越多一维设计自由度（晕轨道相位），[发射窗口（Launch Window）](/glossary/fundamentals/launch-window/)更多，但能量更高、消耗更大。LL2 晕轨道穿越用于构造 WSB 转移时，窗口由太阳相位 β 与晕轨道相位 τ 张成。
 - 捕获段（Zanzottera 2011） \cite{zanzotteraLowenergyEarthtohaloTransfers2011}：两段式低能转移的地月段：利用目标 L2 晕轨道稳定流形的外部分支，从晕轨道向后积分至截面（正演即自然漂入），描述自然衰减进入目标晕轨道的过程。
 - 交会与相位调整（Bucchioni 2023） \cite{bucchioniPhasingRectilinearHalo2023}：比较 Butterfly 族停泊、halo 族停泊、直接相位调整三种策略，无显著最优。安全做法是瞄准目标轨道的不稳定流形而非轨道本身，交会在远月点附近进行。
 - Halo2GEO（Patel 2024）：L1 晕轨道经流形入轨加一次脉冲转入 GEO 的连接轨道，全程约 23 天，是地月空间态势感知语境下的假想被监视目标轨道。

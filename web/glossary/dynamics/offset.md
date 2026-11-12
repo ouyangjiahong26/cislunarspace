@@ -4,7 +4,7 @@ description: 描述扰动DRO相对于理想DRO偏离程度的参数。在给定�
 keywords: 偏移量, Offset, 轨道动力学, 控制理论, 数值仿真
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-07-31
+lastUpdated: 2026-11-12
 wechatShare:
   title: 偏移量（Offset）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,9 @@ twitter:
   description: 描述扰动DRO相对于理想DRO偏离程度的参数。在给定任务寿命内，通过比较两种轨道与坐标轴的截集之差的平方和来计算，用于确定长期DRO的发射窗口。
   image: /logo.png
 permalink: /glossary/dynamics/offset/
+related:
+  - ref: fundamentals/launch-window
+    relation: related
 ---
 
 # 偏移量（Offset）
@@ -38,6 +41,7 @@ permalink: /glossary/dynamics/offset/
 
 ## 相关概念
 
+- [发射窗口（Launch Window）](/glossary/fundamentals/launch-window/)
 - 遭遇区域（Encounter Region）
 - [相对论效应修正（Relativistic Correction）](/glossary/fundamentals/orbital-perturbations/)
 - [直接飞越转移（Direct Fly-By Transfer, DFBT）](/glossary/dynamics/cislunar-transfer-design-elements/)
