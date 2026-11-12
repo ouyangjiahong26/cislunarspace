@@ -70,7 +70,7 @@ related:
 
 ## 星历模型下的实现
 
-星历模型下没有严格闭合的解，拟周期 DRO 由分段轨迹拼接求得。在轨道上取拼接点，先做第一层修正保证位置连续，允许段间速度跳变，再做第二层修正调整拼接点位置与飞行时间以消除速度不连续，两层交替迭代直到速度不连续小于阈值 \cite{chenCalculatingQuasiperiodicDistant2024}。方法本身见[微分修正与打靶法](/glossary/dynamics/differential-correction/)。
+星历模型下没有严格闭合的解，拟周期 DRO 由分段轨迹拼接求得。在轨道上取拼接点，先做第一层修正保证位置连续，允许段间速度跳变，再做第二层修正调整拼接点位置与飞行时间以消除速度不连续，两层交替迭代直到速度不连续小于阈值 \cite{chenCalculatingQuasiperiodicDistant2024}。方法本身见[两级微分修正](/glossary/dynamics/two-level-differential-correction/)。
 
 拼接点通常按等时间间隔取，DRO 状态随振幅变化大，等间隔对多数轨道并非最优。陈昱桔等用差分进化先搜索拼接点位置，再执行两级修正。期刊算例为 15 个周期约一年、60 个拼接点，自适应方法耗时 623.01 s、轨道闭合差距 40,462.98 km，传统等时间间隔方法耗时 1,629.87 s、差距 50,323.93 km。单周期约 25 天的算例中，自适应方法耗时 23.65 s、差距 15,321.01 km，传统方法为 24.93 s 与 16,172.74 km \cite{chenCalculatingQuasiperiodicDistant2024}。
 
@@ -90,4 +90,5 @@ related:
 - [庞加莱截面（Poincaré Section）](/glossary/dynamics/poincare-section/)
 - [黏附区（Sticky Region）](/glossary/dynamics/sticky-region/)
 - [GMOS 算法（GMOS Algorithm）](/glossary/dynamics/gmos-algorithm/)
+- [两级微分修正（Two-Level Differential Correction）](/glossary/dynamics/two-level-differential-correction/)
 - [准周期轨道（Quasi-Periodic Orbit, QPO）](/glossary/orbits/qpo/)

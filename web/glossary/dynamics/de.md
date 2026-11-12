@@ -4,7 +4,7 @@ description: 一种基于群体差异进化的全局优化算法，在此文中�
 keywords: 差分进化算法, Differential Evolution, DE, 地月空间, cislunar
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-07-31
+lastUpdated: 2026-11-12
 wechatShare:
   title: 差分进化算法（Differential Evolution）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -42,3 +42,4 @@ permalink: /glossary/dynamics/de/
 - 状态转移矩阵（State Transition Matrix）
 - 六自由度（Six-Degree-of-Freedom）
 - [高斯伪谱法（Gauss Pseudospectral Method）](/glossary/dynamics/pseudospectral-method/)
+- [两级微分修正（Two-Level Differential Correction）](/glossary/dynamics/two-level-differential-correction/)

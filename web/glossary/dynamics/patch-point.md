@@ -1,10 +1,10 @@
 ---
 title: 拼接点（Patch Point）
 description: 多重打靶轨迹分段点：相邻子弧的状态连续性在此处约束，其数量与位置直接决定收敛速度与精度。覆盖固定/变时间拼接、自适应选取策略、异系统（日地/地月）流形拼接的交点角色，以及从 CR3BP 过渡到星历模型时的工程权衡。
-keywords: 拼接点, Patch Point, 多重打靶, 微分修正, 轨迹拼接, 二级微分修正, 自适应选取, 地月空间
+keywords: 拼接点, Patch Point, 多重打靶, 微分修正, 轨迹拼接, 两级微分修正, 自适应选取, 地月空间
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-12
 wechatShare:
   title: 拼接点（Patch Point）详解
   desc: 多重打靶轨迹分段的几何/算法连接点，决定收敛速度与精度。
@@ -30,17 +30,13 @@ permalink: /glossary/dynamics/patch-point/
 
 ## 定义
 
-拼接点（patch point，又称 splicing point、connection point）是在[多重打靶](/glossary/dynamics/differential-correction/)和两级[微分修正](/glossary/dynamics/differential-correction/)中将长弧段轨迹切分为若干子弧的连接节点。在每一点处相邻子弧必须满足位置和速度的连续性约束，这些约束构成微分修正的自由变量/约束方程体系中的等式约束，其雅可比矩阵对应段的[状态转移矩阵](/glossary/fundamentals/stm/)的分量，见 §3.4\cite{muralidharanStretchingDirectionsCislunar2021}。
+拼接点（patch point，又称 splicing point、connection point）是在[多重打靶](/glossary/dynamics/differential-correction/)和[两级微分修正](/glossary/dynamics/two-level-differential-correction/)中将长弧段轨迹切分为若干子弧的连接节点。在每一点处相邻子弧必须满足位置和速度的连续性约束，这些约束构成微分修正的自由变量/约束方程体系中的等式约束，其雅可比矩阵对应段的[状态转移矩阵](/glossary/fundamentals/stm/)的分量，见 §3.4\cite{muralidharanStretchingDirectionsCislunar2021}。
 
 概念上，拼接点是多重打靶化整为零的几何体现：本来一条从初态到终态的完整轨迹需要单步打靶一次性求解，STM 在长弧与高敏感区域累积误差，收敛域极窄。引入拼接点后，每个子弧的 STM 只在自己的小段上工作，条件良态、初猜容错扩大，代价是需要联立求解 $6n$ 维的自由变量向量（每点 6 状态 × $n$ 个点）。
 
 ## 在两级微分修正中的角色
 
-Howell 和 Pernicka 的两级修正算法因拼接点而得名\cite{howell1987numerical}，两级指的就是拼接点处先后处理位置连续性和速度连续性的两层嵌套迭代：
-
-- 内层：固定各拼接点位置，只修正各点速度，消除每段终点与下一拼接点之间的位置不连续。
-
-- 外层：调整各拼接点的位置与各段飞行时间，消除速度不连续。
+Howell 与 Pernicka 的两级修正算法因拼接点而得名\cite{howell1987numerical}，两级指拼接点处先后处理位置连续性与速度连续性的两层嵌套迭代。第一层固定各拼接点位置，修正各段初速度与到达时间，消除每段终点与下一拼接点之间的位置不连续。第二层调整各拼接点位置与各段飞行时间，消除速度不连续。完整流程与收敛阈值见[两级微分修正](/glossary/dynamics/two-level-differential-correction/)。
 
 准周期轨道（Lissajous 轨迹）虽不严格闭合，但只要拼接点数量足够、连续条件满足，就可构造出任意长的连续轨迹。算法在 1987 年后经 Howell 和 Pernicka 在 1990 年和 1993 年将拼接点策略扩展到星历模型，至今仍是 CR3BP 解向高保真星历模型过渡的核心工具。
 
@@ -65,6 +61,8 @@ Howell 和 Pernicka 的两级修正算法因拼接点而得名\cite{howell1987nu
 ## 相关概念
 
 - [微分修正与打靶法](/glossary/dynamics/differential-correction/)
+
+- [两级微分修正（Two-Level Differential Correction）](/glossary/dynamics/two-level-differential-correction/)
 
 - [圆型限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
 
