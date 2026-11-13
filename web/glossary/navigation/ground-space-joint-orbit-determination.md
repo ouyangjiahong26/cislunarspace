@@ -4,7 +4,7 @@ description: 同时使用地面测站观测与天基观测解算航天器轨道�
 keywords: 星地联合定轨, Ground-Space Joint Orbit Determination, 联合定轨, 星间链路, 地面测站, 精密定轨, 导航
 author: 天疆说
 date: 2026-11-12
-lastUpdated: 2026-11-12
+lastUpdated: 2026-11-13
 wechatShare:
   title: 星地联合定轨（Ground-Space Joint Orbit Determination）
   desc: 地面测站与天基观测联合解算轨道的定轨方式。
@@ -36,6 +36,8 @@ related:
   - ref: navigation/orbital-amplitude
     relation: related
   - ref: navigation/close-range-rendezvous
+    relation: related
+  - ref: navigation/reduced-dynamic-orbit-determination
     relation: related
   - ref: navigation/orbit-improvement
     relation: related
@@ -77,3 +79,4 @@ related:
 - [秩亏（Deficient Rank）](/glossary/navigation/deficient-rank/)
 - [轨道振幅（Orbital Amplitude）](/glossary/navigation/orbital-amplitude/)
 - [近距离逼近（Close-Range Rendezvous）](/glossary/navigation/close-range-rendezvous/)
+- [简化动力学法定轨（Reduced-Dynamic Orbit Determination）](/glossary/navigation/reduced-dynamic-orbit-determination/)

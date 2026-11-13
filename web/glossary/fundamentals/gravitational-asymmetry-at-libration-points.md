@@ -4,7 +4,7 @@ description: 地月三体系统中，平动点附近区域的引力场不具备�
 keywords: 平动点引力不对称, Gravitational Asymmetry at Libration Points, 基础概念, 坐标系, 轨道根数, 物理量
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-12
+lastUpdated: 2026-11-13
 wechatShare:
   title: 平动点引力不对称
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -41,7 +41,7 @@ permalink: /glossary/fundamentals/gravitational-asymmetry-at-libration-points/
 
 ## 相关概念
 
-- 简化动力学法定轨（Simplified Dynamic Orbit Determination）
+- [简化动力学法定轨（Reduced-Dynamic Orbit Determination）](/glossary/navigation/reduced-dynamic-orbit-determination/)
 - [流形传播（Manifold Propagation）](/glossary/dynamics/invariant-manifold/)
 - [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
 - 地平线光学导航（Horizon-Based Optical Navigation）

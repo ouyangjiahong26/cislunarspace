@@ -4,7 +4,7 @@ description: 考虑模型参数与初始状态量随机分布的批量统计仿�
 keywords: 蒙特卡洛打靶仿真, Monte Carlo Shooting Simulation, 其他, 工具, 方法
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-13
 wechatShare:
   title: 蒙特卡洛打靶仿真（Monte Carlo Shooting Simulation）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -39,7 +39,7 @@ permalink: /glossary/other/monte-carlo-shooting-simulation/
 
 ## 相关概念
 
-- 简化动力学法定轨（Simplified Dynamic Orbit Determination）
+- [简化动力学法定轨（Reduced-Dynamic Orbit Determination）](/glossary/navigation/reduced-dynamic-orbit-determination/)
 - 地平线光学导航（Horizon-Based Optical Navigation）
 - 集中式扩展卡尔曼滤波（Centralized Extended Kalman Filter）
 - 动力显式制导（Powered Explicit Guidance, PEG）
