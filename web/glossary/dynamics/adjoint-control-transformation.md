@@ -38,7 +38,6 @@ permalink: /glossary/dynamics/adjoint-control-transformation/
 
 ## 相关概念
 
-- 贝叶斯压缩感知（Bayesian Compressive Sensing）
 - 达尔文-拉道关系（Darwin-Radau Relation）
 - [Lyapunov轨道（Lyapunov Orbit）](/glossary/orbits/lyapunov-orbit/)
 - 状态转移矩阵（State Transition Matrix）
