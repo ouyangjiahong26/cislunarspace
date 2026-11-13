@@ -4,7 +4,7 @@ description: 以初轨或先验轨道为起点，联合跟踪观测与动力学�
 keywords: 轨道改进, Orbit Improvement, 定轨, 精密定轨, 观测残差, 最小二乘, 法方程, 数据权重, navigation
 author: 天疆说
 date: 2026-11-12
-lastUpdated: 2026-11-12
+lastUpdated: 2026-11-13
 wechatShare:
   title: 轨道改进（Orbit Improvement）
   desc: 用观测残差最小化把初轨精化为精密轨道的估计过程。
@@ -38,6 +38,8 @@ related:
   - ref: navigation/ekf
     relation: related
   - ref: navigation/laod
+    relation: related
+  - ref: navigation/kinematic-orbit-determination
     relation: related
 ---
 
@@ -108,3 +110,4 @@ $$\left(\sum_k \mathbf{H}_k^{\mathsf T}\mathbf{W}_k\mathbf{H}_k\right)\delta\mat
 - [微分修正与打靶法](/glossary/dynamics/differential-correction/)
 - [扩展卡尔曼滤波（Extended Kalman Filter）](/glossary/navigation/ekf/)
 - [联合自主定轨](/glossary/navigation/laod/)
+- [运动学法定轨（Kinematic Orbit Determination）](/glossary/navigation/kinematic-orbit-determination/)

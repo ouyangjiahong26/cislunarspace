@@ -41,6 +41,8 @@ related:
     relation: related
   - ref: navigation/orbit-improvement
     relation: related
+  - ref: navigation/kinematic-orbit-determination
+    relation: related
 ---
 
 # 星地联合定轨（Ground-Space Joint Orbit Determination）
@@ -80,3 +82,4 @@ related:
 - [轨道振幅（Orbital Amplitude）](/glossary/navigation/orbital-amplitude/)
 - [近距离逼近（Close-Range Rendezvous）](/glossary/navigation/close-range-rendezvous/)
 - [简化动力学法定轨（Reduced-Dynamic Orbit Determination）](/glossary/navigation/reduced-dynamic-orbit-determination/)
+- [运动学法定轨（Kinematic Orbit Determination）](/glossary/navigation/kinematic-orbit-determination/)

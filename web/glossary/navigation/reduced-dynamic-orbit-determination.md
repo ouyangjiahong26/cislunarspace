@@ -33,6 +33,8 @@ related:
     relation: related
   - ref: navigation/dilution-of-precision
     relation: related
+  - ref: navigation/kinematic-orbit-determination
+    relation: related
 ---
 
 # 简化动力学法定轨（Reduced-Dynamic Orbit Determination）
@@ -68,3 +70,4 @@ related:
 - [动力学统计定轨（Dynamics-Based Statistical Orbit Determination）](/glossary/observation/dynamics-based-statistical-orbit-determination/)
 - [星地联合定轨（Ground-Space Joint Orbit Determination）](/glossary/navigation/ground-space-joint-orbit-determination/)
 - [精度衰减因子（Dilution of Precision, DOP）](/glossary/navigation/dilution-of-precision/)
+- [运动学法定轨（Kinematic Orbit Determination）](/glossary/navigation/kinematic-orbit-determination/)
