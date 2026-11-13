@@ -1,6 +1,21 @@
 @import './vars.scss';
 @import './animations.scss';
 
+/* ---- 自托管 Noto Sans SC 可变字重子集（当前 4018 码点，859 KB，
+   SIL OFL 1.1，许可证 OFL.txt 随字体目录发布）----
+   由 scripts/gen-font-subset.sh 从 google/fonts 固定 commit 按全站字符集
+   （含 ref.bib 与参考文献生成物）重建，正文出现子集外字符时回退系统字
+   体，扩字后重跑脚本。font-display swap：先渲染系统字体，子集加载完成
+   后替换，中文不白屏。preload 见 config.ts head：实测无 preload 会把
+   LCP 推迟到 12 s 以上，有 preload 为 2.1 s（模拟慢速网络）。 */
+@font-face {
+  font-family: 'Noto Sans SC';
+  src: url('/fonts/NotoSansSC-Var.woff2') format('woff2');
+  font-weight: 100 900;
+  font-style: normal;
+  font-display: swap;
+}
+
 // ============================================
 // Markdown 正文区：随侧栏开关、视口与右侧目录自适应宽度
 // ============================================
@@ -53,6 +68,8 @@
 /* ---- 全局背景 ---- */
 body {
   font-family: var(--font-family);
+  /* 全局基线行高：中文正文 1.75，覆盖各组件未显式声明的场景 */
+  line-height: 1.75;
   background: var(--vp-c-bg) !important;
   min-height: 100vh;
 }
@@ -364,13 +381,16 @@ h6 {
 [vp-content] h6 {
   font-family: var(--font-family);
   color: var(--vp-c-text);
+  /* 标题行高：中文长标题换行时不挤压 */
+  line-height: 1.35;
   scroll-margin-top: calc(var(--navbar-height) + 1rem);
 }
 
 [vp-content] h1 {
   font-size: 2rem;
   font-weight: 700;
-  letter-spacing: -0.02em;
+  /* 中英混排标题不做负字距，汉字间以 0 为准 */
+  letter-spacing: 0;
   border-bottom: 2px solid var(--vp-c-divider);
   padding-bottom: 0.5rem;
 }
@@ -419,6 +439,7 @@ h6 {
 [vp-content] p {
   line-height: 1.8;
   color: var(--vp-c-text);
+  margin: 0.75em 0;
 }
 
 /* ---- 引用块 ---- */
@@ -639,16 +660,16 @@ h6 {
 }
 
 .custom-container.warning {
-  border-color: #f59e0b;
+  border-color: var(--c-warning);
   background: rgb(245 158 11 / 6%);
 }
 
 .custom-container.warning .custom-container-title {
-  color: #d97706;
+  color: var(--c-warning);
 }
 
 .custom-container.danger {
-  border-color: #ef4444;
+  border-color: var(--c-danger);
   background: rgb(239 68 68 / 6%);
 }
 
@@ -742,6 +763,26 @@ h6 {
 
   [vp-content] h3 {
     font-size: 1.2rem;
+  }
+}
+
+/* ---- 超小屏（≤375px）：标题与页边距进一步收紧 ---- */
+@media (max-width: 375px) {
+  [vp-content] h1 {
+    font-size: 1.6rem;
+  }
+
+  [vp-content] h2 {
+    font-size: 1.3rem;
+  }
+
+  [vp-content] h3 {
+    font-size: 1.15rem;
+  }
+
+  .vp-theme-container .vp-page > [vp-content] {
+    /* 55 行的 clamp 下限即 1rem，此处取 0.75rem 才是真收紧 */
+    padding-inline: 0.75rem;
   }
 }
 
