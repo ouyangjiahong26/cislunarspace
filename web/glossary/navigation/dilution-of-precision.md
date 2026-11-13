@@ -4,7 +4,7 @@ description: 卫星导航定位中衡量观测卫星空间几何构型对定位�
 keywords: 精度衰减因子, 精度因子, Dilution of Precision, DOP, 几何精度因子, GDOP, 位置精度因子, PDOP, 导航, 星座覆盖
 author: 天疆说
 date: 2026-11-12
-lastUpdated: 2026-11-12
+lastUpdated: 2026-11-13
 wechatShare:
   title: 精度衰减因子（Dilution of Precision, DOP）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -49,6 +49,8 @@ related:
   - ref: navigation/lgps
     relation: related
   - ref: navigation/pnt
+    relation: related
+  - ref: navigation/reduced-dynamic-orbit-determination
     relation: related
 ---
 
@@ -103,3 +105,4 @@ $$\mathrm{HDOP}=\sqrt{q_{EE}+q_{NN}}, \qquad \mathrm{VDOP}=\sqrt{q_{UU}}.$$
 - [月球全球定位系统（Lunar Global Positioning System, LGPS）](/glossary/navigation/lgps/)
 - [定位导航授时（Positioning, Navigation and Timing, PNT）](/glossary/navigation/pnt/)
 - [星间测距（Inter-Satellite Ranging）](/glossary/navigation/inter-satellite-ranging/)
+- [简化动力学法定轨（Reduced-Dynamic Orbit Determination）](/glossary/navigation/reduced-dynamic-orbit-determination/)

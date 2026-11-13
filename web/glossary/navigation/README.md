@@ -4,7 +4,7 @@ description: 导航、制导与控制，含导航星座、测量体制与自主�
 keywords: 术语词典, 导航技术与系统, navigation
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-11-12
+lastUpdated: 2026-11-13
 permalink: /glossary/navigation/
 wechatShare:
   title: 地月空间术语词典：导航技术与系统
@@ -95,3 +95,4 @@ wechatShare:
 - [轨道改进（Orbit Improvement）](/glossary/navigation/orbit-improvement/)
 - [精度衰减因子（Dilution of Precision, DOP）](/glossary/navigation/dilution-of-precision/)
 - [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
+- [简化动力学法定轨（Reduced-Dynamic Orbit Determination）](/glossary/navigation/reduced-dynamic-orbit-determination/)
