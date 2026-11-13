@@ -4,7 +4,7 @@ description: 针对特定观测目标设计的星座，如用于地球极区或�
 keywords: 观测星座, Observation Constellation, 天文观测, 射电天文, 光学导航
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-13
 wechatShare:
   title: 观测星座（Observation Constellation）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -38,7 +38,7 @@ permalink: /glossary/observation/observation-constellation/
 
 ## 相关概念
 
-- 月基低频射电天文观测（Lunar-Based Low-Frequency Radio Astronomical Observation）
+- [月基低频射电天文观测（Lunar-Based Low-Frequency Radio Astronomy）](/glossary/observation/lunar-based-low-frequency-radio-astronomy/)
 - [Kordylewski云（Kordylewski Clouds）](/glossary/observation/kordylewski-clouds/)
 - 视场角（Field of View）
 - 观测精度（Observation Accuracy）

@@ -4,7 +4,7 @@ description: 1961年Kordylewski报告的在L5点附近发现的暗淡云状卫�
 keywords: Kordylewski云, Kordylewski Clouds, 天文观测, 射电天文, 光学导航
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-13
 wechatShare:
   title: Kordylewski云（Kordylewski Clouds）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -38,7 +38,7 @@ permalink: /glossary/observation/kordylewski-clouds/
 
 ## 相关概念
 
-- 月基低频射电天文观测（Lunar-Based Low-Frequency Radio Astronomical Observation）
+- [月基低频射电天文观测（Lunar-Based Low-Frequency Radio Astronomy）](/glossary/observation/lunar-based-low-frequency-radio-astronomy/)
 - 视场角（Field of View）
 - [观测星座（Observation Constellation）](/glossary/observation/observation-constellation/)
 - 观测精度（Observation Accuracy）
