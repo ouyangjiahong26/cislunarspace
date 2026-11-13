@@ -40,7 +40,7 @@ permalink: /glossary/dynamics/initial-guess/
 
 - 最小范数解（Minimum Norm Solution）
 - 刚体动力学（Rigid Body Dynamics）
-- 变长设计空间（Variable-Size Design Space, VSDS）
+- [变长设计空间（Variable-Size Design Space, VSDS）](/glossary/fundamentals/variable-size-design-space/)
 - 分析梯度（Analytical Gradient）
 
 ## 参考文献
