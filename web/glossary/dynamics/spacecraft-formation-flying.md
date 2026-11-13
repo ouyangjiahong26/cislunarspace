@@ -33,6 +33,8 @@ related:
     relation: related
   - ref: orbits/formation-flight
     relation: related
+  - ref: dynamics/plume-impingement
+    relation: related
 ---
 # 航天器编队飞行（Spacecraft Formation Flying）
 
@@ -60,7 +62,7 @@ Marchand 和 Howell 按相对构型在哪个参考系中定义，将编队分为
 
 ## 按尺度分类
 
-- 极近距离编队（ultra-close formation）：间距百米以内。对相对感知精度和毫牛级推力要求极高。传统化学/电推进因羽流污染邻近航天器问题不适用。库仑力编队（通过给航天器充电产生库仑力）已被研究为候选技术。
+- 极近距离编队（ultra-close formation）：间距百米以内。对相对感知精度和毫牛级推力要求极高。传统化学/电推进因[羽流污染](/glossary/dynamics/plume-impingement/)邻近航天器问题不适用。库仑力编队（通过给航天器充电产生库仑力）已被研究为候选技术。
 
 - 近距编队：千米量级，是平动点干涉测量任务（TPF、Darwin、MAXIM等）的典型编队尺度。可利用光学或射频相对导航实现厘米至米级相对定位。
 
@@ -98,7 +100,7 @@ Barden 与 Howell 在 1998 年以及 Barden、Howell 与 Lo 在 1996 年的工�
 
 - 重构（reconfiguration）：副星在编队内从一点移至另一点。安全转移编队（safe transfer formation）用解析设计的参考轨迹保证转移过程中副星与主星始终维持安全距离，相比最优控制结构更简单、工程实用性更强。
 
-- 极近距离控制：百米以下尺度，羽流污染是关键约束。库仑力或微电推进为候选技术。
+- 极近距离控制：百米以下尺度，[羽流污染](/glossary/dynamics/plume-impingement/)是关键约束。库仑力或微电推进为候选技术。
 
 ## 平动点编队的特殊性
 
@@ -139,3 +141,5 @@ Barden 与 Howell 在 1998 年以及 Barden、Howell 与 Lo 在 1996 年的工�
 - [几何构型不变量（Geometric Configuration Invariant）](/glossary/dynamics/geometric-configuration-invariant/)
 
 - [编队飞行（Formation Flight）](/glossary/orbits/formation-flight/)
+
+- [羽流冲击（Plume Impingement）](/glossary/dynamics/plume-impingement/)

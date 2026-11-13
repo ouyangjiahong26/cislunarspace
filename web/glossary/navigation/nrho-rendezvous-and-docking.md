@@ -4,7 +4,7 @@ description: 从地球轨道或其他位置出发，与运行在近直线晕轨�
 keywords: 近直线晕轨道交会对接, NRHO Rendezvous and Docking, 导航, 定轨, 制导, 滤波器
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-12
+lastUpdated: 2026-11-13
 wechatShare:
   title: 近直线晕轨道交会对接（NRHO Rendezvous and Docking）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -26,6 +26,8 @@ related:
   - ref: orbits/llo
     relation: related
   - ref: navigation/rendezvous-interoperability-standard
+    relation: related
+  - ref: dynamics/plume-impingement
     relation: related
 ---
 
@@ -53,3 +55,4 @@ related:
 - [Halo轨道插入（Halo Orbit Insertion, HOI）](/glossary/orbits/hoi/)
 - [被动安全（Passive Safety）](/glossary/navigation/passive-safety/)
 - [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
+- [羽流冲击（Plume Impingement）](/glossary/dynamics/plume-impingement/)
