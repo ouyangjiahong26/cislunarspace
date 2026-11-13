@@ -39,6 +39,7 @@ wechatShare:
 - [动态参考目录](/glossary/fundamentals/dynamic-reference-catalog/)
 - [变分方程](/glossary/fundamentals/variational-equation/)
 - [变比冲发动机](/glossary/fundamentals/vsi/)
+- [变长设计空间（Variable-Size Design Space, VSDS）](/glossary/fundamentals/variable-size-design-space/)
 - [后牛顿参数](/glossary/fundamentals/gamma/)
 - [吻切轨道根数](/glossary/fundamentals/osculating-orbital-elements/)
 - [增广状态向量](/glossary/fundamentals/augmented-state-vector/)

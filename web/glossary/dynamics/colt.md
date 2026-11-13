@@ -39,7 +39,7 @@ permalink: /glossary/dynamics/colt/
 ## 相关概念
 
 - [隐藏基因遗传算法（Hidden-Genes Genetic Algorithm, HGGA）](/glossary/fundamentals/hidden-genes-genetic-algorithm/)
-- 变长设计空间（Variable-Size Design Space, VSDS）
+- [变长设计空间（Variable-Size Design Space, VSDS）](/glossary/fundamentals/variable-size-design-space/)
 - [驻留维持（Station-Keeping）](/glossary/dynamics/station-keeping/)
 - 目标点法（Target Point Method）
 
