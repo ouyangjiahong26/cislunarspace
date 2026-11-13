@@ -4,7 +4,7 @@ description: 实际推力输出相对于指令推力的偏差。产生原因包�
 keywords: 推进误差, Propulsion Error, 导航, 定位, 测控
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-13
 wechatShare:
   title: 推进误差（Propulsion Error）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -40,7 +40,6 @@ permalink: /glossary/navigation/propulsion-error/
 
 ## 相关概念
 
-- 简化运动学法定轨（Simplified Kinematic Orbit Determination）
 - 延迟量测融合（Delayed Measurement Fusion）
 - 近程导航（Proximity Navigation）
 - 速度增益制导（Velocity-to-be-Gained Guidance）

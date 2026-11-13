@@ -4,7 +4,7 @@ description: 将非线性系统的状态方程和量测方程在当前估计点�
 keywords: 扩展卡尔曼滤波, Extended Kalman Filter, EKF, navigation
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-12
+lastUpdated: 2026-11-13
 wechatShare:
   title: 扩展卡尔曼滤波（Extended Kalman Filter）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -24,6 +24,8 @@ related:
   - ref: navigation/vlbi
     relation: related
   - ref: navigation/orbit-improvement
+    relation: related
+  - ref: navigation/kinematic-orbit-determination
     relation: related
 ---
 
@@ -46,3 +48,4 @@ related:
 - [精度衰减因子（Dilution of Precision, DOP）](/glossary/navigation/dilution-of-precision/)
 - [甚长基线干涉测量（Very Long Baseline Interferometry）](/glossary/navigation/vlbi/)
 - [深空网络（Deep Space Network）](/glossary/communication/deep-space-network/)
+- [运动学法定轨（Kinematic Orbit Determination）](/glossary/navigation/kinematic-orbit-determination/)

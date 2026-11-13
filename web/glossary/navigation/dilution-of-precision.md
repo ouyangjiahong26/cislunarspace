@@ -52,6 +52,8 @@ related:
     relation: related
   - ref: navigation/reduced-dynamic-orbit-determination
     relation: related
+  - ref: navigation/kinematic-orbit-determination
+    relation: related
 ---
 
 # 精度衰减因子（Dilution of Precision, DOP）
@@ -106,3 +108,4 @@ $$\mathrm{HDOP}=\sqrt{q_{EE}+q_{NN}}, \qquad \mathrm{VDOP}=\sqrt{q_{UU}}.$$
 - [定位导航授时（Positioning, Navigation and Timing, PNT）](/glossary/navigation/pnt/)
 - [星间测距（Inter-Satellite Ranging）](/glossary/navigation/inter-satellite-ranging/)
 - [简化动力学法定轨（Reduced-Dynamic Orbit Determination）](/glossary/navigation/reduced-dynamic-orbit-determination/)
+- [运动学法定轨（Kinematic Orbit Determination）](/glossary/navigation/kinematic-orbit-determination/)

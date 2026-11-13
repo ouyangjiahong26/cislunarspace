@@ -25,6 +25,8 @@ related:
     relation: related
   - ref: navigation/reduced-dynamic-orbit-determination
     relation: related
+  - ref: navigation/kinematic-orbit-determination
+    relation: related
 ---
 
 # 动力学统计定轨
@@ -49,3 +51,4 @@ related:
 - 轨道预报精度（Orbit Prediction Accuracy）
 - [天基测控站（Space-based Tracking Station）](/glossary/communication/space-based-tracking-station/)
 - [简化动力学法定轨（Reduced-Dynamic Orbit Determination）](/glossary/navigation/reduced-dynamic-orbit-determination/)
+- [运动学法定轨（Kinematic Orbit Determination）](/glossary/navigation/kinematic-orbit-determination/)

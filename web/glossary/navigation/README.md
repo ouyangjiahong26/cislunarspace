@@ -96,3 +96,4 @@ wechatShare:
 - [精度衰减因子（Dilution of Precision, DOP）](/glossary/navigation/dilution-of-precision/)
 - [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
 - [简化动力学法定轨（Reduced-Dynamic Orbit Determination）](/glossary/navigation/reduced-dynamic-orbit-determination/)
+- [运动学法定轨（Kinematic Orbit Determination）](/glossary/navigation/kinematic-orbit-determination/)

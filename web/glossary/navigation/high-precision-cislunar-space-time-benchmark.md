@@ -4,7 +4,7 @@ description: 为地月空间高精度导航定位提供统一时间和空间参�
 keywords: 高精度地月时空基准, High-Precision Cislunar Space-Time Benchmark, 导航, 定位, 测控
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-12
+lastUpdated: 2026-11-13
 wechatShare:
   title: 高精度地月时空基准
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -43,7 +43,6 @@ related:
 
 ## 相关概念
 
-- 简化运动学法定轨（Simplified Kinematic Orbit Determination）
 - 延迟量测融合（Delayed Measurement Fusion）
 - 近程导航（Proximity Navigation）
 - [定位导航授时（PNT）](/glossary/navigation/pnt/)
