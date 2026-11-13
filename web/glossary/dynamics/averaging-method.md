@@ -44,3 +44,4 @@ permalink: /glossary/dynamics/averaging-method/
 - 微分代数（Differential Algebra, DA）
 - 羽流冲击（Plume Impingement）
 - 动量积分（Momentum Integral, MI）
+- [汉森系数（Hansen Coefficients）](/glossary/fundamentals/hansen-coefficients/)

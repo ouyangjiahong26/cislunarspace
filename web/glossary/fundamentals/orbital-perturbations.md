@@ -27,6 +27,8 @@ related:
     relation: related
   - ref: other/heo
     relation: related
+  - ref: fundamentals/hansen-coefficients
+    relation: related
 ---
 
 # 轨道摄动（Orbital Perturbations）
@@ -184,6 +186,8 @@ $$
 
 - [中地球轨道（Medium Earth Orbit, MEO）](/glossary/other/meo/)
 - [高地球轨道（High Earth Orbit, HEO）](/glossary/other/heo/)
+
+- [汉森系数（Hansen Coefficients）](/glossary/fundamentals/hansen-coefficients/)
 
 ## 参考文献
 

@@ -23,6 +23,8 @@ permalink: /glossary/fundamentals/osculating-orbital-elements/
 related:
   - ref: fundamentals/apsidal-precession
     relation: related
+  - ref: fundamentals/hansen-coefficients
+    relation: related
 ---
 
 # 吻切轨道根数（Osculating Orbital Elements）
@@ -95,6 +97,8 @@ $$
 - [状态转移矩阵（STM）](/glossary/fundamentals/stm/)
 
 - [拱线进动（Precession of the Line of Apsides）](/glossary/fundamentals/apsidal-precession/)
+
+- [汉森系数（Hansen Coefficients）](/glossary/fundamentals/hansen-coefficients/)
 
 ## 参考文献
 

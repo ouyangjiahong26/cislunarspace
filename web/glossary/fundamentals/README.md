@@ -72,6 +72,7 @@ wechatShare:
 - [月面星下点轨迹](/glossary/fundamentals/lunar-sub-satellite-track/)
 - [松弛变量](/glossary/fundamentals/slack-variable/)
 - [概率密度函数变换法则](/glossary/fundamentals/pdf-transformation-rule/)
+- [汉森系数（Hansen Coefficients）](/glossary/fundamentals/hansen-coefficients/)
 - [洛伦兹收缩](/glossary/fundamentals/lorentz-contraction/)
 - [滑行弧](/glossary/fundamentals/coast-arc/)
 - [状态转移矩阵病态](/glossary/fundamentals/ill-conditioned-state-transition-matrix/)
