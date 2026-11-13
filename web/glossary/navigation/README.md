@@ -94,3 +94,4 @@ wechatShare:
 - [甚长基线干涉测量（Very Long Baseline Interferometry）](/glossary/navigation/vlbi/)
 - [轨道改进（Orbit Improvement）](/glossary/navigation/orbit-improvement/)
 - [精度衰减因子（Dilution of Precision, DOP）](/glossary/navigation/dilution-of-precision/)
+- [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)

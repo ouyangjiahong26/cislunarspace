@@ -4,7 +4,7 @@ description: 为把与另一空间物体的碰撞概率降到任务门限以下�
 keywords: 碰撞规避机动, Collision Avoidance Maneuver, CAM, 碰撞规避, 交会评估, 碰撞概率, 脉冲机动, 低推力, 地月空间
 author: 天疆说
 date: 2026-11-12
-lastUpdated: 2026-11-12
+lastUpdated: 2026-11-13
 wechatShare:
   title: 碰撞规避机动（Collision Avoidance Maneuver, CAM）
   desc: 交会预警后为降低碰撞概率执行的轨道机动，含触发判据、脉冲与低推力形式及地月空间约束。
@@ -42,6 +42,8 @@ related:
   - ref: dynamics/penalty-coefficient
     relation: related
   - ref: dynamics/scp
+    relation: related
+  - ref: navigation/proximity-operations
     relation: related
 ---
 
@@ -111,3 +113,4 @@ $$P_c=\int_{\lVert\delta\boldsymbol{r}\rVert\le R}p(\delta\boldsymbol{r})\,\math
 - [空间目标威胁评估（Space Threat Assessment）](/glossary/observation/space-threat-assessment/)
 - [罚系数（Penalty Coefficient）](/glossary/dynamics/penalty-coefficient/)
 - [序列凸规划（Successive Convex Programming）](/glossary/dynamics/scp/)
+- [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)

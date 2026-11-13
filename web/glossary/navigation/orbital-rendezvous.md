@@ -4,7 +4,7 @@ description: 两个或多个航天器在特定引力场中通过轨道机动消�
 keywords: 轨道交会, Orbital Rendezvous, 轨道机动, 相对导航, 空间交会对接
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-12
+lastUpdated: 2026-11-13
 wechatShare:
   title: 轨道交会（Orbital Rendezvous）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -16,6 +16,8 @@ related:
   - ref: navigation/rendezvous-interoperability-standard
     relation: related
   - ref: navigation/collision-avoidance-maneuver
+    relation: related
+  - ref: navigation/proximity-operations
     relation: related
 ---
 
@@ -48,6 +50,7 @@ related:
 - [被动安全（Passive Safety）](/glossary/navigation/passive-safety/)
 - [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
 - [碰撞规避机动（Collision Avoidance Maneuver, CAM）](/glossary/navigation/collision-avoidance-maneuver/)
+- [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
 
 ## 参考文献
 
