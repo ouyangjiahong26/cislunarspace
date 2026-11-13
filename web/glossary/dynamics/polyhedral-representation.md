@@ -38,7 +38,6 @@ permalink: /glossary/dynamics/polyhedral-representation/
 
 ## 相关概念
 
-- Lorillo稳定性准则（Lorillo Stability Criterion）
 - 稳定特征向量（Stable Eigenvector）
 - 月球飞越法（Lunar Fly-by Method）
 - 可达集（Reachability Set）
