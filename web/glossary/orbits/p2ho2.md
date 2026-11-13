@@ -4,7 +4,7 @@ description: 一种周期轨道家族，用于作为服务 hub，具体特性与
 keywords: P2HO2 轨道, P2HO2 Orbit, P2HO2, 轨道, 转移, 周期轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-13
 wechatShare:
   title: P2HO2 轨道（P2HO2 Orbit）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -40,5 +40,5 @@ permalink: /glossary/orbits/p2ho2/
 
 - 月球自由返回轨道（Lunar Free-Return Orbit, LFO）
 - [弱稳定边界弹道转移（Weak Stability Boundary-like Ballistic Transfer, WSB-like）](/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
-- 平面月球轨道（Planar Lunar Orbit, PLO）
+- [平面月球轨道（Planar Lunar Orbit）](/glossary/orbits/moon-centered-orbit/)
 - [低推力轨道转移（Low-thrust Orbit Transfer）](/glossary/orbits/low-thrust-orbit-transfer/)
