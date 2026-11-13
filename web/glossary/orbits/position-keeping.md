@@ -4,7 +4,7 @@ description: 使航天器维持在目标位置附近的轨道控制策略。文�
 keywords: 定点保持, Position-Keeping, 轨道设计, 转移轨道, 周期轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-13
 wechatShare:
   title: 定点保持（Position-Keeping）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,9 @@ twitter:
   description: 使航天器维持在目标位置附近的轨道控制策略。文中参照地球同步卫星的定位控制经验，采用东西控制（轨道横向推力修正半长轴）和南北控制（法向推力修正轨道倾角）相结合的方式，将探测器维持在三角平动点附近。10⁻⁵N量级的小推力即可实现5000天的定点保持 \cite{LiuLinDiYueXiZhongTanCeQiDingDianZaiSanJiaoPingDongDianFuJinDeWeiZhiPiaoYiJiQiKongZhiWenTi2008}。
   image: /logo.png
 permalink: /glossary/orbits/position-keeping/
+related:
+  - ref: navigation/proximity-operations
+    relation: related
 ---
 
 # 定点保持（Position-Keeping）
@@ -38,7 +41,7 @@ permalink: /glossary/orbits/position-keeping/
 
 ## 相关概念
 
-- 接近操作（Proximity Operations）
+- [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
 - [Lyapunov周期轨道（Lyapunov Periodic Orbit）](/glossary/orbits/lyapunov-orbit/)
 - 偏转角（Deflection Angle）
 - [双程测距求和组合（Summation Combination of Dual One-Way Ranging）](/glossary/navigation/bidirectional-inter-satellite-ranging/)

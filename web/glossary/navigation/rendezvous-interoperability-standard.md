@@ -4,7 +4,7 @@ description: 国际空间站伙伴机构制定的多边交会对接接口标准�
 keywords: 交会对接互操作标准, International Rendezvous System Interoperability Standards, IRSIS, 交会对接, 轨迹安全, 被动安全, 星间遥测, 相对导航, 二次状态确定, 地月空间
 author: 天疆说
 date: 2026-11-12
-lastUpdated: 2026-11-12
+lastUpdated: 2026-11-13
 wechatShare:
   title: 交会对接互操作标准（IRSIS）
   desc: 多边交会对接接口标准，统一阶段、安全区域、星间遥测与相对导航接口。
@@ -39,6 +39,8 @@ related:
     relation: related
   - ref: navigation/liaison-navigation
     relation: related
+  - ref: navigation/proximity-operations
+    relation: related
 ---
 
 # 交会对接互操作标准（IRSIS）
@@ -49,7 +51,7 @@ related:
 
 ## 定义
 
-交会对接互操作标准（International Rendezvous System Interoperability Standards, IRSIS）是国际空间站伙伴机构共同制定的一组接口标准，目标是让不同国家或商业机构研制的追踪航天器与目标航天器，在地月空间与深空载人任务中按统一的术语、阶段划分与安全判据协同完成交会、接近操作与对接\cite{internationalRendezvousSystemInteroperability2019}。标准只给出接口层面的共同设计参数，不规定接口背后的系统实现，具体任务要求仍由各自的接口控制文件定义。
+交会对接互操作标准（International Rendezvous System Interoperability Standards, IRSIS）是国际空间站伙伴机构共同制定的一组接口标准，目标是让不同国家或商业机构研制的追踪航天器与目标航天器，在地月空间与深空载人任务中按统一的术语、阶段划分与安全判据协同完成交会、[接近操作](/glossary/navigation/proximity-operations/)与对接\cite{internationalRendezvousSystemInteroperability2019}。标准只给出接口层面的共同设计参数，不规定接口背后的系统实现，具体任务要求仍由各自的接口控制文件定义。
 
 2019 年 3 月基线由多边协调委员会（Multilateral Coordination Board, MCB）负责构型控制，NASA 载人探索与运行任务部（Human Exploration and Operations Mission Directorate, HEOMD）承担配置管理。文件由 NASA、ESA、加拿大航天局与日本文部科学省签署，俄罗斯国家航天集团的签署栏在基线中标注为待签。本版聚焦地月空间任务，并作为后续深空任务的起点\cite{internationalRendezvousSystemInteroperability2019}。
 
@@ -91,3 +93,4 @@ Artemis 计划的 Gateway 与载人着陆系统来自多个伙伴，交会对接
 - [近直线晕轨道交会对接（NRHO Rendezvous and Docking）](/glossary/navigation/nrho-rendezvous-and-docking/)
 - [秩亏（Deficient Rank）](/glossary/navigation/deficient-rank/)
 - [联络导航（Liaison Navigation）](/glossary/navigation/liaison-navigation/)
+- [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)

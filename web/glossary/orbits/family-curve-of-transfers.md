@@ -4,7 +4,7 @@ description: 伪弧长延拓得到的完整转移解族，描述转移轨道随�
 keywords: 转移族曲线, Family Curve of Transfers, 轨道设计, 转移轨道, 周期轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-13
 wechatShare:
   title: 转移族曲线（Family Curve of Transfers）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,9 @@ twitter:
   description: 伪弧长延拓得到的完整转移解族，描述转移轨道随能量（雅克比常数）变化的整体特征，呈现局部最小值、局部最大值和拐点。
   image: /logo.png
 permalink: /glossary/orbits/family-curve-of-transfers/
+related:
+  - ref: navigation/proximity-operations
+    relation: related
 ---
 
 # 转移族曲线（Family Curve of Transfers）
@@ -38,6 +41,6 @@ permalink: /glossary/orbits/family-curve-of-transfers/
 
 ## 相关概念
 
-- 接近操作（Proximity Operations）
+- [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
 - [Lyapunov周期轨道（Lyapunov Periodic Orbit）](/glossary/orbits/lyapunov-orbit/)
 - 偏转角（Deflection Angle）

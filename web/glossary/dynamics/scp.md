@@ -4,7 +4,7 @@ description: 把非凸最优控制问题在参考解处逐次线性化、配合�
 keywords: 序列凸规划, Sequential Convex Programming, SCP, Successive Convexification, 凸优化, Convex Optimization, 二阶锥规划, SOCP, 信赖域, Trust Region, 损失无损凸化, Lossless Convexification, 虚拟控制, Virtual Control, 内点法, 动力下降制导, Powered Descent
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-12
+lastUpdated: 2026-11-13
 wechatShare:
   title: 序列凸规划（SCP）
   desc: 线性化、信赖域与无损凸化结合，把问题化为一串 SOCP 子问题：实时轨迹优化的核心工具。
@@ -101,7 +101,7 @@ Acikmese 和 Ploen 在 2007 年的关键 Lemma 证明：在一定条件下，松
 - 动力下降制导：火星/月球定点着陆是 SCP 的杀手锏应用：Acikmese & Ploen 的 lossless convexification 是为该问题量身定做，已用于 SpaceX Starship 的 on-board 实时规划\cite{Song2021}。
 - 低推力转移：日地/地月低推力多圈燃料最优转移，Wang & Grant 首次把 SCP 用于该类问题，Tang 和 Conway 则把间接法与序列凸规划结合起来求解同类问题\cite{tangFueloptimalLowthrustTrajectory2018}。Hofmann 和 Topputo 推广到行星际、配合 hp-Radau + bang-off-bang 加密。
 - 地月平动点转移：Halo 与 NRHO 之间的转移等高非线性区域，Kayama 等 2022 证明 SCP 在 CR3BP 邻域仍可收敛，但需推力延续法（从大加速度逐步降至任务推力）才能在低加速度下不出发散\cite{yukikayamaLowthrustTrajectoryDesign2022}。
-- 碰撞规避与交会：近场 RPO、被动安全交会，用 SCP 求解带凸化保持约束的转移\cite{elangoSuccessiveConvexificationPassivelysafe2025}。
+- 碰撞规避与交会：[近场 RPO](/glossary/navigation/proximity-operations/)、被动安全交会，用 SCP 求解带凸化保持约束的转移\cite{elangoSuccessiveConvexificationPassivelysafe2025}。
 
 ## 相关概念
 

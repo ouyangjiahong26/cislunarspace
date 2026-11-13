@@ -29,6 +29,8 @@ related:
     relation: related
   - ref: dynamics/plume-impingement
     relation: related
+  - ref: navigation/proximity-operations
+    relation: related
 ---
 
 # 近距离逼近（Close-Range Rendezvous）
@@ -56,3 +58,4 @@ related:
 - [被动安全（Passive Safety）](/glossary/navigation/passive-safety/)
 - [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
 - [羽流冲击（Plume Impingement）](/glossary/dynamics/plume-impingement/)
+- [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
