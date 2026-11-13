@@ -38,6 +38,4 @@ permalink: /glossary/dynamics/lagrange-dalembert-principle/
 
 ## 相关概念
 
-- 相对运动周期性条件（Periodicity Conditions in Relative Orbital Motion）
-- 能量耗散法（Energy Dissipation Method）
 - [不稳定流形（Unstable Manifold）](/glossary/dynamics/invariant-manifold/)
