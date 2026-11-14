@@ -4,7 +4,7 @@ description: 连续动力系统相空间中用于降维与可视化的低维子�
 keywords: 庞加莱截面, Poincaré Section, Surface of Section, SOS, 相空间降维, 雅可比常数, 近星点截面, 平动点轨道, 不变流形, 庞加莱搜索面, 天基态势感知, 共振轨道, 横向性, 地月空间
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-12
+lastUpdated: 2026-11-14
 wechatShare:
   title: 庞加莱截面（Poincaré Section / Surface of Section）
   desc: 连续动力系统相空间的低维子流形。与雅可比常数联用降维 2 维，共振轨道在截面上呈多点循环。
@@ -20,6 +20,12 @@ twitter:
   description: 连续动力系统相空间中用于降维与可视化的低维子流形。与雅可比常数等能量积分联用可将 CR3BP 等保守系统的有效维数降低 2 维。覆盖位置超平面、事件型截面与伪弧长超平面等构造，说明 m:n 共振轨道在近星点截面上的 m 点循环，并以横向性解释固定坐标截面为何在流形图上出现断点。应用于平动点轨道族辨识、转移初值筛选、天基态势感知搜索面。
   image: /logo.png
 permalink: /glossary/dynamics/poincare-section/
+aliases:
+  - perigee Poincaré section
+  - perigee Poincare section
+  - perigee section
+  - 近地点截面
+  - 近地点庞加莱截面
 related:
   - ref: observation/space-threat-assessment
     relation: related
@@ -61,7 +67,7 @@ $$\Sigma = \{\mathbf{x}\mid \dot{\rho}=0,\ \ddot{\rho}>0\},\qquad \rho=\sqrt{(x-
 
 即探测器到指定主天体 $P_i$ 的距离取极小（$\dot{\rho}=0$）且径向加速度向外（$\ddot{\rho}>0$，确保是近星点而非远星点）。近星点截面的物理优势：穿越点的速度天然切向，是脉冲机动、月球借力窗口分析的最小能耗基线。对应的远星点截面取 $\ddot{\rho}<0$。Haapala 和 Howell 将其推广到空间问题，用以分类 transit 轨道、识别月球长期捕获轨道族\cite{villacConceptPeriapsisHills2004}。
 
-地月系、日地系、行星卫星系工程中常见的命名变体：近地点截面（perigee section，相对地球）、近月点截面（perilune section，相对月球）、近拱点截面（periapsis section，相对任意主天体）、远地点截面（apogee section）。这些只是中心天体不同的近/远星点截面，构造等价。
+地月系、日地系、行星卫星系工程中常见的命名变体：近地点截面（perigee section，相对地球，也写作近地点庞加莱截面 perigee Poincaré section）、近月点截面（perilune section，相对月球）、近拱点截面（periapsis section，相对任意主天体）、远地点截面（apogee section）。这些只是中心天体不同的近/远星点截面，构造等价。
 
 Kumar 等采用的近地点截面以地心密切平近点角 $\ell=0$ 定义，与按 $\dot\rho=0$ 定义的事件截面在二体极限下一致。平近点角随时间单调增加，轨道通常不与截面相切，横向性明显优于固定 $x$ 或 $y$ 平面，因此适合绘制共振轨道的不稳定流形与异宿连接\cite{kumarCislunarResonantTransport2026}。代价是截面不再是笛卡尔坐标平面，截面内需另取坐标，例如会合系近地点经度 $g$ 与半长轴 $a$，与 $x$-$\dot{x}$ 图不能逐点对应。近月区域地球引力不再主导，地心密切真近点角与平近点角可能反向，截面横向性在这一区域同样会退化。
 
