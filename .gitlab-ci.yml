@@ -19,7 +19,7 @@ lint:
     paths:
       - web/node_modules/
   script:
-    - bash scripts/test-prune-deploy-backups.sh
+    - bash scripts/test-prune-site-releases.sh
     - cd web
     - npm ci
     - npm run lint:md
