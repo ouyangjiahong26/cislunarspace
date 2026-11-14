@@ -11,6 +11,7 @@ SSH_TARGET="${CISLUNSPACE_SSH_TARGET:-jump}"
 REMOTE_ROOT="${CISLUNSPACE_REMOTE_ROOT:-/home/ubuntu/cislunarspace}"
 REMOTE_DIST="$REMOTE_ROOT/web/.vuepress/dist"
 SITE_ORIGIN="${CISLUNSPACE_SITE_ORIGIN:-https://cislunarspace.cn}"
+KEEP_BACKUPS="${CISLUNSPACE_KEEP_BACKUPS:-10}"
 RELEASE="$(date -u +%Y%m%dT%H%M%SZ)-$$"
 STAGING_DIST="${REMOTE_DIST}.deploy-${RELEASE}"
 BACKUP_DIST="${REMOTE_DIST}.bak-${RELEASE}"
@@ -32,6 +33,7 @@ usage() {
   CISLUNSPACE_SSH_TARGET    SSH 目标，默认 jump
   CISLUNSPACE_REMOTE_ROOT   服务器仓库目录，默认 /home/ubuntu/cislunarspace
   CISLUNSPACE_SITE_ORIGIN   公网站点地址，默认 https://cislunarspace.cn
+  CISLUNSPACE_KEEP_BACKUPS  每个备份前缀保留的最近数量，默认 10
 EOF
 }
 
@@ -60,6 +62,7 @@ done
 [[ "$REMOTE_ROOT" == /* && "$REMOTE_ROOT" != "/" ]] || fail 'REMOTE_ROOT 必须是非根目录的绝对路径'
 [[ "$REMOTE_ROOT" != *[[:space:]]* ]] || fail 'REMOTE_ROOT 不能包含空白字符'
 [[ "$SITE_ORIGIN" == http://* || "$SITE_ORIGIN" == https://* ]] || fail 'SITE_ORIGIN 必须是 HTTP 或 HTTPS 地址'
+[[ "$KEEP_BACKUPS" =~ ^[1-9][0-9]*$ ]] || fail 'CISLUNSPACE_KEEP_BACKUPS 必须是正整数'
 
 for command_name in ssh rsync curl node npm git; do
   command -v "$command_name" >/dev/null || fail "本机缺少命令：$command_name"
@@ -152,6 +155,10 @@ printf '[deploy] 已恢复上一版 dist\n'
 REMOTE
 }
 
+prune_backups() {
+  ssh -o BatchMode=yes "$SSH_TARGET" bash -s -- "$REMOTE_DIST" "$KEEP_BACKUPS" < "$SCRIPT_DIR/prune-deploy-backups.sh"
+}
+
 on_error() {
   local exit_code=$?
   trap - ERR
@@ -218,6 +225,11 @@ SWAPPED=1
 swap_dist
 validate_public
 SWAPPED=0
+
+log "清理旧备份，每个前缀保留最近 $KEEP_BACKUPS 个"
+if ! prune_backups; then
+  log '警告：清理旧备份失败，新版本已经发布'
+fi
 
 log '发布完成'
 log "上一版保留在 $BACKUP_DIST"
