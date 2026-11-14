@@ -27,7 +27,7 @@ glab 在 clone 内自动识别 origin。仓库外或报 404 时带全路径与�
 
 状态用 scoped 标签 `status::inbox`、`status::backlog`、`status::ready`、`status::in-progress`、`status::in-review`、`status::done`、`status::no-action`，同 scope 互斥，issue 任一时刻最多一个状态。优先级用 `priority::p0` 到 `priority::p3`，可不设。语义与流转规则见 CONTRIBUTING.md 的推进看板一节。分诊角色（needs-triage 等）到标签字符串的映射见 triage-labels.md，wontfix 角色就是 `status::no-action`，关闭前打上。
 
-## MR 作为分诊渠道
+## MR 作为请求渠道
 
 外部 MR 与 issue 走相同的标签和状态：
 
@@ -37,11 +37,28 @@ glab 在 clone 内自动识别 origin。仓库外或报 404 时带全路径与�
 
 GitLab 的 issue 与 MR 编号各自独立：`#42` 指 issue，`!42` 指 MR，不用猜编号空间。
 
+## bot 评审与 CI 读取契约
+
+`/merge-pr` 的预检与等待期用该技能自带的 `scripts/mr-status.js`、`scripts/mr-wait.js` 读取状态，参数从本节取值，不在模型回合里临时解析接口。
+
+- bot 用户名：`cislunarspace-bot`
+- 结论评论标题行：`## 结论`
+- 可合并判定词：`可以合并`
+- 阻塞判定词：`改掉`
+- 结论位置：`merge_requests/<iid>/notes` 中该 bot 发布的非系统评论。标题行是正文第一行非空内容，判定词取标题行之后的第一行非空内容，按子串包含匹配。多条结论评论取发布时间最新的一条。
+- 审批：`merge_requests/<iid>/approvals` 的 `approvals_required`、`approvals_left`。
+- MR 关联管线：`merge_requests/<iid>` 的 `head_pipeline.status`，不按分支查 `pipelines?ref=`。
+- 未解决会话：`merge_requests/<iid>/discussions` 中任一可解决评论未解决的会话数。
+
+脚本先判阻塞再判可合并，`改掉 1 条应改后可合并` 归为阻塞。契约不全时只输出新增评论原文，由用户判定结论。
+
 ## 合并
+
+合并方式：`squash`。`/merge-pr` 与 `/issue-pipeline` 先取调用参数，没给时读本行。本行缺失时用 `squash`，并在报告里注明取值来源。squash 合并后本地分支的提交不在 base 历史中，清理本地分支用 `git branch -D`。
 
 合并前确认 `detailed_merge_status` 为 `mergeable`（流水线通过后从 `ci_still_running` 变过去）。合并前还要等待 bot 审查结论，审查未完成时不要合并。结论可以合并时继续等流水线，结论为需要修改时先改再重推，不必等流水线。审查意见读 `merge_requests/<iid>/notes`，批准状态读 `merge_requests/<iid>/approvals`。
 
-glab 1.53 的 `mr update` 不接受 `--squash-message`，传入会报 usage 错误。该参数只在 `mr merge` 上生效，squash 提交信息要一次给全。标题与正文写成一条字符串，正文的多行用 heredoc 提供：
+`glab mr update` 不接受 `--squash-message`，只有 `--squash-before-merge`。squash 提交信息只在 `mr merge` 上通过 `--squash-message` 给出，要一次给全。标题与正文写成一条字符串，正文的多行用 heredoc 提供：
 
 ```bash
 glab mr merge <iid> --squash --remove-source-branch --squash-message "$(cat <<'EOF'
@@ -54,7 +71,7 @@ EOF
 
 标题按仓库提交约定写，scope 可省，省略时写 `<type>: <描述>`，描述用中文。不要直接用 MR 标题，`[AI Generated]` 标记会随标题进入 squash 提交。不传 `--squash-message` 时提交信息由平台默认模板生成，不受本仓控制。
 
-项目的合并方法保持 merge，合并后 master 上仍有一条合并提交，其信息取 MR 标题与编号，`--squash-message` 只作用于 squash 提交。要让它也不再带 AI 标记，需改项目侧的合并提交信息模板，不在本文件的命令范围内。
+项目侧的 `merge_method` 是 merge，`squash_option` 是 default_on，所以 `--squash` 会先压成一条 squash 提交，再生成一条合并提交。合并提交的信息取 MR 标题与编号，`--squash-message` 只作用于 squash 提交。要让它也不再带 AI 标记，需改项目侧的合并提交信息模板，不在本文件的命令范围内。
 
 ## CI 与 Release
 

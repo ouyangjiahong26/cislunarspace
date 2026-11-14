@@ -87,8 +87,8 @@
 
 ## Agent skills
 
-工程技能的仓库级配置存放在 `docs/agents/`，共三份。对应技能启动时先读对应文件，文件缺失时按其提示补跑 `/setup-ouyangjiahong-skills`。
+工程技能的仓库级配置存放在 `docs/agents/`，共三份。对应技能启动时先读对应文件，文件缺失时按其提示补跑 `/setup-skills`。
 
-- `docs/agents/issue-tracker.md`：GitLab issue 与 merge request（`glab` CLI）的全部约定，外部 MR 也作为分诊入口，含状态与优先级标签、看板、CI、Release 命令和平台侧一次性初始化清单。消费者：`/open-pr`、`/merge-pr`、`/triage`。
-- `docs/agents/triage-labels.md`：五个分诊角色（needs-triage / needs-info / ready-for-agent / ready-for-human / wontfix）到本仓标签字符串的映射。消费者：`/triage`。wontfix 映射到 `status::no-action` 标签，关闭前打上。
+- `docs/agents/issue-tracker.md`：GitLab issue 与 merge request（`glab` CLI）的全部约定，外部 MR 也作为分诊入口，含状态与优先级标签、看板、bot 评审契约、合并方式、CI、Release 命令和平台侧一次性初始化清单。消费者：`/open-pr`、`/merge-pr`、`/issue-pipeline`、`/triage`。
+- `docs/agents/triage-labels.md`：两个分诊分类角色（bug / enhancement）与五个状态角色（needs-triage / needs-info / ready-for-agent / ready-for-human / wontfix）到本仓标签字符串的映射。消费者：`/triage`。wontfix 映射到 `status::no-action` 标签，关闭前打上。
 - `docs/agents/domain.md`：工程技能探索前先读根 `GLOSSARY.md`（或按 `GLOSSARY-MAP.md` 选上下文）与 `docs/adr/`，输出按术语表用词、与 ADR 冲突须标注。消费者：`/domain-modeling`、`/grill-with-docs`、`/tdd`、`/diagnosing-bugs`、`/triage`。
