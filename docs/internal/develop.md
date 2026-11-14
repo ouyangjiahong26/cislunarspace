@@ -68,9 +68,24 @@ npm start
 
 ## 部署
 
-部署只做一件事：在本机构建，上传 `web/.vuepress/dist`，在服务器上原子切换。服务器只承担静态文件服务，避免构建占用其内存与 CPU。
+部署只做一件事：在本机构建，把 `web/.vuepress/dist` 上传到服务器的新 release 目录，再切换 `current` 符号链接。服务器只承担静态文件服务，避免构建占用其内存与 CPU。
 
-默认分支的流水线在 lint 通过后自动执行这件事。合并到 master 与直接推送 master 都会触发 `deploy` job，job 在 runner 容器内运行 `npm ci` 与 `npm run build`，再调用 `scripts/deploy.sh --no-build` 完成上传、切换、公网校验与失败回滚。部署由 `resource_group` 串行执行，记录写在 GitLab 的 production environment 中。
+服务器上的站点布局：
+
+```text
+/srv/www/cislunarspace/
+├── current -> releases/20261110-165242
+└── releases/
+    ├── 20261110-165242/
+    ├── 20261110-163716/
+    └── initial/
+```
+
+`current` 指向正在服务的 release。发布时先上传到 `releases/<UTC 时间戳>-<进程号>`，确认文件完整后用原子替换切换 `current`，旧 release 保留在 `releases/` 下。历史上有的 release 名称只有时间戳，清理逻辑同时识别两种名称。
+
+默认分支的流水线在 lint 通过后自动执行这件事。合并到 master 与直接推送 master 都会触发 `deploy` job，job 在 runner 容器内运行 `npm ci` 与 `npm run build`，再调用 `scripts/deploy.sh --no-build`。部署由 `resource_group` 串行执行，记录写在 GitLab 的 production environment 中。
+
+主站公网入口由 `cislunarspace-main` 的 Casdoor `auth_request` 保护，未登录请求 302 到 `login.cislunarspace.cn`。部署校验不走公网入口，而是在服务器上请求回环静态源站 `http://127.0.0.1:8081`，带 `Host: cislunarspace.cn`，确认 `current` 已切换到新 release。Casdoor 与雷池 WAF 的配置不随部署改动。
 
 自动部署使用专用 SSH 密钥。密钥在服务器 `authorized_keys` 中的选项为 `restrict`，不加来源地址限制。GitLab 项目设置中需要以下 protected 变量，只在受保护的默认分支流水线中可用。
 
@@ -90,13 +105,13 @@ ssh-keyscan -t ed25519 106.54.4.220
 
 ### 手动部署
 
-发布前要求工作区没有未提交改动。前置条件：本机有 Node、npm、git、ssh、rsync、curl，服务器有 rsync，并且当前用户能通过 SSH 免交互登录。
+发布前要求工作区没有未提交改动。前置条件：本机有 Node、npm、git、ssh、rsync，服务器有 rsync 与 curl，并且当前用户能通过 SSH 免交互登录。
 
 ```bash
 scripts/deploy.sh
 ```
 
-脚本在本机运行 `npm run build`，把 `dist` 上传到服务器同目录下的暂存目录，切换前保留旧版本。公网校验失败时自动恢复上一版。备份目录名为 `dist.bak-UTC时间戳-进程号`，成功发布后按 `CISLUNSPACE_KEEP_BACKUPS` 清理旧备份，终端会打印上一版的保留路径。
+脚本在本机运行 `npm run build`，把 `dist` 上传到新的 release 目录，用原子替换切换 `current`，再从回环源站校验。校验失败时自动恢复上一版 `current`，失败的 release 目录改名为 `<release>.failed` 保留。终端会打印上一版的路径。
 
 只检查环境与现有产物，不构建、不上传：
 
@@ -110,15 +125,16 @@ scripts/deploy.sh --dry-run
 scripts/deploy.sh --no-build
 ```
 
-四个环境变量用于覆盖默认值：
+五个环境变量用于覆盖默认值：
 
 | 变量 | 默认值 | 用途 |
 | --- | --- | --- |
 | `CISLUNSPACE_SSH_TARGET` | `jump` | SSH 目标，可写主机别名或 `user@host` |
-| `CISLUNSPACE_REMOTE_ROOT` | `/home/ubuntu/cislunarspace` | 服务器上的仓库目录 |
-| `CISLUNSPACE_SITE_ORIGIN` | `https://cislunarspace.cn` | 发布后校验使用的公网地址 |
-| `CISLUNSPACE_KEEP_BACKUPS` | `10` | 每个备份前缀保留的最近数量 |
+| `CISLUNSPACE_RELEASE_ROOT` | `/srv/www/cislunarspace` | release 根目录 |
+| `CISLUNSPACE_SITE_HOST` | `cislunarspace.cn` | 源站校验使用的 `Host` 头 |
+| `CISLUNSPACE_ORIGIN_URL` | `http://127.0.0.1:8081` | 回环静态源站 |
+| `CISLUNSPACE_KEEP_RELEASES` | `10` | 普通 release 与 `.failed` 目录各保留的最近数量 |
 
-发布前本地校验词典工件的 `url`、`keywords`、定义与词条身份，并检查接入指南页与 sitemap。发布后从公网重复词典校验，同时请求 `/resources-tools/glossary-api/`。校验最多尝试五次，仍失败则恢复备份。
+发布前本地校验词典工件的 `url`、`keywords`、定义与词条身份，并检查接入指南页与 sitemap。发布后从回环源站重复词典校验，同时请求 `/resources-tools/glossary-api/`。校验最多尝试五次，仍失败则恢复上一版 `current`。
 
-成功切换与公网校验通过后，脚本按名称倒序保留最近 `CISLUNSPACE_KEEP_BACKUPS` 个 `dist.bak-*` 与 `dist.failed-*` 目录，更早的匹配目录删除。`dist.deploy-*` 暂存目录不在清理范围内。清理失败只记录警告，不影响已经完成的发布。
+成功切换与源站校验通过后，脚本按名称倒序保留最近 `CISLUNSPACE_KEEP_RELEASES` 个普通 release 与同样数量的 `.failed` 目录。`current` 指向的目录和 `initial` 始终保留。清理失败只记录警告，不影响已经完成的发布。
