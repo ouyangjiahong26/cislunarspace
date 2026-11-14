@@ -3,7 +3,12 @@ workflow:
     - if: $CI_PIPELINE_SOURCE == "merge_request_event"
     - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
 
+stages:
+  - lint
+  - deploy
+
 lint:
+  stage: lint
   # 自建 runner local-docker-lint（tag local），共享 runner 配额已耗尽，见 docs/agents/issue-tracker.md 的 CI 与 Release 一节。
   tags: [local]
   image: node:22-bookworm
@@ -14,8 +19,40 @@ lint:
     paths:
       - web/node_modules/
   script:
+    - bash scripts/test-prune-deploy-backups.sh
     - cd web
     - npm ci
     - npm run lint:md
     - npm run format:check
     - npm run lint:code
+
+deploy:
+  stage: deploy
+  tags: [local]
+  image: node:22-bookworm
+  needs: [lint]
+  resource_group: production-deploy
+  interruptible: false
+  environment:
+    name: production
+    url: https://cislunarspace.cn
+  rules:
+    - if: $CI_COMMIT_BRANCH == $CI_DEFAULT_BRANCH
+  cache:
+    key:
+      files:
+        - web/package-lock.json
+    paths:
+      - web/node_modules/
+  before_script:
+    - apt-get update
+    - apt-get install -y --no-install-recommends rsync openssh-client
+    - install -d -m 700 "$HOME/.ssh"
+    - install -m 600 "$DEPLOY_SSH_PRIVATE_KEY" "$HOME/.ssh/id_ed25519"
+    - install -m 600 "$DEPLOY_SSH_KNOWN_HOSTS" "$HOME/.ssh/known_hosts"
+  script:
+    - cd web
+    - npm ci
+    - npm run build
+    - cd ..
+    - scripts/deploy.sh --no-build
