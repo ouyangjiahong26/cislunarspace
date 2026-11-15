@@ -180,7 +180,6 @@
           :aria-label="t('inputPlaceholder')"
           :disabled="state.isLoading.value || !state.config.value"
           @keydown.enter.exact.prevent="sendMessage"
-          @input="ui.autoResize(inputRef)"
         ></textarea>
         <button
           class="assistant-send"
@@ -225,7 +224,7 @@ import type { ReadingContext } from '../chat/chat-types';
  */
 const inputRef = ref<HTMLTextAreaElement | null>(null);
 const messagesContainer = ref<HTMLDivElement | null>(null);
-const surface = useChatSurface(inputRef, messagesContainer);
+const surface = useChatSurface(messagesContainer);
 const { t, state, ui, actions, chatHistory, sendMessage, inputTooLong } = surface;
 
 const route = useRoute();

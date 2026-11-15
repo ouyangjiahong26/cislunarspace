@@ -10,15 +10,6 @@ describe('createChatUIManager', () => {
     expect(ui.suggestedQuestions.value).toHaveLength(4);
   });
 
-  it('auto-resizes a textarea', () => {
-    const ui = createChatUIManager();
-    const input = document.createElement('textarea');
-    input.style.height = '0px';
-    Object.defineProperty(input, 'scrollHeight', { value: 120, configurable: true });
-    ui.autoResize(input);
-    expect(input.style.height).toBe('120px');
-  });
-
   it('scrolls a container to the bottom', () => {
     const ui = createChatUIManager();
     const container = document.createElement('div');
