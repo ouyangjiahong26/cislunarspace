@@ -18,10 +18,7 @@ const MAX_INPUT_LENGTH = 2000;
  * and session construction so AiChat.vue focuses on rendering and event
  * wiring.
  */
-export function useChatSurface(
-  inputRef: Ref<HTMLTextAreaElement | null>,
-  messagesContainer: Ref<HTMLDivElement | null>,
-) {
+export function useChatSurface(messagesContainer: Ref<HTMLDivElement | null>) {
   const { t } = useChatI18n();
 
   const state = createChatStateMachine();
@@ -71,7 +68,6 @@ export function useChatSurface(
       return;
     }
     ui.userInput.value = '';
-    if (inputRef.value) inputRef.value.style.height = 'auto';
     await state.sendMessage(text, sendDeps.value);
   }
 

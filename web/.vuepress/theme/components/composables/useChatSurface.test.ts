@@ -43,7 +43,7 @@ describe('useChatSurface', () => {
     mockGlobals();
     const TestComponent = defineComponent({
       setup() {
-        const surface = useChatSurface(ref(null), ref(null));
+        const surface = useChatSurface(ref(null));
         return { surface };
       },
       render() {
@@ -70,7 +70,7 @@ describe('useChatSurface', () => {
     mockGlobals();
     const TestComponent = defineComponent({
       setup() {
-        const surface = useChatSurface(ref(null), ref(null));
+        const surface = useChatSurface(ref(null));
         return { surface };
       },
       render() {
@@ -92,7 +92,7 @@ describe('useChatSurface', () => {
     mockGlobals();
     const TestComponent = defineComponent({
       setup() {
-        const surface = useChatSurface(ref(null), ref(null));
+        const surface = useChatSurface(ref(null));
         return { surface };
       },
       render() {
@@ -113,7 +113,7 @@ describe('useChatSurface', () => {
     const { listeners } = mockGlobals();
     const TestComponent = defineComponent({
       setup() {
-        const surface = useChatSurface(ref(null), ref(null));
+        const surface = useChatSurface(ref(null));
         return { surface };
       },
       render() {
