@@ -21,10 +21,11 @@
 
 本节界定写作要求的边界情况。下列之外，写作要求全文适用。本节不随写作要求与编码准则的同步覆盖，调整单独提交。
 
-- 加粗没有例外。模板与正文中的段名、结构词（待决定、Closes 置顶）与词条条目标签一律去掉加粗，段落靠独立成行与全角冒号保持结构。唯一保留禁用符号的是写作要求条款自身展示这些符号的示例行。
-- 破折号没有例外。术语复合连接写半角连字符（作用量-角度参数化）。
+- 加粗没有例外。模板与正文中的段名、结构词（待决定、Closes 置顶）与词条条目标签一律去掉加粗，段落靠独立成行与全角冒号保持结构。本仓撰写的行文中，唯一保留禁用符号的是写作要求条款自身展示这些符号的示例行，上游逐字副本按外部技能逐字副本一条处理。
+- 破折号在本仓撰写的行文里没有例外。术语复合连接写半角连字符（作用量-角度参数化）。
 - 元数据与题录保留既有标点。frontmatter 的 keywords、tags、categories 等列表字段的逗号是字段分隔符，不是行文标点。参考文献著录行（作者, 篇名, 刊名, 年, 卷(期): 页）保留文献著录惯例。title、description 等句子字段按正文处理。ADR 头部元数据（状态、日期、取代、被取代）字段名照正文去加粗，空值占位写“无”。
 - 引文摘录保真。直接摘录自论文或报告的段落（含其原始标点、字间距、OCR 痕迹）保留原样，不按本仓标点改写。引用括号内的年份、卷期、页码同理。
+- 外部技能逐字副本保真。`.claude/skills/` 下从上游引入的技能副本文件（如 modern-web-guidance 的 SKILL.md）保持与上游逐字一致，其中的加粗、破折号与英文行文标点按上游原样保留，不做本仓改写。
 - 公式、行内代码、路径、URL、比例记号（如 9:2、p:q）里的标点原样保留，公式外的中文行文半角标点改全角。
 - 表格与数据行里的箭头改文字（例如 LEO 与 MEO 之间的区间写作 LEO 到 MEO），顺序与对应关系用文字表达。
 - 历史归档与调研笔记不回溯清理。docs/audits 与 docs/research 下的一次性审计与调研笔记保持原样，只改事实错误、单位、表情符号这类硬伤。回溯重排标点淹没改动历史，不产生读者价值。
@@ -92,3 +93,5 @@
 - `docs/agents/issue-tracker.md`：GitLab issue 与 merge request（`glab` CLI）的全部约定，外部 MR 也作为分诊入口，含状态与优先级标签、看板、bot 评审契约、合并方式、CI、Release 命令和平台侧一次性初始化清单。消费者：`/open-pr`、`/merge-pr`、`/issue-pipeline`、`/triage`。
 - `docs/agents/triage-labels.md`：两个分诊分类角色（bug / enhancement）与五个状态角色（needs-triage / needs-info / ready-for-agent / ready-for-human / wontfix）到本仓标签字符串的映射。消费者：`/triage`。wontfix 映射到 `status::no-action` 标签，关闭前打上。
 - `docs/agents/domain.md`：工程技能探索前先读根 `GLOSSARY.md`（或按 `GLOSSARY-MAP.md` 选上下文）与 `docs/adr/`，输出按术语表用词、与 ADR 冲突须标注。消费者：`/domain-modeling`、`/grill-with-docs`、`/tdd`、`/diagnosing-bugs`、`/triage`。
+
+另有外部技能 `modern-web-guidance`，文件在 `.claude/skills/modern-web-guidance/SKILL.md`，来自 GoogleChrome 的 modern-web-guidance 项目（Apache-2.0）。改动 `web/` 下的 HTML、CSS、客户端 JavaScript 时，按该技能的要求先用 `npx modern-web-guidance@latest` 的 `search` 与 `retrieve` 检索现代 Web 平台实践再动手。仓库只入库 SKILL.md，指南语料不入库，检索时在线拉取。更新时用上游 `skills/modern-web-guidance/SKILL.md` 覆盖本地同名文件。SKILL.md 是上游逐字副本，其行文按执行口径的外部技能逐字副本一条保留原样。技能自带的披露段落按本仓写作要求行文，中文行文不加粗，逐字引用保留原文标点。

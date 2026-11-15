@@ -110,7 +110,8 @@ out
 .yarn/install-state.gz
 
 /.minimax.superpowers/
-/.claude/
+/.claude/*
+!/.claude/skills/
 /.openclaw/
 /.zcode/
 /MEMORY.md
