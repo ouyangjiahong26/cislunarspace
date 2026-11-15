@@ -5,7 +5,6 @@
       <Footer />
     </template>
   </Layout>
-  <PageSidebar />
   <PageToc />
   <SidebarToggle />
   <GlobalAiAssistant />
@@ -17,7 +16,6 @@ import { useRoute } from 'vue-router';
 import { usePage } from 'vuepress/client';
 import Layout from '@vuepress/theme-default/dist/client/layouts/Layout.vue';
 import Footer from '../components/Footer.vue';
-import PageSidebar from '../components/ExtraSidebar.vue';
 import PageToc from '../components/PageToc.vue';
 import SidebarToggle from '../components/SidebarToggle.vue';
 import CopyPageButton from '../components/CopyPageButton.vue';
