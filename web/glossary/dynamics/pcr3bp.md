@@ -4,7 +4,7 @@ description: CR3BP 的平面特例，航天器始终在两天体轨道面内运�
 keywords: 平面圆形限制性三体问题, PCR3BP, Planar CR3BP, Planar Circular Restricted Three-Body Problem, 平面圆型限制性三体问题, 零速度曲线, 平面Lyapunov轨道, 庞加莱截面, 管动力学, 低能转移
 author: 天疆说
 date: 2026-11-07
-lastUpdated: 2026-11-14
+lastUpdated: 2026-11-15
 wechatShare:
   title: 平面圆形限制性三体问题（PCR3BP）
   desc: 六个自由度降为四个的 CR3BP：平面限制下的相空间结构与低能转移。
@@ -25,6 +25,7 @@ aliases:
   - Planar Circular Restricted Three-Body Problem (PCR3BP)
   - Planar CR3BP
   - PCR3BP
+  - PCRTBP
   - 平面圆型限制性三体问题
 related:
   - ref: dynamics/cr3bp
