@@ -1,23 +1,26 @@
 ---
-title: 航天器局部轨道坐标系（RSW / LVLH / Hill / Euler-Hill Frame）
-description: 以航天器为原点、随其轨道运动而运动的局部直角坐标系：RSW（径向-横向-法向，又称 RTN/LVLH）、NTW、Hill/Euler-Hill 系及其与 Clohessy-Wiltshire 方程的关系，覆盖退化情形、编队相对运动与平动点邻域坐标系的辨析。
-keywords: RSW, RTN, LVLH, NTW, Hill frame, Euler-Hill frame, 局部轨道坐标系, 相对运动, Clohessy-Wiltshire, 编队飞行, radial-transverse-normal
+title: 航天器局部轨道坐标系（RSW / LVLH / VNC / Hill / Euler-Hill Frame）
+description: 以航天器为原点、随其轨道运动而运动的局部直角坐标系：RSW（径向-横向-法向，又称 RTN/LVLH）、NTW、VNC（速度-法向-余法向）、Hill/Euler-Hill 系及其与 Clohessy-Wiltshire 方程的关系，覆盖退化情形、编队相对运动与平动点邻域坐标系的辨析。
+keywords: RSW, RTN, LVLH, NTW, VNC, VNC 坐标系, velocity-normal-conormal, 余法向, 共法向, Hill frame, Euler-Hill frame, 局部轨道坐标系, 相对运动, Clohessy-Wiltshire, 编队飞行, radial-transverse-normal
+aliases:
+  - VNC 坐标系
+  - VNC frame
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-06
+lastUpdated: 2026-11-18
 wechatShare:
-  title: 航天器局部轨道坐标系（RSW/LVLH/Hill）
-  desc: RSW、NTW 与 Hill/Euler-Hill 局部轨道系的定义与辨析。
+  title: 航天器局部轨道坐标系（RSW/LVLH/VNC/Hill）
+  desc: RSW、NTW、VNC 与 Hill/Euler-Hill 局部轨道系的定义与辨析。
   image: /logo.png
 og:
   title: 航天器局部轨道坐标系详解 | 术语定义
-  description: 以航天器为原点的局部直角坐标系：RSW（RTN/LVLH）、NTW、Hill/Euler-Hill 系及其与 Clohessy-Wiltshire 方程的关系。
+  description: 以航天器为原点的局部直角坐标系：RSW（RTN/LVLH）、NTW、VNC、Hill/Euler-Hill 系及其与 Clohessy-Wiltshire 方程的关系。
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: 航天器局部轨道坐标系详解 | 术语定义
-  description: RSW、NTW 与 Hill/Euler-Hill 局部轨道系的定义与辨析。
+  description: RSW、NTW、VNC 与 Hill/Euler-Hill 局部轨道系的定义与辨析。
   image: /logo.png
 permalink: /glossary/dynamics/orbital-coordinate-frames/
 related:
@@ -25,7 +28,7 @@ related:
     relation: related
 ---
 
-# 航天器局部轨道坐标系（RSW / LVLH / Hill / Euler-Hill Frame）
+# 航天器局部轨道坐标系（RSW / LVLH / VNC / Hill / Euler-Hill Frame）
 
 > 本文作者：天疆说
 >
@@ -33,7 +36,7 @@ related:
 
 ## 定义
 
-局部轨道坐标系是原点取在航天器上、随其轨道运动而运动的直角坐标系，用于把相对运动、推力方向和测量误差分解成直观的径向/横向/法向分量。不同名称（RSW、RTN、LVLH、Hill、Euler-Hill）指同一族框架，但轴定义存在约定差异，读方程前必须确认\cite{valladoFundamentalsAstrodynamicsApplications2022}。
+局部轨道坐标系是原点取在航天器上、随其轨道运动而运动的直角坐标系，用于把相对运动、推力方向和测量误差分解成直观的径向/横向/法向分量。不同名称（RSW、RTN、LVLH、VNC、Hill、Euler-Hill）指同一族框架，但轴定义存在约定差异，读方程前必须确认\cite{valladoFundamentalsAstrodynamicsApplications2022}。
 
 ## RSW（RTN / LVLH）
 
@@ -47,9 +50,11 @@ RSW（radial-transverse-normal）系的三个轴：
 
 RSW 又称高斯坐标系，别名 RTN（radial, transverse, normal）或 LVLH（local vertical, local horizontal）。推力方向的球面控制量常在 RSW 中映射为笛卡尔分量：基矢量由航天器相对中心天体的位置与速度实时计算。当位置与速度共线时 R 与 S 退化（径向与横向不再正交可辨），须切换为笛卡尔控制变量\cite{azizHybridDifferentialDynamic2019}。注意各组织对 LVLH 的轴定义并不统一：有的把主轴取为垂直于位置矢量，务必先看该文的自定义。
 
-## NTW 与 PQW
+## NTW、VNC 与 PQW
 
 - NTW（radial-tangent-normal）：T 轴始终沿速度矢量（切向），N 轴在轨道面内垂直于 T，W 沿角动量方向。阻力分析用 NTW（阻力总是沿速度反方向），它的切向位移与 RSW 的横向位移含义不同。
+
+- VNC（velocity-normal-conormal，速度-法向-余法向）：V 轴沿航天器相对中心天体的速度方向，N 轴沿轨道角动量方向（垂直轨道面，同 RSW 的 W 轴），C 轴是 V 与 N 的矢量积，由右手定则补齐，文献里称 co-normal（余法向，亦作共法向），常用来定义机动方向分量，完整定义须指明中心天体\cite{foltaAstrodynamicsConventionModeling2022}。注意 VNC 的 N 与 NTW 的 N 含义不同：前者是轨道面法向，后者在轨道面内垂直速度。C 轴在轨道面内垂直于速度，椭圆轨道上与径向只在拱点重合，圆轨道上恒沿径向。
 
 - PQW（perifocal）：原点在天体中心、基本平面为轨道面、P 轴指向近拱点。用于二体轨道处理。
 
@@ -75,7 +80,7 @@ $\ddot{x} - 3n^2 x - 2n \dot{y} = f_x$，$\ddot{y} + 2n \dot{x} = f_y$，$\ddot{
 
 ## 应用要点
 
-局部轨道系是相对导航、编队保持、交会对接、推力建模与摄动方程（高斯型摄动运动方程把摄动力分解为 R/S/W 分量）的标准工具。选系时要明确：RSW 适合描述沿轨道方向的误差与机动，NTW 适合沿速度方向的推力/阻力，Hill/Euler-Hill 适合线性化的近距相对运动。
+局部轨道系是相对导航、编队保持、交会对接、推力建模与摄动方程（高斯型摄动运动方程把摄动力分解为 R/S/W 分量）的标准工具。选系时要明确：RSW 适合描述沿轨道方向的误差与机动，NTW 适合沿速度方向的推力/阻力，VNC 常在深空轨道控制中用来给出机动的三轴分量，Hill/Euler-Hill 适合线性化的近距相对运动。
 
 ## 相关概念
 
