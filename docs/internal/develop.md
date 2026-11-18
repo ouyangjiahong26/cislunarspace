@@ -85,7 +85,7 @@ npm start
 
 默认分支的流水线在 lint 通过后自动执行这件事。合并到 master 与直接推送 master 都会触发 `deploy` job，job 在 runner 容器内运行 `npm ci` 与 `npm run build`，再调用 `scripts/deploy.sh --no-build`。部署由 `resource_group` 串行执行，记录写在 GitLab 的 production environment 中。
 
-主站公网入口由 `cislunarspace-main` 的 Casdoor `auth_request` 保护，未登录请求 302 到 `login.cislunarspace.cn`。部署校验不走公网入口，而是在服务器上请求回环静态源站 `http://127.0.0.1:8081`，带 `Host: cislunarspace.cn`，确认 `current` 已切换到新 release。Casdoor 与雷池 WAF 的配置不随部署改动。
+主站公网入口由 `cislunarspace-main` 的 Casdoor `auth_request` 保护，未登录请求 302 到 `accounts.cislunarspace.cn`。部署校验不走公网入口，而是在服务器上请求回环静态源站 `http://127.0.0.1:8081`，带 `Host: cislunarspace.cn`，确认 `current` 已切换到新 release。Casdoor 与雷池 WAF 的配置不随部署改动。
 
 自动部署使用专用 SSH 密钥。密钥在服务器 `authorized_keys` 中的选项为 `restrict`，不加来源地址限制。GitLab 项目设置中需要以下 protected 变量，只在受保护的默认分支流水线中可用。
 

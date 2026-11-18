@@ -85,7 +85,7 @@ const navbarChildren: TaxonomyNode[] = [
     path: null,
     order: 120,
     parentId: NAVBAR_ROOT_ID,
-    meta: { href: 'https://login.cislunarspace.cn/account' },
+    meta: { href: 'https://accounts.cislunarspace.cn/account' },
   },
 ];
 
@@ -320,7 +320,7 @@ const portalChildren: TaxonomyNode[] = [
     order: 30014,
     parentId: 'portal/workbench',
     meta: {
-      href: 'https://login.cislunarspace.cn/account',
+      href: 'https://accounts.cislunarspace.cn/account',
       description: '内部账户与身份信息管理',
     },
   },
