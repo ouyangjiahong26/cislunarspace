@@ -31,3 +31,4 @@ wechatShare:
 - [通用任务分析工具](/glossary/other/gmat/)
 - [隐式仿真轨迹优化软件](/glossary/other/otis/)
 - [SPICE 星历工具包](/glossary/other/spice/)
+- [原位资源利用](/glossary/other/isru/)
