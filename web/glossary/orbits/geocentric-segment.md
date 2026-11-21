@@ -4,7 +4,7 @@ description: 地月转移轨道中从地球轨道出发、在EML1平动点与月
 keywords: 地心段, Geocentric Segment, 转移轨道, 周期轨道, 晕轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-21
 wechatShare:
   title: 地心段（Geocentric Segment）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,9 @@ twitter:
   description: 地月转移轨道中从地球轨道出发、在EML1平动点与月心段衔接的地心动力学飞行段。
   image: /logo.png
 permalink: /glossary/orbits/geocentric-segment/
+related:
+  - ref: orbits/earth-moon-transfer-orbit
+    relation: related
 ---
 
 # 地心段（Geocentric Segment）
@@ -42,5 +45,6 @@ permalink: /glossary/orbits/geocentric-segment/
 
 - [低能月球转移轨道（Low-Energy Lunar Transfer）](/glossary/orbits/low-energy-transfer/)
 - [内外侧转移（Inner and Outer Transfer）](/glossary/orbits/low-energy-transfer/)
+- [地月转移轨道（Earth-Moon Transfer Orbit）](/glossary/orbits/earth-moon-transfer-orbit/)
 - 调相轨迹（Phasing Trajectory）
 - 近火卫点距离（Periapsis Distance）

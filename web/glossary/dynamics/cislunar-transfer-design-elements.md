@@ -4,7 +4,7 @@ description: 地月转移轨道的分类体系、转移代价、脉冲转移方�
 keywords: 地月转移, 转移轨道分类, 转移代价, 双脉冲转移, 多脉冲转移, 霍曼型转移, 直接飞越转移, DFBT, 拱线变轨, 调相, 转移段, Cislunar Transfer, Transfer Classification, Phasing, Transfer Cost, Trajectory Database, Earth-Moon Transfer Design
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-21
 wechatShare:
   title: 地月转移轨道设计要素（Cislunar Transfer Design Elements）
   desc: 地月转移分类、代价、脉冲方式与调相方法
@@ -20,6 +20,9 @@ twitter:
   description: 地月转移轨道的分类体系、转移代价、脉冲转移方式与调相方法。
   image: /logo.png
 permalink: /glossary/dynamics/cislunar-transfer-design-elements/
+related:
+  - ref: orbits/earth-moon-transfer-orbit
+    relation: related
 ---
 
 # 地月转移轨道设计要素（Cislunar Transfer Design Elements）
@@ -123,6 +126,8 @@ $$
 - [不变流形（Invariant Manifold）](/glossary/dynamics/invariant-manifold/)
 
 - [Lambert 问题（Lambert's Problem）](/glossary/fundamentals/lamberts-problem/)
+
+- [地月转移轨道（Earth-Moon Transfer Orbit）](/glossary/orbits/earth-moon-transfer-orbit/)
 
 - [两点边值问题（TPBVP）](/glossary/dynamics/tpbvp/)
 
