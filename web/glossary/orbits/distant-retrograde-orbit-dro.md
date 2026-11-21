@@ -4,7 +4,7 @@ description: 圆型限制性三体问题中绕月球逆行运行的一族平面�
 keywords: 远距离逆行轨道, Distant Retrograde Orbit, DRO, SPDRO, QPDRO, 共振DRO, 轨道设计, 周期轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-12
+lastUpdated: 2026-11-21
 wechatShare:
   title: 远距离逆行轨道（Distant Retrograde Orbit, DRO）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -28,6 +28,8 @@ related:
   - ref: fundamentals/launch-window
     relation: related
   - ref: other/meo
+    relation: related
+  - ref: orbits/lmo
     relation: related
 ---
 
@@ -116,3 +118,4 @@ CR3BP 中的 DRO 不是孤立的周期轨道，而是一个稳定区域的核心
 - [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
 - [两级微分修正（Two-Level Differential Correction）](/glossary/dynamics/two-level-differential-correction/)
 - [中地球轨道（Medium Earth Orbit, MEO）](/glossary/other/meo/)
+- [低火星轨道（Low Mars Orbit, LMO）](/glossary/orbits/lmo/)

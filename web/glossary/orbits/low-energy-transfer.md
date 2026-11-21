@@ -25,6 +25,8 @@ related:
     relation: related
   - ref: orbits/earth-moon-transfer-orbit
     relation: related
+  - ref: orbits/lmo
+    relation: related
 ---
 
 # 低能转移（Low-Energy Transfer）
@@ -90,3 +92,4 @@ related:
 - [流形连接（Manifold Connection）](/glossary/orbits/manifold-connection/)
 - [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)
 - [地月转移轨道（Earth-Moon Transfer Orbit）](/glossary/orbits/earth-moon-transfer-orbit/)
+- [低火星轨道（Low Mars Orbit, LMO）](/glossary/orbits/lmo/)

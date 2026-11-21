@@ -4,7 +4,7 @@ description: 环绕月球的低高度近圆轨道，典型停泊高度约 100 km
 keywords: 低月球轨道, Low Lunar Orbit, LLO, 月球停泊轨道, 环月低轨, 质量瘤, 轨道维持, 月球探测
 author: 天疆说
 date: 2026-11-12
-lastUpdated: 2026-11-12
+lastUpdated: 2026-11-21
 wechatShare:
   title: 低月球轨道（Low Lunar Orbit, LLO）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -42,6 +42,8 @@ related:
   - ref: navigation/lunar-global-positioning-satellite-constellation
     relation: related
   - ref: navigation/nrho-rendezvous-and-docking
+    relation: related
+  - ref: orbits/lmo
     relation: related
 ---
 
@@ -92,3 +94,4 @@ related:
 - [非球形引力摄动（Non-Spherical Gravity Perturbation）](/glossary/dynamics/non-spherical-gravity-perturbation/)
 - [月球全球定位卫星星座](/glossary/navigation/lunar-global-positioning-satellite-constellation/)
 - [近直线晕轨道交会对接（NRHO Rendezvous and Docking）](/glossary/navigation/nrho-rendezvous-and-docking/)
+- [低火星轨道（Low Mars Orbit, LMO）](/glossary/orbits/lmo/)

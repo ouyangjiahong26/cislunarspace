@@ -4,7 +4,7 @@ description: 低轨道航天器与稀薄大气相互作用产生的非保守摄�
 keywords: 大气阻力, atmospheric drag, 大气阻力摄动, drag perturbation, 大气摄动, 弹道系数, 大气密度模型, NRLMSISE-00, Jacchia-Roberts, DFAC, 无阻力姿态控制, 轨道衰减
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-21
 wechatShare:
   title: 大气阻力摄动（Atmospheric Drag Perturbation）
   desc: 拖曳加速度公式、大气密度模型、弹道系数与 DFAC：大气阻力摄动完整解析。
@@ -20,6 +20,9 @@ twitter:
   description: 低轨道航天器与稀薄大气相互作用产生的非保守摄动力，加速度 $\mathbf{a}_d = -\frac{1}{2} \rho v^2 (C_D A / m) \hat{\mathbf{v}}$，是 LEO 轨道衰减的主导机制。覆盖大气密度模型、弹道系数、DFAC 无阻力控制技术。
   image: /logo.png
 permalink: /glossary/dynamics/atmospheric-drag/
+related:
+  - ref: orbits/lmo
+    relation: related
 ---
 
 # 大气阻力摄动（Atmospheric Drag Perturbation）
@@ -111,6 +114,8 @@ DFAC 的工程目的不是作姿控，而是利用微推将阻力产生的等效
 - [太阳辐射压摄动（SRP）](/glossary/dynamics/srp/)
 
 - [Adams-Cowell 积分器](/glossary/dynamics/adams-cowell-integrator/)
+
+- [低火星轨道（Low Mars Orbit, LMO）](/glossary/orbits/lmo/)
 
 ## 参考文献
 
