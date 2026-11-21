@@ -4,7 +4,7 @@ description: 利用太阳摄动与月球借力、以低能弹道捕获到达月�
 keywords: 弹道月球转移, Ballistic Lunar Transfer, BLT, 弹道月球转移轨道, 低能转移, 太阳摄动, 弹道捕获, NRHO, CAPSTONE, 地月转移
 author: 天疆说
 date: 2026-11-12
-lastUpdated: 2026-11-12
+lastUpdated: 2026-11-21
 wechatShare:
   title: 弹道月球转移（Ballistic Lunar Transfer）
   desc: 利用太阳摄动与月球借力的低能地月转移，飞行时间为数月量级。
@@ -38,6 +38,8 @@ related:
   - ref: orbits/capstone
     relation: related
   - ref: orbits/tcm
+    relation: related
+  - ref: orbits/earth-moon-transfer-orbit
     relation: related
 ---
 
@@ -83,3 +85,4 @@ Parrish 等的综述整理了 BLT 到 NRHO 的设计空间 \cite{parrishSurveyBa
 - [近直线晕轨道（Near Rectilinear Halo Orbit）](/glossary/orbits/nrho/)
 - [CAPSTONE 任务（CAPSTONE Mission）](/glossary/orbits/capstone/)
 - [轨迹修正机动（Trajectory Correction Maneuver）](/glossary/orbits/tcm/)
+- [地月转移轨道（Earth-Moon Transfer Orbit）](/glossary/orbits/earth-moon-transfer-orbit/)

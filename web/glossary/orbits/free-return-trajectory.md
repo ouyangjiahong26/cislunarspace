@@ -4,7 +4,7 @@ description: 航天器经月球借力后无需再次机动即可自动返回地�
 keywords: 自由返回轨道, Free-Return Trajectory, 载人登月, 月球借力, 地月转移, 再入走廊
 author: 天疆说
 date: 2026-10-01
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-21
 wechatShare:
   title: 自由返回轨道（Free-Return Trajectory）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -29,6 +29,8 @@ related:
   - ref: orbits/prograde-in-perigee-and-retrograde-in-perilune
     relation: related
   - ref: orbits/low-energy-transfer
+    relation: related
+  - ref: orbits/earth-moon-transfer-orbit
     relation: related
 ---
 
@@ -55,3 +57,4 @@ related:
 - [地心顺行月心逆行](/glossary/orbits/prograde-in-perigee-and-retrograde-in-perilune/)
 - [近直线晕轨道（Near-Rectilinear Halo Orbit, NRHO）](/glossary/orbits/nrho/)
 - [低能转移（Low-Energy Transfer）](/glossary/orbits/low-energy-transfer/)
+- [地月转移轨道（Earth-Moon Transfer Orbit）](/glossary/orbits/earth-moon-transfer-orbit/)

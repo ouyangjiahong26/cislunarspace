@@ -4,7 +4,7 @@ description: 地月转移轨道中从EML1平动点出发、最终到达月球轨
 keywords: 月心段, Selenocentric Segment, 轨道, 轨道设计, 转移轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-21
 wechatShare:
   title: 月心段（Selenocentric Segment）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,9 @@ twitter:
   description: 地月转移轨道中从EML1平动点出发、最终到达月球轨道的月心动力学飞行段 \cite{yoonMinimumfuelLowthrustTrajectories2023}。
   image: /logo.png
 permalink: /glossary/orbits/selenocentric-segment/
+related:
+  - ref: orbits/earth-moon-transfer-orbit
+    relation: related
 ---
 
 # 月心段（Selenocentric Segment）
@@ -43,4 +46,5 @@ permalink: /glossary/orbits/selenocentric-segment/
 
 - [垂直振幅（Vertical Amplitude）](/glossary/orbits/halo-orbit/)
 - [z方向运动振幅（z-direction Motion Amplitude）](/glossary/orbits/zm/)
+- [地月转移轨道（Earth-Moon Transfer Orbit）](/glossary/orbits/earth-moon-transfer-orbit/)
 - 锥角（Cone Angle）
