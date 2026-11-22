@@ -4,7 +4,7 @@ description: 观测设备、月球重力场模型与空间态势观测。
 keywords: 术语词典, 天文观测技术, observation
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-11-13
+lastUpdated: 2026-11-22
 permalink: /glossary/observation/
 wechatShare:
   title: 地月空间术语词典：天文观测技术
@@ -42,3 +42,4 @@ wechatShare:
 - [科迪莱夫斯基云](/glossary/observation/kordylewski-cloud/)
 - [观测星座](/glossary/observation/observation-constellation/)
 - [月基低频射电天文观测](/glossary/observation/lunar-based-low-frequency-radio-astronomy/)
+- [绝对星等（Absolute Magnitude, H）](/glossary/observation/absolute-magnitude/)
