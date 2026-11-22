@@ -4,7 +4,7 @@ description: 航天器最优控制按性能指标划分的三大主流：燃料�
 keywords: 燃料最优控制, Fuel-optimal Control, 能量最优, Energy-optimal, 时间最优, Time-optimal, 性能指标, 切换函数, Bang-bang, Bang-off-Bang, 间接法, 同伦法, 动力下降, 低推力转移
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-22
 wechatShare:
   title: 燃料最优控制（Fuel-optimal Control）
   desc: 燃料/能量/时间三类性能指标在最优控制中的统一处理：切换函数、Bang-bang 结构与同伦求解。
@@ -20,6 +20,9 @@ twitter:
   description: 航天器最优控制按性能指标划分的三大主流：燃料最优（L¹）、能量最优（L²）、时间最优：的统一框架。涵盖庞特里亚金极值原理、切换函数、Bang-bang/Bang-off-Bang 结构、奇异弧与能量-燃耗同伦。
   image: /logo.png
 permalink: /glossary/dynamics/fuel-optimal/
+related:
+  - ref: fundamentals/tsiolkovsky-rocket-equation
+    relation: related
 ---
 
 # 燃料最优控制（Fuel-optimal Control）
@@ -129,3 +132,4 @@ NRHO、Halo 等平动点轨道的长期保持是周期性触发的燃料最优�
 - [协态变量（Co-state Variables）](/glossary/dynamics/co-state-variables/)：切换函数的来源
 - [间接法（Indirect Methods）](/glossary/dynamics/indirect-methods/)：求解燃料最优问题的方法框架
 - [电推进（Electric Propulsion）](/glossary/fundamentals/ep/)：燃料最优控制的主要物理载体
+- [齐奥尔科夫斯基火箭方程（Tsiolkovsky Rocket Equation）](/glossary/fundamentals/tsiolkovsky-rocket-equation/)：质量变化方程与终端质量的关系
