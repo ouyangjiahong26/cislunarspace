@@ -4,7 +4,7 @@ description: 参考系与坐标、轨道几何、数学工具与优化基础概�
 keywords: 术语词典, 基础概念, fundamentals
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-11-12
+lastUpdated: 2026-11-22
 permalink: /glossary/fundamentals/
 wechatShare:
   title: 地月空间术语词典：基础概念
@@ -107,3 +107,4 @@ wechatShare:
 - [预计算变分数据](/glossary/fundamentals/precomputed-variational-data/)
 - [高置信度仿真](/glossary/fundamentals/high-fidelity-simulation/)
 - [龙格-库塔法](/glossary/fundamentals/rk/)
+- [齐奥尔科夫斯基火箭方程（Tsiolkovsky Rocket Equation）](/glossary/fundamentals/tsiolkovsky-rocket-equation/)

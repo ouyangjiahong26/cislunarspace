@@ -4,7 +4,7 @@ description: 两次脉冲速度变化的总和，代表转移的总成本。
 keywords: 速度增量, Delta-v, Δv, 数学, 物理, 基础理论, 方法, 模型
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-22
 wechatShare:
   title: 速度增量（Delta-v）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,9 @@ twitter:
   description: 两次脉冲速度变化的总和，代表转移的总成本。
   image: /logo.png
 permalink: /glossary/fundamentals/delta-v/
+related:
+  - ref: fundamentals/tsiolkovsky-rocket-equation
+    relation: related
 ---
 
 # 速度增量（Delta-v）
@@ -42,3 +45,4 @@ permalink: /glossary/fundamentals/delta-v/
 - 深度残差网络（Deep Residual Network, ResNet）
 - 瞬时轨道根数（Instantaneous Classical Orbit Elements）
 - 推力系数（Thrust Coefficient）
+- [齐奥尔科夫斯基火箭方程（Tsiolkovsky Rocket Equation）](/glossary/fundamentals/tsiolkovsky-rocket-equation/)：速度增量与推进剂质量比的换算基础
