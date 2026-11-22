@@ -4,7 +4,7 @@ description: 在近地停泊轨道上施加的使远地点延伸到月球附近�
 keywords: 月转移入射, trans-lunar injection, TLI, 地月转移, 转移轨道, 停泊轨道, 月球探测
 author: 天疆说
 date: 2026-10-01
-lastUpdated: 2026-11-21
+lastUpdated: 2026-11-22
 wechatShare:
   title: 月转移入射（Trans-Lunar Injection, TLI）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -52,7 +52,7 @@ related:
 ## 任务应用与工程实践
 
 - 商业与载人月球任务：从月转移入射轨道出发设计至月球冻结轨道的转移，已应用于 NASA 的 CLPS 商业月球载荷服务与 ARTEMIS 计划 \cite{genovaTransfersTLILunar2024}。
-- 直接转移代价：飞向近直线晕轨道的直接转移方案中，含月转移入射在内的总速度增量约 593 米每秒，飞行约 5.8 天 \cite{kikuchiComparisonTransferTrajectory2024}。
+- 间接转移代价：飞向近直线晕轨道的间接转移（IDT）方案中，含月转移入射在内的总速度增量约 593 米每秒，飞行约 5.8 天 \cite{kikuchiComparisonTransferTrajectory2024}。
 - 入射机动的工程实践：嫦娥五号任务完成了月地方向转移入射的工程实施，其飞行方案约束、轨道设计模型与中途修正策略已有系统总结，与月转移入射属同族入射机动设计问题 \cite{MengZhanFengChangEWuHaoRenWuYueDiZhuanYiGuiDaoSheJiYuShiJian2021}。
 - 地月转移入射的方案分类与比较详见内容页 [TLI 概览](/cislunar-orbits/transfer/tli-overview/)。
 
