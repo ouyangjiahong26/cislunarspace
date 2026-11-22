@@ -4,7 +4,7 @@ description: 对空间环境中的目标与事件形成可用认知的能力集�
 keywords: 空间态势感知, Space Domain Awareness, SDA, Space Situational Awareness, SSA, 空间域感知, 态势感知, 目标监视, 编目, 意图评估, 地月空间
 author: 天疆说
 date: 2026-11-12
-lastUpdated: 2026-11-12
+lastUpdated: 2026-11-22
 wechatShare:
   title: 空间态势感知（SDA）详解
   desc: 从 SSA 到 SDA 的术语演进、能力构成、在地月空间任务中的落点。
@@ -29,6 +29,8 @@ related:
   - ref: observation/cda
     relation: related
   - ref: observation/space-threat-assessment
+    relation: related
+  - ref: observation/absolute-magnitude
     relation: related
 ---
 
@@ -74,3 +76,4 @@ SDA 与目标编目、威胁评估、地月空间域感知常被混用，边界�
 - [纯角度定轨（Angles-Only Orbit Determination）](/glossary/navigation/angles-only-orbit-determination/)
 - [有价值区域（Valuable Region）](/glossary/observation/valuable-region/)
 - [接力观测（Relay Observation）](/glossary/observation/relay-observation/)
+- [绝对星等（Absolute Magnitude, H）](/glossary/observation/absolute-magnitude/)
