@@ -4,7 +4,7 @@ description: 航天器在月球引力作用范围内作无推力双曲线通过�
 keywords: 月球飞越, 月球引力辅助, 月球借力, lunar flyby, lunar gravity assist, LGA, swingby, powered lunar flyby, PLF, B 平面, 转向角, 双曲线超速度, v-infinity, DRO
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-04
+lastUpdated: 2026-11-24
 wechatShare:
   title: 月球飞越与月球引力辅助（Lunar Flyby and Lunar Gravity Assist）
   desc: 双曲线通过月球作用球，用转向角改写 v-infinity 矢量，并从月球公转里取走能量。
@@ -20,6 +20,11 @@ twitter:
   description: 航天器在月球引力作用范围内作无推力双曲线通过的轨迹事件。在能量与动量上等价于用月球公转的动量改写航天器相对第三体的速度矢量。覆盖双曲线转向角与近月点半径公式、顺行/逆行与首尾侧的借力分类、B 平面瞄准、以及用于 DRO 转移的动力近月点（powered lunar flyby, PLF）变体。
   image: /logo.png
 permalink: /glossary/dynamics/lunar-flyby/
+aliases:
+  - LGA
+  - Lunar Gravity Assist
+  - 月球引力辅助
+  - 月球借力
 related:
   - ref: orbits/plsb
     relation: related
