@@ -4,7 +4,7 @@ description: 轨道力学两大经典问题之一：给定中心引力场中两�
 keywords: Lambert 问题, Lambert's Problem, 兰伯特定理, Lambert 定理, 飞行时间定理, Lambert 算法, 多圈 Lambert 问题, 摄动 Lambert 问题, 不确定 Lambert 问题, 通用变量, Battin 方法, Gooding 方法
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-24
 wechatShare:
   title: 兰伯特问题（Lambert's Problem）
   desc: 给定两位置与飞行时间求轨道：经典二体边值问题及其多圈、摄动、不确定变体。
@@ -20,6 +20,13 @@ twitter:
   description: 给定中心引力场中两个位置矢量与飞行时间，求解连接两点的轨道及两端速度。覆盖 Lambert 定理、Gauss/Battin/Gooding/Thorne 算法、多圈解、摄动版本、不确定版本与鲁棒求解器。
   image: /logo.png
 permalink: /glossary/fundamentals/lamberts-problem/
+aliases:
+  - Multi-Revolution Lambert
+  - Multi-Revolution Lambert Problem
+  - multi-revolution Lambert
+  - multiple-revolution Lambert
+  - 多圈 Lambert
+  - 多圈兰伯特
 ---
 
 # 兰伯特问题（Lambert's Problem）
