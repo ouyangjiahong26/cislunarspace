@@ -4,7 +4,7 @@ description: 使用持续小推力发动机（如电推进）的航天器轨迹�
 keywords: 低推力轨迹, Low-Thrust Trajectory, 轨道设计, 转移轨道, 周期轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-13
+lastUpdated: 2026-11-27
 wechatShare:
   title: 低推力轨迹（Low-Thrust Trajectory）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -22,6 +22,8 @@ twitter:
 permalink: /glossary/orbits/low-thrust-trajectory/
 related:
   - ref: navigation/proximity-operations
+    relation: related
+  - ref: orbits/missed-thrust-event
     relation: related
 ---
 
@@ -45,3 +47,4 @@ related:
 - [Lyapunov周期轨道（Lyapunov Periodic Orbit）](/glossary/orbits/lyapunov-orbit/)
 - 偏转角（Deflection Angle）
 - [双程测距求和组合（Summation Combination of Dual One-Way Ranging）](/glossary/navigation/bidirectional-inter-satellite-ranging/)
+- [推力中断事件（Missed Thrust Event, MTE）](/glossary/orbits/missed-thrust-event/)：低推力弧未按计划执行的事件与恢复裕度设计

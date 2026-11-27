@@ -4,7 +4,7 @@ description: 平动点轨道族、地月转移与任务轨道设计。
 keywords: 术语词典, 任务轨道, orbits
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-11-21
+lastUpdated: 2026-11-27
 permalink: /glossary/orbits/
 wechatShare:
   title: 地月空间术语词典：任务轨道
@@ -182,3 +182,4 @@ wechatShare:
 - [拟周期远距离逆行轨道（Quasi-Periodic Distant Retrograde Orbit, QPDRO）](/glossary/orbits/quasi-periodic-dro/)
 - [地月转移轨道（Earth-Moon Transfer Orbit）](/glossary/orbits/earth-moon-transfer-orbit/)
 - [低火星轨道（Low Mars Orbit, LMO）](/glossary/orbits/lmo/)
+- [推力中断事件（Missed Thrust Event, MTE）](/glossary/orbits/missed-thrust-event/)
