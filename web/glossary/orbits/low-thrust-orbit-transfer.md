@@ -4,7 +4,7 @@ description: 利用连续小推力发动机实现的轨道机动，与化学脉�
 keywords: 低推力轨道转移, Low-thrust Orbit Transfer, 轨道, 转移, 周期轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-13
+lastUpdated: 2026-11-27
 wechatShare:
   title: 低推力轨道转移（Low-thrust Orbit Transfer）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -46,3 +46,4 @@ related:
 - [平面月球轨道（Planar Lunar Orbit）](/glossary/orbits/moon-centered-orbit/)
 - [单次打靶微分修正器（Single-shooting Differential Corrector）](/glossary/orbits/ssdc/)
 - [多圈转移（Multi-Revolution Transfer）](/glossary/orbits/multi-revolution-transfer/)
+- [强制滑行（Forced Coast）](/glossary/dynamics/forced-coast/)
