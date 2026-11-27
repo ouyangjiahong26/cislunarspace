@@ -4,7 +4,7 @@ description: 利用电能加速工质产生推力的推进技术。比冲远高�
 keywords: 电推进, Electric Propulsion, EP, 低推力推进, Low-Thrust Propulsion, 连续小推力, Continuous Low Thrust, 太阳能电推进, SEP, 比冲, Specific Impulse, 推力加速度, 火箭方程, 地月转移, 化学-电推进组合转移, 低推力周期轨道, LTPO
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-22
+lastUpdated: 2026-11-27
 wechatShare:
   title: 电推进
   desc: 地月空间连续小推力推进技术的系统讲解：比冲、推力幅值、电推进分类与工程参数。
@@ -20,6 +20,10 @@ twitter:
   description: 利用电能加速工质产生推力的推进技术。比冲远高于化学推进，推力幅值小但效率高，是地月空间长时间转移和深空探测的核心推进方案。覆盖电推进分类、推力加速度方程、比冲与火箭方程、与脉冲推力的对比、地月空间电推进转移策略及其工程参数。
   image: /logo.png
 permalink: /glossary/fundamentals/ep/
+aliases:
+  - SEP
+  - Solar Electric Propulsion
+  - 太阳能电推进
 related:
   - ref: fundamentals/tsiolkovsky-rocket-equation
     relation: related
