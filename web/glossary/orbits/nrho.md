@@ -4,7 +4,7 @@ description: 以稳定性界定的晕轨道族子集：近月点低、面外振�
 keywords: 近直线晕轨道, NRHO, Near-Rectilinear Halo Orbit, Gateway, CAPSTONE, 晕轨道, 周期轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-12
+lastUpdated: 2026-11-27
 wechatShare:
   title: 近直线晕轨道（Near-Rectilinear Halo Orbit, NRHO）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -46,6 +46,8 @@ related:
   - ref: orbits/indirect-transfer
     relation: related
   - ref: orbits/ballistic-lunar-transfer
+    relation: related
+  - ref: orbits/missed-thrust-event
     relation: related
 ---
 
@@ -111,3 +113,4 @@ NRHO 段的稳定指数在 1~1.69 之间，含线性稳定与 mildly unstable �
 - [轨迹修正机动（Trajectory Correction Maneuver）](/glossary/orbits/tcm/)
 - [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
 - [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)
+- [推力中断事件（Missed Thrust Event, MTE）](/glossary/orbits/missed-thrust-event/)：低推力螺旋插入 NRHO 时推力中断的影响与恢复

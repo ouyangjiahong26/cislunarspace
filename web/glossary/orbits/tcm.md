@@ -4,7 +4,7 @@ description: 转移滑行段为消除发射入轨误差、机动执行误差、�
 keywords: 轨迹修正机动, TCM, trajectory correction maneuver, midcourse correction, 中途修正, 地月转移, NRHO, 交会, 蒙特卡洛
 author: 天疆说
 date: 2026-11-04
-lastUpdated: 2026-11-21
+lastUpdated: 2026-11-27
 wechatShare:
   title: 轨迹修正机动（Trajectory Correction Maneuver）
   desc: 地月转移途中修正发射误差、执行误差、导航误差与建模误差的小速度增量机动，与入轨机动和轨道维持的分工。
@@ -50,6 +50,8 @@ related:
   - ref: orbits/ballistic-lunar-transfer
     relation: related
   - ref: orbits/earth-moon-transfer-orbit
+    relation: related
+  - ref: orbits/missed-thrust-event
     relation: related
 ---
 
@@ -159,3 +161,4 @@ Nakamura 等针对 HTV-X 向 Gateway 的物流补给，设计地球到 NRHO 的�
 - [轨道保持点（Station-Keeping Point）](/glossary/dynamics/station-keeping-point/)
 - [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)
 - [地月转移轨道（Earth-Moon Transfer Orbit）](/glossary/orbits/earth-moon-transfer-orbit/)
+- [推力中断事件（Missed Thrust Event, MTE）](/glossary/orbits/missed-thrust-event/)：事件后用剩余推进能力补足偏差的故障恢复情形
