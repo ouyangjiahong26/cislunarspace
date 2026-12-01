@@ -143,9 +143,14 @@ kind 为 `glossary-category` 的 `TaxonomyNode`（今日：`glossary-meta.ts` �
 
 规则：派生工件任何时候都能从内容源重建（任何消费方都不得依赖它在 git 里的存在）。sync-figures 是把图片放进构建输出的唯一通道。
 
+### 地月空间（cislunar space）
+
+站点的主题域。主含义取《太空作战概论》经 NUDTpaper 第 1 章引用的概念性口径：地球空间与月球空间重叠的区域，地球空间以地球静止轨道高度（约 35 786 公里）为界分为近地空间与远地空间，月球空间以距月球中心 80 000 公里为界分为近月空间与远月空间。重叠定义不做几何化，两个划分点是文献约定，可定位性由工程对应句（大致从地球静止轨道高度以外延伸到月球以远）承担。入口页与 [ADR-0011](docs/adr/0011-cislunar-space-conceptual-definition.md) 是口径的权威文本。
+
 ## 应避免的术语
 
 - 用 Sidebar config 作 taxonomy 的同义词：taxonomy 是概念，侧边栏配置只是其中一种 adapter 输出。
+- 用 Earth-Moon space 指地月空间：通行英文名是 cislunar space，Earth-Moon Space 见于部分文献题名，本站不采用（ADR-0011）。
 - 把 Layout 当 AI 问答或任何非文章自定义体验的统称：Layout 只指 VuePress 页面外壳。面向用户的体验请用 special surface 或 interactive surface。
 - 不加限定地说 Sidebar：要说 VuePress sidebar config、section sidebar 或 wayfinding disclosure。
 - 把 Wayfinding 叫成 index 或侧边栏：导引是全局站点地图披露，既不是侧边栏树的 Index kind，也不是 AI 路由索引。
@@ -170,6 +175,7 @@ kind 为 `glossary-category` 的 `TaxonomyNode`（今日：`glossary-meta.ts` �
 - [ADR-0005：移除太空新闻模块](docs/adr/0005-remove-space-news-module.md)
 - [ADR-0006：删除英文版本](docs/adr/0006-remove-english-site.md)
 - [ADR-0007：贡献流程](docs/adr/0007-contribution-workflow.md)
+- [ADR-0011：地月空间主含义取概念性重叠口径](docs/adr/0011-cislunar-space-conceptual-definition.md)
 - [docs/agents/domain.md](docs/agents/domain.md)：agent 应如何消费本文件
 - [docs/agents/issue-tracker.md](docs/agents/issue-tracker.md)
 - [docs/agents/triage-labels.md](docs/agents/triage-labels.md)
