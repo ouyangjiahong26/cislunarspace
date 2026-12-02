@@ -45,6 +45,10 @@ deploy:
     paths:
       - web/node_modules/
   before_script:
+    # 自建 runner 直连 deb.debian.org 只有约 21 KB/s，换成清华镜像，见 #259。
+    - sed -i 's|deb.debian.org|mirrors.tuna.tsinghua.edu.cn|g' /etc/apt/sources.list.d/debian.sources
+    # 基座换源文件或域名时这里会失败，不静默退回慢源。
+    - grep -q 'mirrors.tuna.tsinghua.edu.cn' /etc/apt/sources.list.d/debian.sources && ! grep -q 'deb\.debian\.org' /etc/apt/sources.list.d/debian.sources
     - apt-get update
     - apt-get install -y --no-install-recommends rsync openssh-client
     - install -d -m 700 "$HOME/.ssh"
