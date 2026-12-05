@@ -4,7 +4,7 @@ description: 国际空间站伙伴机构制定的多边交会对接接口标准�
 keywords: 交会对接互操作标准, International Rendezvous System Interoperability Standards, IRSIS, 交会对接, 轨迹安全, 被动安全, 星间遥测, 相对导航, 二次状态确定, 地月空间
 author: 天疆说
 date: 2026-11-12
-lastUpdated: 2026-12-05
+lastUpdated: 2026-12-06
 wechatShare:
   title: 交会对接互操作标准（IRSIS）
   desc: 多边交会对接接口标准，统一阶段、安全区域、星间遥测与相对导航接口。
@@ -44,6 +44,8 @@ related:
   - ref: navigation/sun-referenced-lvlh
     relation: related
   - ref: navigation/keep-out-sphere
+    relation: related
+  - ref: navigation/automatic-abort-corridor
     relation: related
 ---
 
@@ -100,3 +102,4 @@ Artemis 计划的 Gateway 与载人着陆系统来自多个伙伴，交会对接
 - [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
 - [太阳参考 LVLH 系（Sun-Referenced LVLH Frame）](/glossary/navigation/sun-referenced-lvlh/)
 - [安全球（Keep-Out Sphere, KOS）](/glossary/navigation/keep-out-sphere/)
+- [自动中止走廊（Automatic Abort Corridor, AAC）](/glossary/navigation/automatic-abort-corridor/)

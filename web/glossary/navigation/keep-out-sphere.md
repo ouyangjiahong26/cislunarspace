@@ -9,7 +9,7 @@ aliases:
   - 安全球
 author: 天疆说
 date: 2026-12-05
-lastUpdated: 2026-12-05
+lastUpdated: 2026-12-06
 wechatShare:
   title: 安全球（Keep-Out Sphere, KOS）
   desc: 目标器周围的禁入安全区，IRSIS 基线半径 200 m，经接近走廊凭许可进入。
@@ -33,6 +33,8 @@ related:
   - ref: navigation/close-range-rendezvous
     relation: related
   - ref: navigation/nrho-rendezvous-and-docking
+    relation: related
+  - ref: navigation/automatic-abort-corridor
     relation: related
 ---
 
@@ -66,3 +68,4 @@ IRSIS 按半径从大到小在目标器周围定义三个同心球。交会球�
 - [被动安全（Passive Safety）](/glossary/navigation/passive-safety/)
 - [近距离逼近（Close-Range Rendezvous）](/glossary/navigation/close-range-rendezvous/)
 - [近直线晕轨道交会对接（NRHO Rendezvous and Docking）](/glossary/navigation/nrho-rendezvous-and-docking/)
+- [自动中止走廊（Automatic Abort Corridor, AAC）](/glossary/navigation/automatic-abort-corridor/)
