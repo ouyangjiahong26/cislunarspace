@@ -4,7 +4,7 @@ description: 同时受多个天体引力场显著影响的航天器运动空间�
 keywords: 多体动力学环境, Multi-Body Dynamical Environment, , 基础理论, 轨道力学, 摄动
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-12-05
 wechatShare:
   title: 多体动力学环境（Multi-Body Dynamical Environment）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -42,3 +42,4 @@ permalink: /glossary/fundamentals/multi-body-dynamical-environment/
 - 拉瓦尔喷管（Laval Nozzle）
 - [拉格朗日点（Lagrange Point）](/glossary/fundamentals/libration-point/)
 - 轨道根数（Orbital Elements）
+- [地月空间（Cislunar Space）](/glossary/fundamentals/cislunar-space/)
