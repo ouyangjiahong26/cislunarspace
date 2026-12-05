@@ -47,6 +47,8 @@ related:
     relation: related
   - ref: navigation/automatic-abort-corridor
     relation: related
+  - ref: navigation/approach-ellipsoid
+    relation: related
 ---
 
 # 交会对接互操作标准（IRSIS）
@@ -103,3 +105,4 @@ Artemis 计划的 Gateway 与载人着陆系统来自多个伙伴，交会对接
 - [太阳参考 LVLH 系（Sun-Referenced LVLH Frame）](/glossary/navigation/sun-referenced-lvlh/)
 - [安全球（Keep-Out Sphere, KOS）](/glossary/navigation/keep-out-sphere/)
 - [自动中止走廊（Automatic Abort Corridor, AAC）](/glossary/navigation/automatic-abort-corridor/)
+- [接近椭球（Approach Ellipsoid, AE）](/glossary/navigation/approach-ellipsoid/)

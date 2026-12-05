@@ -36,6 +36,8 @@ related:
     relation: related
   - ref: navigation/automatic-abort-corridor
     relation: related
+  - ref: navigation/approach-ellipsoid
+    relation: related
 ---
 
 # 安全球（Keep-Out Sphere, KOS）
@@ -69,3 +71,4 @@ IRSIS 按半径从大到小在目标器周围定义三个同心球。交会球�
 - [近距离逼近（Close-Range Rendezvous）](/glossary/navigation/close-range-rendezvous/)
 - [近直线晕轨道交会对接（NRHO Rendezvous and Docking）](/glossary/navigation/nrho-rendezvous-and-docking/)
 - [自动中止走廊（Automatic Abort Corridor, AAC）](/glossary/navigation/automatic-abort-corridor/)
+- [接近椭球（Approach Ellipsoid, AE）](/glossary/navigation/approach-ellipsoid/)
