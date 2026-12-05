@@ -4,7 +4,7 @@ description: 从地球轨道或其他位置出发，与运行在近直线晕轨�
 keywords: 近直线晕轨道交会对接, NRHO Rendezvous and Docking, 导航, 定轨, 制导, 滤波器
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-12-05
+lastUpdated: 2026-12-06
 wechatShare:
   title: 近直线晕轨道交会对接（NRHO Rendezvous and Docking）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -34,6 +34,8 @@ related:
   - ref: navigation/sun-referenced-lvlh
     relation: related
   - ref: navigation/keep-out-sphere
+    relation: related
+  - ref: navigation/automatic-abort-corridor
     relation: related
 ---
 
@@ -65,3 +67,4 @@ related:
 - [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
 - [太阳参考 LVLH 系（Sun-Referenced LVLH Frame）](/glossary/navigation/sun-referenced-lvlh/)
 - [安全球（Keep-Out Sphere, KOS）](/glossary/navigation/keep-out-sphere/)
+- [自动中止走廊（Automatic Abort Corridor, AAC）](/glossary/navigation/automatic-abort-corridor/)
