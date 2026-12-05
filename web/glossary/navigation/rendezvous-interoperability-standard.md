@@ -4,7 +4,7 @@ description: 国际空间站伙伴机构制定的多边交会对接接口标准�
 keywords: 交会对接互操作标准, International Rendezvous System Interoperability Standards, IRSIS, 交会对接, 轨迹安全, 被动安全, 星间遥测, 相对导航, 二次状态确定, 地月空间
 author: 天疆说
 date: 2026-11-12
-lastUpdated: 2026-11-13
+lastUpdated: 2026-12-05
 wechatShare:
   title: 交会对接互操作标准（IRSIS）
   desc: 多边交会对接接口标准，统一阶段、安全区域、星间遥测与相对导航接口。
@@ -41,6 +41,8 @@ related:
     relation: related
   - ref: navigation/proximity-operations
     relation: related
+  - ref: navigation/sun-referenced-lvlh
+    relation: related
 ---
 
 # 交会对接互操作标准（IRSIS）
@@ -69,7 +71,7 @@ related:
 
 ## 星间接口
 
-标准规定的接口分为运行原则、轨迹安全、星间遥测、乘员能力、通用显示与操作产品、演示验证、射频测距与二次状态确定几类。坐标系部分采用国际天球参考系与地心 J2000 惯性系，并定义月球中心惯性系、质心旋转系、目标器质心太阳参考 LVLH 系以及飞行器本体坐标系，对接、停靠坐标系沿用 IDSS 的定义。时间部分要求所有飞行器维持统一的协调世界时，以简化儒略日格式交换并逐项给出数据时标\cite{internationalRendezvousSystemInteroperability2019}。
+标准规定的接口分为运行原则、轨迹安全、星间遥测、乘员能力、通用显示与操作产品、演示验证、射频测距与二次状态确定几类。坐标系部分采用国际天球参考系与地心 J2000 惯性系，并定义月球中心惯性系、会合旋转系（SRF）、目标器质心太阳参考 LVLH 系以及飞行器本体坐标系，对接、停靠坐标系沿用 IDSS 的定义。时间部分要求所有飞行器维持统一的协调世界时，以简化儒略日格式交换并逐项给出数据时标\cite{internationalRendezvousSystemInteroperability2019}。
 
 星间遥测在交会期间经无线链路双向交换，最小数据集包括逐项数据有效性标志、绝对导航数据、追踪器与目标器各自的相对导航数据、追踪器飞行模式与目标器状态。相对位置与速度须同时给出质心之间与机械接口之间两组数据，前者在目标器质心太阳参考 LVLH 系表达，后者在对接或停靠坐标系表达，姿态用四元数表示，角速度在飞行器本体坐标系表达。遥测格式统一后，乘员显示、训练与飞行软件可以跨飞行器复用\cite{internationalRendezvousSystemInteroperability2019}。
 
@@ -94,3 +96,4 @@ Artemis 计划的 Gateway 与载人着陆系统来自多个伙伴，交会对接
 - [秩亏（Deficient Rank）](/glossary/navigation/deficient-rank/)
 - [联络导航（Liaison Navigation）](/glossary/navigation/liaison-navigation/)
 - [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
+- [太阳参考 LVLH 系（Sun-Referenced LVLH Frame）](/glossary/navigation/sun-referenced-lvlh/)

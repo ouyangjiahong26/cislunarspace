@@ -7,7 +7,7 @@ aliases:
   - VNC frame
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-18
+lastUpdated: 2026-12-05
 wechatShare:
   title: 航天器局部轨道坐标系（RSW/LVLH/VNC/Hill）
   desc: RSW、NTW、VNC 与 Hill/Euler-Hill 局部轨道系的定义与辨析。
@@ -25,6 +25,8 @@ twitter:
 permalink: /glossary/dynamics/orbital-coordinate-frames/
 related:
   - ref: dynamics/coupled-attitude-orbit-dynamics
+    relation: related
+  - ref: navigation/sun-referenced-lvlh
     relation: related
 ---
 
@@ -93,3 +95,4 @@ $\ddot{x} - 3n^2 x - 2n \dot{y} = f_x$，$\ddot{y} + 2n \dot{x} = f_y$，$\ddot{
 - [惯性坐标系固定编队（Formation Fixed Relative to Inertial Frame）](/glossary/dynamics/spacecraft-formation-flying/)
 
 - [姿轨耦合动力学（Coupled Attitude-Orbit Dynamics）](/glossary/dynamics/coupled-attitude-orbit-dynamics/)
+- [太阳参考 LVLH 系（Sun-Referenced LVLH Frame）](/glossary/navigation/sun-referenced-lvlh/)
