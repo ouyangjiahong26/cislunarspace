@@ -100,3 +100,4 @@ wechatShare:
 - [太阳参考 LVLH 系（Sun-Referenced LVLH Frame）](/glossary/navigation/sun-referenced-lvlh/)
 - [安全球（Keep-Out Sphere, KOS）](/glossary/navigation/keep-out-sphere/)
 - [自动中止走廊（Automatic Abort Corridor, AAC）](/glossary/navigation/automatic-abort-corridor/)
+- [接近椭球（Approach Ellipsoid, AE）](/glossary/navigation/approach-ellipsoid/)
