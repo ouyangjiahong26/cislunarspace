@@ -33,6 +33,8 @@ related:
     relation: related
   - ref: navigation/sun-referenced-lvlh
     relation: related
+  - ref: navigation/keep-out-sphere
+    relation: related
 ---
 
 # 近直线晕轨道交会对接（NRHO Rendezvous and Docking）
@@ -62,3 +64,4 @@ related:
 - [羽流冲击（Plume Impingement）](/glossary/dynamics/plume-impingement/)
 - [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
 - [太阳参考 LVLH 系（Sun-Referenced LVLH Frame）](/glossary/navigation/sun-referenced-lvlh/)
+- [安全球（Keep-Out Sphere, KOS）](/glossary/navigation/keep-out-sphere/)

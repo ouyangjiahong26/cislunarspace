@@ -43,6 +43,8 @@ related:
     relation: related
   - ref: navigation/sun-referenced-lvlh
     relation: related
+  - ref: navigation/keep-out-sphere
+    relation: related
 ---
 
 # 交会对接互操作标准（IRSIS）
@@ -97,3 +99,4 @@ Artemis 计划的 Gateway 与载人着陆系统来自多个伙伴，交会对接
 - [联络导航（Liaison Navigation）](/glossary/navigation/liaison-navigation/)
 - [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
 - [太阳参考 LVLH 系（Sun-Referenced LVLH Frame）](/glossary/navigation/sun-referenced-lvlh/)
+- [安全球（Keep-Out Sphere, KOS）](/glossary/navigation/keep-out-sphere/)
