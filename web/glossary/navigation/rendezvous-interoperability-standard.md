@@ -49,6 +49,8 @@ related:
     relation: related
   - ref: navigation/approach-ellipsoid
     relation: related
+  - ref: navigation/on-orbit-servicing
+    relation: related
 ---
 
 # 交会对接互操作标准（IRSIS）
@@ -106,3 +108,4 @@ Artemis 计划的 Gateway 与载人着陆系统来自多个伙伴，交会对接
 - [安全球（Keep-Out Sphere, KOS）](/glossary/navigation/keep-out-sphere/)
 - [自动中止走廊（Automatic Abort Corridor, AAC）](/glossary/navigation/automatic-abort-corridor/)
 - [接近椭球（Approach Ellipsoid, AE）](/glossary/navigation/approach-ellipsoid/)
+- [在轨服务（On-Orbit Servicing, OOS）](/glossary/navigation/on-orbit-servicing/)

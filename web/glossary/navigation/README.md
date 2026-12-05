@@ -101,3 +101,4 @@ wechatShare:
 - [安全球（Keep-Out Sphere, KOS）](/glossary/navigation/keep-out-sphere/)
 - [自动中止走廊（Automatic Abort Corridor, AAC）](/glossary/navigation/automatic-abort-corridor/)
 - [接近椭球（Approach Ellipsoid, AE）](/glossary/navigation/approach-ellipsoid/)
+- [在轨服务（On-Orbit Servicing, OOS）](/glossary/navigation/on-orbit-servicing/)
