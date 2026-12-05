@@ -10,7 +10,7 @@ aliases:
   - 被动安全轨迹
 author: 天疆说
 date: 2026-11-04
-lastUpdated: 2026-11-13
+lastUpdated: 2026-12-05
 wechatShare:
   title: 被动安全（Passive Safety）
   desc: 地月空间交会轨迹在失去轨控后仍不撞上目标的安全判据。
@@ -42,6 +42,8 @@ related:
   - ref: navigation/collision-avoidance-maneuver
     relation: related
   - ref: navigation/proximity-operations
+    relation: related
+  - ref: navigation/keep-out-sphere
     relation: related
 ---
 
@@ -89,3 +91,4 @@ $$x(t)\notin\bigcup_{\tau\in[0,t_{\mathrm{s}}]}\mathcal{B}_t(\tau)$$
 - [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
 - [碰撞规避机动（Collision Avoidance Maneuver, CAM）](/glossary/navigation/collision-avoidance-maneuver/)
 - [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
+- [安全球（Keep-Out Sphere, KOS）](/glossary/navigation/keep-out-sphere/)

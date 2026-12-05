@@ -98,3 +98,4 @@ wechatShare:
 - [简化动力学法定轨（Reduced-Dynamic Orbit Determination）](/glossary/navigation/reduced-dynamic-orbit-determination/)
 - [运动学法定轨（Kinematic Orbit Determination）](/glossary/navigation/kinematic-orbit-determination/)
 - [太阳参考 LVLH 系（Sun-Referenced LVLH Frame）](/glossary/navigation/sun-referenced-lvlh/)
+- [安全球（Keep-Out Sphere, KOS）](/glossary/navigation/keep-out-sphere/)
