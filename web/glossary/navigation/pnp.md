@@ -32,6 +32,8 @@ permalink: /glossary/navigation/pnp/
 related:
   - ref: fundamentals/random-sample-consensus
     relation: related
+  - ref: navigation/event-camera
+    relation: related
 ---
 
 # 透视 n 点位姿求解（Perspective-n-Point, PnP）
@@ -55,4 +57,4 @@ EPnP 是 Lepetit、Moreno-Noguer、Fua 提出的 PnP 求解算法，求解复杂
 ## 相关概念
 
 - [随机抽样一致（RANSAC）](/glossary/fundamentals/random-sample-consensus/)
-- 事件相机（Event Camera）
+- [事件相机（Event Camera）](/glossary/navigation/event-camera/)
