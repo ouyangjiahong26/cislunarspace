@@ -28,6 +28,8 @@ permalink: /glossary/fundamentals/random-sample-consensus/
 related:
   - ref: navigation/batch-least-squares-differential-correction
     relation: related
+  - ref: navigation/pnp
+    relation: related
 ---
 
 # 随机抽样一致（RANSAC）
@@ -54,6 +56,6 @@ Event-RGB 多传感器融合进一步扩展了 RANSAC 的输入：把 RGB 与事
 
 ## 相关概念
 
-- 透视 n 点位姿求解（Perspective-n-Point, PnP）
 - 事件相机（Event Camera）
 - [批最小二乘微分修正（Batch Least Squares Differential Correction）](/glossary/navigation/batch-least-squares-differential-correction/)
+- [透视 n 点位姿求解（Perspective-n-Point, PnP）](/glossary/navigation/pnp/)
