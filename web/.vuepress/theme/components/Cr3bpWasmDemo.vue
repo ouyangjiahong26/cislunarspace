@@ -38,6 +38,7 @@ interface FamilyData {
   source: string;
   mu: number;
   characteristic_length_km: number;
+  libration_points: { l1: number; l2: number };
   families: {
     dro: FamilyMember[];
     lyapunov: FamilyMember[];
@@ -245,8 +246,11 @@ function draw() {
 
   drawBody(-mu.value, 0, 4, '#1c7ed6', '地球');
   drawBody(1 - mu.value, 0, 3, '#868e96', '月球');
-  drawBody(0.83691513, 0, 2.5, '#7048e8', 'L1');
-  drawBody(1.15568216, 0, 2.5, '#7048e8', 'L2');
+  const librationPoints = families.value?.libration_points;
+  if (librationPoints) {
+    drawBody(librationPoints.l1, 0, 2.5, '#7048e8', 'L1');
+    drawBody(librationPoints.l2, 0, 2.5, '#7048e8', 'L2');
+  }
 
   const cx = sx(wasm.point_x(last));
   const cy = sy(wasm.point_y(last));

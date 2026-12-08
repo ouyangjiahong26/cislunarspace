@@ -24,8 +24,7 @@ scripts/cr3bp-wasm/build.sh
 `web/.vuepress/public/wasm/cr3bp-families.json`。该文件由
 `scripts/cr3bp-wasm/gen_families.py` 调用 e2m2e 的
 `design_dro_family` 与 `design_lyapunov_family` 生成，每个成员只积分一个周期。
-DRO 取公开族包络 1737 到 480000 km，实际成员覆盖 1812 到 477100 km。
-L1 Lyapunov 取公开族包络 5000 到 200000 km，实际成员覆盖 5230 到 199146 km。
+DRO 取公开族包络 1737 到 480000 km，L1 Lyapunov 取公开族包络 5000 到 200000 km。实际成员端点由页面从 JSON 成员数组计算。
 提交的 wasm 与族数据由 `web/.vuepress/theme/components/cr3bpWasm.test.ts` 校验，
 覆盖全部族成员的单周期闭合与初始 C_J。演示组件的初始条件、步长与质量比见
 `web/.vuepress/theme/components/Cr3bpWasmDemo.vue`。

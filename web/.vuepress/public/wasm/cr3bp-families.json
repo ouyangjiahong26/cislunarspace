@@ -2,6 +2,10 @@
   "source": "e2m2e",
   "mu": 0.012150585350562453,
   "characteristic_length_km": 384400.0,
+  "libration_points": {
+    "l1": 0.8369151270470758,
+    "l2": 1.1556821644484485
+  },
   "families": {
     "dro": [
       {

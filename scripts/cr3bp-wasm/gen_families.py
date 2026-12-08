@@ -17,6 +17,7 @@ from e2m2e.algorithm.dynamics import CR3BPDynamics
 from e2m2e.algorithm.family.orbits.dro import design_dro_family
 from e2m2e.algorithm.family.orbits.lyapunov import design_lyapunov_family
 from e2m2e.status import ConvergenceState
+from e2m2e.data.templates.enums import LibrationPoint
 from e2m2e.algorithm.family.orbits.walk import (
     _moon_distance_minmax,
     _y_amplitude_max,
@@ -74,13 +75,19 @@ def main() -> None:
                 f"{min_amp} 到 {max_amp} km"
             )
 
-    check(dro_result, "DRO", dro_rows, 2000.0, 470000.0)
-    check(lya_result, "L1 Lyapunov", lya_rows, 5500.0, 195000.0)
+    # 阈值是当前提交数据的回归护栏，不是公开包络的可用域。族行走实际端点
+    # 为 DRO 1812 到 477100 km、L1 Lyapunov 5230 到 199146 km。
+    check(dro_result, "DRO", dro_rows, 1820.0, 477000.0)
+    check(lya_result, "L1 Lyapunov", lya_rows, 5240.0, 199000.0)
 
     payload = {
         "source": "e2m2e",
         "mu": float(system.mu),
         "characteristic_length_km": float(du),
+        "libration_points": {
+            "l1": float(system.get_libration_point(LibrationPoint.L1)[0]),
+            "l2": float(system.get_libration_point(LibrationPoint.L2)[0]),
+        },
         "families": {
             "dro": dro_rows,
             "lyapunov": lya_rows,
