@@ -119,3 +119,6 @@ out
 /build-wrapper.sh
 /run-build.js
 /web/.vuepress/.shard/
+
+# MoonBit 构建输出
+_build/
