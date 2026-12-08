@@ -33,6 +33,7 @@ interface FamilyMember {
 interface FamilyData {
   mu: number;
   characteristic_length_km: number;
+  libration_points: { l1: number; l2: number };
   families: {
     dro: FamilyMember[];
     lyapunov: FamilyMember[];
@@ -78,4 +79,16 @@ describe('提交的 CR3BP wasm 与族数据', () => {
       }
     }
   }, 30000);
+
+  it('L1 与 L2 坐标满足 CR3BP 平衡方程', () => {
+    const residual = (x: number) =>
+      x -
+      ((1 - data.mu) * (x + data.mu)) / Math.abs(x + data.mu) ** 3 -
+      (data.mu * (x - 1 + data.mu)) / Math.abs(x - 1 + data.mu) ** 3;
+    expect(data.libration_points.l1).toBeGreaterThan(-data.mu);
+    expect(data.libration_points.l1).toBeLessThan(1 - data.mu);
+    expect(data.libration_points.l2).toBeGreaterThan(1 - data.mu);
+    expect(Math.abs(residual(data.libration_points.l1))).toBeLessThan(1e-9);
+    expect(Math.abs(residual(data.libration_points.l2))).toBeLessThan(1e-9);
+  });
 });
