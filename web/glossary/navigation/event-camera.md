@@ -32,6 +32,8 @@ related:
     relation: related
   - ref: fundamentals/random-sample-consensus
     relation: related
+  - ref: navigation/contrast-maximization
+    relation: related
 ---
 
 # 事件相机（Event Camera）
@@ -56,3 +58,4 @@ related:
 
 - [透视 n 点位姿求解（Perspective-n-Point, PnP）](/glossary/navigation/pnp/)
 - [随机抽样一致（RANSAC）](/glossary/fundamentals/random-sample-consensus/)
+- [对比度最大化（Contrast Maximization, CMax）](/glossary/navigation/contrast-maximization/)
