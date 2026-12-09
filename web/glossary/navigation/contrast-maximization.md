@@ -28,6 +28,8 @@ permalink: /glossary/navigation/contrast-maximization/
 related:
   - ref: navigation/event-camera
     relation: related
+  - ref: navigation/image-of-warped-events
+    relation: related
 ---
 
 # 对比度最大化（Contrast Maximization, CMax）
@@ -38,7 +40,7 @@ related:
 
 ## 定义
 
-对比度最大化（Contrast Maximization, CMax）是事件相机的运动估计框架：把事件流按候选运动参数经扭曲模型映射到参考时刻并聚合成扭曲事件图像（Image of Warped Events, IWE），运动参数正确时同一点的事件对齐，图像最锐化，因此速度估计等价于最大化扭曲图像的锐度。Gallego、Rebecq 与 Scaramuzza 提出的统一框架把它应用于运动、深度与光流估计\cite{gallegoUnifyingContrast2018,fantiEventBasedLunar2026}。
+对比度最大化（Contrast Maximization, CMax）是事件相机的运动估计框架：把事件流按候选运动参数经扭曲模型映射到参考时刻并聚合成[扭曲事件图像（IWE）](/glossary/navigation/image-of-warped-events/)，运动参数正确时同一点的事件对齐，图像最锐化，因此速度估计等价于最大化扭曲图像的锐度。Gallego、Rebecq 与 Scaramuzza 提出的统一框架把它应用于运动、深度与光流估计\cite{gallegoUnifyingContrast2018,fantiEventBasedLunar2026}。
 
 事件相机的自运动估计（ego-motion estimation）技术路线中，对比度最大化是当前最先进的算法之一，与时空配准、基于熵的方法并列\cite{fantiEventBasedLunar2026}。
 
@@ -53,4 +55,4 @@ ELOPE 竞赛面向月球南极着陆的自运动估计，用单个事件相机�
 ## 相关概念
 
 - [事件相机（Event Camera）](/glossary/navigation/event-camera/)
-- 扭曲事件图像（Image of Warped Events, IWE）
+- [扭曲事件图像（Image of Warped Events, IWE）](/glossary/navigation/image-of-warped-events/)
