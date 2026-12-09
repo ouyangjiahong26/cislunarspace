@@ -4,7 +4,7 @@ description: 导航、制导与控制，含导航星座、测量体制与自主�
 keywords: 术语词典, 导航技术与系统, navigation
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-12-07
+lastUpdated: 2026-12-08
 permalink: /glossary/navigation/
 wechatShare:
   title: 地月空间术语词典：导航技术与系统
@@ -104,3 +104,4 @@ wechatShare:
 - [在轨服务（On-Orbit Servicing, OOS）](/glossary/navigation/on-orbit-servicing/)
 - [透视 n 点位姿求解（Perspective-n-Point, PnP）](/glossary/navigation/pnp/)
 - [事件相机（Event Camera）](/glossary/navigation/event-camera/)
+- [对比度最大化（Contrast Maximization, CMax）](/glossary/navigation/contrast-maximization/)
