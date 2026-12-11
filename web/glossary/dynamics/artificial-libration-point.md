@@ -10,7 +10,7 @@ aliases:
   - AEP
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-12-09
+lastUpdated: 2026-12-10
 wechatShare:
   title: 人工平动点（Artificial Libration Point）
   desc: 太阳光压或连续推力形成的人工平衡位置，平动点附近乃至任意点皆可维持。
@@ -50,3 +50,4 @@ permalink: /glossary/dynamics/artificial-libration-point/
 - [球谐函数模型（Spherical Harmonic Model）](/glossary/dynamics/spherical-harmonic-model/)
 - 星历模型（Ephemeris Model）
 - 递归遗忘因子估计（Recursive Forgetting Factor Estimation）
+- [希尔-克洛塞-威尔特希尔方程（Clohessy-Wiltshire Equations）](/glossary/dynamics/hill-clohessy-wiltshire-equations/)

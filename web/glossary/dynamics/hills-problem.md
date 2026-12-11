@@ -4,7 +4,7 @@ description: 圆型限制性三体问题在小质量比极限下的简化形式�
 keywords: 希尔问题, Hill's Problem, Hill 方程, Hill 球, Hill 曲面, 变分轨道, Clohessy-Wiltshire, CW 方程, 相对运动方程, 零速度曲线
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-12-10
 wechatShare:
   title: 希尔问题（Hill's Problem）
   desc: CR3BP 在小质量比极限下的经典简化，月球理论、相对运动与平动点邻域动力学的共同根。
@@ -140,3 +140,4 @@ Hill 问题作为 CR3BP 的 $\mu\to 0$ 极限，对地月系（$\mu\approx 0.012
 - [天平动点（Libration Point）](/glossary/fundamentals/libration-point/)
 - [航天器编队飞行（Spacecraft Formation Flying）](/glossary/dynamics/spacecraft-formation-flying/)
 - [远距逆行轨道（DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
+- [希尔-克洛塞-威尔特希尔方程（Clohessy-Wiltshire Equations）](/glossary/dynamics/hill-clohessy-wiltshire-equations/)

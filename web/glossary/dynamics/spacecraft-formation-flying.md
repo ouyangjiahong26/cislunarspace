@@ -10,7 +10,7 @@ aliases:
 sharingurl: 
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-13
+lastUpdated: 2026-12-10
 wechatShare:
   title: 航天器编队飞行（Spacecraft Formation Flying）
   desc: 多颗航天器以预设相对几何构型协同飞行：平动点编队、DRO编队、地月动力学。
@@ -146,3 +146,4 @@ Barden 与 Howell 在 1998 年以及 Barden、Howell 与 Lo 在 1996 年的工�
 
 - [羽流冲击（Plume Impingement）](/glossary/dynamics/plume-impingement/)
 - [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
+- [希尔-克洛塞-威尔特希尔方程（Clohessy-Wiltshire Equations）](/glossary/dynamics/hill-clohessy-wiltshire-equations/)

@@ -4,7 +4,7 @@ description: 多体动力学、平动点轨道、最优控制、数值积分与�
 keywords: 术语词典, 动力学与数学基础, dynamics
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-11-27
+lastUpdated: 2026-12-10
 permalink: /glossary/dynamics/
 wechatShare:
   title: 地月空间术语词典：动力学与数学基础
@@ -405,3 +405,4 @@ wechatShare:
 - [拉普拉斯方法（Laplace Method）](/glossary/dynamics/laplace-method/)
 - [羽流冲击（Plume Impingement）](/glossary/dynamics/plume-impingement/)
 - [强制滑行（Forced Coast）](/glossary/dynamics/forced-coast/)
+- [希尔-克洛塞-威尔特希尔方程（Clohessy-Wiltshire Equations）](/glossary/dynamics/hill-clohessy-wiltshire-equations/)
