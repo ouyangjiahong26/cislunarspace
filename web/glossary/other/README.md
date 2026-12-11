@@ -4,7 +4,7 @@ description: 通用工具软件与未归入其他分类的概念。
 keywords: 术语词典, 其他技术, other
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-11-12
+lastUpdated: 2026-12-10
 permalink: /glossary/other/
 wechatShare:
   title: 地月空间术语词典：其他技术
@@ -32,3 +32,4 @@ wechatShare:
 - [隐式仿真轨迹优化软件](/glossary/other/otis/)
 - [SPICE 星历工具包](/glossary/other/spice/)
 - [原位资源利用](/glossary/other/isru/)
+- [Gioia 方法论（Gioia Methodology）](/glossary/other/gioia-methodology/)
