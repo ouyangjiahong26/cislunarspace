@@ -4,7 +4,7 @@ description: 直接法的重要分支：用单一高阶全局 Lagrange 多项式
 keywords: 伪谱法, Pseudospectral Method, GPM, Gauss Pseudospectral Method, RPM, Radau Pseudospectral Method, LPM, Lobatto Pseudospectral Method, Chebyshev, Lagrange 插值, Legendre-Gauss, 谱收敛, hp 自适应, GPOPS-II, DIDO, covector mapping
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-12-12
 wechatShare:
   title: 伪谱法（Pseudospectral Method）
   desc: 全局 Lagrange 多项式 + Legendre 正交节点：谱收敛与协态映射定理。
@@ -114,3 +114,4 @@ GPOPS-II、SPARTAN 等工具内置 hp 自适应。对强 bang-bang 问题，近�
 - [庞特里亚金极大值原理（Pontryagin's Maximum Principle）](/glossary/dynamics/pontryagins-maximum-principle/)
 - [同伦法（Homotopy Method）](/glossary/dynamics/homotopy-method/)
 - [Legendre-Clebsch 条件（Legendre-Clebsch Condition）](/glossary/fundamentals/conjugate-point/)
+- [卡罗需-库恩-塔克条件（Karush-Kuhn-Tucker Conditions）](/glossary/dynamics/kkt-system/)

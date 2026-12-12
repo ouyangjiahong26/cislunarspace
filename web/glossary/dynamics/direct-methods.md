@@ -4,7 +4,7 @@ description: 轨迹优化的一大类数值方法。把无限维最优控制问�
 keywords: 直接法, Direct Method, 直接转录, Direct Transcription, 非线性规划, NLP, 轨迹优化, 最优控制, SQP, 内点法, Ipopt, SNOPT, 卡罗需-库恩-塔克, KKT, 协态映射
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-12
+lastUpdated: 2026-12-12
 wechatShare:
   title: 直接法
   desc: 把最优控制问题转录为非线性规划求解：分支、数学细节、工程取舍。
@@ -103,3 +103,4 @@ $$\min_{\mathbf{X}} F(\mathbf{X})\quad \text{s.t.}\quad \mathbf{c}_l\leq\mathbf{
 - [离散力学与最优控制（DMOC）](/glossary/dynamics/discrete-mechanics-and-optimal-control/)
 - [协态变量（Costate Variable）](/glossary/dynamics/co-state-variables/)
 - [同伦法（Homotopy Method）](/glossary/dynamics/homotopy-method/)
+- [卡罗需-库恩-塔克条件（Karush-Kuhn-Tucker Conditions）](/glossary/dynamics/kkt-system/)

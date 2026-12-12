@@ -4,7 +4,7 @@ description: 将CMDP约束优化问题通过引入拉格朗日乘子转化为无
 keywords: 拉格朗日松弛, Lagrange Relaxation, 动力学, 轨道力学, 控制理论, 优化
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-07-31
+lastUpdated: 2026-12-12
 wechatShare:
   title: 拉格朗日松弛（Lagrange Relaxation）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -40,6 +40,7 @@ permalink: /glossary/dynamics/lagrange-relaxation/
 ## 相关概念
 
 - [平动点（Libration Point / Lagrange Point）](/glossary/dynamics/libration-point/)
+- [卡罗需-库恩-塔克条件（Karush-Kuhn-Tucker Conditions）](/glossary/dynamics/kkt-system/)
 
 ## 参考文献
 

@@ -4,7 +4,7 @@ description: 最优控制的基本必要条件：通过 Hamilton 函数耦合状
 keywords: 庞特里亚金极大值原理, 庞特里亚金最小值原理, Pontryagin Maximum Principle, PMP, 哈密顿函数, 变分法, 横截条件, 切换函数, Euler-Lagrange 方程, 引燃矢量
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-12-12
 wechatShare:
   title: 庞特里亚金极值原理（Pontryagin's Maximum Principle）
   desc: 最优控制的核心必要条件：Hamilton 函数、共轭方程、横截条件与切换函数。
@@ -74,3 +74,4 @@ $$\frac{d}{dt}\frac{\partial L}{\partial\dot{\mathbf{q}}}-\frac{\partial L}{\par
 - [引燃矢量（Primer Vector）](/glossary/dynamics/primer-vector/)
 - [Bang-bang 控制](/glossary/dynamics/bang-bang-control/)
 - [共轭点与二阶最优性](/glossary/fundamentals/conjugate-point/)
+- [卡罗需-库恩-塔克条件（Karush-Kuhn-Tucker Conditions）](/glossary/dynamics/kkt-system/)
