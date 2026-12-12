@@ -4,7 +4,7 @@ description: 一组用于轨道设计的拟轨道元素。基于春分点轨道�
 keywords: 伪春分点轨道根数, Pseudo-Equinoctial Orbital Elements, 轨道设计, 轨道转移, 周期轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-12-12
 wechatShare:
   title: 伪春分点轨道根数（Pseudo-Equinoctial Orbital Elements）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -42,3 +42,4 @@ permalink: /glossary/orbits/pseudo-equinoctial-orbital-elements/
 - 最大偏离距离（Maximum Excursion Distance）
 - [短路径转移轨道（Short-Path Transfer Orbit）](/glossary/orbits/short-path-transfer-orbit/)
 - 圆锥曲线轨道（Conic Orbit）
+- [平均相对轨道要素（Mean Relative Orbital Elements）](/glossary/dynamics/mean-relative-orbital-elements/)

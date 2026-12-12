@@ -16,7 +16,7 @@ aliases:
   - 希尔-克洛塞-威尔特希尔方程
 author: 天疆说
 date: 2026-12-10
-lastUpdated: 2026-12-10
+lastUpdated: 2026-12-12
 wechatShare:
   title: 希尔-克洛塞-威尔特希尔方程（Clohessy-Wiltshire Equations）
   desc: 圆参考轨道相对运动的线性化方程，交会对接分析的基础。
@@ -67,3 +67,4 @@ Arnot 等在 HCW 框架下用位置反馈直接操作系统特征值、改变线
 - [航天器局部轨道坐标系（RSW / LVLH / VNC / Hill / Euler-Hill Frame）](/glossary/dynamics/orbital-coordinate-frames/)
 - [人工平动点（Artificial Libration Point）](/glossary/dynamics/artificial-libration-point/)
 - [希尔问题（Hill's Problem）](/glossary/dynamics/hills-problem/)
+- [平均相对轨道要素（Mean Relative Orbital Elements）](/glossary/dynamics/mean-relative-orbital-elements/)

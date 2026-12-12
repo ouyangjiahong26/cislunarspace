@@ -8,7 +8,7 @@ aliases:
 sharingurl: 
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-13
+lastUpdated: 2026-12-12
 wechatShare:
   title: 相对运动（Relative Motion）
   desc: 一颗航天器相对于另一颗的位置速度演化：HCW、CR3BP及地月动力学。
@@ -121,3 +121,5 @@ $$
 - [单值矩阵（Monodromy Matrix）](/glossary/dynamics/monodromy-matrix/)
 
 - [姿轨耦合动力学（Coupled Attitude-Orbit Dynamics）](/glossary/dynamics/coupled-attitude-orbit-dynamics/)
+
+- [平均相对轨道要素（Mean Relative Orbital Elements）](/glossary/dynamics/mean-relative-orbital-elements/)

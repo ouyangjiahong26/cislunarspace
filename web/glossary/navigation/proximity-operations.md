@@ -4,7 +4,7 @@ description: 追踪航天器完成交会后在目标航天器附近实施的近�
 keywords: 接近操作, Proximity Operations, RPO, 交会与接近操作, 相对导航, 近场操作, 停泊点, 绕飞, 逼近走廊, 被动安全
 author: 天疆说
 date: 2026-11-13
-lastUpdated: 2026-12-06
+lastUpdated: 2026-12-12
 wechatShare:
   title: 接近操作（Proximity Operations）
   desc: 交会之后在目标附近实施的近场相对运动与作业，含停泊点保持、绕飞、逼近与安全设计。
@@ -139,3 +139,4 @@ related:
 - [推力幅值延拓法（Thrust-Magnitude Continuation）](/glossary/orbits/thrust-magnitude-continuation/)
 - [航天器编队飞行（Spacecraft Formation Flying）](/glossary/dynamics/spacecraft-formation-flying/)
 - [在轨服务（On-Orbit Servicing, OOS）](/glossary/navigation/on-orbit-servicing/)
+- [平均相对轨道要素（Mean Relative Orbital Elements）](/glossary/dynamics/mean-relative-orbital-elements/)
