@@ -4,7 +4,7 @@ description: 在给定约束条件下寻找目标函数最优解的非线性优�
 keywords: 约束非线性优化, Constrained Nonlinear Optimization, 轨道动力学, 多体问题, 摄动
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-07-31
+lastUpdated: 2026-12-12
 wechatShare:
   title: 约束非线性优化（Constrained Nonlinear Optimization）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -42,3 +42,4 @@ permalink: /glossary/dynamics/constrained-nonlinear-optimization/
 - 可达集（Reachability Set）
 - 最大能量逃逸轨迹（Maximum-Energy Escape Trajectory）
 - [拉普拉斯方法（Laplace Method）](/glossary/dynamics/laplace-method/)
+- [卡罗需-库恩-塔克条件（Karush-Kuhn-Tucker Conditions）](/glossary/dynamics/kkt-system/)
