@@ -7,6 +7,7 @@ import {
   buildRelatedPages,
   buildSectionNavigation,
   classifyPageTemplate,
+  isWideSurface,
 } from './page-navigation';
 
 const nodes: TaxonomyNode[] = [
@@ -132,6 +133,14 @@ describe('classifyPageTemplate', () => {
         taxonomy,
       ),
     ).toBe('tool-page');
+  });
+});
+
+describe('isWideSurface', () => {
+  it('recognizes wide surfaces when template classes are appended', () => {
+    expect(isWideSurface('publication-board-page page-template-tool-page')).toBe(true);
+    expect(isWideSurface('portal-home page-template-special')).toBe(true);
+    expect(isWideSurface('page-template-long-article')).toBe(false);
   });
 });
 

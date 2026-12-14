@@ -42,11 +42,6 @@ html:root {
   --content-width: min(var(--content-reading-max), 100%);
 }
 
-/* 文献发表看板：宽表面例外，仅该页放宽正文列（PageToc 已同步隐藏） */
-.vp-theme-container.publication-board-page {
-  --content-width: min(100%, 96rem);
-}
-
 .vp-theme-container.page-template-section-index {
   --content-width: min(56rem, 100%);
 }
@@ -57,6 +52,11 @@ html:root {
 
 .vp-theme-container.page-template-glossary-entry {
   --content-width: min(48rem, 100%);
+}
+
+/* 文献发表看板：宽表面例外，必须放在通用模板规则之后（PageToc 已同步隐藏） */
+.vp-theme-container.publication-board-page {
+  --content-width: min(100%, 96rem);
 }
 
 /* 与 PageToc.vue 一致：≥1436px 时固定目录占位，避免正文与 TOC 重叠 */

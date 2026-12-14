@@ -152,6 +152,13 @@ function isGlossaryEntry(route: string): boolean {
   return route.startsWith('/glossary/') && route !== '/glossary/';
 }
 
+const WIDE_SURFACE_CLASSES = new Set(['publication-board-page', 'portal-home']);
+
+export function isWideSurface(pageClass: unknown): boolean {
+  if (typeof pageClass !== 'string') return false;
+  return pageClass.split(/\s+/).some((name) => WIDE_SURFACE_CLASSES.has(name));
+}
+
 export function classifyPageTemplate(
   path: string,
   frontmatter: Record<string, unknown> = {},

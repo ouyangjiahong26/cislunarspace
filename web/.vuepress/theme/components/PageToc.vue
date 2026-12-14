@@ -48,6 +48,7 @@ import { ref, computed, onMounted, onBeforeUnmount, watch, nextTick } from 'vue'
 import { useRoute } from 'vuepress/client';
 import { onContentUpdated } from 'vuepress/client';
 import { usePage } from 'vuepress/client';
+import { isWideSurface as hasWideSurfaceClass } from '../navigation/page-navigation';
 import type { PageData } from '../utils/types';
 
 interface TocHeader {
@@ -67,9 +68,7 @@ const pageTitle = computed(() => {
 
 // 文献发表看板页（pageClass: publication-board-page）不渲染右侧目录，为宽看板让位
 const isWideSurface = computed(() =>
-  ['publication-board-page', 'portal-home'].includes(
-    String((page.value as PageData).frontmatter?.pageClass ?? ''),
-  ),
+  hasWideSurfaceClass((page.value as PageData).frontmatter?.pageClass),
 );
 
 function extractHeaders(): TocHeader[] {
