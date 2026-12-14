@@ -16,6 +16,7 @@
 │   ├── audits/             # 内容审计与调研记录
 │   ├── internal/           # 内部协作约定
 │   └── research/           # 词条合并前的学术调研笔记
+├── .github/                # issue 与 PR 模板、GitHub Actions 流水线
 ├── web/                    # VuePress 2 站点（中文单语）
 │   ├── .vuepress/          # 配置、主题、生成器与插件
 │   └── glossary/           # 术语词条
@@ -83,19 +84,19 @@ npm start
 
 `current` 指向正在服务的 release。发布时先上传到 `releases/<UTC 时间戳>-<进程号>`，确认文件完整后用原子替换切换 `current`，旧 release 保留在 `releases/` 下。历史上有的 release 名称只有时间戳，清理逻辑同时识别两种名称。
 
-默认分支的流水线在 lint 通过后自动执行这件事。合并到 master 与直接推送 master 都会触发 `deploy` job，job 在 runner 容器内运行 `npm ci` 与 `npm run build`，再调用 `scripts/deploy.sh --no-build`。部署由 `resource_group` 串行执行，记录写在 GitLab 的 production environment 中。
+默认分支的推送在 lint 通过后自动执行这件事。合并到 master 与直接推送 master 都会触发 `deploy` workflow，它先调用 `lint.yml` 做检查，通过后在 GitHub 托管的 ubuntu-24.04 runner 上运行 `npm ci` 与 `npm run build`，再调用 `scripts/deploy.sh --no-build`。部署用 `concurrency` 组 `production-deploy` 串行执行，记录写在 GitHub 的 production environment 中。
 
 主站公网入口由 `cislunarspace-main` 的 Casdoor `auth_request` 保护，未登录请求 302 到 `accounts.cislunarspace.cn`。部署校验不走公网入口，而是在服务器上请求回环静态源站 `http://127.0.0.1:8081`，带 `Host: cislunarspace.cn`，确认 `current` 已切换到新 release。Casdoor 与雷池 WAF 的配置不随部署改动。
 
-自动部署使用专用 SSH 密钥。密钥在服务器 `authorized_keys` 中的选项为 `restrict`，不加来源地址限制。GitLab 项目设置中需要以下 protected 变量，只在受保护的默认分支流水线中可用。
+自动部署使用专用 SSH 密钥。密钥在服务器 `authorized_keys` 中的选项为 `restrict`，不加来源地址限制。GitHub 仓库设置中需要以下 secrets，只在 master 推送触发的部署里可用。
 
-| 变量 | 类型 | 内容 |
+| 名称 | 类型 | 内容 |
 | --- | --- | --- |
-| `CISLUNSPACE_SSH_TARGET` | variable | `ubuntu@106.54.4.220` |
-| `DEPLOY_SSH_PRIVATE_KEY` | file | 专用 ed25519 私钥 |
-| `DEPLOY_SSH_KNOWN_HOSTS` | file | 服务器 `ssh-ed25519` 已知主机行 |
+| `CISLUNSPACE_SSH_TARGET` | secret | `ubuntu@106.54.4.220` |
+| `DEPLOY_SSH_PRIVATE_KEY` | secret | 专用 ed25519 私钥 |
+| `DEPLOY_SSH_KNOWN_HOSTS` | secret | 服务器 `ssh-ed25519` 已知主机行 |
 
-三项在项目设置的 CI/CD 的 Variables 中添加，都勾选 Protected。私钥文件内容写入 `DEPLOY_SSH_PRIVATE_KEY`，known_hosts 内容写入 `DEPLOY_SSH_KNOWN_HOSTS`。密钥按下面的命令生成，公钥前加 `restrict` 后写入服务器 `~/.ssh/authorized_keys`。known_hosts 用 `ssh-keyscan` 生成后先核对指纹，CI 流程本身不运行 `ssh-keyscan`。
+三项在仓库 Settings 的 Secrets and variables 的 Actions 中添加，作为 repository secrets。私钥文件内容写入 `DEPLOY_SSH_PRIVATE_KEY`，known_hosts 内容写入 `DEPLOY_SSH_KNOWN_HOSTS`。密钥按下面的命令生成，公钥前加 `restrict` 后写入服务器 `~/.ssh/authorized_keys`。known_hosts 用 `ssh-keyscan` 生成后先核对指纹，CI 流程本身不运行 `ssh-keyscan`。
 
 ```bash
 ssh-keygen -t ed25519 -N '' -C cislunarspace-ci-deploy -f ~/.ssh/cislunarspace-ci-deploy

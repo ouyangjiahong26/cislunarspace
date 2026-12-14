@@ -116,7 +116,7 @@ export default defineUserConfig({
     editLinkText: '完善页面',
 
     repo: null,
-    docsRepo: 'https://github.com/cislunarspace/cislunarspace',
+    docsRepo: 'https://github.com/ouyangjiahong26/cislunarspace',
     docsBranch: 'master',
     docsDir: 'web',
     editLink: true,

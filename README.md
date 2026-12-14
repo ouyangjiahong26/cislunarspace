@@ -4,7 +4,7 @@
 
 一个系统梳理地月空间核心概念、轨道力学与工程实践的中文知识库
 
-[在线阅读](https://cislunarspace.cn/) | [报告问题](https://jihulab.com/cislunarspace/cislunarspace/-/issues)
+[在线阅读](https://cislunarspace.cn/) | [源代码](https://github.com/ouyangjiahong26/cislunarspace) | [报告问题](https://github.com/ouyangjiahong26/cislunarspace/issues)
 
 </div>
 
@@ -13,6 +13,8 @@
 地月空间通常指地球静止轨道以外、直至月球表面的空间，包括远地空间、地月转移空间与月球空间。与近地轨道不同，这里的航天器同时受到地球、月球与太阳引力的作用，轨道无法只用二体开普勒模型描述。平动点、共振轨道与低能转移通道由此成为任务设计的核心对象。理解这一力学环境，是探月工程、载人登月与深空物资中转的基础。
 
 本站面向希望系统了解该领域的学生、研究人员与工程人员。内容从空间范围与环境特征讲起，逐步进入轨道族、转移设计与工程实践，并提供术语、数据与算法工具供查阅。
+
+运行形态方面，本项目以开源仓库维护 cislunarspace.cn 主站：知识库内容与站点代码都在这个仓库，构建在 GitHub Actions 上完成，产物经 `scripts/deploy.sh` 发布到维护者自建的主机（SSH 别名 jump），服务器只提供静态文件服务，不做构建。
 
 ## 内容组织
 
@@ -37,6 +39,7 @@
 | 路径 | 用途 |
 | --- | --- |
 | [`web/`](web/) | VuePress 站点、主题、构建脚本与知识库内容 |
+| [`.github/`](.github/) | issue 与 PR 模板、GitHub Actions 流水线 |
 | [`admin/`](admin/) | 本地内容管理器，不参与线上部署 |
 | [`docs/`](docs/) | 架构决策、内部协作约定与审计记录 |
 | [`scripts/`](scripts/) | 部署与内容校验脚本 |
@@ -45,9 +48,9 @@
 
 ## 参与贡献
 
-欢迎通过 Issue 与 merge request 参与贡献。本仓库采用提案先行：动手写代码之前先发 Issue 提案，得到维护者回应再动手。小改动，例如错别字或修法唯一的明显 bug，可以直接提 MR。
+欢迎通过 Issue 与 Pull Request 参与贡献。本仓库采用提案先行：动手写代码之前先发 Issue 提案，得到维护者回应再动手。小改动，例如错别字或修法唯一的明显 bug，可以直接提 PR。
 
-贡献流程、模板、标签与推进看板见 [CONTRIBUTING.md](CONTRIBUTING.md)。使用 AI 生成 Issue 或 MR 时，按 [`AGENTS.md`](AGENTS.md) 的要求添加标识。正文与提交信息的行文约定见 `CONTRIBUTING.md` 的正文写作约定一节。
+贡献流程、模板、标签与推进看板见 [CONTRIBUTING.md](CONTRIBUTING.md)。使用 AI 生成 Issue 或 PR 时，按 [`AGENTS.md`](AGENTS.md) 的要求添加标识。正文与提交信息的行文约定见 `CONTRIBUTING.md` 的正文写作约定一节。
 
 站点为中文单语，英文版本已移除，见 [ADR-0006](docs/adr/0006-remove-english-site.md)。
 

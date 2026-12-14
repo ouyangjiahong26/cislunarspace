@@ -1,7 +1,8 @@
 # ADR 0010：迁移极狐 GitLab，退出 GitHub 共用面板
 
-状态：已接受
+状态：已被取代
 日期：2026-11-03
+被取代：ADR 0012（2026-12-14，协作平台迁回 GitHub）
 取代：[ADR 0007](0007-contribution-workflow.md) 的决策 3（纳入共用推进面板）与决策 4（开启 Discussions），其余决策不变
 关联：[CONTRIBUTING.md](../../CONTRIBUTING.md) 的推进看板一节、[docs/agents/issue-tracker.md](../agents/issue-tracker.md)
 修订：2026-11-09 决策 7 关于 cislunarspace-bot 代审随迁移停用的判断不再成立，极狐侧已恢复 bot 自动审查，见 [docs/agents/issue-tracker.md](../agents/issue-tracker.md) 的合并一节。

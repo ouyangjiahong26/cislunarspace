@@ -4,7 +4,7 @@ description: 把地月空间术语词典作为公开数据文件使用的说明�
 keywords: 术语词典, 数据接口, MCP, JSON, 检索, Claude Desktop, Cursor
 author: 天疆说
 date: 2026-10-22
-lastUpdated: 2026-11-04
+lastUpdated: 2026-12-14
 wechatShare:
   title: 词典数据接口与 MCP 接入
   desc: 用 HTTP 或 MCP 把站内术语词典接进自己的工具链。
@@ -146,4 +146,4 @@ VS Code，写入 `.vscode/mcp.json`：
 
 ## 反馈
 
-字段缺项、解析异常、检索排序不合理，都可以提到 [站点仓库](https://jihulab.com/cislunarspace/cislunarspace/-/issues)。MCP server 本身的问题提到 [cislunarspace-mcp 仓库](https://github.com/cislunarspace/cislunarspace-mcp/issues)。
+字段缺项、解析异常、检索排序不合理，都可以提到 [站点仓库](https://github.com/ouyangjiahong26/cislunarspace/issues)。MCP server 本身的问题提到 [cislunarspace-mcp 仓库](https://github.com/cislunarspace/cislunarspace-mcp/issues)。
