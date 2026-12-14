@@ -61,3 +61,7 @@ twitter:
 - 参数分支与延拓算法：[弧长延续法](/background/math/continuation/)
 - 长时间保结构积分：[辛积分器](/background/math/symplectic-integrator/)
 - 三体摄动分析理论：[摄动理论](/background/mechanics/perturbation/)
+
+## 下一步
+
+掌握典型轨道族后，可进入[研究前沿](/research-frontiers/)，查看这些轨道在低能转移、空间态势感知、编队飞行与空间治理中的研究进展；遇到陌生术语时可直接使用站内搜索或查阅[术语词典](/glossary/)。

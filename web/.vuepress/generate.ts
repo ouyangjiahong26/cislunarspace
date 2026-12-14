@@ -5,6 +5,7 @@ import { generateAiChatArtifacts } from './generators/ai-chat.ts';
 import { extractCitedKeys, generateBibliographyArtifacts } from './generators/bibliography.ts';
 import { generateGlossaryArtifacts, generateGlossaryDictionary } from './generators/glossary.ts';
 import { generatePublicationsArtifact } from './generators/publications.ts';
+import { generateSiteSearchIndex } from './generators/search-index.ts';
 import { walkSiteMarkdown } from './utils/markdown-walker.ts';
 
 const __filename = fileURLToPath(import.meta.url);
@@ -16,6 +17,7 @@ export function runGenerationCli(): void {
   const glossaryScan = generateGlossaryArtifacts(allFiles);
   generateGlossaryDictionary(allFiles, glossaryScan, __dirname);
   generateAiChatArtifacts(allFiles, glossaryScan, __dirname);
+  generateSiteSearchIndex(allFiles, __dirname);
 
   const bibPath = path.join(webRoot, '.vuepress', 'ref.bib');
   if (!fs.existsSync(bibPath)) {

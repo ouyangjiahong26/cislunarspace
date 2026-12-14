@@ -1,14 +1,10 @@
 <template>
   <div v-if="visible" class="page-chrome">
     <nav class="page-crumbs" aria-label="面包屑">
-      <a href="/">首页</a>
-      <template v-if="sectionLabel">
-        <span class="crumb-sep">/</span>
-        <a :href="sectionPath">{{ sectionLabel }}</a>
-      </template>
-      <template v-if="pageTitle && pageTitle !== sectionLabel">
-        <span class="crumb-sep">/</span>
-        <span class="crumb-current">{{ pageTitle }}</span>
+      <template v-for="(crumb, index) in crumbs" :key="crumb.path ?? crumb.label">
+        <span v-if="index > 0" class="crumb-sep" aria-hidden="true">/</span>
+        <a v-if="crumb.path && index < crumbs.length - 1" :href="crumb.path">{{ crumb.label }}</a>
+        <span v-else class="crumb-current" aria-current="page">{{ crumb.label }}</span>
       </template>
     </nav>
     <p v-if="updated" class="page-meta">最近更新 {{ updated }}</p>
@@ -18,32 +14,17 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import { usePage, useRoute } from 'vuepress/client';
-import { taxonomy } from '../../taxonomy/index';
+import { buildBreadcrumbs } from '../navigation/page-navigation';
 
 const route = useRoute();
 const page = usePage();
 
-const FALLBACK: Record<string, { label: string; path: string }> = {
-  '/glossary/': { label: '术语词典', path: '/glossary/' },
-  '/references/': { label: '参考文献', path: '/references/' },
-  '/downloads/': { label: '下载', path: '/downloads/' },
-};
-
 const path = computed(() => route.path);
-const visible = computed(() => path.value !== '/' && !path.value.startsWith('/ai-chat'));
-
-const section = computed(() => {
-  const fallback = Object.keys(FALLBACK).find((prefix) => path.value.startsWith(prefix));
-  if (fallback) return { label: FALLBACK[fallback].label, path: FALLBACK[fallback].path };
-  const hit = taxonomy
-    .byKind('section', null)
-    .find((node) => node.path && path.value.startsWith(node.path));
-  return hit && hit.path ? { label: hit.label, path: hit.path } : null;
-});
-
-const sectionLabel = computed(() => section.value?.label ?? '');
-const sectionPath = computed(() => section.value?.path ?? '/');
+const visible = computed(
+  () => path.value !== '/' && !path.value.startsWith('/ai-chat') && path.value !== '/404.html',
+);
 const pageTitle = computed(() => ((page.value as { title?: string }).title || '').trim());
+const crumbs = computed(() => buildBreadcrumbs(path.value, pageTitle.value));
 const updated = computed(() => {
   const fm = (page.value as { frontmatter?: Record<string, unknown> }).frontmatter ?? {};
   const value = fm.lastUpdated ?? fm.date;

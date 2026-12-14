@@ -1,15 +1,20 @@
 <template>
   <Layout>
+    <template #navbar-after>
+      <SiteSearch />
+    </template>
     <template #page-top>
       <PageChrome />
+      <ReadingNav />
     </template>
     <template #page-bottom>
+      <PageFooterNav />
       <CopyPageButton />
       <Footer />
     </template>
   </Layout>
   <PageToc />
-  <GlobalAiAssistant />
+  <GlobalAiAssistantLoader />
 </template>
 
 <script setup lang="ts">
@@ -20,8 +25,11 @@ import Layout from '@vuepress/theme-default/dist/client/layouts/Layout.vue';
 import Footer from '../components/Footer.vue';
 import PageToc from '../components/PageToc.vue';
 import CopyPageButton from '../components/CopyPageButton.vue';
-import GlobalAiAssistant from '../components/GlobalAiAssistant.vue';
+import GlobalAiAssistantLoader from '../components/GlobalAiAssistantLoader.vue';
 import PageChrome from '../components/PageChrome.vue';
+import SiteSearch from '../components/SiteSearch.vue';
+import ReadingNav from '../components/ReadingNav.vue';
+import PageFooterNav from '../components/PageFooterNav.vue';
 import { setupMathCopy, teardownMathCopy } from '../composables/useMathCopy';
 import {
   enhanceContentTables,

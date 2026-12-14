@@ -45,6 +45,7 @@ describe('gen-artifacts command generation', () => {
         'glossary-dictionary.json',
         'bibliography.json',
         'publications.json',
+        'site-search-index.json',
       ]),
     );
     expect(writtenPaths).not.toContain('space-news-articles-zh.json');

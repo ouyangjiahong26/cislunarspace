@@ -62,7 +62,7 @@ twitter:
 
 ## 栏目导引
 
-了解空间基本定义后，建议继续深入学习具体专题：
+了解空间基本定义后，可按建议学习顺序先阅读[地月空间物理环境](/what-is-cislunarspace/environment/)，再进入[背景知识](/background/)补齐数学、天体力学与控制优化基础，随后学习[地月空间轨道](/cislunar-orbits/)。具体专题入口如下：
 
 - 空间环境详解：阅读 [地月空间物理环境](/what-is-cislunarspace/environment)，掌握辐射粒子、热环境与微流星体防护。
 - 轨道运行规律：进入 [地月空间轨道](/cislunar-orbits/)，了解近直线晕轨道、远距离逆行轨道与低能转移方法。

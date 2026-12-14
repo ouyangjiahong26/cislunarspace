@@ -2,7 +2,6 @@ import { defineUserConfig } from 'vuepress';
 import { viteBundler } from '@vuepress/bundler-vite';
 import { googleAnalyticsPlugin } from '@vuepress/plugin-google-analytics';
 import { sitemapPlugin } from '@vuepress/plugin-sitemap';
-import { searchPlugin } from '@vuepress/plugin-search';
 import dotenv from 'dotenv';
 import path from 'path';
 import { fileURLToPath } from 'url';
@@ -13,6 +12,7 @@ import { citePlugin, loadBibliography } from './cite-plugin.ts';
 import { katexPlugin } from './katex-plugin.ts';
 import { rawContentPlugin } from './raw-content-plugin.ts';
 import { headScripts } from './head-scripts.ts';
+import readingTemplatePlugin from './reading-template-plugin.ts';
 
 const __configDir = path.dirname(fileURLToPath(import.meta.url));
 
@@ -140,7 +140,7 @@ export default defineUserConfig({
     katexPlugin,
     ogMetaPlugin,
     googleAnalyticsPlugin({ id: 'G-0PLJ56MK80' }),
-    searchPlugin(),
     sitemapPlugin({ hostname: domain }),
+    readingTemplatePlugin,
   ],
 });

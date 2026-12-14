@@ -10,3 +10,4 @@
 .trash/
 .vuepress/public/glossary-dictionary.json
 .vuepress/public/glossary-dictionary.json.etag
+.vuepress/public/site-search-index.json

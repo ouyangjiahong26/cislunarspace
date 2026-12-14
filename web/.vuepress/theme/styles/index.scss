@@ -47,6 +47,18 @@ html:root {
   --content-width: min(100%, 96rem);
 }
 
+.vp-theme-container.page-template-section-index {
+  --content-width: min(56rem, 100%);
+}
+
+.vp-theme-container.page-template-tool-page {
+  --content-width: min(68rem, 100%);
+}
+
+.vp-theme-container.page-template-glossary-entry {
+  --content-width: min(48rem, 100%);
+}
+
 /* 与 PageToc.vue 一致：≥1436px 时固定目录占位，避免正文与 TOC 重叠 */
 @media (min-width: 1436px) {
   :root {
@@ -741,6 +753,57 @@ h6 {
   text-align: justify;
 }
 
+.ph-search-launch {
+  display: flex;
+  align-items: center;
+  gap: 0.55rem;
+  width: 100%;
+  margin: 0 0 1.1rem;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--vp-c-border-hard);
+  border-radius: var(--radius-lg);
+  background: var(--vp-c-bg-elv);
+  color: var(--vp-c-text-mute);
+  font: inherit;
+  font-size: 0.88rem;
+  text-align: start;
+  cursor: pointer;
+  transition:
+    border-color 0.2s var(--ease-smooth),
+    background-color 0.2s var(--ease-smooth),
+    color 0.2s var(--ease-smooth);
+}
+
+.ph-search-launch:hover {
+  border-color: var(--vp-c-accent);
+  background: var(--vp-c-bg-alt);
+  color: var(--vp-c-text);
+}
+
+.ph-search-launch:focus-visible {
+  outline: 2px solid var(--vp-c-accent);
+  outline-offset: 2px;
+}
+
+.ph-search-title {
+  color: var(--vp-c-text);
+  font-weight: 700;
+}
+
+.ph-search-desc {
+  color: var(--vp-c-text-subtle);
+}
+
+.ph-search-launch kbd {
+  margin-inline-start: auto;
+  padding: 0.1rem 0.35rem;
+  border: 1px solid var(--vp-c-divider);
+  border-radius: 4px;
+  color: var(--vp-c-text-subtle);
+  font-family: inherit;
+  font-size: 0.72rem;
+}
+
 .ph-lead-links {
   list-style: none;
   margin: 0;
@@ -799,37 +862,6 @@ h6 {
 
 .ph-panel h2::before {
   display: none;
-}
-
-.ph-steps {
-  list-style: none;
-  margin: 0;
-  padding: 0.5rem 0.85rem;
-  counter-reset: step;
-}
-
-.ph-steps li {
-  padding: 0.42rem 0;
-  font-size: 0.9rem;
-  color: var(--vp-c-text-mute);
-  border-bottom: 1px dashed var(--vp-c-divider);
-}
-
-.ph-steps li:last-child {
-  border-bottom: none;
-}
-
-.ph-step-no {
-  display: inline-block;
-  min-width: 1.9rem;
-  font-family: var(--font-serif);
-  font-weight: 700;
-  color: var(--vp-c-border-hard);
-}
-
-.ph-steps a {
-  color: var(--vp-c-text);
-  font-weight: 600;
 }
 
 .ph-cats {
@@ -915,6 +947,64 @@ h6 {
   padding-top: 0.6rem;
 }
 
+.ph-learning {
+  margin-top: 1.6rem;
+}
+
+.ph-learning-note {
+  color: var(--vp-c-text-subtle);
+  font-size: 0.8rem;
+}
+
+.ph-learning-grid {
+  display: grid;
+  grid-template-columns: repeat(4, minmax(0, 1fr));
+  gap: 0.7rem;
+  list-style: none;
+  margin: 0.8rem 0 0;
+  padding: 0;
+}
+
+.ph-learning-step a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.25rem;
+  height: 100%;
+  padding: 0.8rem 0.85rem;
+  border: 1px solid var(--vp-c-border);
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text);
+  text-decoration: none;
+  transition:
+    border-color 0.2s var(--ease-smooth),
+    background-color 0.2s var(--ease-smooth);
+}
+
+.ph-learning-step a:hover {
+  border-color: var(--vp-c-border-hard);
+  background: var(--vp-c-bg-elv);
+}
+
+.ph-learning-no {
+  font-family: var(--font-serif);
+  font-size: 0.82rem;
+  font-weight: 700;
+  color: var(--vp-c-border-hard);
+}
+
+.ph-learning-title {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.45;
+}
+
+.ph-learning-desc {
+  color: var(--vp-c-text-subtle);
+  font-size: 0.82rem;
+  line-height: 1.6;
+}
+
 .ph-group {
   min-width: 0;
 }
@@ -978,6 +1068,10 @@ h6 {
   .ph-band-body {
     grid-template-columns: minmax(0, 1fr);
   }
+
+  .ph-learning-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
 }
 
 /* ---- 门户版式第二版：主栏与右栏并排，右栏贯穿整页 ---- */
@@ -1040,19 +1134,19 @@ h6 {
 /* 门户内部的链接不受正文链接色影响 */
 .portal-home [vp-content] .ph-lead-links a,
 .portal-home [vp-content] .ph-band-title a,
-.portal-home [vp-content] .ph-more {
+.portal-home [vp-content] .ph-more,
+.portal-home [vp-content] .ph-learning-step a {
   color: var(--vp-c-text);
   border-bottom: none;
 }
 
-.portal-home [vp-content] .ph-steps a,
 .portal-home [vp-content] .ph-cats a,
 .portal-home [vp-content] .ph-entries a {
   color: var(--vp-c-text-mute);
   border-bottom: none;
 }
 
-.portal-home [vp-content] .ph-steps a:hover,
+.portal-home [vp-content] .ph-learning-step a:hover,
 .portal-home [vp-content] .ph-cats a:hover,
 .portal-home [vp-content] .ph-entries a:hover,
 .portal-home [vp-content] .ph-lead-links a:hover,
@@ -1099,7 +1193,6 @@ h6 {
   margin-top: 1.6rem;
 }
 
-.ph-panel > .ph-steps,
 .ph-panel > .ph-cats {
   margin: 0;
   padding: 0.3rem 0.85rem 0.6rem;
@@ -1110,6 +1203,14 @@ h6 {
 }
 
 @media (max-width: 719px) {
+  .ph-learning-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+
+  .ph-search-desc {
+    display: none;
+  }
+
   .ph-nav {
     flex-wrap: nowrap;
     overflow-x: auto;

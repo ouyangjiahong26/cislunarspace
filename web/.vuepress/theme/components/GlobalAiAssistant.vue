@@ -227,8 +227,15 @@ const messagesContainer = ref<HTMLDivElement | null>(null);
 const surface = useChatSurface(messagesContainer);
 const { t, state, ui, actions, chatHistory, sendMessage, inputTooLong } = surface;
 
+const props = withDefaults(
+  defineProps<{
+    startOpen?: boolean;
+  }>(),
+  { startOpen: false },
+);
+
 const route = useRoute();
-const open = ref(false);
+const open = ref(props.startOpen);
 const historyOpen = ref(false);
 
 const readingContext = computed<ReadingContext | null>(() => {
@@ -268,6 +275,12 @@ function onMessagesClick(e: MouseEvent) {
 
 onMounted(() => {
   window.addEventListener('keydown', onKeydown);
+  if (open.value) {
+    void nextTick(() => {
+      inputRef.value?.focus();
+      ui.scrollToBottom(messagesContainer.value, 'auto');
+    });
+  }
 });
 
 onBeforeUnmount(() => {

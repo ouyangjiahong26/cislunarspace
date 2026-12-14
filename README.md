@@ -18,17 +18,17 @@
 
 ## 内容组织
 
-学习主线按由浅入深的顺序展开：
+建议学习顺序按由浅入深展开：
 
 | 板块 | 内容 | 入口 |
 | --- | --- | --- |
 | 什么是地月空间 | 空间范围、环境特征与战略价值 | [阅读](https://cislunarspace.cn/what-is-cislunarspace/) |
+| 背景知识 | 力学、数学与最优控制的基础推导 | [阅读](https://cislunarspace.cn/background/) |
 | 地月空间轨道 | 三体动力学、NRHO、DRO、Halo 轨道与转移通道 | [阅读](https://cislunarspace.cn/cislunar-orbits/) |
 | 科学前沿与工程 | 研究方向、学术机构、期刊会议与重大任务 | [阅读](https://cislunarspace.cn/research-frontiers/) |
 
-三条主线之外，站点还提供三类查阅入口：
+主线之外，站点还提供两类查阅入口：
 
-- 背景知识：力学、数学与最优控制的基础推导，内容在 [`web/background/`](web/background/)。
 - 术语词典：覆盖动力学、轨道、导航等类别的中英对照词条，内容在 [`web/glossary/`](web/glossary/)。
 - 资源与工具：星历、重力场模型、数据集与算法库索引，见[资源与工具](https://cislunarspace.cn/resources-tools/)。
 

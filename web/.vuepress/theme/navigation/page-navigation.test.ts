@@ -1,0 +1,273 @@
+import { describe, expect, it } from 'vitest';
+import { createTaxonomyModule } from '../../taxonomy/module';
+import type { TaxonomyNode } from '../../taxonomy/types';
+import {
+  buildAdjacentPages,
+  buildBreadcrumbs,
+  buildRelatedPages,
+  buildSectionNavigation,
+  classifyPageTemplate,
+} from './page-navigation';
+
+const nodes: TaxonomyNode[] = [
+  {
+    id: 'what-is-cislunarspace',
+    kind: 'section',
+    label: '什么是地月空间',
+    path: '/what-is-cislunarspace/',
+    order: 5,
+    parentId: null,
+  },
+  {
+    id: 'orbits',
+    kind: 'section',
+    label: '地月空间轨道',
+    path: '/cislunar-orbits/',
+    order: 10,
+    parentId: null,
+  },
+  {
+    id: 'orbits/nrho',
+    kind: 'group',
+    label: 'NRHO 近直线晕轨道',
+    path: '/cislunar-orbits/nrho/',
+    order: 10,
+    parentId: 'orbits',
+  },
+  {
+    id: 'orbits/nrho/l1',
+    kind: 'page',
+    label: 'L1 点 NRHO',
+    path: '/cislunar-orbits/nrho/l1-nrho/',
+    order: 10,
+    parentId: 'orbits/nrho',
+  },
+  {
+    id: 'orbits/nrho/l2',
+    kind: 'page',
+    label: 'L2 点 NRHO',
+    path: '/cislunar-orbits/nrho/l2-nrho/',
+    order: 20,
+    parentId: 'orbits/nrho',
+  },
+  {
+    id: 'orbits/display',
+    kind: 'group',
+    label: '补充阅读',
+    path: null,
+    order: 20,
+    parentId: 'orbits',
+  },
+  {
+    id: 'orbits/display/extra',
+    kind: 'page',
+    label: '补充页面',
+    path: '/cislunar-orbits/extra/',
+    order: 10,
+    parentId: 'orbits/display',
+  },
+  {
+    id: 'tools',
+    kind: 'section',
+    label: '数据与工具',
+    path: '/resources-tools/',
+    order: 20,
+    parentId: null,
+  },
+  {
+    id: 'tools/datasets',
+    kind: 'page',
+    label: '空间数据集',
+    path: '/resources-tools/datasets/',
+    order: 10,
+    parentId: 'tools',
+  },
+  {
+    id: 'tools/glossary-api',
+    kind: 'page',
+    label: '词典数据接口',
+    path: '/resources-tools/glossary-api/',
+    order: 20,
+    parentId: 'tools',
+  },
+];
+
+const taxonomy = createTaxonomyModule(nodes);
+const glossaryCategories = [
+  {
+    slug: 'fundamentals',
+    label: '基础概念',
+    order: 10,
+    parentSlug: null,
+  },
+  {
+    slug: 'dynamics',
+    label: '动力学与数学基础',
+    order: 20,
+    parentSlug: null,
+  },
+];
+
+describe('classifyPageTemplate', () => {
+  it('distinguishes special, section-index, long-article, glossary-entry, and tool-page routes', () => {
+    expect(classifyPageTemplate('/', {}, taxonomy)).toBe('special');
+    expect(classifyPageTemplate('/ai-chat', {}, taxonomy)).toBe('special');
+    expect(classifyPageTemplate('/cislunar-orbits/', {}, taxonomy)).toBe('section-index');
+    expect(classifyPageTemplate('/cislunar-orbits/nrho/', {}, taxonomy)).toBe('section-index');
+    expect(classifyPageTemplate('/cislunar-orbits/nrho/l1-nrho/', {}, taxonomy)).toBe(
+      'long-article',
+    );
+    expect(classifyPageTemplate('/resources-tools/', {}, taxonomy)).toBe('section-index');
+    expect(
+      classifyPageTemplate('/glossary/fundamentals/inertial-reference-frames/', {}, taxonomy),
+    ).toBe('glossary-entry');
+    expect(classifyPageTemplate('/glossary/fundamentals/', {}, taxonomy)).toBe('section-index');
+    expect(classifyPageTemplate('/resources-tools/glossary-api/', {}, taxonomy)).toBe('tool-page');
+    expect(
+      classifyPageTemplate(
+        '/research-frontiers/publications/',
+        {
+          pageClass: 'publication-board-page',
+        },
+        taxonomy,
+      ),
+    ).toBe('tool-page');
+  });
+});
+
+describe('buildBreadcrumbs', () => {
+  it('builds the taxonomy ancestor chain for a long article', () => {
+    expect(
+      buildBreadcrumbs(
+        '/cislunar-orbits/nrho/l1-nrho/',
+        'L1 近直线晕轨道',
+        taxonomy,
+        glossaryCategories,
+      ),
+    ).toEqual([
+      { label: '首页', path: '/' },
+      { label: '地月空间轨道', path: '/cislunar-orbits/' },
+      { label: 'NRHO 近直线晕轨道', path: '/cislunar-orbits/nrho/' },
+      { label: 'L1 近直线晕轨道', path: '/cislunar-orbits/nrho/l1-nrho/' },
+    ]);
+  });
+
+  it('does not duplicate a section or group index title', () => {
+    expect(
+      buildBreadcrumbs('/cislunar-orbits/nrho/', 'NRHO 近直线晕轨道', taxonomy, glossaryCategories),
+    ).toEqual([
+      { label: '首页', path: '/' },
+      { label: '地月空间轨道', path: '/cislunar-orbits/' },
+      { label: 'NRHO 近直线晕轨道', path: '/cislunar-orbits/nrho/' },
+    ]);
+  });
+
+  it('keeps one current crumb when the page title differs from the section label', () => {
+    expect(
+      buildBreadcrumbs('/what-is-cislunarspace/', '地月空间是什么？', taxonomy, glossaryCategories),
+    ).toEqual([
+      { label: '首页', path: '/' },
+      { label: '什么是地月空间', path: '/what-is-cislunarspace/' },
+    ]);
+  });
+
+  it('adds glossary category breadcrumbs for glossary entries', () => {
+    expect(
+      buildBreadcrumbs(
+        '/glossary/fundamentals/inertial-reference-frames/',
+        '惯性参考系',
+        taxonomy,
+        glossaryCategories,
+      ),
+    ).toEqual([
+      { label: '首页', path: '/' },
+      { label: '术语词典', path: '/glossary/' },
+      { label: '基础概念', path: '/glossary/fundamentals/' },
+      { label: '惯性参考系', path: '/glossary/fundamentals/inertial-reference-frames/' },
+    ]);
+  });
+});
+
+describe('buildSectionNavigation', () => {
+  it('renders the section tree and marks the current page', () => {
+    const nav = buildSectionNavigation('/cislunar-orbits/nrho/l1-nrho/', taxonomy);
+
+    expect(nav?.label).toBe('地月空间轨道');
+    expect(nav?.items.map((item) => item.label)).toEqual(['NRHO 近直线晕轨道', '补充阅读']);
+    expect(nav?.items[0]?.children[0]).toMatchObject({
+      label: 'L1 点 NRHO',
+      path: '/cislunar-orbits/nrho/l1-nrho/',
+      current: true,
+    });
+    expect(nav?.items[1]).toMatchObject({ label: '补充阅读', path: null });
+  });
+
+  it('returns glossary category navigation for glossary entries', () => {
+    const nav = buildSectionNavigation(
+      '/glossary/fundamentals/inertial-reference-frames/',
+      taxonomy,
+      glossaryCategories,
+    );
+
+    expect(nav?.label).toBe('术语词典');
+    expect(nav?.items).toEqual([
+      {
+        id: 'glossary/fundamentals',
+        label: '基础概念',
+        path: '/glossary/fundamentals/',
+        depth: 0,
+        current: true,
+        children: [],
+      },
+      {
+        id: 'glossary/dynamics',
+        label: '动力学与数学基础',
+        path: '/glossary/dynamics/',
+        depth: 0,
+        current: false,
+        children: [],
+      },
+    ]);
+  });
+});
+
+describe('buildAdjacentPages', () => {
+  it('moves through the section reading order', () => {
+    expect(buildAdjacentPages('/cislunar-orbits/nrho/l1-nrho/', taxonomy)).toEqual({
+      previous: { label: 'NRHO 近直线晕轨道', path: '/cislunar-orbits/nrho/' },
+      next: { label: 'L2 点 NRHO', path: '/cislunar-orbits/nrho/l2-nrho/' },
+    });
+  });
+
+  it('returns no previous page at the start of a section and no next page at the end', () => {
+    expect(buildAdjacentPages('/cislunar-orbits/', taxonomy)).toEqual({
+      previous: null,
+      next: { label: 'NRHO 近直线晕轨道', path: '/cislunar-orbits/nrho/' },
+    });
+    expect(buildAdjacentPages('/cislunar-orbits/extra/', taxonomy)).toEqual({
+      previous: { label: 'L2 点 NRHO', path: '/cislunar-orbits/nrho/l2-nrho/' },
+      next: null,
+    });
+  });
+});
+
+describe('buildRelatedPages', () => {
+  it('returns sibling tools for a tool page', () => {
+    expect(buildRelatedPages('/resources-tools/glossary-api/', taxonomy)).toEqual([
+      { label: '空间数据集', path: '/resources-tools/datasets/' },
+    ]);
+  });
+
+  it('returns glossary category and index links for a glossary entry', () => {
+    expect(
+      buildRelatedPages(
+        '/glossary/fundamentals/inertial-reference-frames/',
+        taxonomy,
+        glossaryCategories,
+      ),
+    ).toEqual([
+      { label: '基础概念', path: '/glossary/fundamentals/' },
+      { label: '术语词典', path: '/glossary/' },
+    ]);
+  });
+});

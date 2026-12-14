@@ -12,12 +12,47 @@
           <p class="ph-abstract">
             地月空间通常指地球静止轨道以外、直至月球表面的空间。这里的航天器同时受到地球、月球与太阳引力的作用，平动点、共振轨道与低能转移通道成为任务设计的核心对象。本站把这一领域的核心概念、轨道力学与工程实践整理成中文知识库。
           </p>
+          <button type="button" class="ph-search-launch" @click="openSiteSearch">
+            <svg
+              width="18"
+              height="18"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="2"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+              aria-hidden="true"
+            >
+              <circle cx="11" cy="11" r="8" />
+              <path d="m21 21-4.35-4.35" />
+            </svg>
+            <span class="ph-search-title">搜索全站</span>
+            <span class="ph-search-desc">章节正文、术语定义与工具</span>
+            <kbd>/</kbd>
+          </button>
           <ul class="ph-lead-links">
             <li v-for="entry in leadEntries" :key="entry.path">
               <a :href="entry.path">{{ entry.label }}</a>
               <span>{{ entry.description }}</span>
             </li>
           </ul>
+        </section>
+
+        <section class="ph-learning" aria-label="建议学习顺序">
+          <header class="ph-band-head">
+            <h2 class="ph-band-title">建议学习顺序</h2>
+            <span class="ph-learning-note">第一次系统了解地月空间时，按这个顺序阅读</span>
+          </header>
+          <ol class="ph-learning-grid">
+            <li v-for="step in learningSteps" :key="step.id" class="ph-learning-step">
+              <a :href="step.path">
+                <span class="ph-learning-no">{{ step.no }}</span>
+                <span class="ph-learning-title">{{ step.label }}</span>
+                <span class="ph-learning-desc">{{ step.description }}</span>
+              </a>
+            </li>
+          </ol>
         </section>
 
         <section class="ph-band ph-picks">
@@ -75,27 +110,6 @@
 
       <aside class="ph-rail">
         <section class="ph-panel">
-          <h2>学习路径</h2>
-          <ol class="ph-steps">
-            <li>
-              <span class="ph-step-no">01</span
-              ><a href="/background/">背景知识</a>：力学、数学与最优控制的推导。
-            </li>
-            <li>
-              <span class="ph-step-no">02</span
-              ><a href="/what-is-cislunarspace/">什么是地月空间</a>：范围、环境与战略价值。
-            </li>
-            <li>
-              <span class="ph-step-no">03</span
-              ><a href="/cislunar-orbits/">地月空间轨道</a>：三体动力学与轨道族。
-            </li>
-            <li>
-              <span class="ph-step-no">04</span
-              ><a href="/research-frontiers/">科学前沿与工程</a>：方向、机构与重大任务。
-            </li>
-          </ol>
-        </section>
-        <section class="ph-panel">
           <h2>术语词典</h2>
           <ul class="ph-cats">
             <li v-for="cat in glossaryCategories" :key="cat.label">
@@ -120,6 +134,7 @@
 <script setup lang="ts">
 import { GLOSSARY_ROOT_ID, taxonomy } from '../../taxonomy/index';
 import type { TaxonomyNode } from '../../taxonomy/types';
+import { openSiteSearch } from '../search/site-search-state';
 
 interface PortalEntry {
   label: string;
@@ -237,14 +252,52 @@ const leadEntries: PortalEntry[] = [
     description: leadDescriptions[i],
   }));
 
-const bands: PortalBand[] = sections
-  .filter((section) => section.id !== 'what-is-cislunarspace')
-  .map((section) => ({
-    id: section.id,
-    label: section.label,
-    path: section.path as string,
-    groups: groupOf(taxonomy.children(section.id), section.path as string),
-  }));
+const bands: PortalBand[] = sections.map((section) => ({
+  id: section.id,
+  label: section.label,
+  path: section.path as string,
+  groups: groupOf(taxonomy.children(section.id), section.path as string),
+}));
+
+const LEARNING_PATH = [
+  {
+    no: '01',
+    id: 'what-is-cislunarspace',
+    description: '先确认空间范围、物理环境与战略价值。',
+  },
+  {
+    no: '02',
+    id: 'background',
+    description: '补齐数学、天体力学与控制优化基础。',
+  },
+  {
+    no: '03',
+    id: 'cislunar-orbits',
+    description: '理解三体动力学、NRHO、DRO 与转移通道。',
+  },
+  {
+    no: '04',
+    id: 'research-frontiers',
+    description: '进入研究方向、机构、期刊与重大工程。',
+  },
+];
+
+const learningSteps = LEARNING_PATH.map((step) => {
+  const section = sections.find((item) => item.id === step.id);
+  return section?.path
+    ? {
+        ...step,
+        label: section.label,
+        path: section.path,
+      }
+    : null;
+}).filter(Boolean) as Array<{
+  no: string;
+  id: string;
+  description: string;
+  label: string;
+  path: string;
+}>;
 
 const glossaryCategories: PortalEntry[] = taxonomy
   .children(GLOSSARY_ROOT_ID)

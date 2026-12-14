@@ -33,7 +33,7 @@ export const sidebarSections: SidebarSection[] = [
   {
     slug: 'what-is-cislunarspace',
     label: '什么是地月空间',
-    children: [],
+    children: [{ slug: 'environment', label: '地月空间环境' }],
   },
 
   // ── 轨道 ──
@@ -123,7 +123,10 @@ export const sidebarSections: SidebarSection[] = [
                 slug: 'orbital-game',
                 label: '地月空间轨道博弈',
                 collapsible: true,
-                children: [{ slug: 'orbital-game-inspection', label: '非合作博弈与伴随检查' }],
+                children: [
+                  { slug: 'orbital-game-inspection', label: '非合作博弈与伴随检查' },
+                  { slug: 'artemis', label: '阿尔忒弥斯计划' },
+                ],
               },
             ],
           },
