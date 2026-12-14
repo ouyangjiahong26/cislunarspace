@@ -106,6 +106,16 @@ printf 'restrict %s\n' "$(cat ~/.ssh/cislunarspace-ci-deploy.pub)" | ssh jump 'c
 ssh-keyscan -t ed25519 106.54.4.220
 ```
 
+### AI 助手代理
+
+站点的 AI 问答调用同源 `/api/ai/v1/chat/completions`，由边缘 vhost 转发到 WorkBuddy Manager 的 OpenAI 兼容网关（`127.0.0.1:7864`）。模型是 `deepseek-v4.1-flash`，模型名写在构建产物 `ai-chat-config.json` 的 `model` 字段，前端按这个字段发起请求。
+
+网关密钥只存在服务器上，文件是 `/etc/nginx/snippets/cislunarspace-ai-gateway.conf`，权限 root 600，内容只有一行 `proxy_set_header Authorization "Bearer <密钥>"`。边缘 vhost 在 `location ^~ /api/ai/` 里 include 它，客户端发来的 Authorization 会被覆盖，浏览器拿不到明文。密钥对应 WorkBuddy 面板里名为 `cislunarspace-site` 的条目，模型白名单只放行 `deepseek-v4.1-flash`。
+
+API 请求不经过雷池 WAF。WAF 的正文检测会把提示词里的 HTML、SQL 片段判成攻击，`api.cislunarspace.cn` 本身也是因此不进 WAF。限速由 nginx 兜底，`/etc/nginx/conf.d/cislunarspace-ai-limit.conf` 按来源 IP 限制每分钟 30 次、突发 10，超出返回 429，网关侧不设限速。
+
+轮换密钥时，在 WorkBuddy 面板新建一把密钥并把明文写进 snippet，`sudo nginx -t && sudo systemctl reload nginx`，确认新密钥可用后再停用旧密钥。
+
 ### 手动部署
 
 发布前要求工作区没有未提交改动。前置条件：本机有 Node、npm、git、ssh、rsync，服务器有 rsync 与 curl，并且当前用户能通过 SSH 免交互登录。
