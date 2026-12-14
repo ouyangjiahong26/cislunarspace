@@ -37,7 +37,7 @@ npm install
 npm run dev
 ```
 
-`npm run dev` 先运行 `gen-sidebar` 生成侧边栏与索引工件，再启动 VuePress 开发服务器。普通内容改动通常触发热更新，涉及分类法或索引工件的改动需要重新运行 `npm run dev`。
+`npm run dev` 先运行 `gen-artifacts` 生成索引工件（词典、AI 索引、参考文献与文献看板），再启动 VuePress 开发服务器。站点不设侧边栏，页面间导航由导航栏、首页入口、正文互链与右侧页面目录承担。普通内容改动通常触发热更新，涉及分类法或索引工件的改动需要重新运行 `npm run dev`。
 
 生产构建：
 

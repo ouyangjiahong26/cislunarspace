@@ -10,7 +10,7 @@ afterEach(() => {
   vi.resetModules();
 });
 
-describe('gen-sidebar command generation', () => {
+describe('gen-artifacts command generation', () => {
   it('does not write artifacts when imported', async () => {
     const writeFileSync = vi.spyOn(fs, 'writeFileSync').mockImplementation(() => {});
 

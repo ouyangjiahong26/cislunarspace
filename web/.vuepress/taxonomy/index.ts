@@ -4,13 +4,13 @@
  * 导入本文件时会在模块加载阶段运行一次 `validateTaxonomy(nodes)`。
  * 编排错误会抛出 `TaxonomyValidationError`。
  *
- * 分类法统一了 `data.ts` 中的 navbar、wayfinding、glossary
+ * 分类法统一了 `data.ts` 中的 navbar、glossary
  * 节点与 `sidebar/data.ts` 中的 section、page、group、index 节点。
  * `defineTaxonomy` 把它们展平为一个 `TaxonomyModule` 实例，适配器按
  * `kind` 或 `children(...)` 查询。
  */
 import { defineTaxonomy } from './define';
-import { flatTaxonomyNodes, NAVBAR_ROOT_ID, WAYFINDING_ROOT_ID, GLOSSARY_ROOT_ID } from './data';
+import { flatTaxonomyNodes, NAVBAR_ROOT_ID, GLOSSARY_ROOT_ID } from './data';
 import { sidebarSections } from '../sidebar/data.ts';
 import { createViewEngine } from './view-engine';
 
@@ -22,7 +22,7 @@ const { taxonomy } = defineTaxonomy({
 /** Shared engine instance bound to the production taxonomy module. */
 const engine = createViewEngine(taxonomy);
 
-export { taxonomy, engine, NAVBAR_ROOT_ID, WAYFINDING_ROOT_ID, GLOSSARY_ROOT_ID };
+export { taxonomy, engine, NAVBAR_ROOT_ID, GLOSSARY_ROOT_ID };
 
 export type { NodeId, NodeKind, TaxonomyModule, TaxonomyNode } from './types';
 export { TaxonomyValidationError } from './validate';

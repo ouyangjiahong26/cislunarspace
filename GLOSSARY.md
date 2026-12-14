@@ -23,16 +23,16 @@
 
 ### Section / group / page / index
 
-侧边栏树中的四个结构 kind。
+章节树中的四个结构 kind。
 
-- Section：侧边栏顶层条目（如 `cislunar-orbits`、`research-frontiers`）。
+- Section：章节顶层条目（如 `cislunar-orbits`、`research-frontiers`）。
 - Group：section 内可折叠的簇（如 `nrho`、`dro`）。
 - Page：叶子内容页。
 - Index：section/group 根上的 README。与其父节点共用路径（现 `sidebar/data.ts` 中 `slug === ''`）。
 
-### Sidebar source of truth（侧边栏事实来源）
+### 章节与页面定义（Section / Page）
 
-`web/.vuepress/taxonomy/data.ts`（目标态）。今天这一职责分散在 `sidebar/data.ts`、`navbar.ts`、`glossary-meta.ts`、`category-meta.json` 以及 `wayfinding-intake.ts` 的内联数组里。迁移计划见 ADR-0001。
+`web/.vuepress/sidebar/data.ts` 是知识库章节与页面的手工定义源，分类法里的 section 与 page 节点由它展开。站点不渲染侧边栏，这份树只供导航数据、AI 索引与测试使用。
 
 ### 词条 frontmatter 关系字段（aliases / related）
 
@@ -40,7 +40,7 @@
 
 ### 页面标签页标题（tab title）
 
-浏览器标签页与 `<title>` 标签的页面标题，格式「页面名 - 地月空间入门指南」，由 `web/.vuepress/theme/client.ts` 对 `@vuepress/client` resolvers 的覆写统一拼装（SSR 静态 HTML 与客户端路由切换同步生效）。页面名与站点名相同时（首页）只显示站点名。页面名数据源是页面 frontmatter title（词条还同时喂搜索索引、AI 路由索引与侧边栏），故改页面名必须改 frontmatter 而非渲染层。词条标题长度由 `check-glossary-frontmatter` 的 ≤66 字符规则约束。
+浏览器标签页与 `<title>` 标签的页面标题，格式「页面名 - 地月空间入门指南」，由 `web/.vuepress/theme/client.ts` 对 `@vuepress/client` resolvers 的覆写统一拼装（SSR 静态 HTML 与客户端路由切换同步生效）。页面名与站点名相同时（首页）只显示站点名。页面名数据源是页面 frontmatter title（词条还同时喂搜索索引与 AI 路由索引），故改页面名必须改 frontmatter 而非渲染层。词条标题长度由 `check-glossary-frontmatter` 的 ≤66 字符规则约束。
 
 ### 引用键（\cite 键）
 
@@ -104,18 +104,6 @@ AI 问答流程：先对 AI 路由索引跑 Router 阶段，再用按 AI 检索�
 
 主要价值来自用户交互或运行时行为而非阅读静态 markdown 内容的特殊表面。如今 AI 问答与全局 AI 助手就是交互表面。
 
-### VuePress sidebar config（VuePress 侧边栏配置）
-
-供 VuePress 默认主题消费的原生主题侧边栏路由前缀映射，用于左侧导航。它是从分类法与构建输入派生的 adapter 输出。不是分类法的事实来源。
-
-### Section sidebar（章节侧边栏）
-
-知识库各章节（如 `what-is-cislunarspace`、`cislunar-orbits`、`research-frontiers`、`resources-tools`）各自的 `VueSidebarItem` 树。章节侧边栏从分类法的 `section`、`group`、`page`、`index` 节点派生，再插入 VuePress 侧边栏配置以匹配路由前缀。
-
-### Wayfinding disclosure（导引披露）
-
-前置在普通章节侧边栏之前的全局站点地图披露。帮助用户跨站点顶层区域跳转。导引本身不是侧边栏，不是侧边栏 index，也不是 AI 路由索引。
-
 ### Glossary category（词条类别）
 
 kind 为 `glossary-category` 的 `TaxonomyNode`（今日：`glossary-meta.ts` 中 `glossaryCategories` 的条目)。定义 `/glossary/` 下的桶（fundamentals、dynamics、orbits……）。类别可嵌套一级子类别：子类别节点挂在所属类别节点下（如 `glossary/orbits`），其 `meta.slug` 为完整路径形式（`orbits/halo`），词条存放在 `glossary/<cat>/<sub>/<slug>.md`。词条也可以直接放在类别根下（未归类）。
@@ -144,17 +132,14 @@ kind 为 `glossary-category` 的 `TaxonomyNode`（今日：`glossary-meta.ts` �
 
 ## 应避免的术语
 
-- 用 Sidebar config 作 taxonomy 的同义词：taxonomy 是概念，侧边栏配置只是其中一种 adapter 输出。
 - 用 Earth-Moon space 指地月空间：通行英文名是 cislunar space，Earth-Moon Space 见于部分文献题名，本站不采用（ADR-0011）。
 - 把 Layout 当 AI 问答或任何非文章自定义体验的统称：Layout 只指 VuePress 页面外壳。面向用户的体验请用 special surface 或 interactive surface。
-- 不加限定地说 Sidebar：要说 VuePress sidebar config、section sidebar 或 wayfinding disclosure。
-- 把 Wayfinding 叫成 index 或侧边栏：导引是全局站点地图披露，既不是侧边栏树的 Index kind，也不是 AI 路由索引。
 - 在需要精确的场合不加限定地说 Surface：要说 special surface、interactive surface、content page 或 site-surface-specific adapter output。
 - 用 i18n key 指 `NodeId`：id 不是 i18n key，它们是稳定身份。
 - 不加限定词的 Category：要说 glossary-category。（`news-category` kind 已随太空新闻模块移除，见 ADR-0005。）
 - 不区分 hero/card image、figure set、source figure path、built dist asset path、share image，笼统说 Image 或 image path。
 - 指代完整文件名时说 Slug：`YYYY-MM-DD-` 之后的标识符叫 article slug，`YYYY-MM-DD-slug.md` 整体叫 article filename。
-- 用 AI index 或光秃秃的 index 指 `/ai-chat-index.json`：要说 AI route index。Index 已经表示侧边栏树中 section/group 根上的 README。
+- 用 AI index 或光秃秃的 index 指 `/ai-chat-index.json`：要说 AI route index。Index 已经表示章节树中 section/group 根上的 README。
 - 用 Context index、AI context index、site index 指 `/ai-chat-context.json`：要说 AI context corpus。
 - 讨论 AI 检索时不加限定地说 Path：指 Router 选出、用于连接路由行与上下文记录的键时，要说 AI retrieval path。
 - 把 ChatIndexCategory 当普通 category：它是 AI 专用分组键，不是 glossary-category、编辑标签或文章属性。

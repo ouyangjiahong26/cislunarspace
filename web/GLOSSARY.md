@@ -10,15 +10,7 @@
 
 ### Theme
 
-自定义主题，扩展自 `@vuepress/theme-default`，位于 `web/.vuepress/theme/`。通过 alias 覆盖 Layout.vue 与 VPSidebar.vue，并提供 AI Chat 布局。
-
-### Sidebar
-
-侧边栏配置从多来源生成：
-
-- 手工章节定义：`web/.vuepress/sidebar/data.ts`
-- 自动生成 JSON 工件：`sidebar.auto.json`、`sidebar-glossary.auto.json`
-- 运行时构建：`web/.vuepress/sidebar/config.ts`
+自定义主题，扩展自 `@vuepress/theme-default`，位于 `web/.vuepress/theme/`。通过 alias 覆盖 Layout.vue，并提供 AI Chat 布局。
 
 ### Taxonomy Module
 
@@ -29,7 +21,7 @@
 `web/.vuepress/generators/` 的构建期生成器，产出 JSON 工件：
 
 - `ai-chat.ts`：AI Chat 路由索引与上下文语料（单语）
-- `glossary.ts`：词典侧边栏数据
+- `glossary.ts`：词典工件（词条扫描结果与词典 JSON）
 - `bibliography.ts`：从 `ref.bib` 生成全站参考文献表
 - `publications.ts`：从 `ref.bib` 被正文引用的条目生成文献发表看板数据 `publications.json`（见根 GLOSSARY.md 文献发表看板词条）
 
@@ -53,7 +45,7 @@
 
 `npm run build` 两步：
 
-1. `generate.ts`（`npm run gen-sidebar`）：生成全部 JSON 工件
+1. `generate.ts`（`npm run gen-artifacts`）：生成全部 JSON 工件
 2. `vuepress build`：构建静态站点（入口 `build/build-cached.ts`，SSR 渲染带缓存与 worker 池）
 
 ### Checks
@@ -66,4 +58,4 @@
 
 ### Deployment
 
-Nginx 从 `web/.vuepress/dist/` 伺服，SPA 回退。配置示例见 `deploy/nginx-ai-proxy.conf`。`/api/ai/` 路径反代 DeepSeek API。
+Nginx 从 `/srv/www/cislunarspace/current` 伺服静态文件。`/api/ai/` 由边缘 vhost 转发到 WorkBuddy 网关，配置示例见 `deploy/nginx-ai-proxy.conf`。

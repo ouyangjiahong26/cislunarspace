@@ -1,6 +1,5 @@
 /**
- * 分类法源数据：用声明式文件维护当前扁平节点类型：navbar、wayfinding、
- * glossary。
+ * 分类法源数据：用声明式文件维护当前扁平节点类型：navbar、glossary。
  *
  * 每个顶层节点都显式声明 `id`，不通过推导生成。因此数据是普通扁平数组，
  * 与 `sidebar/data.ts` 的嵌套 section / page 树一起交给 `defineTaxonomy()`。
@@ -9,19 +8,17 @@
  *   - 文件内每个 `id` 唯一。同级 `order` 是唯一排序键，由
  *     `module.ts` 中的 `compareNodes` 处理。
  *   - `parentId` 为 `null`（顶层）或已有根节点的 id。本文件使用四个根：
- *     `navbar`、`wayfinding`、`glossary`。
+ *     `navbar`、`glossary`。
  *     `glossary-category` 节点还可以嵌套一层，子分类的 `parentId`
  *     指向所属分类节点（如 `glossary/orbits`），`meta.slug` 保存完整
  *     路径形式（`orbits/halo`）。
  *   - 校验器按根节点检查同级 `order` 唯一性，因此各组使用独立区间：
- *     navbar 0–9 999，wayfinding 10 000–19 999，glossary
- *     20 000–29 999。section / page 节点位于
+ *     navbar 0–9 999，glossary 20 000–29 999。section / page 节点位于
  *     `sidebar/data.ts`，由 `defineTaxonomy` 展平后进入同一模块。
  */
 import type { TaxonomyNode } from './types';
 
 export const NAVBAR_ROOT_ID = 'navbar';
-export const WAYFINDING_ROOT_ID = 'wayfinding';
 export const GLOSSARY_ROOT_ID = 'glossary';
 
 // ── Navbar subtree ───────────────────────────────────────────────────────────
@@ -76,68 +73,6 @@ const navbarChildren: TaxonomyNode[] = [
     order: 110,
     parentId: NAVBAR_ROOT_ID,
     meta: { href: 'https://github.com/ouyangjiahong26/cislunarspace' },
-  },
-];
-
-// ── Wayfinding subtree ───────────────────────────────────────────────────────
-
-export const wayfindingRoot: TaxonomyNode = {
-  id: WAYFINDING_ROOT_ID,
-  kind: 'group',
-  label: '全站导览',
-  path: null,
-  order: 10000,
-  parentId: null,
-};
-
-const wayfindingChildren: TaxonomyNode[] = [
-  {
-    id: 'wayfinding/home',
-    kind: 'group',
-    label: '首页总览',
-    path: '/',
-    order: 10010,
-    parentId: WAYFINDING_ROOT_ID,
-  },
-  {
-    id: 'wayfinding/what-is-cislunarspace',
-    kind: 'group',
-    label: '什么是地月空间',
-    path: '/what-is-cislunarspace/',
-    order: 10020,
-    parentId: WAYFINDING_ROOT_ID,
-  },
-  {
-    id: 'wayfinding/cislunar-orbits',
-    kind: 'group',
-    label: '地月空间轨道',
-    path: '/cislunar-orbits/',
-    order: 10030,
-    parentId: WAYFINDING_ROOT_ID,
-  },
-  {
-    id: 'wayfinding/research-frontiers',
-    kind: 'group',
-    label: '研究前沿',
-    path: '/research-frontiers/',
-    order: 10040,
-    parentId: WAYFINDING_ROOT_ID,
-  },
-  {
-    id: 'wayfinding/glossary',
-    kind: 'group',
-    label: '术语词典',
-    path: '/glossary/',
-    order: 10050,
-    parentId: WAYFINDING_ROOT_ID,
-  },
-  {
-    id: 'wayfinding/resources-tools',
-    kind: 'group',
-    label: '数据与工具',
-    path: '/resources-tools/',
-    order: 10060,
-    parentId: WAYFINDING_ROOT_ID,
   },
 ];
 
@@ -258,8 +193,6 @@ const glossarySubcategoryNodes: TaxonomyNode[] = [];
 export const flatTaxonomyNodes: TaxonomyNode[] = [
   navbarRoot,
   ...navbarChildren,
-  wayfindingRoot,
-  ...wayfindingChildren,
   glossaryRoot,
   ...glossaryCategoryNodes,
   ...glossarySubcategoryNodes,

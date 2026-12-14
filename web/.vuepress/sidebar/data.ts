@@ -1,6 +1,7 @@
 /**
- * Non-glossary sidebar section definitions: single source of truth.
- * Glossary sections are auto-generated from the filesystem by `intakes/glossary-intake.ts`.
+ * 站点章节（section）与页面（page）定义：分类法里 section / page 节点的唯一手工来源。
+ * 站点不渲染侧边栏，这里的树只用于导航数据、AI 索引与测试。
+ * 词典分类仍由 `intakes/glossary-intake.ts` 从文件系统扫描。
  */
 
 export interface SidebarEntry {

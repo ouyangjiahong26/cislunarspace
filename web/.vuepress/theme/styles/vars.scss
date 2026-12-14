@@ -17,7 +17,6 @@
   --vp-c-bg: oklch(1 0 0);
   --vp-c-bg-alt: oklch(1 0 0);
   --vp-c-bg-elv: oklch(0.967 0.001 286.375);
-  --vp-sidebar-c-bg: oklch(1 0 0);
   --vp-c-text: oklch(0.141 0.005 285.823);
   --vp-c-text-mute: oklch(0.42 0.016 285.938);
   --vp-c-text-subtle: oklch(0.52 0.015 286.067);
@@ -87,12 +86,8 @@
   /* ---- Markdown 正文宽度（--content-width 在 index.scss 按断点覆盖 VuePress 默认 740px）----
      中文正文每行约 44 字（48rem / 16px），此前 56rem 约 52 字偏宽 */
   --content-reading-max: 48rem;
-  --content-reading-max-expanded: 50rem;
   --content-page-gutter: 2.75rem;
   --content-toc-reserve: 16rem;
-
-  /* 侧栏隐藏位移与主栏 padding 联动时长（Layout.vue / SidebarToggle.vue 消费） */
-  --sn-sidebar-sync-duration: 0.42s;
 
   /* ---- 滚动条 ---- */
   --scrollbar-thumb: oklch(0.92 0.004 286.32);
@@ -126,7 +121,6 @@
   --vp-c-bg: oklch(0.141 0.005 285.823);
   --vp-c-bg-alt: oklch(0.21 0.006 285.885);
   --vp-c-bg-elv: oklch(0.274 0.006 286.033);
-  --vp-sidebar-c-bg: oklch(0.141 0.005 285.823);
 
   /* ---- 文字 ---- */
   --vp-c-text: oklch(0.985 0 0);

@@ -3,10 +3,10 @@
   "version": "2.0.0",
   "type": "module",
   "scripts": {
-    "dev": "npm run gen-sidebar && vuepress dev . --host 0.0.0.0",
-    "build": "npm run gen-sidebar && tsx .vuepress/build/build-cached.ts",
+    "dev": "npm run gen-artifacts && vuepress dev . --host 0.0.0.0",
+    "build": "npm run gen-artifacts && tsx .vuepress/build/build-cached.ts",
     "test": "vitest run",
-    "gen-sidebar": "tsx .vuepress/generate.ts",
+    "gen-artifacts": "tsx .vuepress/generate.ts",
     "lint": "npm run lint:md && npm run lint:code && npm run format:check",
     "lint:md": "markdownlint-cli2 \"**/*.md\" \"#node_modules\" \"#dist\"",
     "lint:code": "eslint .",

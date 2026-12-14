@@ -8,7 +8,6 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import theme from './theme/index.js';
 import navbar from './navbar.ts';
-import { buildSidebarConfigs } from './sidebar/config.ts';
 import ogMetaPlugin from './og-meta-plugin.ts';
 import { citePlugin, loadBibliography } from './cite-plugin.ts';
 import { katexPlugin } from './katex-plugin.ts';
@@ -16,7 +15,6 @@ import { rawContentPlugin } from './raw-content-plugin.ts';
 import { headScripts } from './head-scripts.ts';
 
 const __configDir = path.dirname(fileURLToPath(import.meta.url));
-const sidebar = buildSidebarConfigs();
 
 // web/.env、web/.env.local（后者覆盖，便于本机覆写而无需改 .env）
 dotenv.config({ path: path.resolve(__configDir, '../.env'), quiet: true });
@@ -110,7 +108,7 @@ export default defineUserConfig({
     logo: '/logo.png',
     logoDark: '/logo-dark.png',
     navbar,
-    sidebar,
+    sidebar: false,
     sidebarDepth: 0,
     lastUpdatedText: '最近更新',
     editLinkText: '完善页面',
