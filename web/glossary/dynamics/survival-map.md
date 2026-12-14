@@ -4,7 +4,7 @@ description: 在地月 CR3BP 中，以月球 L2 点附近的一组初始条件�
 keywords: 生存图, Survival Map, CR3BP, L2点, 弱捕获, 参数图
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-07-31
+lastUpdated: 2026-11-07
 wechatShare:
   title: 生存图（Survival Map）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,9 @@ twitter:
   description: 在地月 CR3BP 中，以月球 L2 点附近的一组初始条件（位置和速度）为自变量，以色标显示各初始条件对应的轨道存活时间（从出发到撞击月面、飞出 L1/L2 或达到最大传播时间）的二维参数图。
   image: /logo.png
 permalink: /glossary/dynamics/survival-map/
+related:
+  - ref: dynamics/weak-capture
+    relation: related
 ---
 
 # 生存图（Survival Map）
@@ -38,7 +41,7 @@ permalink: /glossary/dynamics/survival-map/
 
 ## 相关概念
 
-- 弱捕获（Weak Capture）
+- [弱捕获（Weak Capture）](/glossary/dynamics/weak-capture/)
 - [Halo 轨道（Halo Orbit）](/glossary/orbits/halo-orbit/)
 - [不变流形（Invariant Manifold）](/glossary/dynamics/invariant-manifold/)
 - [平动点（Libration Point）](/glossary/dynamics/libration-point/)

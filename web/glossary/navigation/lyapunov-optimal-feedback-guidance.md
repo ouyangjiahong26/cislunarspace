@@ -4,7 +4,7 @@ description: 一种小推力制导方法，以轨道根数（半长轴、偏心�
 keywords: Lyapunov最优反馈制导, Lyapunov Optimal Feedback Guidance, 地月空间导航, PNT服务, 轨道确定
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-13
+lastUpdated: 2026-11-12
 wechatShare:
   title: Lyapunov最优反馈制导（Lyapunov Optimal Feedback Guidance）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -40,5 +40,5 @@ Lyapunov最优反馈制导在地月空间任务中用于确定探测器位置、
 
 - 地月空间导航系统（Cislunar Space Navigation System）
 - 距离可观测性（Range Observability）
-- 六分仪（Sextant）
+- [六分仪（Sextant）](/glossary/navigation/sextant/)
 - 太阳敏感器（Sun Sensor）

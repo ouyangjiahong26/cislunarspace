@@ -4,7 +4,7 @@ description: 将整条轨迹拆分为若干小段并在节点上同时设置状�
 keywords: 多重打靶法, Multiple Shooting, 打靶法, 微分修正, 边值问题, 近直线晕轨道, 轨道设计
 author: 天疆说
 date: 2026-10-01
-lastUpdated: 2026-11-03
+lastUpdated: 2026-11-12
 wechatShare:
   title: 多重打靶法（Multiple Shooting Method）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -31,6 +31,10 @@ related:
     relation: related
   - ref: orbits/halo-orbit
     relation: related
+  - ref: dynamics/gmos-algorithm
+    relation: related
+  - ref: orbits/multi-revolution-transfer
+    relation: related
 ---
 
 # 多重打靶法（Multiple Shooting Method）
@@ -41,7 +45,7 @@ related:
 
 ## 定义
 
-多重打靶法是求解轨道边值问题的一类数值方法：把整条轨迹拆分为若干小段，在每个节点上同时设置状态与时间变量，先独立积分各段，再以段间状态连续条件与边界条件构造修正方程，用微分修正或优化迭代同时调整全部变量。与只在起点设置初值的单次打靶相比，多重打靶缩短了每段的敏感积累时间，使状态转移矩阵的条件数保持可控，从而显著改善长弧问题的收敛性。打靶段的选取与拼接点布置本身是方法成败的关键 \cite{liuNoteComputationMultirevolution2025}。
+多重打靶法是求解轨道边值问题的一类数值方法：把整条轨迹拆分为若干小段，在每个节点上同时设置状态与时间变量，先独立积分各段，再以段间状态连续条件与边界条件构造修正方程，用微分修正或优化迭代同时调整全部变量。与只在起点设置初值的单次打靶相比，多重打靶缩短了每段的敏感积累时间，使状态转移矩阵的条件数保持可控，从而显著改善长弧问题的收敛性。打靶段的选取与拼接点布置本身是方法成败的关键 \cite{liuNoteComputationMultirevolution2025}。与[两级微分修正](/glossary/dynamics/two-level-differential-correction/)的嵌套迭代不同，多重打靶把所有拼接点状态与时间放进同一个修正系统一次求解，拼接点之间没有位置层与速度层之分。
 
 ## 谱系与在地月轨道设计中的应用
 
@@ -53,7 +57,11 @@ related:
 ## 相关概念
 
 - [单次打靶微分修正器](/glossary/orbits/ssdc/)
+- [两级微分修正（Two-Level Differential Correction）](/glossary/dynamics/two-level-differential-correction/)
 - [间接打靶法（Indirect Shooting）](/glossary/dynamics/indirect-shooting/)
 - [直接打靶（Direct Shooting）](/glossary/dynamics/direct-shooting/)
 - [近直线晕轨道](/glossary/orbits/nrho/)
 - [晕轨道](/glossary/orbits/halo-orbit/)
+
+- [GMOS 算法（GMOS Algorithm）](/glossary/dynamics/gmos-algorithm/)
+- [多圈转移（Multi-Revolution Transfer）](/glossary/orbits/multi-revolution-transfer/)

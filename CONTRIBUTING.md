@@ -2,7 +2,7 @@
 
 感谢关注地月空间入门指南（cislunarspace）。本仓库接受贡献：报告 Bug、提出功能建议、补充与订正知识内容（章节长文、术语词条、参考文献）、改进文档与测试、提交代码，都欢迎。
 
-本仓库遵循提案先行：动手写代码之前先发 Issue 提案，得到维护者回应再动手。小改动（错别字、明显 bug 且修法唯一）可以直接提 PR。Issue 与 PR 的正文写法以本文的[正文写作约定](#正文写作约定)一节为唯一规则源。提案先行、待决定、创建入板与评论规范等流程条款见仓库 [AGENTS.md](AGENTS.md) 的「issue / PR / 评论的格式」一节。Issue 分类、标签体系与推进面板在本文。
+本仓库遵循提案先行：动手写代码之前先发 Issue 提案，得到维护者回应再动手。小改动（错别字、明显 bug 且修法唯一）可以直接提 PR。Issue 与 PR 的正文写法以本文的[正文写作约定](#正文写作约定)一节为唯一规则源。提案先行、待决定、创建与看板、评论规范等流程条款见仓库 [AGENTS.md](AGENTS.md) 的「issue / PR / 评论的格式」一节。Issue 分类、标签体系与推进看板在本文。
 
 技术讨论就事论事，对事不对人。提交即表示你同意以 Apache 2.0 许可（与仓库一致）授权你的贡献。AI 生成的 issue 与 PR：标题最前面加 `[AI Generated]` 标记（位于类型标签之前），正文首行注明工具。未正确标记的，不予受理，不开展进一步工作和实施。
 
@@ -20,19 +20,37 @@ Issue 分五类，各有一套模板，按要提交的内容选择：
 | Research | 形成结论、证据或决策 |
 | Task | 明确的非 Feature、非 Bug 工作 |
 
-标题以类型标签开头，后接说清对象和目的的一句话，不写方案。Issue 用 `[FEAT]` / `[BUG]` / `[IDEA]` / `[RESEARCH]` / `[TASK]`（与所选模板对应，模板已预填）。PR 用意图标签 `[FEAT]` / `[FIX]` / `[DOC]` / `[TEST]` / `[CLEANUP]` / `[DEP]`（与 kind 对应）。优先级、状态等其余元信息不进标题，由 Project 字段承载。
+标题以类型标签开头，后接说清对象和目的的一句话，不写方案。Issue 用 `[FEAT]` / `[BUG]` / `[IDEA]` / `[RESEARCH]` / `[TASK]`（与所选模板对应，模板已预填）。PR 用意图标签 `[FEAT]` / `[FIX]` / `[DOC]` / `[TEST]` / `[CLEANUP]` / `[DEP]`（与 kind 对应）。优先级、状态等其余元信息不进标题，由看板标签承载。
 
 标题同时承担一眼可读的职责：扫读清单的人只看标题就该知道这条工单要做什么。
 
 正文完整叙述，写给不了解这条改动来龙去脉的协作者，按开单模板内联的问题集逐段回答，细节不收进折叠区。问题集与行文约束见下文[正文写作约定](#正文写作约定)一节。
 
-使用问题、想法探讨与一般性讨论走 [Discussions](https://github.com/cislunarspace/cislunarspace/discussions)，不占用 Issue。需要维护者决定的点在正文单独列出（待决定）。后来在 PR 里落地的，合并前回 Issue 评论决定结果（决策记在 Issue，不记在 PR 描述里）。
+使用问题、想法探讨与一般性讨论也走 Issue（选 Idea 或 Research 模板），不另设讨论区。需要维护者决定的点在正文单独列出（待决定）。后来在 PR 里落地的，合并前回 Issue 评论决定结果（决策记在 Issue，不记在 PR 描述里）。
 
 ## 提 Pull Request
 
-Fork 并建分支，改动完成后在 `web/` 下本地跑 `npm run lint` 与 `npm test`。涉及站点内容或结构的改动再跑 `npm run check`（链接、引用键、词条 frontmatter、分类索引与首页计数校验）。然后开 PR 指向 `master`。PR 标题带意图标签（见上方标题约定）并回应 Issue 标题，`Closes #NN` 置顶（合并即自动关闭 Issue，面板随关闭流转），正文按模板内联的问题集与[正文写作约定](#正文写作约定)完整填写。与 Issue 方案不一致的落法单独一段交代原因，说不清对账的，Closes 改 Refs。一个 PR 只做一件事。正文过关再等合并：评审按写作约定核对正文是否回答完整、行文是否可读，缺项的 PR 由作者在合并前补正。
+建分支，改动完成后在 `web/` 下本地跑 `npm run lint` 与 `npm test`。涉及站点内容或结构的改动再跑 `npm run check`（链接、引用键、词条 frontmatter、分类索引与首页计数校验）。然后在 GitHub 开 PR 指向 `master`，外部贡献者先 fork，本仓协作者直接建分支。PR 标题带意图标签（见上方标题约定）并回应 Issue 标题，`Closes #NN` 置顶（合并即自动关闭 Issue，终态换牌见推进看板一节），正文按模板内联的问题集与[正文写作约定](#正文写作约定)完整填写。与 Issue 方案不一致的落法单独一段交代原因，说不清对账的，Closes 改 Refs。一个 PR 只做一件事。正文过关再等合并：评审按写作约定核对正文是否回答完整、行文是否可读，缺项的 PR 由作者在合并前补正。
 
-面向 `master` 的 PR 启用代码所有者审查门禁。人类提交的 PR 默认由 cislunarspace-bot 审查，机器人提交的 PR 由维护者审查。代码所有者任一人批准即可满足规则，流程上人类提交的 PR 先等机器人给出结论。审查对话必须全部解决后才能合并。机器人对无阻断问题的 PR 提交批准，有阻断问题时提交请求修改，并在 PR 有新提交时重新审查。
+面向 `master` 的 PR 由维护者按 CODEOWNERS 审查并批准，lint 检查通过是合并门槛，合并方式 squash（合并参数见 `docs/agents/issue-tracker.md`）。仓库没有自动审查 bot，批准只能来自人工评审。
+
+## 推进看板
+
+本仓库的 issue 推进用 `status::*` 标签承载，看板是 GitHub 上按标签过滤的 issue 视图，列序如下：
+
+| 状态标签 | 含义 |
+|---|---|
+| `status::inbox` | 新到，待分诊 |
+| `status::backlog` | 已确认，未排期 |
+| `status::ready` | 已排期，可开工 |
+| `status::in-progress` | 实现中 |
+| `status::in-review` | 等评审 |
+| `status::done` | 完成（Issue 正常关闭） |
+| `status::no-action` | 不处理（Issue 关闭且不再跟进） |
+
+issue 打上状态标签即进对应视图，换标签即推进。GitHub 不自动移除同 scope 的旧标签，换牌要在同一次编辑里移除旧值并加上新值，漏掉会出现两个状态标签，按标签过滤的视图随之失准。`status::done` 与 `status::no-action` 是终态，分别对应正常关闭与不处理关闭（GitHub 没有关闭原因字段，由状态标签承担）。重开的 Issue 换回 `status::inbox`。换牌动作（关闭前换终态、重开回 inbox、提 PR 换 in-review）由维护者执行，平台不自动联动。优先级用 `priority::p0` 到 `priority::p3` 标签，可不设。视图地址形如 `https://github.com/ouyangjiahong26/cislunarspace/issues?q=is%3Aissue+is%3Aopen+label%3A%22status%3A%3Ainbox%22`，换掉标签名即切列。
+
+姊妹仓 [e2m2e](https://github.com/cislunarspace/e2m2e) 与 [transfer-orbit-design](https://github.com/cislunarspace/transfer-orbit-design) 同样在 GitHub，各自按标签推进。ADR 0007 的共用 Project 面板不恢复（见 [ADR 0012](docs/adr/0012-migrate-back-to-github.md)），跨仓工作按各仓的标签视图看。
 
 ## 正文写作约定
 
@@ -69,24 +87,8 @@ AI 生成的评论遵守同样的行文约束。篇幅按内容需要，短事�
 | `kind/cleanup` | 不改行为地维护或简化（含重构） |
 | `kind/dependency` | 更新依赖，无其他主导意图 |
 
-`area/*` 标签 PR 至少一个，命名实质影响的持久领域：`area/content`（知识库章节长文与教程）、`area/glossary`（术语词典词条）、`area/references`（ref.bib 与引用键体系）、`area/web`（VuePress 站点、主题与构建管线）、`area/ai-chat`（AI 问答表面）、`area/docs`（工程文档：ADR、CONTEXT、agent 约定）、`area/infra`（CI、部署与脚本）。
+`area/*` 标签 PR 至少一个，命名实质影响的持久领域：`area/content`（知识库章节长文与教程）、`area/glossary`（术语词典词条）、`area/references`（ref.bib 与引用键体系）、`area/web`（VuePress 站点、主题与构建管线）、`area/ai-chat`（AI 问答表面）、`area/docs`（工程文档：ADR、GLOSSARY、agent 约定）、`area/infra`（CI、部署与脚本）。
 
 领域清单是开放的：现有描述确实盖不住新的持久领域时，维护者新建 `area/<kebab-case>`。不为单个 PR、临时事项或个人建域。
 
 Issue 不用 kind 标签，分类由模板创建时自动打的标签承担（`type/*` 五种，与上表五类对应）。`area/*` 对 Issue 可选。`ready-for-agent`、`ready-for-human`、`needs-triage`、`needs-info` 是分诊标签，记录一项工作交给谁、卡在谁那里，与两轴标签正交。
-
-## Project 流水线
-
-本仓库与 [e2m2e](https://github.com/cislunarspace/e2m2e)、[transfer-orbit-design](https://github.com/cislunarspace/transfer-orbit-design) 共用一块推进面板「[cislunarspace Issue Management](https://github.com/orgs/cislunarspace/projects/4)」，Repository 字段区分来源，三个仓的工作同屏排序：
-
-| 状态 | 含义 |
-|---|---|
-| Inbox | 新到，待分诊 |
-| Backlog | 已确认，未排期 |
-| Ready | 已排期，可开工 |
-| In progress | 实现中 |
-| In review | 等评审 |
-| Done | 完成（对应 Issue 关闭原因 Completed） |
-| No action | 不处理（对应关闭原因 Not planned） |
-
-状态与 Issue 开合自动对应：Done 与 No action 是终态，分别要求 Issue 以 Completed 与 Not planned 关闭。重开的 Issue 回到 Inbox。每条 Issue 还带 `Priority`（P0–P3，可不设）与 `Start Date`（开工日期）两个字段，由维护者维护。

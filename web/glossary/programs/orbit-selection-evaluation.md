@@ -20,6 +20,9 @@ twitter:
   description: 从速度增量、飞行时间、测控通信、月面可达性、登月窗口、深空拓展等维度，对候选轨道进行定量综合比较，确定最适合特定任务需求的轨道方案。本文对NRHO、L2点Halo、DRO三种轨道逐一评估，得出各自适用领域。
   image: /logo.png
 permalink: /glossary/programs/orbit-selection-evaluation/
+related:
+  - ref: programs/moonlight-initiative
+    relation: related
 ---
 
 # 轨道选择评估（Orbit Selection Evaluation）
@@ -40,5 +43,5 @@ permalink: /glossary/programs/orbit-selection-evaluation/
 
 - [登月窗口（Lunar Landing Window）](/glossary/programs/lunar-landing-window/)
 - 载人登月飞行模式（Human Lunar Exploration Flight Mode）
-- 月球照明计划（Moonlight Initiative）
+- [月球照明计划（Moonlight Initiative）](/glossary/programs/moonlight-initiative/)
 - 归一化处理（normalization）

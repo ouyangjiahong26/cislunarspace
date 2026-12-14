@@ -25,7 +25,7 @@ export default {
     },
   ],
   social: [
-    { label: 'GitHub', href: 'https://github.com/cislunarspace/cislunarspace', icon: 'github' },
+    { label: 'GitHub', href: 'https://github.com/ouyangjiahong26/cislunarspace', icon: 'github' },
   ],
   friendLinks: [
     {

@@ -4,7 +4,7 @@ description: 用状态转移矩阵构造有限时间柯西-格林应变张量，
 keywords: 柯西-格林张量方法, Cauchy-Green Tensor Method, CGT, FTLE, 有限时间李雅普诺夫指数, Lagrangian Coherent Structures, LCS, 拉格朗日相干结构, 状态转移矩阵, 流形
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-12
 wechatShare:
   title: 柯西-格林张量方法（Cauchy-Green Tensor Method）
   desc: 用 STM 构造柯西-格林张量并取 FTLE，脊线即拉格朗日相干结构：揭示有限时间尺度上的输运屏障。
@@ -20,6 +20,9 @@ twitter:
   description: 用状态转移矩阵构造有限时间柯西-格林应变张量，由其最大奇异值定义 FTLE。FTLE 场的脊线揭示拉格朗日相干结构。覆盖定义、与单值矩阵/庞加莱截面方法的区别、计算流程，以及地月/木卫系流分析中的应用。
   image: /logo.png
 permalink: /glossary/dynamics/cauchy-green-tensor-method/
+related:
+  - ref: dynamics/finite-time-lyapunov-exponent
+    relation: related
 ---
 
 # 柯西-格林张量方法（Cauchy-Green Tensor Method）
@@ -64,7 +67,7 @@ $$
 4. 计算 $\sigma_i=(1/\Delta t)\ln\sqrt{\lambda_1}$。
 5. 把 $\sigma_i$ 在网格上以色场或等高线显示，脊线即为 LCS。
 
-反向时间积分得到的是回收型 LCS（repelling LCS，未来时刻的稳定流形近似），正向时间得到的是排斥型（attracting LCS，未来时刻的不稳定流形近似）。两者交叉点常与 [天平动点](/glossary/fundamentals/libration-point/) $L_1/L_2$ 邻域的颈口几何对应。
+正向时间积分得到的是排斥型 LCS（repelling LCS），脊线近似稳定流形。反向时间积分得到的是吸引型 LCS（attracting LCS），脊线近似不稳定流形。两类近似都要求充分长的积分时间\cite{shaddenDefinitionPropertiesLagrangian2005,farazmandErratumAddendumVariational2012,karraschAttractionBasedComputation2015}。两者交叉点常与 [天平动点](/glossary/fundamentals/libration-point/) $L_1/L_2$ 邻域的颈口几何对应。
 
 ## 工程要点
 
@@ -86,5 +89,6 @@ $$
 - [状态转移矩阵（State Transition Matrix）](/glossary/fundamentals/stm/)
 - [单值矩阵（Monodromy Matrix）](/glossary/dynamics/monodromy-matrix/)
 - [不变流形（Invariant Manifold）](/glossary/dynamics/invariant-manifold/)
+- [有限时间李雅普诺夫指数（Finite-Time Lyapunov Exponent）](/glossary/dynamics/finite-time-lyapunov-exponent/)
 - [庞加莱截面（Poincaré Section）](/glossary/dynamics/poincare-section/)
 - [天平动点（Libration Point）](/glossary/fundamentals/libration-point/)

@@ -4,7 +4,7 @@ description: 将非线性系统的状态方程和量测方程在当前估计点�
 keywords: 扩展卡尔曼滤波, Extended Kalman Filter, EKF, navigation
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-13
 wechatShare:
   title: 扩展卡尔曼滤波（Extended Kalman Filter）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,13 @@ twitter:
   description: 将非线性系统的状态方程和量测方程在当前估计点处作一阶Taylor展开线性化，再套用标准卡尔曼滤波递推公式的估计算法。论文将EKF用于平动点轨道天文导航：状态方程为三体问题动力学方程，量测方程为星光角距与位置的非线性关系，一阶线性化的一步转移阵足以满足精度要求。仿真结果表明EKF在质心旋转系下可将定位误差收敛至约7.5 
   image: /logo.png
 permalink: /glossary/navigation/ekf/
+related:
+  - ref: navigation/vlbi
+    relation: related
+  - ref: navigation/orbit-improvement
+    relation: related
+  - ref: navigation/kinematic-orbit-determination
+    relation: related
 ---
 
 # 扩展卡尔曼滤波（Extended Kalman Filter）
@@ -38,6 +45,7 @@ permalink: /glossary/navigation/ekf/
 
 ## 相关概念
 
-- 几何精度衰减因子（Geometric Dilution of Precision）
-- 甚长基线干涉测量（Very Long Baseline Interferometry）
-- 深空网络（Deep Space Network）
+- [精度衰减因子（Dilution of Precision, DOP）](/glossary/navigation/dilution-of-precision/)
+- [甚长基线干涉测量（Very Long Baseline Interferometry）](/glossary/navigation/vlbi/)
+- [深空网络（Deep Space Network）](/glossary/communication/deep-space-network/)
+- [运动学法定轨（Kinematic Orbit Determination）](/glossary/navigation/kinematic-orbit-determination/)

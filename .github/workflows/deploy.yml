@@ -1,0 +1,51 @@
+name: deploy
+
+on:
+  push:
+    branches: [master]
+
+permissions:
+  contents: read
+
+concurrency:
+  group: production-deploy
+  cancel-in-progress: false
+
+jobs:
+  lint:
+    uses: ./.github/workflows/lint.yml
+  deploy:
+    needs: [lint]
+    runs-on: ubuntu-24.04
+    environment:
+      name: production
+      url: https://cislunarspace.cn
+    env:
+      CISLUNSPACE_SSH_TARGET: ${{ secrets.CISLUNSPACE_SSH_TARGET }}
+    steps:
+      - name: 检出仓库
+        uses: actions/checkout@v4
+      - name: 配置 Node
+        uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: web/package-lock.json
+      - name: 安装部署密钥
+        env:
+          DEPLOY_SSH_PRIVATE_KEY: ${{ secrets.DEPLOY_SSH_PRIVATE_KEY }}
+          DEPLOY_SSH_KNOWN_HOSTS: ${{ secrets.DEPLOY_SSH_KNOWN_HOSTS }}
+        run: |
+          install -d -m 700 "$HOME/.ssh"
+          printf '%s\n' "$DEPLOY_SSH_PRIVATE_KEY" > "$HOME/.ssh/id_ed25519"
+          chmod 600 "$HOME/.ssh/id_ed25519"
+          printf '%s\n' "$DEPLOY_SSH_KNOWN_HOSTS" > "$HOME/.ssh/known_hosts"
+          chmod 644 "$HOME/.ssh/known_hosts"
+      - name: 安装依赖
+        run: npm ci
+        working-directory: web
+      - name: 构建站点
+        run: npm run build
+        working-directory: web
+      - name: 发布到 jump 主机
+        run: scripts/deploy.sh --no-build

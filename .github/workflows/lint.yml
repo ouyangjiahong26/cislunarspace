@@ -1,44 +1,39 @@
-name: Lint
+name: lint
 
 on:
   pull_request:
-    branches: [master]
-  push:
-    branches: [master]
+  workflow_call:
+
+permissions:
+  contents: read
 
 concurrency:
   group: lint-${{ github.ref }}
   cancel-in-progress: true
 
-permissions:
-  contents: read
-
 jobs:
   lint:
-    runs-on: ubuntu-latest
-    defaults:
-      run:
-        working-directory: web
-
+    runs-on: ubuntu-24.04
     steps:
-      - name: Checkout
+      - name: 检出仓库
         uses: actions/checkout@v4
-
-      - name: Setup Node.js
+      - name: 配置 Node
         uses: actions/setup-node@v4
         with:
-          node-version: '22'
-          cache: 'npm'
+          node-version: 22
+          cache: npm
           cache-dependency-path: web/package-lock.json
-
-      - name: Install dependencies
+      - name: 检查 release 清理脚本
+        run: bash scripts/test-prune-site-releases.sh
+      - name: 安装依赖
         run: npm ci
-
-      - name: Markdown lint
+        working-directory: web
+      - name: markdownlint
         run: npm run lint:md
-
-      - name: Code format check
+        working-directory: web
+      - name: prettier
         run: npm run format:check
-
-      - name: ESLint
+        working-directory: web
+      - name: eslint
         run: npm run lint:code
+        working-directory: web

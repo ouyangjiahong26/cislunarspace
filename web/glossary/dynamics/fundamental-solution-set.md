@@ -4,7 +4,7 @@ description: Floquet理论给出的周期系数线性化方程的一组线性无
 keywords: 基础解集, Fundamental Solution Set, 轨道动力学, 姿态控制, 最优控制
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-07-31
+lastUpdated: 2026-11-12
 wechatShare:
   title: 基础解集（Fundamental Solution Set）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -41,5 +41,6 @@ Floquet理论给出的周期系数线性化方程的一组线性无关解。对�
 ## 相关概念
 
 - [特征指数（Characteristic Exponents）](/glossary/dynamics/lyapunov-exponent/)
+- [模态分解（Modal Decomposition）](/glossary/dynamics/modal-decomposition/)
 - 捕获对接段（Capture Docking Phase）
 - 月球借力转移（Lunar Flyby Transfer）

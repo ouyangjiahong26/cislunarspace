@@ -4,7 +4,7 @@ description: 远距逆行轨道运行过程中，月球遮挡地球方向 GNSS �
 keywords: 定位, 导航, 轨道确定, 星座
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 远距逆行轨道阴影遮挡（DRO GNSS Shadowing by Moon）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -38,7 +38,7 @@ permalink: /glossary/navigation/dro-gnss-shadowing-by-moon/
 
 ## 相关概念
 
-- 位置精度因子（Position Dilution of Precision）
-- 甚长基线干涉测量（Very Long Baseline Interferometry）
+- [精度衰减因子（Dilution of Precision, DOP）](/glossary/navigation/dilution-of-precision/)
+- [甚长基线干涉测量（Very Long Baseline Interferometry）](/glossary/navigation/vlbi/)
 - 轨道预报（Orbit Prediction）
 - 初值点（Initial Epoch Point）

@@ -27,7 +27,7 @@
 | `.vuepress/sidebar/` | 侧边栏数据定义、类型与运行时配置组装 | `data.ts`, `types.ts`, `config.ts`, `intake.ts`, `runtime.ts` |
 | `.vuepress/generators/` | 构建期 JSON 工件生成器（每种输出族一个） | `space-news.ts`, `ai-chat.ts`, `glossary.ts` |
 | `.vuepress/build/` | 构建基建脚本（无内容知识） | `sync-figures.js`, `sharded-build.ts`, `measure-build.ts`, `verify-dist.ts` |
-| `.vuepress/theme2/data/` | 仅被主题组件消费的主题展示数据 | `wechat-widget.ts`, `footer.ts` |
+| `.vuepress/theme2/data/` | 仅被主题组件消费的主题展示数据 | `footer.ts` |
 | `.vuepress/taxonomy/` | 统一分类法模块（不变） | `types.ts`, `data.ts`, `define.ts`, `adapters/` |
 | `.vuepress/intakes/` | 构建期数据采集（不变） | `glossary-intake.ts`, `chat-index-intake.ts` |
 

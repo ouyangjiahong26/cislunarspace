@@ -4,7 +4,7 @@ description: 限制性三体问题中的不变环面、准周期不变环面 QPT
 keywords: 不变环面, Invariant Torus, 准周期不变环面, QPT, 双圆四体问题, 编队飞行, 轨道保持
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 不变环面与准周期轨道（Invariant Torus & QPT）
   desc: 三体问题中的不变环面、准周期轨道及其任务应用。
@@ -20,6 +20,17 @@ twitter:
   description: 限制性三体问题中的不变环面、准周期不变环面 QPT、双圆四体问题中的环面流形，及其在编队飞行与轨道保持中的应用。
   image: /logo.png
 permalink: /glossary/fundamentals/invariant-torus/
+related:
+  - ref: dynamics/modal-decomposition
+    relation: related
+  - ref: dynamics/gmos-algorithm
+    relation: related
+  - ref: dynamics/multiple-poincare-sections
+    relation: related
+  - ref: dynamics/expansion-maps
+    relation: related
+  - ref: orbits/dynamical-substitute
+    relation: related
 ---
 
 # 不变环面与准周期轨道（Invariant Torus & Quasi-Periodic Tori）
@@ -56,6 +67,8 @@ QPT（Quasi-Periodic Invariant Tori）是 CRTBP 中由拟周期非共振轨道�
 
 - [中心流形](/glossary/dynamics/center-manifold/)
 
+- [模态分解（Modal Decomposition）](/glossary/dynamics/modal-decomposition/)
+
 - [KAM 定理](/glossary/dynamics/kam-theory/)
 
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
@@ -67,6 +80,14 @@ QPT（Quasi-Periodic Invariant Tori）是 CRTBP 中由拟周期非共振轨道�
 - [不变流形（Invariant Manifold）](/glossary/dynamics/invariant-manifold/)
 
 - [弱稳定边界（WSB）](/glossary/dynamics/wsb/)
+
+- [GMOS 算法（GMOS Algorithm）](/glossary/dynamics/gmos-algorithm/)
+- [展开映射（Expansion Maps）](/glossary/dynamics/expansion-maps/)
+- [拟周期远距离逆行轨道（Quasi-Periodic Distant Retrograde Orbit, QPDRO）](/glossary/orbits/quasi-periodic-dro/)
+
+- [多重庞加莱截面（Multiple Poincaré Sections）](/glossary/dynamics/multiple-poincare-sections/)
+
+- [动力学替代轨道（Dynamical Substitute）](/glossary/orbits/dynamical-substitute/)
 
 ## 参考文献
 

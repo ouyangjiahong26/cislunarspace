@@ -4,7 +4,7 @@ description: 轨道力学两大经典问题之一：给定中心引力场中两�
 keywords: Lambert 问题, Lambert's Problem, 兰伯特定理, Lambert 定理, 飞行时间定理, Lambert 算法, 多圈 Lambert 问题, 摄动 Lambert 问题, 不确定 Lambert 问题, 通用变量, Battin 方法, Gooding 方法
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-24
 wechatShare:
   title: 兰伯特问题（Lambert's Problem）
   desc: 给定两位置与飞行时间求轨道：经典二体边值问题及其多圈、摄动、不确定变体。
@@ -20,6 +20,13 @@ twitter:
   description: 给定中心引力场中两个位置矢量与飞行时间，求解连接两点的轨道及两端速度。覆盖 Lambert 定理、Gauss/Battin/Gooding/Thorne 算法、多圈解、摄动版本、不确定版本与鲁棒求解器。
   image: /logo.png
 permalink: /glossary/fundamentals/lamberts-problem/
+aliases:
+  - Multi-Revolution Lambert
+  - Multi-Revolution Lambert Problem
+  - multi-revolution Lambert
+  - multiple-revolution Lambert
+  - 多圈 Lambert
+  - 多圈兰伯特
 ---
 
 # 兰伯特问题（Lambert's Problem）
@@ -88,7 +95,7 @@ $$
 2. 在完整力模型下数值积分到末端，得到位置偏差 $\delta\vec r_2$。
 3. 用 [微分改正](/glossary/dynamics/differential-correction/) 或 [同伦法](/glossary/dynamics/homotopy-method/) 迭代修正 $\vec v_1$，直到末端位置满足精度。
 
-这一流程又称受摄 Lambert 弧段（perturbed Lambert arc）。在地月转移的中途修正、多弧段拼接、双脉冲 cislunar 转移的中间弧计算中是基本工具。理论上的等价问题是更一般的 [两点边值问题](/glossary/dynamics/tpbvp/) 与 Cowell 数值积分（见 [Cowell 摄动法](/glossary/fundamentals/orbital-perturbations/)）。Criscola 等 (2024) 用函数连接理论给出受摄 Lambert 的直接解法，可绕过迭代 \cite{criscolaApplicationTheoryFunctional2024}。
+这一流程又称受摄 Lambert 弧段（perturbed Lambert arc）。在地月转移的中途修正、多弧段拼接、双脉冲 cislunar 转移的中间弧计算中是基本工具。理论上的等价问题是更一般的 [两点边值问题](/glossary/dynamics/tpbvp/) 与 Cowell 数值积分（见 [Cowell 摄动法](/glossary/fundamentals/orbital-perturbations/)）。Criscola 等 (2024) 用函数连接理论给出受摄 Lambert 的直接解法，可绕过迭代 \cite{criscolaApplicationTheoryFunctional2024}。模型层级、收敛性与工程用法的完整讨论见 [摄动 Lambert 问题（Perturbed Lambert Problem）](/glossary/dynamics/perturbed-lambert-problem/)。
 
 ## 不确定 Lambert 问题与线性变分形式
 
@@ -119,6 +126,8 @@ $$
 - [Lambert 制导例程（Lambert Guidance Routine）](/glossary/dynamics/lambert-guidance-routine/)
 
 - [三体 Lambert 问题（Three-Body Lambert Problem）](/glossary/dynamics/three-body-lambert-problem/)
+
+- [摄动 Lambert 问题（Perturbed Lambert Problem）](/glossary/dynamics/perturbed-lambert-problem/)
 
 - [两点边值问题（Two-Point Boundary Value Problem）](/glossary/dynamics/tpbvp/)
 

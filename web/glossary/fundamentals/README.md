@@ -4,7 +4,7 @@ description: 参考系与坐标、轨道几何、数学工具与优化基础概�
 keywords: 术语词典, 基础概念, fundamentals
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-11-02
+lastUpdated: 2026-12-07
 permalink: /glossary/fundamentals/
 wechatShare:
   title: 地月空间术语词典：基础概念
@@ -34,16 +34,19 @@ wechatShare:
 - [兰伯特问题](/glossary/fundamentals/lamberts-problem/)
 - [共线拉格朗日点](/glossary/fundamentals/collinear-lagrange-point/)
 - [共轭点、极值曲线与二阶最优性条件](/glossary/fundamentals/conjugate-point/)
+- [拱线进动（Precession of the Line of Apsides）](/glossary/fundamentals/apsidal-precession/)
 - [切比雪夫多项式](/glossary/fundamentals/chebyshev-polynomial/)
 - [动态参考目录](/glossary/fundamentals/dynamic-reference-catalog/)
 - [变分方程](/glossary/fundamentals/variational-equation/)
 - [变比冲发动机](/glossary/fundamentals/vsi/)
+- [变长设计空间（Variable-Size Design Space, VSDS）](/glossary/fundamentals/variable-size-design-space/)
 - [后牛顿参数](/glossary/fundamentals/gamma/)
 - [吻切轨道根数](/glossary/fundamentals/osculating-orbital-elements/)
 - [增广状态向量](/glossary/fundamentals/augmented-state-vector/)
 - [增强地月模型](/glossary/fundamentals/augmented-earth-moon-model/)
 - [多体动力学环境](/glossary/fundamentals/multi-body-dynamical-environment/)
 - [多圆锥截线法](/glossary/fundamentals/multi-conic-method/)
+- [发射窗口（Launch Window）](/glossary/fundamentals/launch-window/)
 - [天平动点](/glossary/fundamentals/libration-point/)
 - [小分母](/glossary/fundamentals/small-denominator/)
 - [岁差章动矩阵](/glossary/fundamentals/precession-nutation-matrix/)
@@ -69,6 +72,7 @@ wechatShare:
 - [月面星下点轨迹](/glossary/fundamentals/lunar-sub-satellite-track/)
 - [松弛变量](/glossary/fundamentals/slack-variable/)
 - [概率密度函数变换法则](/glossary/fundamentals/pdf-transformation-rule/)
+- [汉森系数（Hansen Coefficients）](/glossary/fundamentals/hansen-coefficients/)
 - [洛伦兹收缩](/glossary/fundamentals/lorentz-contraction/)
 - [滑行弧](/glossary/fundamentals/coast-arc/)
 - [状态转移矩阵病态](/glossary/fundamentals/ill-conditioned-state-transition-matrix/)
@@ -103,3 +107,6 @@ wechatShare:
 - [预计算变分数据](/glossary/fundamentals/precomputed-variational-data/)
 - [高置信度仿真](/glossary/fundamentals/high-fidelity-simulation/)
 - [龙格-库塔法](/glossary/fundamentals/rk/)
+- [齐奥尔科夫斯基火箭方程（Tsiolkovsky Rocket Equation）](/glossary/fundamentals/tsiolkovsky-rocket-equation/)
+- [地月空间（Cislunar Space）](/glossary/fundamentals/cislunar-space/)
+- [随机抽样一致（RANSAC）](/glossary/fundamentals/random-sample-consensus/)

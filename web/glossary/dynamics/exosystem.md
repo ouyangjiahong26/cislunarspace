@@ -4,7 +4,7 @@ description: 非线性调节理论中描述外部信号（参考轨迹和干扰�
 keywords: 外系统, Exosystem, 动力学, 轨道力学, 控制理论, 优化
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-07-31
+lastUpdated: 2026-11-12
 wechatShare:
   title: 外系统（Exosystem）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -41,6 +41,6 @@ permalink: /glossary/dynamics/exosystem/
 ## 相关概念
 
 - [流形传播（Manifold Propagation）](/glossary/dynamics/invariant-manifold/)
-- 低月球轨道（Low Lunar Orbit, LLO）
+- [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
 - [平动点引力不对称（Gravitational Asymmetry at Libration Points）](/glossary/fundamentals/gravitational-asymmetry-at-libration-points/)
 - 复合周期轨道（Complex Periodic Orbit）

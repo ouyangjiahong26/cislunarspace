@@ -8,7 +8,7 @@
 //   tsx .vuepress/build/measure-build.ts --no-clean            # do not clear dist first
 //
 // This script does NOT change the build. It runs the same three commands as
-// `build` (gen-sidebar, vuepress build), records per-phase
+// `build` (gen-artifacts, vuepress build), records per-phase
 // wall time, and writes a machine-readable JSON + a human log under
 // logs/build-speed/<timestamp>-<label>.{json,log}.
 //
@@ -276,9 +276,9 @@ function main(): void {
     }
 
     const sidebar = runPhase(
-      'gen-sidebar',
+      'gen-artifacts',
       'npm',
-      ['run', '--silent', 'gen-sidebar'],
+      ['run', '--silent', 'gen-artifacts'],
       env,
       logPath,
     );

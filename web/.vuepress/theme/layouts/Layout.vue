@@ -1,14 +1,20 @@
 <template>
   <Layout>
+    <template #navbar-after>
+      <SiteSearch />
+    </template>
+    <template #page-top>
+      <PageChrome />
+      <ReadingNav />
+    </template>
     <template #page-bottom>
+      <PageFooterNav />
       <CopyPageButton />
       <Footer />
     </template>
   </Layout>
-  <PageSidebar />
   <PageToc />
-  <SidebarToggle />
-  <GlobalAiAssistant />
+  <GlobalAiAssistantLoader />
 </template>
 
 <script setup lang="ts">
@@ -17,11 +23,13 @@ import { useRoute } from 'vue-router';
 import { usePage } from 'vuepress/client';
 import Layout from '@vuepress/theme-default/dist/client/layouts/Layout.vue';
 import Footer from '../components/Footer.vue';
-import PageSidebar from '../components/ExtraSidebar.vue';
 import PageToc from '../components/PageToc.vue';
-import SidebarToggle from '../components/SidebarToggle.vue';
 import CopyPageButton from '../components/CopyPageButton.vue';
-import GlobalAiAssistant from '../components/GlobalAiAssistant.vue';
+import GlobalAiAssistantLoader from '../components/GlobalAiAssistantLoader.vue';
+import PageChrome from '../components/PageChrome.vue';
+import SiteSearch from '../components/SiteSearch.vue';
+import ReadingNav from '../components/ReadingNav.vue';
+import PageFooterNav from '../components/PageFooterNav.vue';
 import { setupMathCopy, teardownMathCopy } from '../composables/useMathCopy';
 import {
   enhanceContentTables,
@@ -88,17 +96,6 @@ onBeforeUnmount(() => {
     opacity: 1;
     transform: translateY(0);
   }
-}
-
-/* ---- 侧边栏展开/收起 ---- */
-.sidebar-container {
-  transition:
-    transform 0.35s var(--ease-out-expo),
-    opacity 0.3s var(--ease-smooth) !important;
-}
-
-.theme-container {
-  transition: padding-left var(--sn-sidebar-sync-duration) var(--ease-out-expo);
 }
 </style>
 
@@ -175,38 +172,5 @@ onBeforeUnmount(() => {
 
 .katex-display .base {
   flex-wrap: nowrap;
-}
-
-/* ============================================
-   桌面端侧边栏隐藏/显示（重构）
-   ============================================ */
-@media (min-width: 960px) {
-  html.sidebar-hidden {
-    /* ---- 侧边栏滑出 ---- */
-    .vp-sidebar {
-      transform: translateX(-100%);
-      opacity: 0;
-      pointer-events: none;
-    }
-
-    /* ---- 内容区域扩展 ---- */
-    .vp-page {
-      padding-inline-start: 0;
-      transition: padding-inline-start var(--sn-sidebar-sync-duration) var(--ease-out-expo);
-    }
-
-    /* ---- 侧栏收起：正文略增水平留白，仍随视口 clamp ---- */
-    .vp-page [vp-content] {
-      padding-inline: clamp(1.25rem, 4vw, 3rem);
-      transition: padding-inline var(--sn-sidebar-sync-duration) var(--ease-out-expo);
-    }
-  }
-}
-
-/* ---- 移动端：禁止桌面端隐藏逻辑干扰 ---- */
-@media (max-width: 959px) {
-  .sidebar-toggle-btn {
-    display: none !important;
-  }
 }
 </style>

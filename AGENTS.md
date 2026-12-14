@@ -6,7 +6,7 @@
 
 ## 写作要求
 
-所有供人阅读的文本（注释、CONTEXT.md、ADR、issue 评论、PR 描述、agent brief、分诊记录、文档、Agent 回复）应当：
+所有供人阅读的文本（注释、GLOSSARY.md、ADR、issue 评论、PR 描述、agent brief、分诊记录、文档、Agent 回复）应当：
 
 - 准确、清楚、简洁。先理解材料，再提炼结论。
 - 按逻辑组织，区分相近概念。不用空泛、夸大的修饰语。
@@ -21,10 +21,11 @@
 
 本节界定写作要求的边界情况。下列之外，写作要求全文适用。本节不随写作要求与编码准则的同步覆盖，调整单独提交。
 
-- 加粗没有例外。模板与正文中的段名、结构词（待决定、Closes 置顶）与词条条目标签一律去掉加粗，段落靠独立成行与全角冒号保持结构。唯一保留禁用符号的是写作要求条款自身展示这些符号的示例行。
-- 破折号没有例外。术语复合连接写半角连字符（作用量-角度参数化）。
+- 加粗没有例外。模板与正文中的段名、结构词（待决定、Closes 置顶）与词条条目标签一律去掉加粗，段落靠独立成行与全角冒号保持结构。本仓撰写的行文中，唯一保留禁用符号的是写作要求条款自身展示这些符号的示例行，上游逐字副本按外部技能逐字副本一条处理。
+- 破折号在本仓撰写的行文里没有例外。术语复合连接写半角连字符（作用量-角度参数化）。
 - 元数据与题录保留既有标点。frontmatter 的 keywords、tags、categories 等列表字段的逗号是字段分隔符，不是行文标点。参考文献著录行（作者, 篇名, 刊名, 年, 卷(期): 页）保留文献著录惯例。title、description 等句子字段按正文处理。ADR 头部元数据（状态、日期、取代、被取代）字段名照正文去加粗，空值占位写“无”。
 - 引文摘录保真。直接摘录自论文或报告的段落（含其原始标点、字间距、OCR 痕迹）保留原样，不按本仓标点改写。引用括号内的年份、卷期、页码同理。
+- 外部技能逐字副本保真。`.claude/skills/` 下从上游引入的技能副本文件（如 modern-web-guidance 的 SKILL.md）保持与上游逐字一致，其中的加粗、破折号与英文行文标点按上游原样保留，不做本仓改写。
 - 公式、行内代码、路径、URL、比例记号（如 9:2、p:q）里的标点原样保留，公式外的中文行文半角标点改全角。
 - 表格与数据行里的箭头改文字（例如 LEO 与 MEO 之间的区间写作 LEO 到 MEO），顺序与对应关系用文字表达。
 - 历史归档与调研笔记不回溯清理。docs/audits 与 docs/research 下的一次性审计与调研笔记保持原样，只改事实错误、单位、表情符号这类硬伤。回溯重排标点淹没改动历史，不产生读者价值。
@@ -32,7 +33,7 @@
 
 ## issue / PR / 评论的格式
 
-写作要求管文字质量，本节管流程。正文写法（回答哪些问题、怎么行文）以 [CONTRIBUTING.md](CONTRIBUTING.md) 的[正文写作约定](CONTRIBUTING.md#正文写作约定)一节为唯一规则源，开单模板以提问的形式内联了问题集。分类、标签与推进面板同样见 [CONTRIBUTING.md](CONTRIBUTING.md)，本文不重复。
+写作要求管文字质量，本节管流程。正文写法（回答哪些问题、怎么行文）以 [CONTRIBUTING.md](CONTRIBUTING.md) 的[正文写作约定](CONTRIBUTING.md#正文写作约定)一节为唯一规则源，开单模板以提问的形式内联了问题集。分类、标签与推进看板同样见 [CONTRIBUTING.md](CONTRIBUTING.md)，本文不重复。
 
 ### 流程：提案先行
 
@@ -45,14 +46,10 @@
 
 需要维护者决定的点单独列出（待决定），没写就视为没有。待决定项后来在 PR 里落地的，合并前回 issue 评论决定结果（决策记在 issue，不记在 PR 描述里，PR 会沉底）。
 
-创建与入板：
+创建与看板：
 
-- 创建走 GitHub 的五类模板（Bug / Feature / Idea / Research / Task），标题前缀与 type 标签由模板预填。
-- 面板唯一自动入板规则是子 issue，普通 issue 建成后不自动入板，须手动加入：
-
-      gh project item-add 4 --owner cislunarspace --url <issue 的 URL>
-
-  入板后状态自动置为 Inbox，不用手设。Inbox 之后的推进与 Priority、Start Date 由维护者手动维护（面板结构、状态语义与自动联动的完整说明见 CONTRIBUTING.md 的 Project 流水线一节）。
+- 创建走 `.github/ISSUE_TEMPLATE/` 的五类模板（Bug / Feature / Idea / Research / Task），标题前缀写在 title 字段里，type 标签与 `status::inbox` 由 labels 字段预填。
+- 新建 issue 自动带 status::inbox，不用手动进视图。之后的状态流转（status::backlog 到 status::in-review）、终态（status::done 或 status::no-action）与 priority 标签由维护者手动维护，换牌时显式移除旧状态标签（状态语义与看板视图见 CONTRIBUTING.md 的推进看板一节）。
 
 ### PR
 
@@ -64,6 +61,7 @@
   - 如何验证：跑了哪些命令和测试，结果是什么。只报事实：数字、命令、截图。既存失败如实标注 pre-existing，与本体改动关联不明也要说明。不写应当通过。
   - 从哪里继续读：关键文件和后续工作在哪。
 - 与 issue 方案不一致的落法，单独一段交代原因，不混进改动清单。说不清对账的，Closes 改 Refs。
+- 仓库没有自动审查 bot。提交 PR 后，除等待 lint 检查外，还要等待 CODEOWNERS 指定的维护者批准。意见为需要修改时，直接修改并重新推送，不必等检查。
 
 ### 评论
 
@@ -90,8 +88,10 @@
 
 ## Agent skills
 
-工程技能的仓库级配置存放在 `docs/agents/`，共三份。对应技能启动时先读对应文件，文件缺失时按其提示补跑 `/setup-ouyangjiahong-skills`。
+工程技能的仓库级配置存放在 `docs/agents/`，共三份。对应技能启动时先读对应文件，文件缺失时按其提示补跑 `/setup-skills`。
 
-- `docs/agents/issue-tracker.md`：GitHub Issues（`gh` CLI）的全部约定，外部 PR 也作为分诊入口，末尾的「GitHub Project」节登记推进面板（org Project 4「cislunarspace Issue Management」）的字段与选项 ID。消费者：`/code-review`、`/github-project`、`/open-pr`、`/merge-pr`、`/triage`。
-- `docs/agents/triage-labels.md`：五个分诊角色（needs-triage / needs-info / ready-for-agent / ready-for-human / wontfix）到本仓标签字符串的映射。消费者：`/triage`。wontfix 不落标签，由关闭为 Not planned 加面板终态 No action 承担。
-- `docs/agents/domain.md`：工程技能探索前先读根 `CONTEXT.md`（或按 `CONTEXT-MAP.md` 选上下文）与 `docs/adr/`，输出按术语表用词、与 ADR 冲突须标注。消费者：`/domain-modeling`、`/grill-with-docs`、`/tdd`、`/diagnosing-bugs`、`/triage`。
+- `docs/agents/issue-tracker.md`：GitHub issue 与 pull request（`gh` CLI）的全部约定，外部 PR 也作为分诊入口，含状态与优先级标签、看板视图、评审与检查契约、合并方式、CI、Release 命令和平台侧一次性初始化清单。消费者：`/open-pr`、`/merge-pr`、`/issue-pipeline`、`/triage`。
+- `docs/agents/triage-labels.md`：两个分诊分类角色（bug / enhancement）与五个状态角色（needs-triage / needs-info / ready-for-agent / ready-for-human / wontfix）到本仓标签字符串的映射。消费者：`/triage`。wontfix 映射到 `status::no-action` 标签，关闭前打上。
+- `docs/agents/domain.md`：工程技能探索前先读根 `GLOSSARY.md`（或按 `GLOSSARY-MAP.md` 选上下文）与 `docs/adr/`，输出按术语表用词、与 ADR 冲突须标注。消费者：`/domain-modeling`、`/grill-with-docs`、`/tdd`、`/diagnosing-bugs`、`/triage`。
+
+另有外部技能 `modern-web-guidance`，文件在 `.claude/skills/modern-web-guidance/SKILL.md`，来自 GoogleChrome 的 modern-web-guidance 项目（Apache-2.0）。改动 `web/` 下的 HTML、CSS、客户端 JavaScript 时，按该技能的要求先用 `npx modern-web-guidance@latest` 的 `search` 与 `retrieve` 检索现代 Web 平台实践再动手。仓库只入库 SKILL.md，指南语料不入库，检索时在线拉取。更新时用上游 `skills/modern-web-guidance/SKILL.md` 覆盖本地同名文件。SKILL.md 是上游逐字副本，其行文按执行口径的外部技能逐字副本一条保留原样。技能自带的披露段落按本仓写作要求行文，中文行文不加粗，逐字引用保留原文标点。

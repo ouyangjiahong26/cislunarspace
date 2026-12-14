@@ -4,7 +4,7 @@ description: 具有多个不可约频率的周期轨道，在准周期模型中�
 keywords: 准周期轨道, Quasi-Periodic Orbit, QPO, QPO, 轨道设计, 转移轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 准周期轨道（Quasi-Periodic Orbit, QPO）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -39,6 +39,7 @@ permalink: /glossary/orbits/qpo/
 ## 相关概念
 
 - 地球-月球L1光环轨道（Earth-Moon L1 Halo Orbit）
-- 弹道月球转移（Ballistic Lunar Transfer）
+- [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)
 - [弱稳定区（Weak Stability Region）](/glossary/dynamics/wsb/)
 - [三角平动点（Triangular Libration Points）](/glossary/dynamics/l4-l5/)
+- [展开映射（Expansion Maps）](/glossary/dynamics/expansion-maps/)

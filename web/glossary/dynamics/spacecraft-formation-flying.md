@@ -1,11 +1,16 @@
 ---
 title: 航天器编队飞行（Spacecraft Formation Flying）
 description: 多颗航天器以预设的相对几何构型协同飞行的任务模式：固定或时变的距离与方位，为干涉测量、深空成像、通信中继等统一目标服务。区别于星座（覆盖驱动）和集群（无精确相对构型约束）。
-keywords: 航天器编队飞行, spacecraft formation flying, 编队保持, 编队重构, 相对运动, 平动点编队, DRO编队, 惯性系固定编队, 自然编队, 极近距离编队, LQR编队控制
+keywords: 航天器编队飞行, spacecraft formation flying, 编队保持, 编队重构, 相对运动, 平动点编队, DRO编队, 惯性系固定编队, 自然编队, 极近距离编队, LQR编队控制, 螺旋式编队, 螺旋编队, Helix Formation, helix formation
+aliases:
+  - 螺旋式编队
+  - 螺旋编队
+  - Helix Formation
+  - helix formation
 sharingurl: 
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-12-12
 wechatShare:
   title: 航天器编队飞行（Spacecraft Formation Flying）
   desc: 多颗航天器以预设相对几何构型协同飞行：平动点编队、DRO编队、地月动力学。
@@ -21,6 +26,17 @@ twitter:
   description: 多颗航天器以预设的相对几何构型协同飞行的任务模式：按参考系构型分类、按尺度分类、自然编队与控制编队、平动点特殊性、地月空间应用。
   image: /logo.png
 permalink: /glossary/dynamics/spacecraft-formation-flying/
+related:
+  - ref: dynamics/coupled-attitude-orbit-dynamics
+    relation: related
+  - ref: dynamics/geometric-configuration-invariant
+    relation: related
+  - ref: orbits/formation-flight
+    relation: related
+  - ref: dynamics/plume-impingement
+    relation: related
+  - ref: navigation/proximity-operations
+    relation: related
 ---
 # 航天器编队飞行（Spacecraft Formation Flying）
 
@@ -48,11 +64,19 @@ Marchand 和 Howell 按相对构型在哪个参考系中定义，将编队分为
 
 ## 按尺度分类
 
-- 极近距离编队（ultra-close formation）：间距百米以内。对相对感知精度和毫牛级推力要求极高。传统化学/电推进因羽流污染邻近航天器问题不适用。库仑力编队（通过给航天器充电产生库仑力）已被研究为候选技术。
+- 极近距离编队（ultra-close formation）：间距百米以内。对相对感知精度和毫牛级推力要求极高。传统化学/电推进因[羽流污染](/glossary/dynamics/plume-impingement/)邻近航天器问题不适用。库仑力编队（通过给航天器充电产生库仑力）已被研究为候选技术。
 
 - 近距编队：千米量级，是平动点干涉测量任务（TPF、Darwin、MAXIM等）的典型编队尺度。可利用光学或射频相对导航实现厘米至米级相对定位。
 
 - 松散编队（loose formation）：千千米量级，成员间动力学差异足够大，不要求精确相对构型，依赖自然漂移在任务时间尺度内约束间距。
+
+## 螺旋式编队构型
+
+螺旋式编队（Helix formation）用相对轨道根数的两个分量合成三维相对运动。成员之间用不同升交点造成面外分离，用不同偏心率造成径向分离，叠加后相对位置在沿轨道前进的同时绕参考轨道旋转，在主星当地轨道系里描出一段螺旋\cite{kriegerTanDEMXSatelliteFormation2007}。TanDEM-X 采用这种构型，两星的轨道互不相交，构型具有被动安全性\cite{kriegerTanDEMXSatelliteFormation2007}。
+
+螺旋式编队的有效垂直基线随纬度与入射角连续变化，可以在指定纬度与入射角处取到需要的基线\cite{kriegerTanDEMXSatelliteFormation2007}。基线随时间变化提供基线多样性，多基线组合由不同圈次或不同构型的观测叠加得到，这是分布式 SAR 干涉测量与植被高度反演的常用做法\cite{kriegerTanDEMXSatelliteFormation2007}。多星螺旋式编队把这一几何推广到多颗成员，各成员沿同一螺旋分布，基线组合随之增加。
+
+地月空间文献中尚未见到把螺旋式编队用于平动点或 NRHO 任务的实例。螺旋式编队的参考价值在于权衡方式：基线多样性与被动安全都由构型几何给出，不依赖持续控制。平动点编队的相对运动由 CR3BP 的时变线性化动力学与本征结构主导，不能直接套用二体的相对轨道根数，但把不同方向的分量组合成三维相对构型、并让成员轨迹互不相交的设计思路可以参考。
 
 ## 自然编队与控制编队
 
@@ -78,7 +102,7 @@ Barden 与 Howell 在 1998 年以及 Barden、Howell 与 Lo 在 1996 年的工�
 
 - 重构（reconfiguration）：副星在编队内从一点移至另一点。安全转移编队（safe transfer formation）用解析设计的参考轨迹保证转移过程中副星与主星始终维持安全距离，相比最优控制结构更简单、工程实用性更强。
 
-- 极近距离控制：百米以下尺度，羽流污染是关键约束。库仑力或微电推进为候选技术。
+- 极近距离控制：百米以下尺度，[羽流污染](/glossary/dynamics/plume-impingement/)是关键约束。库仑力或微电推进为候选技术。
 
 ## 平动点编队的特殊性
 
@@ -113,3 +137,14 @@ Barden 与 Howell 在 1998 年以及 Barden、Howell 与 Lo 在 1996 年的工�
 - [远距逆行轨道（DRO）](/glossary/programs/dro/)
 
 - [近直线晕轨道（NRHO）](/glossary/orbits/nrho/)
+
+- [姿轨耦合动力学（Coupled Attitude-Orbit Dynamics）](/glossary/dynamics/coupled-attitude-orbit-dynamics/)
+
+- [几何构型不变量（Geometric Configuration Invariant）](/glossary/dynamics/geometric-configuration-invariant/)
+
+- [编队飞行（Formation Flight）](/glossary/orbits/formation-flight/)
+
+- [羽流冲击（Plume Impingement）](/glossary/dynamics/plume-impingement/)
+- [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
+- [希尔-克洛塞-威尔特希尔方程（Clohessy-Wiltshire Equations）](/glossary/dynamics/hill-clohessy-wiltshire-equations/)
+- [平均相对轨道要素（Mean Relative Orbital Elements）](/glossary/dynamics/mean-relative-orbital-elements/)

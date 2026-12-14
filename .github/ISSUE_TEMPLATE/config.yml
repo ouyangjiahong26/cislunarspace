@@ -1,5 +1,5 @@
 blank_issues_enabled: false
 contact_links:
-  - name: 提问与讨论
-    url: https://github.com/cislunarspace/cislunarspace/discussions
-    about: 使用问题、想法探讨与一般性讨论，不占用 Issue。
+  - name: 历史 issue 归档（极狐 GitLab）
+    url: https://jihulab.com/cislunarspace/cislunarspace/-/issues
+    about: 2026-12-14 之前的 issue 与 MR 只读保留在原地址，新工单请在 GitHub 开。

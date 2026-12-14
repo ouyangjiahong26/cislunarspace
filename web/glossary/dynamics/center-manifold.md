@@ -4,7 +4,7 @@ description: 共线平动点中心流形的谱分解、作用量-角度参数化
 keywords: 中心流形, Center Manifold, 法向双曲不变流形, NHIM, 作用量变量, 相对中心流形, 平动点
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-12
 wechatShare:
   title: 中心流形与 NHIM（Center Manifold & NHIM）
   desc: 平动点中心流形、法向双曲不变流形及其在轨道约化中的作用。
@@ -20,6 +20,9 @@ twitter:
   description: 共线平动点中心流形的谱分解、作用量-角度参数化、相对中心流形，以及法向双曲不变流形 NHIM 的定义和在轨道约化中的作用。
   image: /logo.png
 permalink: /glossary/dynamics/center-manifold/
+related:
+  - ref: dynamics/space-manifold-dynamics
+    relation: related
 ---
 
 # 中心流形与法向双曲不变流形（Center Manifold & NHIM）
@@ -64,4 +67,7 @@ NHIM（Normally Hyperbolic Invariant Manifold，法向双曲不变流形）是�
 
 - [Halo 轨道](/glossary/orbits/halo-orbit/)
 
+- [模态分解（Modal Decomposition）](/glossary/dynamics/modal-decomposition/)
+
 - [Lyapunov 轨道](/glossary/orbits/lyapunov-orbit/)
+- [空间流形动力学（Space Manifold Dynamics）](/glossary/dynamics/space-manifold-dynamics/)

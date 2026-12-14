@@ -4,7 +4,7 @@ description: 部署在地月L3、L4、L5三个三角平动点轨道上的卫星�
 keywords: 地月平动点星座, Cislunar Libration Point Constellation, 天文观测, 射电天文, 光学导航
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-13
 wechatShare:
   title: 地月平动点星座（Cislunar Libration Point Constellation）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -38,7 +38,7 @@ permalink: /glossary/observation/cislunar-libration-point-constellation/
 
 ## 相关概念
 
-- 月基低频射电天文观测（Lunar-Based Low-Frequency Radio Astronomical Observation）
+- [月基低频射电天文观测（Lunar-Based Low-Frequency Radio Astronomy）](/glossary/observation/lunar-based-low-frequency-radio-astronomy/)
 - [Kordylewski云（Kordylewski Clouds）](/glossary/observation/kordylewski-clouds/)
 - 视场角（Field of View）
 - [观测星座（Observation Constellation）](/glossary/observation/observation-constellation/)

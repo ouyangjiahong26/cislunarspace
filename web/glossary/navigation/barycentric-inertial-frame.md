@@ -4,7 +4,7 @@ description: 以日地系统质心为原点的惯性参考系。将初始时刻�
 keywords: 质心惯性坐标系, Barycentric Inertial Frame, 导航, 定位, 测控
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-13
 wechatShare:
   title: 质心惯性坐标系（Barycentric Inertial Frame）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -40,7 +40,6 @@ permalink: /glossary/navigation/barycentric-inertial-frame/
 
 ## 相关概念
 
-- 简化运动学法定轨（Simplified Kinematic Orbit Determination）
 - 延迟量测融合（Delayed Measurement Fusion）
 - 近程导航（Proximity Navigation）
 - 速度增益制导（Velocity-to-be-Gained Guidance）

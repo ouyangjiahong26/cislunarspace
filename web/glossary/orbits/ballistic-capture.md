@@ -4,7 +4,7 @@ description: 航天器相对次主天体的二体（开普勒）能量由正转�
 keywords: 弹道捕获, Ballistic Capture, 暂时捕获, 永久捕获, 低能转移, 弱稳定边界
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-07
 wechatShare:
   title: 弹道捕获（Ballistic Capture）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,11 @@ twitter:
   description: 航天器相对次主天体的二体（开普勒）能量由正转负、无需推进即被其引力束缚的捕获方式。地月转移中只能发生暂时捕获，永久捕获需耗散力。是低能转移的到达端机制，1991 年 Hiten 任务首次应用。
   image: /logo.png
 permalink: /glossary/orbits/ballistic-capture/
+related:
+  - ref: dynamics/weak-capture
+    relation: related
+  - ref: orbits/ballistic-lunar-transfer
+    relation: related
 ---
 
 # 弹道捕获（Ballistic Capture）
@@ -74,3 +79,5 @@ permalink: /glossary/orbits/ballistic-capture/
 - [低能转移（Low-Energy Transfer）](/glossary/orbits/low-energy-transfer/)
 - [弱稳定边界转移轨道（Weak Stability Boundary Transfer Trajectory）](/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
 - [Lyapunov 轨道（Lyapunov Orbit）](/glossary/orbits/lyapunov-orbit/)
+- [弱捕获（Weak Capture）](/glossary/dynamics/weak-capture/)
+- [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)

@@ -1,11 +1,14 @@
 ---
 title: 相对运动（Relative Motion）
 description: 一颗航天器（副星/deputy）相对于另一颗参考航天器（主星/chief）的位置和速度随时间演化。编队飞行、交会对接、近程操作的动力学基础：覆盖两体HCW方程、CR3BP相对运动方程（CLERM/ELERM/CNERM）及三角平动点解析解。
-keywords: 相对运动, relative motion, Hill方程, Clohessy-Wiltshire方程, HCW, Hill坐标系, CR3BP相对动力学, CLERM, ELERM, CNERM, 相对定轨, 交会制导
+keywords: 相对运动, relative motion, Hill方程, Clohessy-Wiltshire方程, HCW, Hill坐标系, CR3BP相对动力学, CLERM, ELERM, CNERM, 相对定轨, 交会制导, 相对运动周期性条件, Periodicity Conditions in Relative Orbital Motion
+aliases:
+  - 相对运动周期性条件
+  - Periodicity Conditions in Relative Orbital Motion
 sharingurl: 
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-12-12
 wechatShare:
   title: 相对运动（Relative Motion）
   desc: 一颗航天器相对于另一颗的位置速度演化：HCW、CR3BP及地月动力学。
@@ -21,6 +24,9 @@ twitter:
   description: 覆盖 Hill-Clohessy-Wiltshire 方程、CR3BP 相对运动方程（CLERM/ELERM/CNERM）及三角平动点解析解。
   image: /logo.png
 permalink: /glossary/dynamics/relative-motion/
+related:
+  - ref: dynamics/coupled-attitude-orbit-dynamics
+    relation: related
 ---
 # 相对运动（Relative Motion）
 
@@ -59,6 +65,8 @@ z(t) &= z_0\cos(nt) + \frac{\dot{z}_0}{n}\sin(nt)
 $$
 
 $y(t)$ 中的漂移项 $-(6n x_0 + 3\dot{y}_0)t$ 是 HCW 动力学最核心的实验事实：除非初始状态满足 $6n x_0 + 3\dot{y}_0 = 0$，副星将在沿迹方向长期漂移。满足该条件时，副星绕主星画出一个闭合的椭圆，即径向-沿迹长短轴比 1:2 的经典相对椭圆，是全球所有地球轨道编队设计的几何起点。
+
+这一约束即相对运动周期性条件（periodicity conditions in relative orbital motion）：初始状态使相对运动解在参考轨道的一个周期后回到初值，沿迹方向不出现长期漂移，构型因此保持有界。在线性化精度内，该条件等价于主副星能量匹配，即两者半长轴相同、周期一致，相对运动才成为周期运动。主星偏心率不可忽略时，HCW 方程由 Tschauner-Hempel 方程取代，周期性条件变成对时变系数方程周期解的初值约束，可由状态转移矩阵或微分校正确定\cite{dangSolutionsTschaunerHempel2017}。框架换到三体时，[椭圆线性化相对运动方程（ELERM）](/glossary/dynamics/elliptic-linearized-equations-of-relative-motion/) 在椭圆限制性三体问题下对参考轨道做线性化，[圆型非线性相对运动方程（CNERM）](/glossary/dynamics/cnerm/) 在圆型限制性三体问题下保留主副星位置差分的完整非线性引力项。周期性条件在这两类模型里同样要求相对状态在一个参考周期后返回，一般用数值打靶或微分校正求解。地月空间 DRO 的自然伴飞编队按线性化相对运动的周期性条件选取初始状态，副星无需主动控制即可长期维持有界相对运动\cite{ZhangRuYueDiYueKongJianDROJinJuChiBianDuiXingJianCeLiangXiangDuiDingGui2025}。
 
 局限性：HCW 假设主星为圆轨道。当主星偏心率不可忽略时，误差急剧增大，例如 LEO $e = 0.152$ 时每天漂移误差约 9 km，见图 6-37。椭圆轨道的推广是 Tschauner-Hempel 方程。但所有两体相对模型都忽略第三体引力，而地月空间恰是月亮或地球作为第三体的效应不可忽略的地方，因此 HCW 及其变体在地月空间不能直接套用。
 
@@ -111,3 +119,7 @@ $$
 - [线性化（Linearization）](/glossary/fundamentals/linearization/)
 
 - [单值矩阵（Monodromy Matrix）](/glossary/dynamics/monodromy-matrix/)
+
+- [姿轨耦合动力学（Coupled Attitude-Orbit Dynamics）](/glossary/dynamics/coupled-attitude-orbit-dynamics/)
+
+- [平均相对轨道要素（Mean Relative Orbital Elements）](/glossary/dynamics/mean-relative-orbital-elements/)

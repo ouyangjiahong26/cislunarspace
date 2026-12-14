@@ -4,7 +4,7 @@ description: 地月空间轨道动力学的基础数学模型：在会合坐标�
 keywords: 圆形限制性三体问题, CR3BP, CRTBP, 限制性三体问题, R3BP, 会合坐标系, 雅可比常数, 零速度曲面, 质量参数, 无量纲化, 平动点, 周期轨道, 地月空间动力学
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-28
+lastUpdated: 2026-11-07
 wechatShare:
   title: 圆形限制性三体问题（CR3BP）详解
   desc: 地月空间动力学的基础模型：从定义到运动方程，从雅可比常数到周期轨道数值求解。
@@ -25,6 +25,17 @@ aliases:
   - Circular Restricted Three-Body Problem (CRTBP)
   - CR3BP
   - CRTBP
+related:
+  - ref: dynamics/r3bp
+    relation: broader
+  - ref: dynamics/pcr3bp
+    relation: related
+  - ref: dynamics/coupled-attitude-orbit-dynamics
+    relation: related
+  - ref: fundamentals/apsidal-precession
+    relation: related
+  - ref: dynamics/space-manifold-dynamics
+    relation: related
 ---
 
 # 圆形限制性三体问题
@@ -35,7 +46,7 @@ aliases:
 
 ## 定义与分层
 
-圆形限制性三体问题（Circular Restricted Three-Body Problem，CR3BP 或 CRTBP）是地月空间轨道动力学中应用最广泛的数学模型\cite{szebehelyTheoryOrbitRestricted1967}。它属于限制性三体问题（Restricted Three-Body Problem, R3BP）族，R3BP 是经典三体问题的一个特殊情形，作两条根本简化\cite{szebehelyTheoryOrbitRestricted1967,valladoFundamentalsAstrodynamicsApplications2022}：
+圆形限制性三体问题（Circular Restricted Three-Body Problem，CR3BP 或 CRTBP）是地月空间轨道动力学中应用最广泛的数学模型\cite{szebehelyTheoryOrbitRestricted1967}。它属于[限制性三体问题](/glossary/dynamics/r3bp/)（Restricted Three-Body Problem, R3BP）族，R3BP 是经典三体问题的一个特殊情形，作两条根本简化\cite{szebehelyTheoryOrbitRestricted1967,valladoFundamentalsAstrodynamicsApplications2022}：
 
 1. 限制性假设：第三体（航天器）质量可忽略，受两个主天体引力作用但不反作用于主天体。
 2. 唯引力假设：仅考虑质点引力，无其他力。
@@ -123,7 +134,7 @@ CR3BP 的五个平动点 $L_1$--$L_5$ 是令 $\ddot{x} = \ddot{y} = \ddot{z} = \
 
 ### 平面 CR3BP
 
-若约束航天器运动在主天体轨道平面内（$z=\dot{z}=0$），系统退化为 平面圆型限制性三体问题（Planar CR3BP, PCR3BP），相空间从六维降为四维。PCR3BP 保留了 CR3BP 的全部核心动力学特征（平动点、不变流形、混沌），但因其四维相空间，可通过二维庞加莱截面直观呈现相空间结构，这是三维 CR3BP 无法直接做到的。在 PCR3BP 的庞加莱截面上，不变曲线对应（准）周期轨道，KAM 环面保持稳定，混沌海指示双曲区域。
+若约束航天器运动在主天体轨道平面内（$z=\dot{z}=0$），系统退化为[平面圆形限制性三体问题](/glossary/dynamics/pcr3bp/)（Planar CR3BP, PCR3BP），相空间从六维降为四维。PCR3BP 保留了 CR3BP 的全部核心动力学特征（平动点、不变流形、混沌），但因其四维相空间，可通过二维庞加莱截面直观呈现相空间结构，这是三维 CR3BP 无法直接做到的。在 PCR3BP 的庞加莱截面上，不变曲线对应（准）周期轨道，KAM 环面保持稳定，混沌海指示双曲区域。
 
 ### 三维 CR3BP
 
@@ -161,6 +172,8 @@ CR3BP 的若干重要扩展变体保留基础框架、在特定方向上增加�
 
 ## 相关概念
 
+- [限制性三体问题](/glossary/dynamics/r3bp/)
+
 - [会合坐标系](/glossary/fundamentals/synodic-frame/)
 
 - [平动点](/glossary/dynamics/libration-point/)
@@ -178,3 +191,8 @@ CR3BP 的若干重要扩展变体保留基础框架、在特定方向上增加�
 - [不变流形](/glossary/dynamics/invariant-manifold/)
 
 - [延拓](/glossary/dynamics/continuation/)
+
+- [姿轨耦合动力学（Coupled Attitude-Orbit Dynamics）](/glossary/dynamics/coupled-attitude-orbit-dynamics/)
+
+- [拱线进动（Precession of the Line of Apsides）](/glossary/fundamentals/apsidal-precession/)
+- [空间流形动力学（Space Manifold Dynamics）](/glossary/dynamics/space-manifold-dynamics/)

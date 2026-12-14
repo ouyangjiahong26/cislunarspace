@@ -413,7 +413,6 @@
       <div class="chat-input-wrapper">
         <div class="chat-input-box">
           <textarea
-            ref="inputRef"
             v-model="surface.ui.userInput.value"
             :placeholder="surface.t('inputPlaceholder')"
             :aria-label="surface.t('inputPlaceholder')"
@@ -421,7 +420,6 @@
             rows="1"
             class="chat-textarea"
             @keydown.enter.exact.prevent="surface.sendMessage"
-            @input="surface.ui.autoResize(inputRef)"
           ></textarea>
           <button
             class="send-btn"
@@ -462,9 +460,8 @@ import { withBase } from '@vuepress/client';
 import { useChatSurface } from './composables/useChatSurface';
 import ChatReasoning from './ChatReasoning.vue';
 
-const inputRef = ref<HTMLTextAreaElement | null>(null);
 const messagesContainer = ref<HTMLDivElement | null>(null);
-const surface = useChatSurface(inputRef, messagesContainer);
+const surface = useChatSurface(messagesContainer);
 
 const router = useRouter();
 

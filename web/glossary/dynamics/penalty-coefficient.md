@@ -4,7 +4,7 @@ description: 最优控制性能指标中平衡碰撞概率项和燃料消耗项�
 keywords: 罚系数, Penalty Coefficient, 轨道设计, 最优控制, 动力学建模, 脉冲机动
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-07-31
+lastUpdated: 2026-11-12
 wechatShare:
   title: 罚系数（Penalty Coefficient）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,9 @@ twitter:
   description: 最优控制性能指标中平衡碰撞概率项和燃料消耗项的权重因子。系数越大，安全性优先级越高，需要更多燃料来降低碰撞概率。系数越小，优先节省燃料。
   image: /logo.png
 permalink: /glossary/dynamics/penalty-coefficient/
+related:
+  - ref: navigation/collision-avoidance-maneuver
+    relation: related
 ---
 
 # 罚系数（Penalty Coefficient）
@@ -39,6 +42,6 @@ permalink: /glossary/dynamics/penalty-coefficient/
 ## 相关概念
 
 - [对偶控制变换（Adjoint-Control Transformation）](/glossary/dynamics/adjoint-control-transformation/)
-- 贝叶斯压缩感知（Bayesian Compressive Sensing）
 - [Lyapunov轨道（Lyapunov Orbit）](/glossary/orbits/lyapunov-orbit/)
 - 状态转移矩阵（State Transition Matrix）
+- [碰撞规避机动（Collision Avoidance Maneuver, CAM）](/glossary/navigation/collision-avoidance-maneuver/)

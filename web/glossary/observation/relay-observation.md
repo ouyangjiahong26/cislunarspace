@@ -4,7 +4,7 @@ description: 多颗卫星通过交替工作实现对目标连续覆盖的观测�
 keywords: 接力观测, Relay Observation
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 接力观测（Relay Observation）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -39,5 +39,5 @@ permalink: /glossary/observation/relay-observation/
 ## 相关概念
 
 - 垂直航迹基线（Cross-Track Baseline）
-- 空间态势感知星座（SDA Constellation）
+- [空间态势感知](/glossary/observation/space-domain-awareness/)星座（SDA Constellation）
 - 极限星等（Limiting Magnitude）

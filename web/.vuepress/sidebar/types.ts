@@ -1,5 +1,5 @@
 /**
- * Sidebar types: the single type surface for the sidebar module.
+ * 构建期数据的类型面：intake 采集与 generator 产出共用的形状。
  *
  * Build-time intake shapes (produced by `web/.vuepress/intakes/`) and
  * runtime generated artifact shapes (produced by

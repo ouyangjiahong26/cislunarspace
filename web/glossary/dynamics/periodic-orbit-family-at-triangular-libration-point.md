@@ -4,12 +4,15 @@ description: 限制性三体问题中围绕拉格朗日三角平衡点L4和L5分
 keywords: 三角平动点周期轨道族, Periodic Orbit Family at Triangular Libration Point, 动力学, 平动点, 周期轨道族
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-07-31
+lastUpdated: 2026-11-12
 wechatShare:
   title: 三角平动点周期轨道族
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
   image: /logo.png
 permalink: /glossary/dynamics/periodic-orbit-family-at-triangular-libration-point/
+related:
+  - ref: navigation/vlbi
+    relation: related
 ---
 
 # 三角平动点周期轨道族
@@ -38,3 +41,4 @@ permalink: /glossary/dynamics/periodic-orbit-family-at-triangular-libration-poin
 - [雅可比积分（Jacobi Integral）](/glossary/dynamics/jacobi-integral/)
 - [Halo轨道计算（Halo Orbit Computation）](/glossary/dynamics/halo-orbit-computation/)
 - [轨道保持（Station-Keeping）](/glossary/dynamics/station-keeping/)
+- [甚长基线干涉测量（Very Long Baseline Interferometry）](/glossary/navigation/vlbi/)

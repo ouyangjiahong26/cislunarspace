@@ -455,6 +455,13 @@ html[data-theme='dark'] .global-ai-assistant {
 .global-ai-assistant .assistant-textarea {
   flex: 1;
   resize: none;
+  /* field-sizing 由内容决定高度，显式高度会覆盖它，故保持 auto，超过 max-height 后内部滚动 */
+  field-sizing: content;
+  height: auto;
+  @supports not (field-sizing: content) {
+    /* 不支持时退为固定行数，至少给出三行输入空间 */
+    min-height: 3lh;
+  }
   border: 1px solid var(--ai-border);
   border-radius: var(--radius-lg);
   padding: 0.5rem 0.7rem;

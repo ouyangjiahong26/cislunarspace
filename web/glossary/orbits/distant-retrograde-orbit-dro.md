@@ -4,7 +4,7 @@ description: 圆型限制性三体问题中绕月球逆行运行的一族平面�
 keywords: 远距离逆行轨道, Distant Retrograde Orbit, DRO, SPDRO, QPDRO, 共振DRO, 轨道设计, 周期轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-21
 wechatShare:
   title: 远距离逆行轨道（Distant Retrograde Orbit, DRO）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,17 @@ twitter:
   description: 圆型限制性三体问题中绕月球逆行运行的一族平面周期轨道，尺度大于月–L1/L2 距离，线性稳定，是地月空间站停泊、环月星座与中继卫星的候选轨道。
   image: /logo.png
 permalink: /glossary/orbits/distant-retrograde-orbit-dro/
+related:
+  - ref: observation/space-threat-assessment
+    relation: related
+  - ref: orbits/llo
+    relation: transfer
+  - ref: fundamentals/launch-window
+    relation: related
+  - ref: other/meo
+    relation: related
+  - ref: orbits/lmo
+    relation: related
 ---
 
 # 远距离逆行轨道（Distant Retrograde Orbit, DRO）
@@ -36,12 +47,14 @@ DRO 是圆型限制性三体问题（CR3BP）中绕次主天体逆行运行的�
 
 DRO 最突出的性质是线性稳定：受扰后航天器在 DRO 附近的 KAM 不变环面上作准周期运动，设计得当可驻留数十年乃至数百年 \cite{demeyerTransferDistantRetrograde2007,welchMissionConsiderationsTransfers2015a}。在含太阳摄动的四体模型中，DRO 不再严格周期，以准周期形态长期有界存在 \cite{zhouDesignCircumlunarGlobal2024}。
 
+CR3BP 中的线性稳定判据建立在周期轨道上，模型层级一变，同一轨道的稳定性指数可以差几个量级。Roberts 与 Bettinger 2024 给出，地月 L2 南族晕轨道在 CR3BP 下稳定性指数为 1.03，改用计及太阳引力的双圆限制性四体问题（BCR4BP）后升到 2,172 \cite{robertsPreliminaryAnalysisDesirable2024}。这里的指数取面内稳定与不稳定乘子的平均，含 1/2 因子，不对乘子取绝对值，口径见[稳定性指数](/glossary/dynamics/stability-index/)。DRO 在星历模型中退化为准周期轨道，单值矩阵与稳定性指数不再直接适用，长期行为只能按有界性判断。
+
 ## 稳定性与邻域结构
 
 CR3BP 中的 DRO 不是孤立的周期轨道，而是一个稳定区域的核心 \cite{scottCalculatingTransferFamilies2010}，日地系语境的结构结论可互鉴：
 
 - SPDRO（稳定周期 DRO）：稳定区的中心轨道，可由其尺寸指定：尺寸定义为远离次主天体一侧的 x 轴穿越距离，即 x 轴方向最大振幅。
-- QPDRO（准周期 DRO）：环绕 SPDRO 的准周期轨道，在截面上为封闭曲线。除两个雅可比常数值外的各能量下都存在，该两处稳定区消失（SPDRO 曲线与边界不稳定轨道曲线相交）。稳定区内还夹有有界混沌轨道薄层。
+- QPDRO（拟周期 DRO）：环绕 SPDRO 的拟周期轨道，在截面上为封闭曲线。除两个雅可比常数值外的各能量下都存在，该两处稳定区消失（SPDRO 曲线与边界不稳定轨道曲线相交）。稳定区内还夹有有界混沌轨道薄层。定义、族结构与转移设计见[拟周期远距离逆行轨道](/glossary/orbits/quasi-periodic-dro/)。
 - BUPO / P3DRO（稳定区边界）：Scott 2010 称边界不稳定周期轨道（BUPO，属 Hénon g3 族，截面上呈周期 3）。Wang 2025 称 P3DRO，即从 DRO 经三倍周期分叉产生的周期轨道，其流形支配黏附区（sticky region）的输运 \cite{wangMechanismAnalysisDRO2025}。两者语境不同（日地/地月）、名称不同，指的都是界定 DRO 稳定区的三倍周期不稳定轨道。稳定区与黏附区共同构成稳定屏障，低能捕获必须穿越它 \cite{wangMechanismAnalysisDRO2025}。
 
 ## 族内成员
@@ -52,9 +65,10 @@ CR3BP 中的 DRO 不是孤立的周期轨道，而是一个稳定区域的核心
 
 ## 真实模型中的长期有界性
 
-- 长期 DRO：计及太阳引力后周期轨道不再有保证，能在任务完成前保持有界的轨道称长期 DRO。期望保持有界的时长称 DRO 寿命 T。给定 T 后，决定有界性的是太阳初始相位角 ψ_S，其可行集合即发射窗口。寿命越长窗口越窄。长期 DRO 及其雅可比值都是准周期的 \cite{minghuTransferLongTerm2014}。
+- 长期 DRO：计及太阳引力后周期轨道不再有保证，能在任务完成前保持有界的轨道称长期 DRO。期望保持有界的时长称 DRO 寿命 T。给定 T 后，决定有界性的是太阳初始相位角 ψ_S，其可行集合即[发射窗口（Launch Window）](/glossary/fundamentals/launch-window/)。寿命越长窗口越窄。长期 DRO 及其雅可比值都是准周期的 \cite{minghuTransferLongTerm2014}。
 - DRO 带（DRO zone）：长期 DRO 在寿命内雅可比值有上下限 J_max、J_min。DRO 带定义为该寿命内轨道主要集中的有界区域，实用上由雅可比值分别等于 J_max、J_min 的两条理想 DRO 围成 \cite{minghuTransferLongTerm2014}。
 - phase-free DRO：允许航天器在旋转系任何太阳相位角下进入 DRO 的简化假设，用于研究任意历元的入轨转移。它是转移设计的建模手段，不是新轨道类型 \cite{wangMechanismCharacteristicsAnalysis2025}（借自 Parrish et al. 2019）。
+- 轨道闭合差距：拟周期解的收敛质量以轨道闭合差距衡量，量的是改进轨道首末位置之差，原文记作 dr = R1 − R_final。星历模型下的拟周期 DRO 用[两级微分修正](/glossary/dynamics/two-level-differential-correction/)逐段闭合，拼接点选取与自适应算例数据见[拟周期远距离逆行轨道](/glossary/orbits/quasi-periodic-dro/)。
 
 ## 参数化
 
@@ -80,7 +94,7 @@ CR3BP 中的 DRO 不是孤立的周期轨道，而是一个稳定区域的核心
 | 术语 | 含义 | 出处 |
 |------|------|------|
 | SPDRO | 稳定周期 DRO，稳定区中心轨道 | \cite{scottCalculatingTransferFamilies2010} |
-| QPDRO | 环绕 SPDRO 的准周期 DRO | \cite{scottCalculatingTransferFamilies2010} |
+| QPDRO | 环绕 SPDRO 的拟周期 DRO，见[拟周期远距离逆行轨道](/glossary/orbits/quasi-periodic-dro/) | \cite{scottCalculatingTransferFamilies2010} |
 | P3DRO / BUPO | 界定稳定区的三倍周期不稳定轨道 | \cite{wangMechanismAnalysisDRO2025} / \cite{scottCalculatingTransferFamilies2010} |
 | 2:1 共振 DRO | 周期约为会合周期之半的 DRO | \cite{welchMissionConsiderationsTransfers2015a} |
 | 近平面 DRO | z 向振幅很小的 DRO | \cite{welchMissionConsiderationsTransfers2015a} |
@@ -93,8 +107,15 @@ CR3BP 中的 DRO 不是孤立的周期轨道，而是一个稳定区域的核心
 
 ## 相关概念
 
+- [发射窗口（Launch Window）](/glossary/fundamentals/launch-window/)
 - [光环轨道（Halo Orbit）](/glossary/orbits/halo-orbit/)
 - [近直线晕轨道（NRHO）](/glossary/orbits/nrho/)
 - [Lyapunov 轨道（Lyapunov Orbit）](/glossary/orbits/lyapunov-orbit/)
 - [共振轨道族（Resonant Orbit Family）](/glossary/orbits/resonant-orbit-family/)
 - [准周期轨道（Quasi-Periodic Orbit, QPO）](/glossary/orbits/qpo/)
+- [拟周期远距离逆行轨道（Quasi-Periodic Distant Retrograde Orbit, QPDRO）](/glossary/orbits/quasi-periodic-dro/)
+- [空间目标威胁评估（Space Threat Assessment）](/glossary/observation/space-threat-assessment/)
+- [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
+- [两级微分修正（Two-Level Differential Correction）](/glossary/dynamics/two-level-differential-correction/)
+- [中地球轨道（Medium Earth Orbit, MEO）](/glossary/other/meo/)
+- [低火星轨道（Low Mars Orbit, LMO）](/glossary/orbits/lmo/)

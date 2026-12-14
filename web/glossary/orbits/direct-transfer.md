@@ -4,7 +4,7 @@ description: 从近地停泊轨道出发，仅执行两次机动（出发变轨�
 keywords: 直接转移, Direct Transfer, , 轨道设计, 轨道力学, 地月转移, 周期轨道, 晕轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-21
 wechatShare:
   title: 直接转移（Direct Transfer）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,11 @@ twitter:
   description: 从近地停泊轨道出发，仅执行两次机动（出发变轨和DRO倾入）即可到达远距逆行轨道的转移方式。操作简单，飞行时间可控（5至9天），但速度增量代价通常高于动力月球飞越。对180度附近倾入角效率最高。
   image: /logo.png
 permalink: /glossary/orbits/direct-transfer/
+related:
+  - ref: orbits/indirect-transfer
+    relation: related
+  - ref: orbits/earth-moon-transfer-orbit
+    relation: related
 ---
 
 # 直接转移（Direct Transfer）
@@ -38,6 +43,8 @@ permalink: /glossary/orbits/direct-transfer/
 
 ## 相关概念
 
+- [间接转移（Indirect Transfer）](/glossary/orbits/indirect-transfer/)
+- [地月转移轨道（Earth-Moon Transfer Orbit）](/glossary/orbits/earth-moon-transfer-orbit/)
 - 入轨点条件（Orbit Insertion Point Condition）
 - 混合引力辅助转移（Hybrid Gravity Assist Transfer）
 - 近月点相位角（Phase Angle of Perilune）

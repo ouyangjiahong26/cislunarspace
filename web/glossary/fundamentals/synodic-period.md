@@ -4,7 +4,7 @@ description: 两个运动天体相对于第三点回到相同相对几何构型�
 keywords: 会合周期, 会合频率, 月球会合周期, 太阳会合频率, 恒星周期, 月相, synodic period, 相位循环, 地月旋转系
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 会合周期（Synodic Period）与会合频率
   desc: 两个天体回到相同相对构型的时间。月球会合周期 29.53 天，是月相循环的时长。
@@ -20,6 +20,9 @@ twitter:
   description: 两个运动天体相对于第三点回到相同相对几何构型所需的时间，由恒性周期表为 1/S = |1/T₁ − 1/T₂|。覆盖月球会合周期（29.53 天）、地月旋转系中的太阳会合频率与卫星交会相位分析。
   image: /logo.png
 permalink: /glossary/fundamentals/synodic-period/
+related:
+  - ref: fundamentals/launch-window
+    relation: related
 ---
 
 # 会合周期（Synodic Period）与会合频率
@@ -60,9 +63,11 @@ $$
 \tau_\text{wait} = \frac{\vartheta - \vartheta_i + 2\pi k}{\omega_\text{int} - \omega_\text{tgt}},
 $$
 
-其中 $\vartheta$ 是所要求的相位角分离，$k$ 为圈数 \cite{valladoFundamentalsAstrodynamicsApplications2022}。两卫星轨道越接近，会合周期越长。轨道差距越大，反而越快相位，这是发射窗口设计中的反直觉规律。
+其中 $\vartheta$ 是所要求的相位角分离，$k$ 为圈数 \cite{valladoFundamentalsAstrodynamicsApplications2022}。两卫星轨道越接近，会合周期越长。轨道差距越大，反而越快相位，这是[发射窗口（Launch Window）](/glossary/fundamentals/launch-window/)设计中的反直觉规律。
 
 ## 相关概念
+
+- [发射窗口（Launch Window）](/glossary/fundamentals/launch-window/)
 
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
 

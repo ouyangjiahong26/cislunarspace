@@ -4,7 +4,7 @@ description: 利用多体动力学中的不变流形结构实现航天器在极�
 keywords: 低能转移, 弹道转移, 不变流形, 引力高速公路, 行星际超级高速公路, 动力学通道, 瞬变通道, 转移性, Low-Energy Transfer, Ballistic Transfer, Gravitational Superhighway, Interplanetary Superhighway, IPS, Dynamical Channel, Transit Gate, Free Transfer, 地月转移, 动力系统方法
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-07
 wechatShare:
   title: 低能转移（Low-Energy Transfer）
   desc: 利用不变流形实现极小燃料消耗的轨道转移
@@ -20,6 +20,11 @@ twitter:
   description: 利用多体动力学中的不变流形结构实现航天器在极小燃料消耗下的轨道转移。
   image: /logo.png
 permalink: /glossary/dynamics/low-energy-transfer/
+related:
+  - ref: dynamics/ballistic-escape
+    relation: related
+  - ref: dynamics/space-manifold-dynamics
+    relation: related
 ---
 
 # 低能转移（Low-Energy Transfer）
@@ -40,9 +45,9 @@ permalink: /glossary/dynamics/low-energy-transfer/
 
 - 自由转移（free transfer）：强调利用稳定流形管道实现零燃料漂移\cite{renk2010exploration}。
 
-- 动力系统方法（dynamical systems approach）：指利用不变流形、异宿/同宿连接等进行轨道设计的方法论\cite{perozziSpaceManifoldDynamics2010}。
-
 - 引力高速公路（gravitational superhighway）：形象化地描述由不变流形管交织成的低能传输通道网络。
+
+动力系统方法（dynamical systems approach）不是低能转移的同义词，而是范围更大的方法论，即[空间流形动力学](/glossary/dynamics/space-manifold-dynamics/)，低能转移是其主要应用之一\cite{perozziSpaceManifoldDynamics2010}。
 
 ## 不变流形管道
 
@@ -94,9 +99,13 @@ IPS 的实际应用包括 NASA 的 Genesis 任务（利用日地 $L_1$ 流形往
 
 - [弹道捕获（Ballistic Capture）](/glossary/dynamics/ballistic-capture/)
 
+- [弹道逃逸（Ballistic Escape）](/glossary/dynamics/ballistic-escape/)
+
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
 
 - [不变流形（Invariant Manifold）](/glossary/dynamics/invariant-manifold/)
+
+- [不变流形管（Invariant Manifold Tube）](/glossary/dynamics/flow-tube/)
 
 - [稳定流形（Stable Manifold）](/glossary/dynamics/invariant-manifold/)
 
@@ -119,6 +128,8 @@ IPS 的实际应用包括 NASA 的 Genesis 任务（利用日地 $L_1$ 流形往
 - [会合坐标系（Synodic Frame）](/glossary/fundamentals/synodic-frame/)
 
 - [Halo 轨道（Halo Orbit）](/glossary/orbits/halo-orbit/)
+
+- [空间流形动力学（Space Manifold Dynamics）](/glossary/dynamics/space-manifold-dynamics/)
 
 ## 参考文献
 

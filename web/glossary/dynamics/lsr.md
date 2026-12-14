@@ -1,10 +1,14 @@
 ---
 title: 月球会合共振（Lunar Synodic Resonance, LSR）
 description: 航天器轨道周期与月球会合周期（约29.5天）成简单整数比的轨道共振状态，是Gateway等近直线晕轨道（NRHO）日食规避与长期任务设计的核心机制。覆盖 M:N 定义、BCR4BP周期条件、9:2/4:1等典型NRHO及其在长期日食规避中的应用。
-keywords: 月球会合共振, Lunar Synodic Resonance, LSR, 同步共振, synodic resonance, NRHO, 近直线晕轨道, 日食规避, Gateway, BCR4BP, 地月空间, 9:2共振
+keywords: 月球会合共振, Lunar Synodic Resonance, LSR, 同步共振, synodic resonance, synodic-resonant orbit, synodic resonant orbit, 会合共振轨道, NRHO, 近直线晕轨道, 日食规避, Gateway, BCR4BP, 地月空间, 9:2共振
+aliases:
+  - synodic-resonant orbit
+  - synodic resonant orbit
+  - 会合共振轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-27
+lastUpdated: 2026-12-05
 wechatShare:
   title: 月球会合共振（Lunar Synodic Resonance, LSR）
   desc: 轨道周期与月球会合周期成简单整数比：Gateway NRHO 日食规避的核心机制。
@@ -35,6 +39,8 @@ permalink: /glossary/dynamics/lsr/
 $$\frac{T_{\text{orb}}}{T_{\text{syn}}} = \frac{P}{Q}$$
 
 其中 $P$、$Q$ 为正整数。常记为 $M:N$ 同步共振：航天器完成 $M$ 圈轨道，同时太阳-地球-月球几何配置重复 $N$ 次。由于会合周期由太阳与月球的相对运动决定，共振使轨道在太阳-地球-月球几何下具有可预测的周期重复性\cite{zimovan-spreenRectilinearHaloOrbits2020,boudadDynamicsSynodicResonant2020}。
+
+满足这一共振的轨道在文献中称会合共振轨道（synodic resonant orbit 或 synodic-resonant orbit），Boudad 等的论文题名即用 Synodic Resonant 指称近直线晕轨道\cite{boudadDynamicsSynodicResonant2020}，NRHO 交会文献也用连字符写法，例如作为 Gateway 基线的 9:2 synodic-resonant L2 NRHO\cite{bucchioniRendezvousCislunarHalo2023}。典型会合共振 NRHO 的共振比、周期与近月点半径见下节实例表。
 
 ## 数学与力学细节
 

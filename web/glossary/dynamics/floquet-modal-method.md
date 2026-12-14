@@ -4,7 +4,7 @@ description: Floquet模态法是基于单值矩阵特征分解的平动点轨道
 keywords: Floquet模态法, Floquet Modal Method, 平动点轨道保持, 不稳定分量消除, 轨道平衡法, orbit balancing, 脉冲控制, ARTEMIS, 准Floquet变换, stationkeeping
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-12
 wechatShare:
   title: Floquet模态法与平动点轨道保持（Floquet Modal Method and Stationkeeping）
   desc: 基于Floquet理论的平动点轨道保持：从不稳定分量消除到轨道延续法的策略对比。
@@ -20,6 +20,11 @@ twitter:
   description: 从Floquet理论到轨道延续法：平动点轨道保持的策略谱系与工程选择。
   image: /logo.png
 permalink: /glossary/dynamics/floquet-modal-method/
+related:
+  - ref: dynamics/modal-decomposition
+    relation: related
+  - ref: dynamics/geometric-configuration-invariant
+    relation: related
 ---
 
 # Floquet模态法与平动点轨道保持
@@ -93,6 +98,8 @@ Folta et al.（2010）详细介绍了这一方法在 ARTEMIS（地月 $L_1$/$L_2
 
 - [单值矩阵与Floquet稳定性分析](/glossary/dynamics/monodromy-matrix/)
 
+- [模态分解（Modal Decomposition）](/glossary/dynamics/modal-decomposition/)
+
 - [状态转移矩阵（STM）](/glossary/fundamentals/stm/)
 
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
@@ -104,6 +111,8 @@ Folta et al.（2010）详细介绍了这一方法在 ARTEMIS（地月 $L_1$/$L_2
 - [Halo轨道](/glossary/orbits/halo-orbit/)
 
 - [Lyapunov轨道](/glossary/orbits/lyapunov-orbit/)
+
+- [几何构型不变量（Geometric Configuration Invariant）](/glossary/dynamics/geometric-configuration-invariant/)
 
 ## 参考文献
 

@@ -1,6 +1,7 @@
 /**
- * Non-glossary sidebar section definitions: single source of truth.
- * Glossary sections are auto-generated from the filesystem by `intakes/glossary-intake.ts`.
+ * 站点章节（section）与页面（page）定义：分类法里 section / page 节点的唯一手工来源。
+ * 站点不渲染侧边栏，这里的树只用于导航数据、AI 索引与测试。
+ * 词典分类仍由 `intakes/glossary-intake.ts` 从文件系统扫描。
  */
 
 export interface SidebarEntry {
@@ -32,7 +33,7 @@ export const sidebarSections: SidebarSection[] = [
   {
     slug: 'what-is-cislunarspace',
     label: '什么是地月空间',
-    children: [],
+    children: [{ slug: 'environment', label: '地月空间环境' }],
   },
 
   // ── 轨道 ──
@@ -122,7 +123,10 @@ export const sidebarSections: SidebarSection[] = [
                 slug: 'orbital-game',
                 label: '地月空间轨道博弈',
                 collapsible: true,
-                children: [{ slug: 'orbital-game-inspection', label: '非合作博弈与伴随检查' }],
+                children: [
+                  { slug: 'orbital-game-inspection', label: '非合作博弈与伴随检查' },
+                  { slug: 'artemis', label: '阿尔忒弥斯计划' },
+                ],
               },
             ],
           },
@@ -172,6 +176,43 @@ export const sidebarSections: SidebarSection[] = [
       },
       { slug: 'publications', label: '文献发表看板' },
       { slug: 'major-projects', label: '国内外重大工程项目' },
+    ],
+  },
+
+  // ── 背景知识 ──
+  {
+    slug: 'background',
+    label: '背景知识',
+    children: [
+      {
+        slug: 'math',
+        label: '数学基础',
+        collapsible: true,
+        children: [
+          { slug: '', label: '数学基础概述' },
+          { slug: 'shooting-method', label: '打靶法与两点边值' },
+          { slug: 'continuation', label: '数值延拓与弧长法' },
+          { slug: 'symplectic-integrator', label: '辛几何积分' },
+        ],
+      },
+      {
+        slug: 'mechanics',
+        label: '天体力学',
+        collapsible: true,
+        children: [
+          { slug: '', label: '天体力学概述' },
+          { slug: 'perturbation', label: '摄动理论' },
+        ],
+      },
+      {
+        slug: 'control',
+        label: '控制与优化',
+        collapsible: true,
+        children: [
+          { slug: '', label: '控制与优化概述' },
+          { slug: 'optimal-control', label: '最优控制理论' },
+        ],
+      },
     ],
   },
 

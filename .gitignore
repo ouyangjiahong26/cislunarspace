@@ -86,7 +86,6 @@ report.[0-9]*.[0-9]*.[0-9]*.[0-9]*.json
 .nuxt
 # VuePress
 .vuepress/dist
-.vuepress/sidebar.auto.json
 .vuepress/space-news-articles-zh.json
 .vuepress/space-news-articles-en.json
 .vuepress/space-news-sidebar-data.json
@@ -110,7 +109,8 @@ out
 .yarn/install-state.gz
 
 /.minimax.superpowers/
-/.claude/
+/.claude/*
+!/.claude/skills/
 /.openclaw/
 /.zcode/
 /MEMORY.md
@@ -118,3 +118,6 @@ out
 /build-wrapper.sh
 /run-build.js
 /web/.vuepress/.shard/
+
+# MoonBit 构建输出
+_build/

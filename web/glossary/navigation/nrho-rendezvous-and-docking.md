@@ -4,7 +4,7 @@ description: 从地球轨道或其他位置出发，与运行在近直线晕轨�
 keywords: 近直线晕轨道交会对接, NRHO Rendezvous and Docking, 导航, 定轨, 制导, 滤波器
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-12-06
 wechatShare:
   title: 近直线晕轨道交会对接（NRHO Rendezvous and Docking）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,23 @@ twitter:
   description: 从地球轨道或其他位置出发，与运行在近直线晕轨道上的地月空间站完成交会对接的全过程。与近地交会不同，目标轨道是三体系统中的周期轨道，具有非自然稳定性特征，需要专门的制导方案。
   image: /logo.png
 permalink: /glossary/navigation/nrho-rendezvous-and-docking/
+related:
+  - ref: navigation/passive-safety
+    relation: related
+  - ref: orbits/llo
+    relation: related
+  - ref: navigation/rendezvous-interoperability-standard
+    relation: related
+  - ref: dynamics/plume-impingement
+    relation: related
+  - ref: navigation/proximity-operations
+    relation: related
+  - ref: navigation/sun-referenced-lvlh
+    relation: related
+  - ref: navigation/keep-out-sphere
+    relation: related
+  - ref: navigation/automatic-abort-corridor
+    relation: related
 ---
 
 # 近直线晕轨道交会对接（NRHO Rendezvous and Docking）
@@ -40,7 +57,14 @@ permalink: /glossary/navigation/nrho-rendezvous-and-docking/
 
 ## 相关概念
 
-- 低月球轨道（Low Lunar Orbit, LLO）
+- [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
 - 复合周期轨道（Complex Periodic Orbit）
 - 轨道转移级（Orbital Transfer Stage）
 - [Halo轨道插入（Halo Orbit Insertion, HOI）](/glossary/orbits/hoi/)
+- [被动安全（Passive Safety）](/glossary/navigation/passive-safety/)
+- [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
+- [羽流冲击（Plume Impingement）](/glossary/dynamics/plume-impingement/)
+- [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
+- [太阳参考 LVLH 系（Sun-Referenced LVLH Frame）](/glossary/navigation/sun-referenced-lvlh/)
+- [安全球（Keep-Out Sphere, KOS）](/glossary/navigation/keep-out-sphere/)
+- [自动中止走廊（Automatic Abort Corridor, AAC）](/glossary/navigation/automatic-abort-corridor/)

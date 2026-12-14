@@ -4,7 +4,7 @@ description: 在某一瞬时冻结摄动力后航天器遵循的开普勒椭圆�
 keywords: 吻切轨道根数, Osculating Orbital Elements, 开普勒根数, 平均根数, 拉格朗日行星方程, 高斯行星方程, 摄动理论, 吻切条件, 庞加莱截面, 轨道确定
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-02
+lastUpdated: 2026-12-12
 wechatShare:
   title: 吻切轨道根数（Osculating Orbital Elements）
   desc: 瞬时冻结摄动的开普勒根数：包含全部短/长周期变化，代表高精度实时轨迹。
@@ -20,6 +20,11 @@ twitter:
   description: 在某一瞬时冻结摄动力后航天器遵循的开普勒椭圆的六个轨道根数。区别于平均根数，吻切根数包含全部短周期与长周期变化，代表高精度瞬时轨迹。其时间演化由拉格朗日／高斯行星方程描述。
   image: /logo.png
 permalink: /glossary/fundamentals/osculating-orbital-elements/
+related:
+  - ref: fundamentals/apsidal-precession
+    relation: related
+  - ref: fundamentals/hansen-coefficients
+    relation: related
 ---
 
 # 吻切轨道根数（Osculating Orbital Elements）
@@ -89,7 +94,13 @@ $$
 
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
 
+- [平均相对轨道要素（Mean Relative Orbital Elements）](/glossary/dynamics/mean-relative-orbital-elements/)
+
 - [状态转移矩阵（STM）](/glossary/fundamentals/stm/)
+
+- [拱线进动（Precession of the Line of Apsides）](/glossary/fundamentals/apsidal-precession/)
+
+- [汉森系数（Hansen Coefficients）](/glossary/fundamentals/hansen-coefficients/)
 
 ## 参考文献
 

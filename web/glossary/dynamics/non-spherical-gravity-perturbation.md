@@ -4,7 +4,7 @@ description: 天体实际引力场偏离均匀球体产生的附加加速度，�
 keywords: 非球形引力摄动, 非球形引力, 非球形引力项, 非球形月球引力, 球谐函数展开, 球谐函数模型, 球谐引力, 地球扁率, 地球扁率摄动, 地球扁率修正, J2, J2 项, J2 项摄动, 质量瘤, mascon, 带谐, 田谐, 扇谐
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-21
 wechatShare:
   title: 非球形引力摄动（Non-Spherical Gravity Perturbation）
   desc: 球谐函数展开、J2 主导项、地球与月球引力场：非球形引力摄动完整解析。
@@ -20,6 +20,11 @@ twitter:
   description: 天体实际引力场偏离均匀球体产生的附加加速度，用球谐函数级数描述。覆盖带谐/田谐/扇谐分类、J2 主导项、地球与月球引力场差异（mascon）、地月空间不同轨道区的量级判断与选模。
   image: /logo.png
 permalink: /glossary/dynamics/non-spherical-gravity-perturbation/
+related:
+  - ref: orbits/llo
+    relation: related
+  - ref: orbits/lmo
+    relation: related
 ---
 
 # 非球形引力摄动（Non-Spherical Gravity Perturbation）
@@ -132,3 +137,7 @@ $$
 - [Adams-Cowell 积分器](/glossary/dynamics/adams-cowell-integrator/)
 
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
+
+- [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
+
+- [低火星轨道（Low Mars Orbit, LMO）](/glossary/orbits/lmo/)

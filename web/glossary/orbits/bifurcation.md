@@ -35,6 +35,8 @@ related:
     relation: related
   - ref: orbits/axial-orbit
     relation: related
+  - ref: orbits/vertical-critical-orbit
+    relation: related
 ---
 
 # 分岔（Bifurcation）
@@ -60,3 +62,4 @@ related:
 - [远距离逆行轨道（Distant Retrograde Orbit, DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
 - [蝴蝶轨道（Butterfly Orbit）](/glossary/orbits/butterfly-orbit/)
 - [轴向轨道（Axial Orbit）](/glossary/orbits/axial-orbit/)
+- [垂直临界轨道（Vertical Critical Orbit）](/glossary/orbits/vertical-critical-orbit/)

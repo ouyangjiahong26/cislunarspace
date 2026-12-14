@@ -4,7 +4,7 @@ description: NASA主导的月球轨道空间站，计划部署在近直线晕轨
 keywords: 月球门户, Lunar Gateway, 任务, 航天器, 系统
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-21
 wechatShare:
   title: 月球门户（Lunar Gateway）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,9 @@ twitter:
   description: NASA主导的月球轨道空间站，计划部署在近直线晕轨道上，作为深空探测的中转枢纽。Gateway为载人登月任务提供轨道中继、通信导航支持和物资补给节点，是阿尔忒弥斯计划的核心基础设施。其对地月转移走廊导航服务的需求，是推动异构导航星座发展的重要牵引。
   image: /logo.png
 permalink: /glossary/programs/lunar-gateway/
+related:
+  - ref: other/isru
+    relation: related
 ---
 
 # 月球门户（Lunar Gateway）
@@ -41,3 +44,4 @@ NASA主导的月球轨道空间站，计划部署在近直线晕轨道上，作�
 - 推进舱模块（Propulsion Module）
 - 月球轨道平台-门户（Lunar Orbital Platform-Gateway, LOP-G）
 - 在轨服务（In-orbit Servicing）
+- [原位资源利用（In-Situ Resource Utilization, ISRU）](/glossary/other/isru/)

@@ -40,4 +40,4 @@ DRO的特征尺寸参数，描述轨道在垂直于地月连线方向上的最�
 
 - 轨道面共面约束（Coplanar Orbital Plane Constraint）
 - [利萨如轨道（Lissajous Orbit）](/glossary/orbits/lissajous-orbit/)
-- 高地球轨道（High Earth Orbit, HEO）
+- [高地球轨道（High Earth Orbit, HEO）](/glossary/other/heo/)

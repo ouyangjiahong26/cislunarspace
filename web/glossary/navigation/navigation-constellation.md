@@ -4,7 +4,7 @@ description: 由多颗导航卫星按特定轨道构型组成的系统，为用�
 keywords: 定位, 轨道确定, 滤波器
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 导航星座（Navigation Constellation）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,13 @@ twitter:
   description: 由多颗导航卫星按特定轨道构型组成的系统，为用户航天器提供定位、导航和授时服务。与近地GNSS星座不同，地月空间导航星座部署在平动点轨道和远距离逆行轨道等特殊轨道上，可在无地面支持条件下长期自主运行。
   image: /logo.png
 permalink: /glossary/navigation/navigation-constellation/
+related:
+  - ref: navigation/pnt
+    relation: related
+  - ref: navigation/vlbi
+    relation: related
+  - ref: navigation/dilution-of-precision
+    relation: related
 ---
 
 # 导航星座（Navigation Constellation）
@@ -38,7 +45,8 @@ permalink: /glossary/navigation/navigation-constellation/
 
 ## 相关概念
 
-- 位置精度因子（Position Dilution of Precision）
-- 甚长基线干涉测量（Very Long Baseline Interferometry）
+- [精度衰减因子（Dilution of Precision, DOP）](/glossary/navigation/dilution-of-precision/)
+- [甚长基线干涉测量（Very Long Baseline Interferometry）](/glossary/navigation/vlbi/)
 - 轨道预报（Orbit Prediction）
 - 初值点（Initial Epoch Point）
+- [定位导航授时（PNT）](/glossary/navigation/pnt/)

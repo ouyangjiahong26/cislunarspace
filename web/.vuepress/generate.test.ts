@@ -10,7 +10,7 @@ afterEach(() => {
   vi.resetModules();
 });
 
-describe('gen-sidebar command generation', () => {
+describe('gen-artifacts command generation', () => {
   it('does not write artifacts when imported', async () => {
     const writeFileSync = vi.spyOn(fs, 'writeFileSync').mockImplementation(() => {});
 
@@ -45,6 +45,7 @@ describe('gen-sidebar command generation', () => {
         'glossary-dictionary.json',
         'bibliography.json',
         'publications.json',
+        'site-search-index.json',
       ]),
     );
     expect(writtenPaths).not.toContain('space-news-articles-zh.json');

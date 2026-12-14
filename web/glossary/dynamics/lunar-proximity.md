@@ -34,10 +34,9 @@ permalink: /glossary/dynamics/lunar-proximity/
 
 ## 应用价值
 
-在轨道设计、分析和控制中，需要利用动力学模型预测航天器轨迹，并通过数值方法或解析方法求解运动方程。该概念支撑轨道机动设计、轨道改进和编队飞行等关键任务。
+在轨道设计、分析和控制中，需要利用动力学模型预测航天器轨迹，并通过数值方法或解析方法求解运动方程。该概念支撑轨道机动设计和编队飞行等关键任务。
 
 ## 相关概念
 
-- 轨道改进（Orbit Improvement）
 - 聚类聚合（Cluster Aggregation）
 - [伪谱法（Pseudospectral Method）](/glossary/dynamics/pseudospectral-method/)

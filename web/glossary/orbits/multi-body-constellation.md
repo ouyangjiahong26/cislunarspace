@@ -4,7 +4,7 @@ description: 多颗卫星部署在环月轨道与平动点轨道等多种轨道�
 keywords: 星座, Constellation, 多体星座, 月球南极覆盖, 全月面覆盖, 近月空间星座
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 星座（Multi-Body Constellation）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,9 @@ twitter:
   description: 多颗卫星部署在环月轨道与平动点轨道等多种轨道上，协同提供月面覆盖、中继通信与导航定位的星座系统。典型设计含南极双星接力连续覆盖与全月面混合轨道覆盖方案。
   image: /logo.png
 permalink: /glossary/orbits/multi-body-constellation/
+related:
+  - ref: orbits/elfo
+    relation: related
 ---
 
 # 星座（Multi-Body Constellation）
@@ -30,7 +33,7 @@ permalink: /glossary/orbits/multi-body-constellation/
 
 ## 定义
 
-星座是多颗卫星协同工作的系统。地月空间的星座把卫星部署在环月轨道与平动点轨道等多种轨道上，提供月面覆盖、中继通信与导航定位服务。multi-body constellation是文献惯用称谓（如 Trabacchin 2025），指多星/多体轨道星座，无更严格的形式定义。覆盖性能指标：单重覆盖时间占比（CTP）与连续单重覆盖面积比（SCP） \cite{gao2020coverage}。导航需求用四重覆盖率（至少 4 星同时可见的时间占比）与 GDOP 时间占比 \cite{chenOrbitDesignMethod2024}。
+星座是多颗卫星协同工作的系统。地月空间的星座把卫星部署在环月轨道与平动点轨道等多种轨道上，提供月面覆盖、中继通信与导航定位服务。multi-body constellation是文献惯用称谓（如 Trabacchin 2025），指多星/多体轨道星座，无更严格的形式定义。覆盖性能指标：单重覆盖时间占比（CTP）与连续单重覆盖面积比（SCP） \cite{gao2020coverage}。导航需求用四重覆盖率（至少 4 星同时可见的时间占比）与[几何精度因子（GDOP）](/glossary/navigation/dilution-of-precision/)时间占比 \cite{chenOrbitDesignMethod2024}。
 
 ## 月球南极覆盖
 
@@ -60,3 +63,4 @@ permalink: /glossary/orbits/multi-body-constellation/
 - [晕轨道（Halo Orbit）](/glossary/orbits/halo-orbit/)
 - [近直线晕轨道（NRHO）](/glossary/orbits/nrho/)
 - [远距离逆行轨道（Distant Retrograde Orbit, DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
+- [椭圆月球冻结轨道（Elliptical Lunar Frozen Orbit, ELFO）](/glossary/orbits/elfo/)

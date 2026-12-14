@@ -4,7 +4,7 @@ description: 周期轨道稳定性分析的基本对象：单值矩阵的特征�
 keywords: Floquet 乘子, Floquet multiplier, Floquet multipliers, 特征乘子, characteristic multiplier, 单值矩阵, 周期轨道, 线性稳定性, 庞加莱映射, 分岔判别, 平动点, 晕轨道
 author: 天疆说
 date: 2026-10-28
-lastUpdated: 2026-10-28
+lastUpdated: 2026-11-12
 wechatShare:
   title: Floquet 乘子（Floquet Multiplier）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -37,9 +37,15 @@ related:
     relation: related
   - ref: dynamics/floquet-modal-method
     relation: related
+  - ref: dynamics/modal-decomposition
+    relation: related
   - ref: orbits/halo-orbit
     relation: related
   - ref: orbits/bifurcation
+    relation: related
+  - ref: orbits/vertical-critical-orbit
+    relation: related
+  - ref: dynamics/geometric-configuration-invariant
     relation: related
 ---
 
@@ -119,5 +125,8 @@ Howell 与 Campbell 1999 在圆型限制性三体问题中延拓晕轨道族，�
 - [李雅普诺夫稳定性（Lyapunov Stability）](/glossary/dynamics/lyapunov-stability/)
 - [李雅普诺夫指数（Lyapunov Exponent）](/glossary/dynamics/lyapunov-exponent/)
 - [Floquet模态法与平动点轨道保持](/glossary/dynamics/floquet-modal-method/)
+- [模态分解（Modal Decomposition）](/glossary/dynamics/modal-decomposition/)
 - [晕轨道（Halo Orbit）](/glossary/orbits/halo-orbit/)
 - [分岔（Bifurcation）](/glossary/orbits/bifurcation/)
+- [垂直临界轨道（Vertical Critical Orbit）](/glossary/orbits/vertical-critical-orbit/)
+- [几何构型不变量（Geometric Configuration Invariant）](/glossary/dynamics/geometric-configuration-invariant/)

@@ -20,6 +20,9 @@ twitter:
   description: 用高精度数值积分得到的天体位置/速度数据表，以 Chebyshev 多项式系数分块存储、按需插值。JPL DE 系列是事实标准。覆盖分析历表对比与由它构建的完整历表模型。
   image: /logo.png
 permalink: /glossary/fundamentals/numerical-ephemeris/
+related:
+  - ref: orbits/dynamical-substitute
+    relation: related
 ---
 
 # 数值历表（Numerical Ephemeris）与完整历表模型
@@ -81,6 +84,8 @@ $$
 - [会合坐标系（Synodic Frame）](/glossary/fundamentals/synodic-frame/)
 
 - [Chebyshev 多项式（Chebyshev Polynomial）](/glossary/fundamentals/chebyshev-polynomial/)
+
+- [动力学替代轨道（Dynamical Substitute）](/glossary/orbits/dynamical-substitute/)
 
 ## 参考文献
 

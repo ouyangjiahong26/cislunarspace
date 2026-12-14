@@ -1,8 +1,8 @@
 /**
  * ChatUIManager: presentation helpers for the AI chat surface.
  *
- * Pure module (no Vue runtime dependency). Manages sidebar state, input
- * auto-resize, scroll behavior, suggested questions, and message rendering.
+ * Pure module (no Vue runtime dependency). Manages sidebar state, scroll
+ * behavior, suggested questions, and message rendering.
  */
 import type { Ref } from 'vue';
 import { ref } from 'vue';
@@ -22,8 +22,6 @@ export interface ChatUIManager {
   /** Reset suggested questions to the default list. */
   updateSuggestedQuestions(): void;
 
-  /** Auto-resize a textarea to fit its content. */
-  autoResize(input: HTMLTextAreaElement | null): void;
   /** Scroll a container to the bottom. */
   scrollToBottom(container: HTMLElement | null, behavior?: ScrollBehavior): void;
   /** Extract display text from a message, hiding the loading placeholder. */
@@ -44,12 +42,6 @@ export function createChatUIManager(): ChatUIManager {
 
   function updateSuggestedQuestions() {
     suggestedQuestions.value = DEFAULT_SUGGESTED_QUESTIONS;
-  }
-
-  function autoResize(input: HTMLTextAreaElement | null) {
-    if (!input) return;
-    input.style.height = 'auto';
-    input.style.height = Math.min(input.scrollHeight, 200) + 'px';
   }
 
   function scrollToBottom(container: HTMLElement | null, behavior: ScrollBehavior = 'smooth') {
@@ -94,7 +86,6 @@ export function createChatUIManager(): ChatUIManager {
     userInput,
     suggestedQuestions,
     updateSuggestedQuestions,
-    autoResize,
     scrollToBottom,
     getMessageText,
     renderMessageHtml,

@@ -4,7 +4,7 @@ description: 交会对接的第二个阶段，追踪航天器与目标距离从1
 keywords: 近距离逼近, Close-Range Rendezvous, 导航, 定轨, 星间链路
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-12-06
 wechatShare:
   title: 近距离逼近（Close-Range Rendezvous）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,21 @@ twitter:
   description: 交会对接的第二个阶段，追踪航天器与目标距离从100公里接近到1公里，采用相对位置控制，可使用脉冲或连续推力。
   image: /logo.png
 permalink: /glossary/navigation/close-range-rendezvous/
+related:
+  - ref: navigation/passive-safety
+    relation: related
+  - ref: navigation/rendezvous-interoperability-standard
+    relation: related
+  - ref: navigation/ground-space-joint-orbit-determination
+    relation: related
+  - ref: dynamics/plume-impingement
+    relation: related
+  - ref: navigation/proximity-operations
+    relation: related
+  - ref: navigation/keep-out-sphere
+    relation: related
+  - ref: navigation/approach-ellipsoid
+    relation: related
 ---
 
 # 近距离逼近（Close-Range Rendezvous）
@@ -42,5 +57,11 @@ permalink: /glossary/navigation/close-range-rendezvous/
 ## 相关概念
 
 - [轨道振幅（Orbital Amplitude）](/glossary/navigation/orbital-amplitude/)
-- 星地联合定轨（Ground-Space Joint Orbit Determination）
+- [星地联合定轨（Ground-Space Joint Orbit Determination）](/glossary/navigation/ground-space-joint-orbit-determination/)
 - [地月空间卫星导航系统（Cislunar Space Satellite Navigation System）](/glossary/navigation/cislunar-space-satellite-navigation-system/)
+- [被动安全（Passive Safety）](/glossary/navigation/passive-safety/)
+- [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
+- [羽流冲击（Plume Impingement）](/glossary/dynamics/plume-impingement/)
+- [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
+- [安全球（Keep-Out Sphere, KOS）](/glossary/navigation/keep-out-sphere/)
+- [接近椭球（Approach Ellipsoid, AE）](/glossary/navigation/approach-ellipsoid/)

@@ -4,7 +4,7 @@ description: 基于 Lagrange-d'Alembert 原理直接离散化的结构保持型�
 keywords: 离散力学与最优控制, DMOC, Discrete Mechanics and Optimal Control, 变分积分器, Variational Integrator, 保辛, Symplectic, 离散 Euler-Lagrange, Discrete Euler-Lagrange, Lagrange-d'Alembert, Junge-Marsden-Ober-Blöbaum
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-12
 wechatShare:
   title: 离散力学与最优控制（DMOC）
   desc: 离散变分原理而非 ODE：保辛、保动量的结构保持型直接法。
@@ -73,7 +73,7 @@ DMOC 解继承变分积分器的关键性质：\cite{marsdenDiscreteMechanicsVar
 | 保动量 | 是 | 否 |
 | 大步长行为 | 仍合理 | 误差累积 |
 | 通用性 | 仅限 Lagrangian 系统 | 任意 ODE |
-| 工具成熟度 | 学术为主 | 工业级（OTIS/SOCS 等） |
+| 工具成熟度 | 学术为主 | 工业级（[OTIS](/glossary/other/otis/)/SOCS 等） |
 
 ## 应用要点
 

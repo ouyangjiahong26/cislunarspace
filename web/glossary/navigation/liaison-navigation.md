@@ -4,7 +4,7 @@ description: 由Hill和Born提出的平动点轨道卫星自主导航方法，�
 keywords: 联络导航, Liaison Navigation, 自主导航, 轨道确定, 星间测距
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 联络导航（Liaison Navigation）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,11 @@ twitter:
   description: 由Hill和Born提出的平动点轨道卫星自主导航方法，通过卫星间的星间测距数据在无需地面支持的情况下自主确定轨道。2005年提出后被广泛应用于Halo轨道卫星的自主导航研究。该方法的核心是利用平动点附近非旋转对称的力场环境克服传统卫星导航中的秩亏问题。
   image: /logo.png
 permalink: /glossary/navigation/liaison-navigation/
+related:
+  - ref: navigation/rendezvous-interoperability-standard
+    relation: related
+  - ref: navigation/doppler-velocity-measurement
+    relation: related
 ---
 
 # 联络导航（Liaison Navigation）
@@ -39,9 +44,9 @@ permalink: /glossary/navigation/liaison-navigation/
 ## 相关概念
 
 - [秩亏（Deficient Rank）](/glossary/navigation/deficient-rank/)
-- 多普勒测速（Doppler velocity measurement）
+- [多普勒测速（Doppler Velocity Measurement）](/glossary/navigation/doppler-velocity-measurement/)
 - 天文测角量（Astronometric Angle Measurement）
-- 交会对接互操作标准（International Rendezvous System Interoperability Standard, IRSIS）
+- [交会对接互操作标准（International Rendezvous System Interoperability Standards, IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
 
 ## 参考文献
 

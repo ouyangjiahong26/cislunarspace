@@ -39,6 +39,6 @@ permalink: /glossary/orbits/wsrt/
 ## 相关概念
 
 - 地球-月球L1光环轨道（Earth-Moon L1 Halo Orbit）
-- 弹道月球转移（Ballistic Lunar Transfer）
+- [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)
 - [弱稳定区（Weak Stability Region）](/glossary/dynamics/wsb/)
 - [准周期轨道（Quasi-Periodic Orbit）](/glossary/orbits/qpo/)

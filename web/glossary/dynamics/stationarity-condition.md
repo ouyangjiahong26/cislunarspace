@@ -4,7 +4,7 @@ description: 最优控制理论的必要条件之一，要求哈密顿函数对�
 keywords: 平稳性条件, Stationarity Condition, 轨道动力学, 多体问题, 平动点
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-07-31
+lastUpdated: 2026-12-12
 wechatShare:
   title: 平稳性条件（Stationarity Condition）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -44,3 +44,4 @@ permalink: /glossary/dynamics/stationarity-condition/
 - [不变流形（Invariant Manifold）](/glossary/dynamics/invariant-manifold/)
 - 脉冲机动（Impulsive Maneuver）
 - Halo轨道（Halo Orbit）
+- [卡罗需-库恩-塔克条件（Karush-Kuhn-Tucker Conditions）](/glossary/dynamics/kkt-system/)

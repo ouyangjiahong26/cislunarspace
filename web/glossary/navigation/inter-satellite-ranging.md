@@ -4,7 +4,7 @@ description: 航天器之间通过双向无线电信号交换直接测量距离�
 keywords: 星间测距, Inter-Satellite Ranging, 自主导航, 轨道确定, 测距
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 星间测距（Inter-Satellite Ranging）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,11 @@ twitter:
   description: 航天器之间通过双向无线电信号交换直接测量距离的技术，已在GNSS星间链路中得到充分应用，测量精度高且易于实现。论文指出，由于引力的对称性，仅通过星间测距不能完成地月空间卫星的自主定轨，航天器在引力非对称性强的区域（如DRO轨道、平动点附近）运行是保证轨道唯一性的前提。通过地月空间航天器间的双向对发星间测距数据，结合相对
   image: /logo.png
 permalink: /glossary/navigation/inter-satellite-ranging/
+related:
+  - ref: navigation/doppler-velocity-measurement
+    relation: related
+  - ref: navigation/ground-space-joint-orbit-determination
+    relation: related
 ---
 
 # 星间测距（Inter-Satellite Ranging）
@@ -41,3 +46,4 @@ permalink: /glossary/navigation/inter-satellite-ranging/
 - [运行轨道库（Operational Orbit Library）](/glossary/orbits/operational-orbit-library/)
 - 月球自由返回轨道（Lunar Free-Return Orbit, LFO）
 - 临界轨道（Critical Orbit）
+- [星地联合定轨（Ground-Space Joint Orbit Determination）](/glossary/navigation/ground-space-joint-orbit-determination/)

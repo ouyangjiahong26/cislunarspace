@@ -2,21 +2,19 @@ import { defineUserConfig } from 'vuepress';
 import { viteBundler } from '@vuepress/bundler-vite';
 import { googleAnalyticsPlugin } from '@vuepress/plugin-google-analytics';
 import { sitemapPlugin } from '@vuepress/plugin-sitemap';
-import { searchPlugin } from '@vuepress/plugin-search';
 import dotenv from 'dotenv';
 import path from 'path';
 import { fileURLToPath } from 'url';
 import theme from './theme/index.js';
 import navbar from './navbar.ts';
-import { buildSidebarConfigs } from './sidebar/config.ts';
 import ogMetaPlugin from './og-meta-plugin.ts';
 import { citePlugin, loadBibliography } from './cite-plugin.ts';
 import { katexPlugin } from './katex-plugin.ts';
 import { rawContentPlugin } from './raw-content-plugin.ts';
 import { headScripts } from './head-scripts.ts';
+import readingTemplatePlugin from './reading-template-plugin.ts';
 
 const __configDir = path.dirname(fileURLToPath(import.meta.url));
-const sidebar = buildSidebarConfigs();
 
 // web/.env、web/.env.local（后者覆盖，便于本机覆写而无需改 .env）
 dotenv.config({ path: path.resolve(__configDir, '../.env'), quiet: true });
@@ -41,6 +39,19 @@ export default defineUserConfig({
   head: [
     // 站点图标：public/favicon.ico（浏览器与爬虫的默认探测路径）
     ['link', { rel: 'icon', href: '/favicon.ico', type: 'image/x-icon' }],
+    // 自托管 Noto Sans SC 可变子集：preload 让字体与关键 JS 并行拉取。
+    // 实测（Lighthouse 模拟慢速网络）：有 preload LCP 2.1 s，无 preload
+    // 因 font-display swap 的重绘把 LCP 推迟到 12.3 s。
+    [
+      'link',
+      {
+        rel: 'preload',
+        href: '/fonts/NotoSansSC-Var.woff2',
+        as: 'font',
+        type: 'font/woff2',
+        crossorigin: '',
+      },
+    ],
     [
       'link',
       { rel: 'stylesheet', href: 'https://cdn.jsdelivr.net/npm/katex@0.16.44/dist/katex.min.css' },
@@ -95,14 +106,15 @@ export default defineUserConfig({
 
   theme: theme({
     logo: '/logo.png',
+    logoDark: '/logo-dark.png',
     navbar,
-    sidebar,
+    sidebar: false,
     sidebarDepth: 0,
     lastUpdatedText: '最近更新',
     editLinkText: '完善页面',
 
     repo: null,
-    docsRepo: 'https://github.com/cislunarspace/cislunarspace',
+    docsRepo: 'https://github.com/ouyangjiahong26/cislunarspace',
     docsBranch: 'master',
     docsDir: 'web',
     editLink: true,
@@ -128,7 +140,7 @@ export default defineUserConfig({
     katexPlugin,
     ogMetaPlugin,
     googleAnalyticsPlugin({ id: 'G-0PLJ56MK80' }),
-    searchPlugin(),
     sitemapPlugin({ hostname: domain }),
+    readingTemplatePlugin,
   ],
 });

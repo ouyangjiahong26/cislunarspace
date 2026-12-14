@@ -40,5 +40,5 @@ permalink: /glossary/fundamentals/reconstructed-harmonic-balance-method/
 
 - [控制正则化（Control Regularization）](/glossary/fundamentals/control-regularization/)
 - Cholesky因子分解（Cholesky Factorization）
-- SPICE 星历工具包（SPICE, SpiceyPy）
+- [SPICE 星历工具包（Spacecraft Planet Instrument C-matrix Events）](/glossary/other/spice/)
 - 抛物线轨道（Parabolic Orbit）

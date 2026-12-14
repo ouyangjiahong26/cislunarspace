@@ -4,7 +4,7 @@ description: 地月转移轨道的分类体系、转移代价、脉冲转移方�
 keywords: 地月转移, 转移轨道分类, 转移代价, 双脉冲转移, 多脉冲转移, 霍曼型转移, 直接飞越转移, DFBT, 拱线变轨, 调相, 转移段, Cislunar Transfer, Transfer Classification, Phasing, Transfer Cost, Trajectory Database, Earth-Moon Transfer Design
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-12-05
 wechatShare:
   title: 地月转移轨道设计要素（Cislunar Transfer Design Elements）
   desc: 地月转移分类、代价、脉冲方式与调相方法
@@ -20,6 +20,11 @@ twitter:
   description: 地月转移轨道的分类体系、转移代价、脉冲转移方式与调相方法。
   image: /logo.png
 permalink: /glossary/dynamics/cislunar-transfer-design-elements/
+related:
+  - ref: orbits/earth-moon-transfer-orbit
+    relation: related
+  - ref: fundamentals/cislunar-space
+    relation: related
 ---
 
 # 地月转移轨道设计要素（Cislunar Transfer Design Elements）
@@ -124,6 +129,8 @@ $$
 
 - [Lambert 问题（Lambert's Problem）](/glossary/fundamentals/lamberts-problem/)
 
+- [地月转移轨道（Earth-Moon Transfer Orbit）](/glossary/orbits/earth-moon-transfer-orbit/)
+
 - [两点边值问题（TPBVP）](/glossary/dynamics/tpbvp/)
 
 - [庞加莱截面（Poincaré Section）](/glossary/dynamics/poincare-section/)
@@ -133,6 +140,8 @@ $$
 - [弱稳定边界（WSB）](/glossary/dynamics/wsb/)
 
 - [远距离逆行轨道（DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
+
+- [地月空间（Cislunar Space）](/glossary/fundamentals/cislunar-space/)
 
 - [Halo 轨道（Halo Orbit）](/glossary/orbits/halo-orbit/)
 

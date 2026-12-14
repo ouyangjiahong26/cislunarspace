@@ -4,7 +4,7 @@ description: 刻画平衡点或闭轨在扰动下是否保持在邻域内的性�
 keywords: 李雅普诺夫稳定性, Lyapunov stability, 李雅普诺夫函数, 李雅普诺夫第二方法, 李雅普诺夫第一方法, 渐近稳定, 指数稳定, 线性化判据, 平衡点稳定性, 哈密顿系统, 稳定性
 author: 天疆说
 date: 2026-10-26
-lastUpdated: 2026-10-26
+lastUpdated: 2026-11-06
 wechatShare:
   title: 李雅普诺夫稳定性（Lyapunov Stability）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -42,6 +42,10 @@ related:
   - ref: dynamics/jacobi-integral
     relation: related
   - ref: orbits/lyapunov-orbit
+    relation: related
+  - ref: dynamics/single-hidden-layer-neural-network
+    relation: related
+  - ref: dynamics/lbmpc
     relation: related
 ---
 
@@ -197,3 +201,5 @@ Holt 等 2024 把李雅普诺夫控制器用于低推力地月转移，从地球
 - [中心流形与法向双曲不变流形（Center Manifold & NHIM）](/glossary/dynamics/center-manifold/)
 - [雅可比积分（Jacobi Integral / Jacobi Constant）](/glossary/dynamics/jacobi-integral/)
 - [Lyapunov 轨道（Lyapunov Orbit）](/glossary/orbits/lyapunov-orbit/)
+- [单隐层神经网络（Single-Hidden-Layer Neural Network）](/glossary/dynamics/single-hidden-layer-neural-network/)
+- [李雅普诺夫模型预测控制（Lyapunov-Based Model Predictive Control）](/glossary/dynamics/lbmpc/)

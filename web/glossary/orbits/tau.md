@@ -4,7 +4,7 @@ description: 用0到1之间的参数描述航天器在一条周期轨道上的�
 keywords: 轨道相位, Orbit Phase, tau, 轨道设计, 地月轨道, 周期轨道, 转移轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 轨道相位（Orbit Phase）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -41,4 +41,4 @@ permalink: /glossary/orbits/tau/
 - [最小停泊轨道（Minimum Parking Orbit, MPO）](/glossary/orbits/mpo/)
 - [超地球同步转移轨道（Super-Geostationary Transfer Orbit, sGTO）](/glossary/orbits/sgto/)
 - [Halo轨道插入（Halo Orbit Insertion, HOI）](/glossary/orbits/hoi/)
-- 低月球轨道（Low Lunar Orbit, LLO）
+- [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)

@@ -4,7 +4,7 @@ description: 轨道摄动的完整框架：从 Cowell 公式 $\ddot{\mathbf{r}} 
 keywords: 轨道摄动, orbital perturbations, Cowell 公式, 特殊摄动, 一般摄动, Encke 方法, Gauss 摄动方程, 变参数法, 第三体摄动, 月球偏心率摄动, 相对论修正, cislunar 摄动源, 摄动量级
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 轨道摄动（Orbital Perturbations）
   desc: 从 Cowell 公式到摄动量级排序：轨道摄动的完整框架。
@@ -20,6 +20,15 @@ twitter:
   description: 轨道摄动的完整框架：从 Cowell 公式出发，分类讨论保守/非保守摄动，覆盖特殊摄动法（Cowell/Encke）与一般摄动法（Gauss/Lagrange），按轨道区给出摄动量级排序与选模依据。
   image: /logo.png
 permalink: /glossary/fundamentals/orbital-perturbations/
+related:
+  - ref: fundamentals/apsidal-precession
+    relation: related
+  - ref: other/meo
+    relation: related
+  - ref: other/heo
+    relation: related
+  - ref: fundamentals/hansen-coefficients
+    relation: related
 ---
 
 # 轨道摄动（Orbital Perturbations）
@@ -66,9 +75,9 @@ Cowell 公式与 Cowell 方法是两个不同概念：公式指将摄动加速�
 
 ### 按轨道区给的摄动主导项（选模指引）
 
-- LEO（<800 km）：大气阻力 > J2 > 其它。以阻力为主要误差源，需高精度密度模型（如 NRLMSISE-00）。
+- LEO（<2000 km）：低于约 800 km 时大气阻力 > J2 > 其它，以阻力为主要误差源，需高精度密度模型（如 NRLMSISE-00）。800 km 以上阻力衰减，J2 转为主导。
 
-- MEO（800 km ~ 30,000 km）：J2 占主导，阻力衰减，第三体开始显现。
+- MEO（2000 km ~ 35786 km）：J2 占主导，阻力衰减，第三体开始显现。
 
 - GEO（~35,800 km）：第三体 + 太阳光压 > J2。光压对长期轨道演化影响显著。
 
@@ -172,6 +181,13 @@ $$
 - [会合坐标系](/glossary/fundamentals/synodic-frame/)
 
 - [雅可比常数](/glossary/dynamics/jacobi-integral/)
+
+- [拱线进动（Precession of the Line of Apsides）](/glossary/fundamentals/apsidal-precession/)
+
+- [中地球轨道（Medium Earth Orbit, MEO）](/glossary/other/meo/)
+- [高地球轨道（High Earth Orbit, HEO）](/glossary/other/heo/)
+
+- [汉森系数（Hansen Coefficients）](/glossary/fundamentals/hansen-coefficients/)
 
 ## 参考文献
 

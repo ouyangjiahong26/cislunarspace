@@ -4,7 +4,7 @@ description: 卫星间通过测距信号实现的时间对齐精度，本文研�
 keywords: 时间同步精度, Time Synchronization Accuracy, 自主导航, 轨道确定, 测距
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 时间同步精度（Time Synchronization Accuracy）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,9 @@ twitter:
   description: 卫星间通过测距信号实现的时间对齐精度，本文研究表明基于DRO卫星的LiAISON系统可达到优于100纳秒的时间同步精度。
   image: /logo.png
 permalink: /glossary/navigation/time-synchronization-accuracy/
+related:
+  - ref: navigation/pnt
+    relation: related
 ---
 
 # 时间同步精度（Time Synchronization Accuracy）
@@ -42,3 +45,4 @@ permalink: /glossary/navigation/time-synchronization-accuracy/
 - [运行轨道库（Operational Orbit Library）](/glossary/orbits/operational-orbit-library/)
 - [全局搜索（Global Search）](/glossary/fundamentals/global-search/)
 - 姿态确定与控制系统（Attitude Determination and Control System）
+- [定位导航授时（PNT）](/glossary/navigation/pnt/)

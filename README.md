@@ -4,7 +4,7 @@
 
 一个系统梳理地月空间核心概念、轨道力学与工程实践的中文知识库
 
-[在线阅读](https://cislunarspace.cn/) | [报告问题](https://github.com/cislunarspace/cislunarspace/issues)
+[在线阅读](https://cislunarspace.cn/) | [源代码](https://github.com/ouyangjiahong26/cislunarspace) | [报告问题](https://github.com/ouyangjiahong26/cislunarspace/issues)
 
 </div>
 
@@ -14,19 +14,21 @@
 
 本站面向希望系统了解该领域的学生、研究人员与工程人员。内容从空间范围与环境特征讲起，逐步进入轨道族、转移设计与工程实践，并提供术语、数据与算法工具供查阅。
 
+运行形态方面，本项目以开源仓库维护 cislunarspace.cn 主站：知识库内容与站点代码都在这个仓库，构建在 GitHub Actions 上完成，产物经 `scripts/deploy.sh` 发布到维护者自建的主机（SSH 别名 jump），服务器只提供静态文件服务，不做构建。
+
 ## 内容组织
 
-学习主线按由浅入深的顺序展开：
+建议学习顺序按由浅入深展开：
 
 | 板块 | 内容 | 入口 |
 | --- | --- | --- |
 | 什么是地月空间 | 空间范围、环境特征与战略价值 | [阅读](https://cislunarspace.cn/what-is-cislunarspace/) |
+| 背景知识 | 力学、数学与最优控制的基础推导 | [阅读](https://cislunarspace.cn/background/) |
 | 地月空间轨道 | 三体动力学、NRHO、DRO、Halo 轨道与转移通道 | [阅读](https://cislunarspace.cn/cislunar-orbits/) |
 | 科学前沿与工程 | 研究方向、学术机构、期刊会议与重大任务 | [阅读](https://cislunarspace.cn/research-frontiers/) |
 
-三条主线之外，站点还提供三类查阅入口：
+主线之外，站点还提供两类查阅入口：
 
-- 背景知识：力学、数学与最优控制的基础推导，内容在 [`web/background/`](web/background/)。
 - 术语词典：覆盖动力学、轨道、导航等类别的中英对照词条，内容在 [`web/glossary/`](web/glossary/)。
 - 资源与工具：星历、重力场模型、数据集与算法库索引，见[资源与工具](https://cislunarspace.cn/resources-tools/)。
 
@@ -37,17 +39,18 @@
 | 路径 | 用途 |
 | --- | --- |
 | [`web/`](web/) | VuePress 站点、主题、构建脚本与知识库内容 |
+| [`.github/`](.github/) | issue 与 PR 模板、GitHub Actions 流水线 |
 | [`admin/`](admin/) | 本地内容管理器，不参与线上部署 |
 | [`docs/`](docs/) | 架构决策、内部协作约定与审计记录 |
 | [`scripts/`](scripts/) | 部署与内容校验脚本 |
 
-本地开发、检查与部署命令见[开发指南](docs/internal/develop.md)。领域词汇与分类法约定见 [`CONTEXT.md`](CONTEXT.md)，架构决策见 [`docs/adr/`](docs/adr/)。
+本地开发、检查与部署命令见[开发指南](docs/internal/develop.md)。领域词汇与分类法约定见 [`GLOSSARY.md`](GLOSSARY.md)，架构决策见 [`docs/adr/`](docs/adr/)。
 
 ## 参与贡献
 
 欢迎通过 Issue 与 Pull Request 参与贡献。本仓库采用提案先行：动手写代码之前先发 Issue 提案，得到维护者回应再动手。小改动，例如错别字或修法唯一的明显 bug，可以直接提 PR。
 
-贡献流程、模板、标签与推进面板见 [CONTRIBUTING.md](CONTRIBUTING.md)。使用 AI 生成 Issue 或 PR 时，按 [`AGENTS.md`](AGENTS.md) 的要求添加标识。正文与提交信息的行文约定见 `CONTRIBUTING.md` 的正文写作约定一节。
+贡献流程、模板、标签与推进看板见 [CONTRIBUTING.md](CONTRIBUTING.md)。使用 AI 生成 Issue 或 PR 时，按 [`AGENTS.md`](AGENTS.md) 的要求添加标识。正文与提交信息的行文约定见 `CONTRIBUTING.md` 的正文写作约定一节。
 
 站点为中文单语，英文版本已移除，见 [ADR-0006](docs/adr/0006-remove-english-site.md)。
 

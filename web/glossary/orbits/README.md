@@ -4,7 +4,7 @@ description: 平动点轨道族、地月转移与任务轨道设计。
 keywords: 术语词典, 任务轨道, orbits
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-10-18
+lastUpdated: 2026-11-27
 permalink: /glossary/orbits/
 wechatShare:
   title: 地月空间术语词典：任务轨道
@@ -34,10 +34,12 @@ wechatShare:
 - [两次机动转移设计](/glossary/orbits/two-maneuver-transfer-design/)
 - [两段式转移](/glossary/orbits/two-phase-transfer/)
 - [中心椭圆弧](/glossary/orbits/central-elliptical-arc/)
+- [椭圆月球冻结轨道](/glossary/orbits/elfo/)
 - [伪春分点轨道根数](/glossary/orbits/pseudo-equinoctial-orbital-elements/)
 - [低推力轨迹](/glossary/orbits/low-thrust-trajectory/)
 - [低推力轨道转移](/glossary/orbits/low-thrust-orbit-transfer/)
 - [低能转移](/glossary/orbits/low-energy-transfer/)
+- [低月球轨道](/glossary/orbits/llo/)
 - [借力转移](/glossary/orbits/gravity-assist-swingby/)
 - [倾角变化](/glossary/orbits/inclination-change/)
 - [入轨点](/glossary/orbits/the-location-on-a-halo-orbit-where-the-spacecraft-transitions-from-the-transfer-trajectory-onto-the-/)
@@ -65,6 +67,9 @@ wechatShare:
 - [地月三角平动点转移网络](/glossary/orbits/earth-moon-triangular-libration-point-transfer-network/)
 - [地月周期轨道](/glossary/orbits/cislunar-periodic-orbit/)
 - [地球返回轨道](/glossary/orbits/ero/)
+- [动力月球借力飞行](/glossary/orbits/plsb/)
+- [动力学替代轨道](/glossary/orbits/dynamical-substitute/)
+- [垂直临界轨道](/glossary/orbits/vertical-critical-orbit/)
 - [垂直轨道](/glossary/orbits/vertical-orbit/)
 - [基准轨道](/glossary/orbits/baseline-trajectory/)
 - [存储轨道](/glossary/orbits/storage-orbit/)
@@ -79,6 +84,7 @@ wechatShare:
 - [弱稳定区转移](/glossary/orbits/wsrt/)
 - [弱稳定边界转移轨道](/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
 - [弹道捕获](/glossary/orbits/ballistic-capture/)
+- [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)
 - [径向振幅](/glossary/orbits/ax/)
 - [循环轨道](/glossary/orbits/cycler/)
 - [快速转移轨迹](/glossary/orbits/fast-transfer-trajectory/)
@@ -131,6 +137,7 @@ wechatShare:
 - [蝌蚪轨道](/glossary/orbits/tadpole-orbit/)
 - [蝴蝶轨道](/glossary/orbits/butterfly-orbit/)
 - [超地球同步转移轨道](/glossary/orbits/sgto/)
+- [轨迹修正机动](/glossary/orbits/tcm/)
 - [轨迹截面宽度](/glossary/orbits/trajectory-section-width/)
 - [轨道相位](/glossary/orbits/tau/)
 - [轨道稳定度](/glossary/orbits/orbital-stability-index/)
@@ -153,6 +160,7 @@ wechatShare:
 - [逃逸螺旋](/glossary/orbits/earth-escape-spiral/)
 - [长程解与短程解](/glossary/orbits/long-way-and-short-way-solutions/)
 - [长路径转移轨道](/glossary/orbits/long-path-transfer-orbit/)
+- [间接转移](/glossary/orbits/indirect-transfer/)
 - [零消耗转移轨道](/glossary/orbits/zero-cost-transfer-trajectory/)
 - [非开普勒轨道](/glossary/orbits/non-keplerian-orbit/)
 - [非转移轨道](/glossary/orbits/non-transit-orbit/)
@@ -164,9 +172,14 @@ wechatShare:
 - [自由返回轨道（Free-Return Trajectory）](/glossary/orbits/free-return-trajectory/)
 - [同宿轨道（Homoclinic Orbit）](/glossary/orbits/homoclinic-orbit/)
 - [多重打靶法（Multiple Shooting Method）](/glossary/orbits/multiple-shooting/)
+- [多圈转移](/glossary/orbits/multi-revolution-transfer/)
 - [拟晕轨道（Quasi-Halo Orbit）](/glossary/orbits/quasi-halo-orbit/)
 - [太阳帆（Solar Sail）](/glossary/orbits/solar-sail/)
 - [轨道保持（Stationkeeping）](/glossary/orbits/stationkeeping/)
 - [日地系统（Sun-Earth System）](/glossary/orbits/sun-earth-system/)
 - [月转移入射（Trans-Lunar Injection, TLI）](/glossary/orbits/trans-lunar-injection/)
 - [零速度面（Zero-Velocity Surface）](/glossary/orbits/zero-velocity-surface/)
+- [拟周期远距离逆行轨道（Quasi-Periodic Distant Retrograde Orbit, QPDRO）](/glossary/orbits/quasi-periodic-dro/)
+- [地月转移轨道（Earth-Moon Transfer Orbit）](/glossary/orbits/earth-moon-transfer-orbit/)
+- [低火星轨道（Low Mars Orbit, LMO）](/glossary/orbits/lmo/)
+- [推力中断事件（Missed Thrust Event, MTE）](/glossary/orbits/missed-thrust-event/)

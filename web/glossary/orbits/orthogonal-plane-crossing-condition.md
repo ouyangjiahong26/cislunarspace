@@ -20,6 +20,9 @@ twitter:
   description: 光环轨道设计中的周期性条件，要求轨道在x-z平面内两次正交穿越（t=0和t=T/2时刻）。正交性通过速度分量的特定值保证 \cite{neelakantanTwoimpulseTransferMultirevolution2022}。
   image: /logo.png
 permalink: /glossary/orbits/orthogonal-plane-crossing-condition/
+related:
+  - ref: orbits/multi-revolution-transfer
+    relation: related
 ---
 
 # 正交穿平面条件（Orthogonal Plane-Crossing Condition）
@@ -39,7 +42,7 @@ permalink: /glossary/orbits/orthogonal-plane-crossing-condition/
 ## 相关概念
 
 - 真近点角（True Anomaly）
-- 多圈螺旋转移（Multi-Revolution Spiral Transfer）
 - 三角平动点垂直轨道（Vertical Orbit at Triangular Libration Point）
 - [近直线晕轨道9:2共振（9:2 Resonant NRHO）](/glossary/orbits/nrho/)
 - [镜像构型（Mirror Configuration）](/glossary/dynamics/mirror-configuration/)
+- [多圈转移（Multi-Revolution Transfer）](/glossary/orbits/multi-revolution-transfer/)

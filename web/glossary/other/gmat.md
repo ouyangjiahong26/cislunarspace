@@ -10,6 +10,9 @@ wechatShare:
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
   image: /logo.png
 permalink: /glossary/other/gmat/
+related:
+  - ref: other/spice
+    relation: related
 ---
 
 # 通用任务分析工具（General Mission Analysis Tool, GMAT）
@@ -33,6 +36,7 @@ GMAT具备高保真度动力学建模能力与高度模块化的可扩展架构�
 ## 相关概念
 
 - [系统工具包（Systems Tool Kit, STK）](/glossary/other/stk/)
+- [SPICE 星历工具包（Spacecraft Planet Instrument C-matrix Events）](/glossary/other/spice/)
 - [自适应轨迹设计（Adaptive Trajectory Design, ATD）](/glossary/other/atd/)
 - [GRAIL重力场模型（GRAIL Gravity Field Model）](/glossary/observation/grgm660prim/)
 - [参考轨道（Reference Orbit）](/glossary/navigation/reference-orbit/)

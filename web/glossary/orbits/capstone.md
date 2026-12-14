@@ -4,7 +4,7 @@ description: NASA 与 Advanced Space 合作的地月自主定位系统技术操�
 keywords: CAPSTONE, 地月自主定位, 近直线晕轨道, Artemis, Gateway, 立方星, 站位保持
 author: 天疆说
 date: 2026-10-01
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-05
 wechatShare:
   title: CAPSTONE 任务（CAPSTONE Mission）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -31,6 +31,10 @@ related:
   - ref: orbits/halo-orbit
     relation: broader
   - ref: orbits/cislunar-disposal
+    relation: related
+  - ref: orbits/tcm
+    relation: related
+  - ref: orbits/ballistic-lunar-transfer
     relation: related
 ---
 
@@ -59,3 +63,5 @@ CAPSTONE 把近直线晕轨道从纸面设计推向在轨验证，其导航与�
 - [近直线晕轨道](/glossary/orbits/nrho/)
 - [晕轨道](/glossary/orbits/halo-orbit/)
 - [地月离轨处置](/glossary/orbits/cislunar-disposal/)
+- [轨迹修正机动](/glossary/orbits/tcm/)
+- [弹道月球转移](/glossary/orbits/ballistic-lunar-transfer/)

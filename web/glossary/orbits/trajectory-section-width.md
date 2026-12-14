@@ -36,3 +36,4 @@ permalink: /glossary/orbits/trajectory-section-width/
 - [相切（Tangential）](/glossary/orbits/tangential/)
 - [转移轨道族（Transfer Family）](/glossary/orbits/transfer-family/)
 - [轨道维持代价（Orbit Maintenance Cost）](/glossary/orbits/orbit-maintenance-cost/)
+- [拟周期远距离逆行轨道（Quasi-Periodic Distant Retrograde Orbit, QPDRO）](/glossary/orbits/quasi-periodic-dro/)

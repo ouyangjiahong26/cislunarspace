@@ -1,10 +1,10 @@
 ---
 title: 循环轨道（Cycler Orbit）
 description: 周期性往返于地球和月球之间、在两者附近绕飞而不停留的周期轨道。工程上多取共振型（轨道周期与地月系统周期成固定比例），典型 1:2 共振循环轨道周期约 14 天，可支持每月一次的登月窗口。
-keywords: 循环轨道, Cycler Orbit, 共振循环轨道, 周期重访轨道, 地月转移
+keywords: 循环轨道, Cycler Orbit, p:q resonant cycler orbit, resonant cycler orbit, resonant cycler, 共振循环轨道, 周期重访轨道, 地月转移
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-15
 wechatShare:
   title: 循环轨道（Cycler Orbit）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,11 @@ twitter:
   description: 周期性往返于地球和月球之间、在两者附近绕飞而不停留的周期轨道。工程上多取共振型（轨道周期与地月系统周期成固定比例），典型 1:2 共振循环轨道周期约 14 天，可支持每月一次的登月窗口。
   image: /logo.png
 permalink: /glossary/orbits/cycler/
+aliases:
+  - p:q resonant cycler orbit
+  - resonant cycler orbit
+  - resonant cycler
+  - resonance cycler
 ---
 
 # 循环轨道（Cycler Orbit）

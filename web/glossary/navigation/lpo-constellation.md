@@ -4,7 +4,7 @@ description: 以地月平动点轨道（LPO）为基础卫星轨道，通过优�
 keywords: 地月平动点轨道星座, LPO Constellation
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 地月平动点轨道星座（LPO Constellation）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -39,7 +39,7 @@ permalink: /glossary/navigation/lpo-constellation/
 ## 相关概念
 
 - 月面接收机（Lunar Surface Receiver）
-- 几何精度因子（Geometric Dilution of Precision, GDOP）
+- [精度衰减因子（Dilution of Precision, DOP）](/glossary/navigation/dilution-of-precision/)
 - [星间测距（Satellite-to-Satellite Tracking, SST）](/glossary/navigation/inter-satellite-ranging/)
 
 ## 参考文献

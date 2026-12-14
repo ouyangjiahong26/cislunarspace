@@ -4,7 +4,7 @@ description: 天体力学与轨道动力学中各类惯性参考系的定义与�
 keywords: 惯性参考系, ECI, EME2000, GCRF, MCI, LME2000, ITRF, ECEF, 地固坐标系, 月心惯性系, 白道面, 质心坐标系, inertial reference frame, geocentric, selenocentric
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 惯性参考系（ECI/EME2000/GCRF/MCI/LME2000）
   desc: 地心、月心与地固参考系的谱系梳理。
@@ -20,6 +20,9 @@ twitter:
   description: 天体力学与轨道动力学中各类惯性参考系的定义与谱系。
   image: /logo.png
 permalink: /glossary/fundamentals/inertial-reference-frames/
+related:
+  - ref: navigation/vlbi
+    relation: related
 ---
 
 # 惯性参考系
@@ -93,3 +96,5 @@ GCRF（Geocentric Celestial Reference Frame）是地球当前的国际标准惯�
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
 
 - [白道面相关：月球轨道交线（Line of Nodes of the Lunar Orbit）](/glossary/fundamentals/line-of-nodes-of-the-lunar-orbit/)
+
+- [甚长基线干涉测量（Very Long Baseline Interferometry）](/glossary/navigation/vlbi/)

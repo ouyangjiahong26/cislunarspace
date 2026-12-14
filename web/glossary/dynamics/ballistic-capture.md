@@ -4,7 +4,7 @@ description: 航天器在不施加减速脉冲的情况下被目标天体引力�
 keywords: 弹道捕获, 临时捕获, 永久捕获, 弱稳定边界, 低能捕获, Ballistic Capture, Temporary Capture, Permanent Capture, WSB, Weak Stability Boundary, Belbruno, 地月捕获, 月球捕获能量, 不变流形
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-11-07
 wechatShare:
   title: 弹道捕获（Ballistic Capture）
   desc: 无需减速脉冲即可被月球引力捕获的动力学机制
@@ -20,6 +20,11 @@ twitter:
   description: 航天器在不施加减速脉冲的情况下被目标天体引力自然捕获的动力学机制。覆盖 Belbruno-Miller 机制、临时捕获与永久捕获的能量条件。
   image: /logo.png
 permalink: /glossary/dynamics/ballistic-capture/
+related:
+  - ref: dynamics/weak-capture
+    relation: related
+  - ref: dynamics/ballistic-escape
+    relation: related
 ---
 
 # 弹道捕获（Ballistic Capture）
@@ -135,6 +140,10 @@ Giancotti 等\cite{giancottiLunarCaptureTrajectories2012} 利用圆柱同构映�
 - [会合坐标系（Synodic Frame）](/glossary/fundamentals/synodic-frame/)
 
 - [Halo 轨道（Halo Orbit）](/glossary/orbits/halo-orbit/)
+
+- [弱捕获（Weak Capture）](/glossary/dynamics/weak-capture/)
+
+- [弹道逃逸（Ballistic Escape）](/glossary/dynamics/ballistic-escape/)
 
 ## 参考文献
 

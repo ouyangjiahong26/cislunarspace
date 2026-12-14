@@ -4,7 +4,7 @@ description: 相对 Hohmann 转移省能、耗时更长的地月转移轨道统�
 keywords: 低能转移, Low-Energy Transfer, 不变流形, 弱稳定边界, 弹道捕获, 地月转移
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-21
 wechatShare:
   title: 低能转移（Low-Energy Transfer）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,13 @@ twitter:
   description: 相对 Hohmann 转移省能、耗时更长的地月转移轨道统称。省能机理有三条技术路线：不变流形、弱稳定边界与弹道捕获，文献中的低能判据有总 ΔV、瞬时偏心率、到达端二体能量三种。
   image: /logo.png
 permalink: /glossary/orbits/low-energy-transfer/
+related:
+  - ref: orbits/ballistic-lunar-transfer
+    relation: related
+  - ref: orbits/earth-moon-transfer-orbit
+    relation: related
+  - ref: orbits/lmo
+    relation: related
 ---
 
 # 低能转移（Low-Energy Transfer）
@@ -83,3 +90,6 @@ permalink: /glossary/orbits/low-energy-transfer/
 - [弹道捕获（Ballistic Capture）](/glossary/orbits/ballistic-capture/)
 - [Lyapunov 轨道（Lyapunov Orbit）](/glossary/orbits/lyapunov-orbit/)
 - [流形连接（Manifold Connection）](/glossary/orbits/manifold-connection/)
+- [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)
+- [地月转移轨道（Earth-Moon Transfer Orbit）](/glossary/orbits/earth-moon-transfer-orbit/)
+- [低火星轨道（Low Mars Orbit, LMO）](/glossary/orbits/lmo/)

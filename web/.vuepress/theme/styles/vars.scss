@@ -17,10 +17,9 @@
   --vp-c-bg: oklch(1 0 0);
   --vp-c-bg-alt: oklch(1 0 0);
   --vp-c-bg-elv: oklch(0.967 0.001 286.375);
-  --vp-sidebar-c-bg: oklch(1 0 0);
   --vp-c-text: oklch(0.141 0.005 285.823);
-  --vp-c-text-mute: oklch(0.552 0.016 285.938);
-  --vp-c-text-subtle: oklch(0.705 0.015 286.067);
+  --vp-c-text-mute: oklch(0.42 0.016 285.938);
+  --vp-c-text-subtle: oklch(0.52 0.015 286.067);
 
   /* ---- 边框 ---- */
   --vp-c-divider: oklch(0.92 0.004 286.32 / 60%);
@@ -46,9 +45,9 @@
 
   /* ---- 文字 ---- */
   --c-text: oklch(0.141 0.005 285.823);
-  --c-text-light: oklch(0.552 0.016 285.938);
-  --c-text-lighter: oklch(0.552 0.016 285.938);
-  --c-text-quote: oklch(0.552 0.016 285.938);
+  --c-text-light: oklch(0.42 0.016 285.938);
+  --c-text-lighter: oklch(0.52 0.015 286.067);
+  --c-text-quote: oklch(0.45 0.016 285.938);
 
   /* ---- 背景 ---- */
   --c-bg: oklch(1 0 0);
@@ -67,6 +66,7 @@
   /* ---- 语义色：链接蓝与危险色独立于中性主色 ---- */
   --c-link: #2563eb;
   --c-danger: #dc2626;
+  --c-warning: #b45309;
 
   /* ---- 阴影系统（克制，无 glow）---- */
   --shadow-sm: 0 1px 2px rgb(0 0 0 / 5%);
@@ -83,14 +83,11 @@
   --navbar-height: 3.6rem;
   --navbar-bg: var(--c-bg-navbar);
 
-  /* ---- Markdown 正文宽度（--content-width 在 index.scss 按断点覆盖 VuePress 默认 740px）---- */
-  --content-reading-max: 56rem;
-  --content-reading-max-expanded: 58rem;
+  /* ---- Markdown 正文宽度（--content-width 在 index.scss 按断点覆盖 VuePress 默认 740px）----
+     中文正文每行约 44 字（48rem / 16px），此前 56rem 约 52 字偏宽 */
+  --content-reading-max: 48rem;
   --content-page-gutter: 2.75rem;
   --content-toc-reserve: 16rem;
-
-  /* 侧栏隐藏位移与主栏 padding 联动时长（Layout.vue / SidebarToggle.vue 消费） */
-  --sn-sidebar-sync-duration: 0.42s;
 
   /* ---- 滚动条 ---- */
   --scrollbar-thumb: oklch(0.92 0.004 286.32);
@@ -103,10 +100,13 @@
   --radius-xl: 14px;
   --radius-pill: 9999px;
 
-  /* ---- 字体 ---- */
+  /* ---- 字体：自托管 Noto Sans SC 可变子集优先，系统栈兜底 ---- */
   --font-family:
-    system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei', 'Noto Sans SC',
+    'Noto Sans SC', system-ui, -apple-system, 'PingFang SC', 'Hiragino Sans GB', 'Microsoft YaHei',
     sans-serif;
+
+  /* ---- 标题字体：报媒式宋体栈，正文仍用黑体 ---- */
+  --font-serif: 'Songti SC', 'Noto Serif SC', 'Source Han Serif SC', 'SimSun', serif;
 }
 
 /* ============================================
@@ -124,12 +124,11 @@
   --vp-c-bg: oklch(0.141 0.005 285.823);
   --vp-c-bg-alt: oklch(0.21 0.006 285.885);
   --vp-c-bg-elv: oklch(0.274 0.006 286.033);
-  --vp-sidebar-c-bg: oklch(0.141 0.005 285.823);
 
   /* ---- 文字 ---- */
   --vp-c-text: oklch(0.985 0 0);
-  --vp-c-text-mute: oklch(0.705 0.015 286.067);
-  --vp-c-text-subtle: oklch(0.552 0.016 285.938);
+  --vp-c-text-mute: oklch(0.8 0.015 286.067);
+  --vp-c-text-subtle: oklch(0.7 0.016 285.938);
 
   /* ---- 边框 ---- */
   --vp-c-divider: oklch(1 0 0 / 6%);
@@ -151,9 +150,9 @@
 
   /* ---- 文字 ---- */
   --c-text: oklch(0.985 0 0);
-  --c-text-light: oklch(0.705 0.015 286.067);
-  --c-text-lighter: oklch(0.705 0.015 286.067);
-  --c-text-quote: oklch(0.705 0.015 286.067);
+  --c-text-light: oklch(0.8 0.015 286.067);
+  --c-text-lighter: oklch(0.8 0.015 286.067);
+  --c-text-quote: oklch(0.75 0.015 286.067);
 
   /* ---- 背景 ---- */
   --c-bg: oklch(0.141 0.005 285.823);
@@ -172,7 +171,7 @@
   /* ---- 语义色 ---- */
   --c-link: #60a5fa;
   --c-danger: #f87171;
-
+  --c-warning: #fbbf24;
   /* ---- 阴影系统 ---- */
   --shadow-sm: 0 1px 2px rgb(0 0 0 / 25%);
   --shadow-md: 0 4px 12px rgb(0 0 0 / 35%);

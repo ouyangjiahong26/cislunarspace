@@ -40,5 +40,6 @@ Visonneau 等人开发的多目标优化算法，用于地月态势感知系统�
 
 - [多重打靶法（Multiple Shooting Method）](/glossary/dynamics/differential-correction/)
 - [连续小推力（Continuous Low Thrust）](/glossary/fundamentals/ep/)
+- [变长设计空间（Variable-Size Design Space, VSDS）](/glossary/fundamentals/variable-size-design-space/)
 - 双向链路（Two-Way Link）
 - 惯性坐标系（Inertial Coordinate System）

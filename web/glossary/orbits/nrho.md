@@ -4,7 +4,7 @@ description: 以稳定性界定的晕轨道族子集：近月点低、面外振�
 keywords: 近直线晕轨道, NRHO, Near-Rectilinear Halo Orbit, Gateway, CAPSTONE, 晕轨道, 周期轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-27
 wechatShare:
   title: 近直线晕轨道（Near-Rectilinear Halo Orbit, NRHO）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -37,6 +37,18 @@ related:
     relation: related
   - ref: orbits/weak-stability-boundary-transfer-trajectory
     relation: related
+  - ref: orbits/plsb
+    relation: related
+  - ref: orbits/tcm
+    relation: related
+  - ref: orbits/llo
+    relation: transfer
+  - ref: orbits/indirect-transfer
+    relation: related
+  - ref: orbits/ballistic-lunar-transfer
+    relation: related
+  - ref: orbits/missed-thrust-event
+    relation: related
 ---
 
 # 近直线晕轨道（Near-Rectilinear Halo Orbit, NRHO）
@@ -67,12 +79,12 @@ NRHO 段的稳定指数在 1~1.69 之间，含线性稳定与 mildly unstable �
 ## 应用
 
 - Gateway 与 CAPSTONE：L2 南族 9:2 会合共振 NRHO 是 Gateway 空间站的标称轨道 \cite{zimovan-spreenDynamicalStructuresNearby2022}。CAPSTONE 于 2022 年进入该轨道并在轨运行，验证导航与轨道保持 \cite{JinShouCongJiYuNRHODeYueQiuQuanQiuDingWeiXiTongXingZuoYanJiu2025}。
-- 月球导航星座：以 L1/L2 南北族 NRHO（按近月点半径 2000~16000 km 参数化）构建月球全球定位星座，最优构型为四轨 16 星，极区 GDOP 优于同规模晕轨道星座 \cite{JinShouCongJiYuNRHODeYueQiuQuanQiuDingWeiXiTongXingZuoYanJiu2025}。共振导航星座研究中，L2 北/南族 NRHO（记 L2NH/L2SH，族周期约 1.37~3.42 个时间单位）在近地区、月球区、综合区三个目标区的最优构型 Rank 1/2 中全部出现。综合区最优为 L2NH-L2SH 与 L4/L5 垂直轨道的组合 \cite{heDesignCislunarNavigation2025}。
+- 月球导航星座：以 L1/L2 南北族 NRHO（按近月点半径 2000~16000 km 参数化）构建月球全球定位星座，最优构型为四轨 16 星，极区[几何精度因子（GDOP）](/glossary/navigation/dilution-of-precision/)优于同规模晕轨道星座 \cite{JinShouCongJiYuNRHODeYueQiuQuanQiuDingWeiXiTongXingZuoYanJiu2025}。共振导航星座研究中，L2 北/南族 NRHO（记 L2NH/L2SH，族周期约 1.37~3.42 个时间单位）在近地区、月球区、综合区三个目标区的最优构型 Rank 1/2 中全部出现。综合区最优为 L2NH-L2SH 与 L4/L5 垂直轨道的组合 \cite{heDesignCislunarNavigation2025}。
 - 伴飞与编队：Gateway 周围的准周期不变环面（QPT）可作为 Orion 伴飞的天然有界区域，以模型预测控制在环面上做相位重构 \cite{capannoloModelPredictiveControl2023}。
 
 ## 到达与离开
 
-- NRHOI（入轨机动）：进入 NRHO 的入轨机动。对比两种方案 \cite{kikuchiComparisonTransferTrajectory2024}：间接转移（IDT）的 NRHOI 在真近点角 160° 处施加，含大量非速度方向分量，约 240 m/s。近月点交会法（PRM）在近月点沿速度方向施加，仅约 55 m/s。PRM 先经近月点制动进入长椭圆绕月轨道等待约两周，待轨道面与 NRHO 对齐后一次入轨并直接与 Gateway 交会。
+- NRHOI（入轨机动）：进入 NRHO 的入轨机动。对比两种方案 \cite{kikuchiComparisonTransferTrajectory2024}：[间接转移（IDT）](/glossary/orbits/indirect-transfer/)的 NRHOI 在真近点角 160° 处施加，含大量非速度方向分量，约 240 m/s。近月点交会法（PRM）在近月点沿速度方向施加，仅约 55 m/s。PRM 先经近月点制动进入长椭圆绕月轨道等待约两周，待轨道面与 NRHO 对齐后一次入轨并直接与 Gateway 交会。
 - 地球↔NRHO：IDT 约 5.8 天/593 m/s（含 TLI），PRM 约 18.3 天/545 m/s，WSB 转移 >100 天但仅 60~100 m/s \cite{kikuchiComparisonTransferTrajectory2024}。sGTO↔南族 L2 NRHO 低推力转移把稳定流形当长滑行弧，93 天/1541 m/s 量级 \cite{singhLowthrustTransfersSouthern2021}。
 - NRHO↔DRO：双脉冲转移利用对称性简化搜索，经近月飞掠与 Lyapunov 样轨道可压到 184~248 m/s \cite{wangTransfersNRHOsDROs2021}。借邻域分岔族的流形约 20 天、200 m/s 量级且全程避食 \cite{zimovan-spreenDynamicalStructuresNearby2022}。
 - Gateway↔他处：高保真星历模型下 Gateway（9:2 NRHO）↔低月轨约 36 天、↔LEO 约 144~153 天的双向低推力转移 \cite{pozziOptimalLowthrustOrbit2025}。
@@ -91,8 +103,14 @@ NRHO 段的稳定指数在 1~1.69 之间，含线性稳定与 mildly unstable �
 
 ## 相关概念
 
+- [间接转移（Indirect Transfer）](/glossary/orbits/indirect-transfer/)
+- [动力月球借力飞行（PLSB）](/glossary/orbits/plsb/)
 - [晕轨道（Halo Orbit）](/glossary/orbits/halo-orbit/)
 - [Lissajous 轨道（Lissajous Orbit）](/glossary/orbits/lissajous-orbit/)
 - [远距离逆行轨道（Distant Retrograde Orbit, DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
 - [共振轨道族（Resonant Orbit Family）](/glossary/orbits/resonant-orbit-family/)
 - [弱稳定边界转移轨道（Weak Stability Boundary Transfer Trajectory）](/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
+- [轨迹修正机动（Trajectory Correction Maneuver）](/glossary/orbits/tcm/)
+- [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
+- [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)
+- [推力中断事件（Missed Thrust Event, MTE）](/glossary/orbits/missed-thrust-event/)：低推力螺旋插入 NRHO 时推力中断的影响与恢复

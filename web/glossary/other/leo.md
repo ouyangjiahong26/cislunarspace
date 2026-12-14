@@ -4,7 +4,7 @@ description: 详细解析低地球轨道的定义、高度范围、动力学特�
 keywords: 低地球轨道, LEO, Low Earth Orbit, 停泊轨道, 近地轨道, 地月转移, 航天发射
 author: 天疆说
 date: 2026-04-29
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 低地球轨道（LEO）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,13 @@ twitter:
   description: 详细解析低地球轨道的定义、高度范围及其在地月转移任务中的角色
   image: /logo.png
 permalink: /glossary/other/leo/
+related:
+  - ref: other/geo
+    relation: related
+  - ref: other/meo
+    relation: related
+  - ref: other/heo
+    relation: related
 ---
 
 # 低地球轨道（Low Earth Orbit, LEO）
@@ -78,6 +85,9 @@ LEO 不仅是航天活动的起点，更是地月空间基础设施的关键节�
 - 停泊轨道（Parking Orbit）
 - 转移轨道（Transfer Orbit）
 - 有动力月球借力（PLF）
+- [地球静止轨道（Geostationary Orbit, GEO）](/glossary/other/geo/)
+- [中地球轨道（Medium Earth Orbit, MEO）](/glossary/other/meo/)
+- [高地球轨道（High Earth Orbit, HEO）](/glossary/other/heo/)
 
 ## 参考文献
 

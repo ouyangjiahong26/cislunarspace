@@ -4,7 +4,7 @@ description: 导航、制导与控制，含导航星座、测量体制与自主�
 keywords: 术语词典, 导航技术与系统, navigation
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-10-23
+lastUpdated: 2026-12-09
 permalink: /glossary/navigation/
 wechatShare:
   title: 地月空间术语词典：导航技术与系统
@@ -34,6 +34,7 @@ wechatShare:
 - [地月拉格朗日点导航](/glossary/navigation/libration-point-navigation/)
 - [地月空间卫星导航系统](/glossary/navigation/cislunar-space-satellite-navigation-system/)
 - [地月质心旋转坐标系](/glossary/navigation/earth-moon-barycenter-rotating-frame/)
+- [多普勒测速](/glossary/navigation/doppler-velocity-measurement/)
 - [多解现象](/glossary/navigation/multiple-solutions-phenomenon/)
 - [导航星座](/glossary/navigation/navigation-constellation/)
 - [导航更新间隔](/glossary/navigation/navigation-update-interval/)
@@ -84,3 +85,24 @@ wechatShare:
 - [O-C 残差（OC Residual）](/glossary/navigation/oc-residual/)
 - [极短弧（Very Short Arc）](/glossary/navigation/very-short-arc/)
 - [预测-校正制导](/glossary/navigation/predictor-corrector-guidance/)
+- [被动安全（Passive Safety）](/glossary/navigation/passive-safety/)
+- [六分仪（Sextant）](/glossary/navigation/sextant/)
+- [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
+- [定位导航授时（PNT）](/glossary/navigation/pnt/)
+- [碰撞规避机动（Collision Avoidance Maneuver, CAM）](/glossary/navigation/collision-avoidance-maneuver/)
+- [星地联合定轨（Ground-Space Joint Orbit Determination）](/glossary/navigation/ground-space-joint-orbit-determination/)
+- [甚长基线干涉测量（Very Long Baseline Interferometry）](/glossary/navigation/vlbi/)
+- [轨道改进（Orbit Improvement）](/glossary/navigation/orbit-improvement/)
+- [精度衰减因子（Dilution of Precision, DOP）](/glossary/navigation/dilution-of-precision/)
+- [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
+- [简化动力学法定轨（Reduced-Dynamic Orbit Determination）](/glossary/navigation/reduced-dynamic-orbit-determination/)
+- [运动学法定轨（Kinematic Orbit Determination）](/glossary/navigation/kinematic-orbit-determination/)
+- [太阳参考 LVLH 系（Sun-Referenced LVLH Frame）](/glossary/navigation/sun-referenced-lvlh/)
+- [安全球（Keep-Out Sphere, KOS）](/glossary/navigation/keep-out-sphere/)
+- [自动中止走廊（Automatic Abort Corridor, AAC）](/glossary/navigation/automatic-abort-corridor/)
+- [接近椭球（Approach Ellipsoid, AE）](/glossary/navigation/approach-ellipsoid/)
+- [在轨服务（On-Orbit Servicing, OOS）](/glossary/navigation/on-orbit-servicing/)
+- [透视 n 点位姿求解（Perspective-n-Point, PnP）](/glossary/navigation/pnp/)
+- [事件相机（Event Camera）](/glossary/navigation/event-camera/)
+- [对比度最大化（Contrast Maximization, CMax）](/glossary/navigation/contrast-maximization/)
+- [扭曲事件图像（Image of Warped Events, IWE）](/glossary/navigation/image-of-warped-events/)

@@ -1,5 +1,5 @@
 ---
-title: 异宿轨道转移
+title: 异宿轨道转移（Heteroclinic Orbit Transfer）
 description: 限制性三体问题中的异宿连接、同宿连接及其组合循环：定义、庞加莱截面求交法、调相策略，以及星际高速公路在任务设计中的典型应用。
 keywords: 异宿轨道, 同宿轨道, Heteroclinic, Homoclinic, 异宿连接, 同宿连接, 调相, 星际高速公路, 低能转移
 author: 天疆说
@@ -20,6 +20,14 @@ twitter:
   description: 限制性三体问题中的异宿连接、同宿连接及其组合循环：定义、庞加莱截面求交法、调相策略，以及星际高速公路在任务设计中的典型应用。
   image: /logo.png
 permalink: /glossary/dynamics/heteroclinic-orbit-transfer/
+aliases:
+  - Heteroclinic Orbit
+  - Heteroclinic Connection
+  - 异宿轨道
+  - 异宿连接
+related:
+  - ref: dynamics/space-manifold-dynamics
+    relation: related
 ---
 
 # 异宿轨道转移
@@ -50,7 +58,7 @@ $$\lim_{t\to-\infty}\phi^t(x)\to\mathcal{A},\qquad \lim_{t\to+\infty}\phi^t(x)\t
 3. 在截面上寻找两族曲线交点。
 4. 从交点分别正向、反向积分得到近似异宿轨道，再微分修正。
 
-这种方法把高维的面与面相交问题降为线与线相交，是空间流形动力学方法的核心\cite{renMechanismsNaturalTransport2011}。
+这种方法把高维的面与面相交问题降为线与线相交，是[空间流形动力学](/glossary/dynamics/space-manifold-dynamics/)方法的核心\cite{renMechanismsNaturalTransport2011}。
 
 ## 同宿/异宿调相
 
@@ -81,6 +89,8 @@ $$\lim_{t\to-\infty}\phi^t(x)\to\mathcal{A},\qquad \lim_{t\to+\infty}\phi^t(x)\t
 - [弱稳定边界（WSB）](/glossary/dynamics/wsb/)
 
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
+
+- [空间流形动力学（Space Manifold Dynamics）](/glossary/dynamics/space-manifold-dynamics/)
 
 ## 参考文献
 

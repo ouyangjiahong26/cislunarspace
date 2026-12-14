@@ -4,7 +4,7 @@ description: 利用弱稳定边界（WSB）：稳定绕行的最远距离集合�
 keywords: 弱稳定边界, WSB, Weak Stability Boundary, 弹道捕获, 低能转移, Belbruno
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-11-12
 wechatShare:
   title: 弱稳定边界转移轨道
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -20,6 +20,11 @@ twitter:
   description: 利用弱稳定边界（WSB）：稳定绕行的最远距离集合：构造的低能转移轨道。航天器经月球借力飞抵地球 WSB，以近零机动衔接月球 WSB 上的弹道捕获轨道，比 Hohmann 省约 18%，1991 年由 Hiten 任务首次验证。
   image: /logo.png
 permalink: /glossary/orbits/weak-stability-boundary-transfer-trajectory/
+related:
+  - ref: orbits/indirect-transfer
+    relation: related
+  - ref: orbits/ballistic-lunar-transfer
+    relation: related
 ---
 
 # 弱稳定边界转移轨道
@@ -70,7 +75,9 @@ Hiten（1991 年 10 月到达月球，中途机动实际压到零，首个 WSB/�
 
 ## 相关概念
 
+- [间接转移（Indirect Transfer）](/glossary/orbits/indirect-transfer/)
 - [低能转移（Low-Energy Transfer）](/glossary/orbits/low-energy-transfer/)
 - [弹道捕获（Ballistic Capture）](/glossary/orbits/ballistic-capture/)
 - [Lyapunov 轨道（Lyapunov Orbit）](/glossary/orbits/lyapunov-orbit/)
 - [远距离逆行轨道（Distant Retrograde Orbit, DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
+- [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)

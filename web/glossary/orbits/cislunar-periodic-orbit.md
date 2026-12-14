@@ -4,7 +4,7 @@ description: 地月三体系统中的一类特殊共振轨道，位于地月质�
 keywords: 地月周期轨道, Cislunar Periodic Orbit, , 轨道设计, 转移轨道, 轨道机动
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-12-05
 wechatShare:
   title: 地月周期轨道（Cislunar Periodic Orbit）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -41,3 +41,4 @@ permalink: /glossary/orbits/cislunar-periodic-orbit/
 - [轨道相位（Orbit Phase）](/glossary/orbits/tau/)
 - [平动点轨道编目（Libration Point Orbit Cataloging）](/glossary/orbits/libration-point-periodic-orbit/)
 - 泊松轨道（Parking Orbit）
+- [地月空间（Cislunar Space）](/glossary/fundamentals/cislunar-space/)
