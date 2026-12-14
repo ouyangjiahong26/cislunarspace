@@ -43,7 +43,7 @@ export interface TaxonomyNode {
   /**
    * 适配器专用元数据：
    *   - `meta.href`：external-link 条目的目标地址
-   *   - `meta.description`：portal 条目的用途说明
+   *   - `meta.description`：条目的用途说明
    *   - `meta.collapsible`：sidebar 分组是否可折叠
    *   - `meta.indexLink: true`：sidebar 分组内与索引页同级
    */
