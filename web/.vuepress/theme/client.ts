@@ -12,6 +12,8 @@ import GlossaryDict from './components/GlossaryDict.vue';
 import SubscribeCard from './components/SubscribeCard.vue';
 import PublicationBoard from './components/PublicationBoard.vue';
 import Cr3bpWasmDemo from './components/Cr3bpWasmDemo.vue';
+import PortalHome from './components/PortalHome.vue';
+import PageChrome from './components/PageChrome.vue';
 import type { PageData } from './utils/types';
 import { normalizePageMetadata } from '../utils/page-metadata';
 import { updateOgMeta } from './composables/useOgMeta';
@@ -42,6 +44,8 @@ export default defineClientConfig({
     app.component('PublicationBoard', PublicationBoard);
     app.component('SubscribeCard', SubscribeCard);
     app.component('Cr3bpWasmDemo', Cr3bpWasmDemo);
+    app.component('PortalHome', PortalHome);
+    app.component('PageChrome', PageChrome);
   },
   setup() {
     const router = useRouter();

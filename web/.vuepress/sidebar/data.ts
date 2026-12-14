@@ -176,6 +176,43 @@ export const sidebarSections: SidebarSection[] = [
     ],
   },
 
+  // ── 背景知识 ──
+  {
+    slug: 'background',
+    label: '背景知识',
+    children: [
+      {
+        slug: 'math',
+        label: '数学基础',
+        collapsible: true,
+        children: [
+          { slug: '', label: '数学基础概述' },
+          { slug: 'shooting-method', label: '打靶法与两点边值' },
+          { slug: 'continuation', label: '数值延拓与弧长法' },
+          { slug: 'symplectic-integrator', label: '辛几何积分' },
+        ],
+      },
+      {
+        slug: 'mechanics',
+        label: '天体力学',
+        collapsible: true,
+        children: [
+          { slug: '', label: '天体力学概述' },
+          { slug: 'perturbation', label: '摄动理论' },
+        ],
+      },
+      {
+        slug: 'control',
+        label: '控制与优化',
+        collapsible: true,
+        children: [
+          { slug: '', label: '控制与优化概述' },
+          { slug: 'optimal-control', label: '最优控制理论' },
+        ],
+      },
+    ],
+  },
+
   // ── 资源与工具 ──
   {
     slug: 'resources-tools',

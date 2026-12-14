@@ -1,5 +1,8 @@
 <template>
   <Layout>
+    <template #page-top>
+      <PageChrome />
+    </template>
     <template #page-bottom>
       <CopyPageButton />
       <Footer />
@@ -18,6 +21,7 @@ import Footer from '../components/Footer.vue';
 import PageToc from '../components/PageToc.vue';
 import CopyPageButton from '../components/CopyPageButton.vue';
 import GlobalAiAssistant from '../components/GlobalAiAssistant.vue';
+import PageChrome from '../components/PageChrome.vue';
 import { setupMathCopy, teardownMathCopy } from '../composables/useMathCopy';
 import {
   enhanceContentTables,

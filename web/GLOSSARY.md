@@ -25,6 +25,14 @@
 - `bibliography.ts`：从 `ref.bib` 生成全站参考文献表
 - `publications.ts`：从 `ref.bib` 被正文引用的条目生成文献发表看板数据 `publications.json`（见根 GLOSSARY.md 文献发表看板词条）
 
+### 门户首页（PortalHome）
+
+站点的门户式首页组件，渲染栏目导航条、头条区、精选条目、按 section 与 group 分组的栏目带，以及右侧的学习路径、术语词典分类与工具箱。分组与条目从分类法派生，精选条目是人工维护的推荐列表。
+
+### 页面面包屑（PageChrome）
+
+文章页顶部的栏目路径与最近更新时间。栏目名按路径前缀在分类法的 section 节点中查找，术语词典、参考文献等非章节路径走兜底映射。
+
 ### Intakes
 
 `web/.vuepress/intakes/` 的构建期数据采集：

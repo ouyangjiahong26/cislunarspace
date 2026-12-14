@@ -581,3 +581,670 @@ h6 {
 }
 
 /* ---- 参考文献页面高亮：由 ReferencesList 组件自身样式负责 ---- */
+
+/* ============================================================
+   报媒式结构与排版（参考人民网，配色沿用现有中性色）
+   ============================================================ */
+
+/* ---- 面包屑 ---- */
+.page-chrome {
+  max-width: var(--content-width);
+  margin: 0 auto;
+  padding: 1.1rem clamp(1rem, 2.8vw, 2.5rem) 0;
+  font-size: 0.82rem;
+  color: var(--vp-c-text-subtle);
+}
+
+.page-crumbs {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 0.35rem;
+}
+
+.page-crumbs a {
+  color: var(--vp-c-text-mute);
+  text-decoration: none;
+}
+
+.page-crumbs a:hover {
+  color: var(--vp-c-accent);
+}
+
+.crumb-sep {
+  color: var(--vp-c-border-hard);
+}
+
+.crumb-current {
+  color: var(--vp-c-text-subtle);
+}
+
+/* ---- 标题层级：宋体标题、正文黑体 ---- */
+[vp-content] h1 {
+  font-family: var(--font-serif);
+  font-size: 2.1rem;
+  line-height: 1.4;
+  letter-spacing: 0;
+  margin-top: 0.4rem;
+}
+
+[vp-content] h2 {
+  position: relative;
+  font-family: var(--font-serif);
+  font-size: 1.5rem;
+  line-height: 1.5;
+  border-bottom: none;
+  padding: 0.15rem 0 0.15rem 0.75rem;
+  margin-top: 2.4rem;
+}
+
+[vp-content] h2::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.25em;
+  bottom: 0.25em;
+  width: 4px;
+  background: var(--vp-c-accent);
+  border-radius: 1px;
+}
+
+[vp-content] h3 {
+  font-size: 1.18rem;
+  font-weight: 700;
+  margin-top: 1.9rem;
+}
+
+/* ---- 正文 ---- */
+[vp-content] p {
+  text-align: justify;
+  line-height: 1.95;
+}
+
+[vp-content] ul,
+[vp-content] ol {
+  line-height: 1.9;
+}
+
+/* ---- 表格：报媒式密排 ---- */
+[vp-content] table {
+  border-collapse: collapse;
+  font-size: 0.94rem;
+}
+
+[vp-content] th {
+  background: var(--vp-c-bg-elv);
+  font-weight: 700;
+  color: var(--vp-c-text);
+  border: 1px solid var(--vp-c-border);
+  padding: 0.55rem 0.7rem;
+}
+
+[vp-content] td {
+  border: 1px solid var(--vp-c-border);
+  padding: 0.55rem 0.7rem;
+}
+
+[vp-content] blockquote {
+  border: 1px solid var(--vp-c-border);
+  border-inline-start: 4px solid var(--vp-c-border-hard);
+  background: var(--vp-c-bg-elv);
+}
+
+/* ---- 门户首页：宽版 ---- */
+.vp-theme-container.portal-home {
+  --content-width: min(1180px, 100%);
+}
+
+.portal-home {
+  padding-bottom: 2.5rem;
+}
+
+.portal-home [vp-content] h1,
+.portal-home .ph-title {
+  border-bottom: none;
+  padding-bottom: 0;
+}
+
+.ph-lead {
+  display: grid;
+  grid-template-columns: minmax(0, 1.75fr) minmax(280px, 1fr);
+  gap: 2.5rem;
+  padding: 0.75rem 0 2rem;
+  border-bottom: 2px solid var(--vp-c-border);
+}
+
+.ph-kicker {
+  display: inline-block;
+  margin: 0;
+  padding: 0.15rem 0.6rem;
+  border: 1px solid var(--vp-c-border-hard);
+  border-radius: 0;
+  font-size: 0.78rem;
+  letter-spacing: 0.18em;
+  color: var(--vp-c-text-mute);
+}
+
+.ph-title {
+  font-family: var(--font-serif);
+  font-size: 2.7rem;
+  line-height: 1.3;
+  margin: 0.9rem 0 0.9rem;
+  color: var(--vp-c-text);
+}
+
+.ph-abstract {
+  margin: 0 0 1.2rem;
+  font-size: 1rem;
+  line-height: 1.95;
+  color: var(--vp-c-text-mute);
+  text-align: justify;
+}
+
+.ph-lead-links {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+  border-top: 1px solid var(--vp-c-divider);
+}
+
+.ph-lead-links li {
+  display: flex;
+  align-items: baseline;
+  gap: 0.6rem;
+  padding: 0.62rem 0;
+  border-bottom: 1px dashed var(--vp-c-divider);
+}
+
+.ph-lead-links a {
+  font-family: var(--font-serif);
+  font-size: 1.08rem;
+  font-weight: 700;
+  color: var(--vp-c-text);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.ph-lead-links a:hover {
+  color: var(--vp-c-accent);
+}
+
+.ph-lead-links span {
+  font-size: 0.88rem;
+  color: var(--vp-c-text-subtle);
+}
+
+/* ---- 右侧栏 ---- */
+.ph-rail {
+  display: flex;
+  flex-direction: column;
+  gap: 1.1rem;
+}
+
+.ph-panel {
+  border: 1px solid var(--vp-c-border);
+  background: var(--vp-c-bg);
+}
+
+.ph-panel h2 {
+  margin: 0;
+  padding: 0.55rem 0.85rem;
+  font-family: var(--font-serif);
+  font-size: 1.02rem;
+  font-weight: 700;
+  color: var(--vp-c-text);
+  background: var(--vp-c-bg-elv);
+  border-bottom: 1px solid var(--vp-c-border);
+}
+
+.ph-panel h2::before {
+  display: none;
+}
+
+.ph-steps {
+  list-style: none;
+  margin: 0;
+  padding: 0.5rem 0.85rem;
+  counter-reset: step;
+}
+
+.ph-steps li {
+  padding: 0.42rem 0;
+  font-size: 0.9rem;
+  color: var(--vp-c-text-mute);
+  border-bottom: 1px dashed var(--vp-c-divider);
+}
+
+.ph-steps li:last-child {
+  border-bottom: none;
+}
+
+.ph-step-no {
+  display: inline-block;
+  min-width: 1.9rem;
+  font-family: var(--font-serif);
+  font-weight: 700;
+  color: var(--vp-c-border-hard);
+}
+
+.ph-steps a {
+  color: var(--vp-c-text);
+  font-weight: 600;
+}
+
+.ph-cats {
+  list-style: none;
+  margin: 0;
+  padding: 0.4rem 0.85rem;
+  columns: 2;
+  column-gap: 1rem;
+}
+
+.ph-cats li {
+  padding: 0.32rem 0;
+  font-size: 0.88rem;
+  break-inside: avoid;
+  border-bottom: 1px dashed var(--vp-c-divider);
+}
+
+.ph-cats a {
+  color: var(--vp-c-text-mute);
+}
+
+.ph-cats a:hover {
+  color: var(--vp-c-accent);
+}
+
+/* ---- 栏目带 ---- */
+.ph-band {
+  margin-top: 2.2rem;
+}
+
+.ph-band-head {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 1rem;
+  padding-bottom: 0.4rem;
+  border-bottom: 2px solid var(--vp-c-border);
+}
+
+.ph-band-title {
+  position: relative;
+  margin: 0;
+  padding: 0 0 0 0.75rem;
+  font-family: var(--font-serif);
+  font-size: 1.35rem;
+  font-weight: 700;
+}
+
+.ph-band-title::before {
+  content: '';
+  position: absolute;
+  inset-inline-start: 0;
+  top: 0.2em;
+  bottom: 0.2em;
+  width: 4px;
+  background: var(--vp-c-accent);
+}
+
+.ph-band-title a {
+  color: var(--vp-c-text);
+  text-decoration: none;
+}
+
+.ph-band-title a:hover {
+  color: var(--vp-c-accent);
+}
+
+.ph-more {
+  font-size: 0.82rem;
+  color: var(--vp-c-text-subtle);
+  text-decoration: none;
+  white-space: nowrap;
+}
+
+.ph-more:hover {
+  color: var(--vp-c-accent);
+}
+
+.ph-band-body {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 0.4rem 3rem;
+  padding-top: 0.6rem;
+}
+
+.ph-group {
+  min-width: 0;
+}
+
+.ph-group-title {
+  margin: 0.5rem 0 0.2rem;
+  font-size: 0.92rem;
+  font-weight: 700;
+  color: var(--vp-c-text-mute);
+}
+
+.ph-group-title::after {
+  content: '';
+  display: inline-block;
+  width: 1.4rem;
+  height: 1px;
+  margin-inline-start: 0.5rem;
+  vertical-align: middle;
+  background: var(--vp-c-border);
+}
+
+.ph-entries {
+  list-style: none;
+  margin: 0;
+  padding: 0;
+}
+
+.ph-entries li {
+  padding: 0.34rem 0;
+  border-bottom: 1px dashed var(--vp-c-divider);
+}
+
+.ph-entries a {
+  color: var(--vp-c-text-mute);
+  text-decoration: none;
+}
+
+.ph-entries a:hover {
+  color: var(--vp-c-text);
+  text-decoration: underline;
+}
+
+.ph-about p {
+  margin: 0.7rem 0 0;
+  font-size: 0.9rem;
+  color: var(--vp-c-text-subtle);
+  line-height: 1.85;
+}
+
+/* ---- 门户首页在窄屏改为单列 ---- */
+@media (max-width: 899px) {
+  .ph-lead {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.6rem;
+  }
+
+  .ph-title {
+    font-size: 2.1rem;
+  }
+
+  .ph-band-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+/* ---- 门户版式第二版：主栏与右栏并排，右栏贯穿整页 ---- */
+.ph-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0;
+  border-bottom: 1px solid var(--vp-c-border);
+  margin-bottom: 1.4rem;
+}
+
+.portal-home [vp-content] .ph-nav a {
+  display: inline-block;
+  padding: 0.5rem 0.85rem;
+  color: var(--vp-c-text-mute);
+  border-bottom: none;
+}
+
+.ph-nav a {
+  padding: 0.55rem 1rem;
+  font-size: 0.92rem;
+  color: var(--vp-c-text-mute);
+  text-decoration: none;
+  border-inline-end: 1px solid var(--vp-c-divider);
+}
+
+.ph-nav a:first-child {
+  border-inline-start: 1px solid var(--vp-c-divider);
+}
+
+.portal-home [vp-content] .ph-nav a:hover {
+  color: var(--vp-c-text);
+  background: var(--vp-c-bg-elv);
+  border-bottom: none;
+}
+
+.ph-layout {
+  display: grid;
+  grid-template-columns: minmax(0, 1fr) 300px;
+  gap: 2.5rem;
+  align-items: start;
+}
+
+.ph-main {
+  min-width: 0;
+}
+
+.ph-lead {
+  display: block;
+  padding: 0 0 1.6rem;
+  border-bottom: 2px solid var(--vp-c-border);
+}
+
+.ph-rail {
+  position: sticky;
+  top: calc(var(--navbar-height) + 1rem);
+  align-self: start;
+}
+
+/* 门户内部的链接不受正文链接色影响 */
+.portal-home [vp-content] .ph-lead-links a,
+.portal-home [vp-content] .ph-band-title a,
+.portal-home [vp-content] .ph-more {
+  color: var(--vp-c-text);
+  border-bottom: none;
+}
+
+.portal-home [vp-content] .ph-steps a,
+.portal-home [vp-content] .ph-cats a,
+.portal-home [vp-content] .ph-entries a {
+  color: var(--vp-c-text-mute);
+  border-bottom: none;
+}
+
+.portal-home [vp-content] .ph-steps a:hover,
+.portal-home [vp-content] .ph-cats a:hover,
+.portal-home [vp-content] .ph-entries a:hover,
+.portal-home [vp-content] .ph-lead-links a:hover,
+.portal-home [vp-content] .ph-band-title a:hover,
+.portal-home [vp-content] .ph-more:hover {
+  color: var(--vp-c-accent);
+  border-bottom: none;
+  text-decoration: none;
+}
+
+.portal-home [vp-content] .ph-about a {
+  color: var(--c-link);
+  border-bottom: none;
+}
+
+@media (max-width: 899px) {
+  .ph-layout {
+    grid-template-columns: minmax(0, 1fr);
+    gap: 1.6rem;
+  }
+
+  .ph-rail {
+    position: static;
+  }
+
+  .ph-nav a {
+    padding: 0.45rem 0.7rem;
+    font-size: 0.86rem;
+  }
+}
+
+/* ---- 门户间距与元素微调 ---- */
+.page-meta {
+  margin: 0.35rem 0 0;
+  font-size: 0.8rem;
+  color: var(--vp-c-text-subtle);
+}
+
+.ph-lead {
+  padding-bottom: 1.1rem;
+}
+
+.ph-band {
+  margin-top: 1.6rem;
+}
+
+.ph-panel > .ph-steps,
+.ph-panel > .ph-cats {
+  margin: 0;
+  padding: 0.3rem 0.85rem 0.6rem;
+}
+
+.ph-lead-links li {
+  padding: 0.55rem 0;
+}
+
+@media (max-width: 719px) {
+  .ph-nav {
+    flex-wrap: nowrap;
+    overflow-x: auto;
+    scrollbar-width: none;
+  }
+
+  .ph-nav::-webkit-scrollbar {
+    display: none;
+  }
+
+  .ph-nav a {
+    flex: 0 0 auto;
+    white-space: nowrap;
+  }
+}
+
+/* ---- 精选条目 ---- */
+.ph-pick-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 0.8rem;
+  list-style: none;
+  margin: 0.8rem 0 0;
+  padding: 0;
+}
+
+.ph-pick-grid li a {
+  display: flex;
+  flex-direction: column;
+  gap: 0.35rem;
+  height: 100%;
+  padding: 0.7rem 0.85rem;
+  border: 1px solid var(--vp-c-border);
+  color: var(--vp-c-text);
+  text-decoration: none;
+}
+
+.ph-pick-grid li a:hover {
+  border-color: var(--vp-c-border-hard);
+  background: var(--vp-c-bg-elv);
+}
+
+.ph-pick-kicker {
+  font-size: 0.72rem;
+  letter-spacing: 0.16em;
+  color: var(--vp-c-text-subtle);
+}
+
+.ph-pick-title {
+  font-family: var(--font-serif);
+  font-size: 1rem;
+  font-weight: 700;
+  line-height: 1.5;
+}
+
+.portal-home [vp-content] .ph-pick-grid a {
+  color: var(--vp-c-text);
+  border-bottom: none;
+}
+
+.portal-home [vp-content] .ph-pick-grid a:hover {
+  color: var(--vp-c-text);
+}
+
+@media (max-width: 899px) {
+  .ph-pick-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+  }
+}
+
+@media (max-width: 519px) {
+  .ph-pick-grid {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.ph-band-body {
+  grid-template-columns: repeat(auto-fit, minmax(230px, 1fr));
+}
+
+.ph-group-more {
+  display: inline-block;
+  margin-top: 0.3rem;
+  font-size: 0.82rem;
+  color: var(--vp-c-text-subtle);
+}
+
+.portal-home [vp-content] .ph-group-more {
+  color: var(--vp-c-text-subtle);
+  border-bottom: none;
+}
+
+.portal-home [vp-content] .ph-group-more:hover {
+  color: var(--vp-c-text);
+}
+
+@media (max-width: 899px) {
+  .ph-band-body {
+    grid-template-columns: minmax(0, 1fr);
+  }
+}
+
+.ph-band-body {
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  column-gap: 2rem;
+}
+
+.portal-home [vp-content] .ph-band-title {
+  margin: 0;
+}
+
+.portal-home [vp-content] .ph-group-title {
+  margin: 0.45rem 0 0.15rem;
+}
+
+.portal-home [vp-content] .ph-panel h2 {
+  margin: 0;
+}
+
+/* 主题给标题加的 padding-top 是锚点偏移，改用 scroll-margin-top 承担 */
+[vp-content] h1,
+[vp-content] h2,
+[vp-content] h3,
+[vp-content] h4,
+[vp-content] h5,
+[vp-content] h6 {
+  padding-top: 0;
+  scroll-margin-top: calc(var(--navbar-height) + 1rem);
+}
+
+/* 门户标题不需要锚点留白 */
+.portal-home [vp-content] .ph-title,
+.portal-home [vp-content] .ph-band-title,
+.portal-home [vp-content] .ph-group-title,
+.portal-home [vp-content] .ph-panel h2 {
+  padding-top: 0;
+  scroll-margin-top: 0;
+}
