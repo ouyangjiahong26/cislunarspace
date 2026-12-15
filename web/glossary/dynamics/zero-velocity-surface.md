@@ -4,7 +4,7 @@ description: 圆型限制性三体问题中由雅可比常数决定的等势面 
 keywords: 零速度曲面, Zero-Velocity Surface, ZVS, 零速度曲线, Zero-Velocity Curve, ZVC, Hill 曲线, 雅可比常数, CR3BP, 禁飞区, 平动点, 地月空间
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-12-15
 wechatShare:
   title: 零速度曲面（Zero-Velocity Surface, ZVS）
   desc: Ω = C/2 的等势面。C 降至各 Cᵢ 时在 L₁/L₂/L₃ 处相继开口，界定地月与深空转移通道。
@@ -35,6 +35,10 @@ $$\Omega(x,y,z) = C/2.$$
 它就是 [有效势](/glossary/dynamics/jacobi-integral/) $\Omega$ 的等值面，称作零速度曲面（zero-velocity surface, ZVS）或 Hill 曲面。在会合系的 $xy$ 平面截线称作零速度曲线（zero-velocity curve, ZVC）或 Hill 曲线\cite{szebehelyTheoryOrbitRestricted1967,valladoFundamentalsAstrodynamicsApplications2022}。
 
 零速度意指：航天器若位于此面上，其会合系速度恰好为零，它刚把全部旋转系动能换成了势能。这是航天器在该 C 值下能到达的边界。
+
+![零速度曲线示意图：C 等于 3.18 时 L₁ 处颈口刚好打开，C 等于 3.00 时仅剩 L₄、L₅ 两处禁飞岛](../figures/dynamics/zero-velocity-surface/zero-velocity-curves.svg)
+
+图注：地月系 xy 平面内的零速度曲线（ZVC）。左图 C = 3.18 时 L₁ 颈口刚好打开，地球区与月球区连通而外部仍封闭；右图 C = 3.00 时 L₁、L₂、L₃ 均已开口，只剩 L₄、L₅ 处两个小禁飞岛。来源：本站绘制。
 
 ## 物理意义：可达区与禁飞区
 

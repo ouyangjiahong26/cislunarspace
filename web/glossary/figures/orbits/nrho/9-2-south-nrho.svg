@@ -1,0 +1,42 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" width="800" height="520" role="img" aria-labelledby="fig-title fig-desc">
+  <title id="fig-title">地月 L₂ 南族 9:2 NRHO 示意图</title>
+  <desc id="fig-desc">月球南侧低近月点、远月点很远的细长近直线晕轨道，9:2 月球会合共振，周期约 6.556 天。</desc>
+  <style>
+    .zh { font-family: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 15px; fill: #1f2937; }
+    .small { font-family: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: #1f2937; }
+    .math { font-family: "Times New Roman", "Noto Serif", serif; font-style: italic; font-size: 17px; fill: #1f2937; }
+    .axis { stroke: #1f2937; stroke-width: 1.5; fill: none; }
+    .aux { stroke: #9ca3af; stroke-width: 1.5; fill: none; stroke-dasharray: 6 5; }
+    .orbit { stroke: #2563eb; stroke-width: 2; fill: none; }
+    .moon { fill: #9ca3af; stroke: #1f2937; stroke-width: 1.5; }
+    .dot { fill: #1f2937; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2937"/>
+    </marker>
+    <marker id="parrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect width="800" height="520" fill="#ffffff"/>
+  <line x1="80" y1="320" x2="760" y2="320" class="aux"/>
+  <circle cx="250" cy="320" r="30" class="moon"/>
+  <line x1="170" y1="356" x2="98" y2="356" class="axis" marker-end="url(#arrow)"/>
+  <text x="95" y="380" class="small">指向地球</text>
+  <path d="M 286,368 C 330,336 422,210 422,98 C 422,48 372,44 350,92 C 320,158 276,322 286,368 Z" class="orbit"/>
+  <circle cx="392" cy="160" r="4" class="dot"/>
+  <text x="402" y="153" class="math">L₂</text>
+  <circle cx="286" cy="368" r="4" class="dot"/>
+  <text x="560" y="300" class="small">xy 平面（月球轨道面）</text>
+  <text x="80" y="62" class="zh">地月 L₂ 南族 9:2 NRHO</text>
+  <text x="80" y="170" class="small">轨道细长，接近直线</text>
+  <line x1="216" y1="176" x2="306" y2="180" class="aux" marker-end="url(#arrow)"/>
+  <text x="470" y="70" class="small">远月点半径约 71 230 km</text>
+  <line x1="462" y1="72" x2="428" y2="66" class="aux" marker-end="url(#arrow)"/>
+  <text x="440" y="416" class="small">近月点半径约 3 153 km</text>
+  <text x="440" y="438" class="small">（近月点靠近月球南侧）</text>
+  <line x1="436" y1="420" x2="294" y2="371" class="aux" marker-end="url(#arrow)"/>
+  <text x="400" y="478" text-anchor="middle" class="small">9:2 月球会合共振：每 2 个会合月（约 59 天）运行 9 圈，周期约 6.556 天。</text>
+  <text x="400" y="502" text-anchor="middle" class="small">示意，天体大小与轨道不成比例。</text>
+</svg>

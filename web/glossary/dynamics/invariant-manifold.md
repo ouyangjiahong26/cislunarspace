@@ -4,7 +4,7 @@ description: 圆型限制性三体问题中平动点周期轨道的稳定与不�
 keywords: 不变流形, Invariant Manifold, 稳定流形, 不稳定流形, Stable Manifold, Unstable Manifold, 流形管, 单值矩阵, 低能转移, 平动点轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-12
+lastUpdated: 2026-12-15
 wechatShare:
   title: 不变流形（Invariant Manifold）
   desc: 三体问题中流形管、稳定/不稳定流形与低能转移设计的核心几何工具。
@@ -40,6 +40,10 @@ related:
 ## 定义
 
 在动力系统理论中，不变流形（invariant manifold）是在系统流作用下保持不变的集合：若某时刻状态位于该集合上，则过去与未来所有时刻的状态仍位于其上\cite{koonGenesisTrajectoryHeteroclinic1999}，另见 Gómez 等 2001\cite{gomezInvariantmanifoldsSpatial3body2001}。对圆型限制性三体问题（CR3BP），最常用的不变流形是平动点周期轨道（如 Halo、Lyapunov 轨道）的稳定流形 $W^s$ 与不稳定流形 $W^u$。
+
+![不变流形示意图：周期轨道 Γ 左侧的稳定流形 Wˢ 正向趋近轨道，右侧的不稳定流形 Wᵘ 正向远离轨道](../figures/dynamics/invariant-manifold/halo-invariant-manifold-tubes.svg)
+
+图注：周期轨道 Γ 的稳定流形 Wˢ 上轨道在正向时间趋近 Γ，不稳定流形 Wᵘ 上轨道在反向时间趋近 Γ、正向时间离开；同一流形的全部轨道在相空间中组成流形管。来源：本站绘制。
 
 设周期轨道为 $\Gamma$，其附近状态为 $x$，流映射为 $\phi^t$，则
 

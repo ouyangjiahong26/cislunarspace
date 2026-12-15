@@ -4,7 +4,7 @@ description: 以稳定性界定的晕轨道族子集：近月点低、面外振�
 keywords: 近直线晕轨道, NRHO, Near-Rectilinear Halo Orbit, Gateway, CAPSTONE, 晕轨道, 周期轨道
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-27
+lastUpdated: 2026-12-15
 wechatShare:
   title: 近直线晕轨道（Near-Rectilinear Halo Orbit, NRHO）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -62,6 +62,10 @@ related:
 NRHO 是以稳定性界定的晕轨道族子集：晕轨道族中稳定或近稳定（有界线性和近线性稳定）的区段 \cite{spreenTrajectoryDesignTargeting2021,gaoLowthrustStationkeepingControl2023}。具体地，L2 NRHO 取晕轨道族上第一次与第三次稳定性变化之间的成员，对应近月点半径约 1832~17390 km。L1 NRHO 取第一次与第四次稳定性变化之间，近月点半径约 900~19000 km、周期 8~10 天 \cite{spreenTrajectoryDesignTargeting2021,JinShouCongJiYuNRHODeYueQiuQuanQiuDingWeiXiTongXingZuoYanJiu2025}。
 
 形态上，NRHO 近月点很低、面外振幅很大，轨道细长得接近直线 \cite{singhLowthrustTransfersSouthern2021,gaoLowthrustStationkeepingControl2023}。以 9:2 NRHO 为例，三向振幅 [x, y, z] = [13090, 31925, 73197] km，面外振幅为面内两倍以上 \cite{spreenTrajectoryDesignTargeting2021}（附录 C）。词源可追溯到 Howell & Breakwell 1983 年提出的almost rectilinear halo orbits近似 \cite{spreenTrajectoryDesignTargeting2021}。
+
+![地月 L₂ 南族 9:2 近直线晕轨道示意图：轨道细长，近月点靠近月球南侧，远月点在很远处，周期约 6.556 天](../figures/orbits/nrho/9-2-south-nrho.svg)
+
+图注：地月 L₂ 南族 9:2 月球会合共振近直线晕轨道，轨道细长接近直线，近月点半径约 3 153 km 且靠近月球南侧，远月点半径约 71 230 km，每 2 个会合月运行 9 圈，周期约 6.556 天。来源：本站绘制。
 
 ## 9:2 会合共振成员
 
