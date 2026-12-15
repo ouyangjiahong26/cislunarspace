@@ -3,11 +3,12 @@ title: 航天器局部轨道坐标系（RSW / LVLH / VNC / Hill / Euler-Hill Fra
 description: 以航天器为原点、随其轨道运动而运动的局部直角坐标系：RSW（径向-横向-法向，又称 RTN/LVLH）、NTW、VNC（速度-法向-余法向）、Hill/Euler-Hill 系及其与 Clohessy-Wiltshire 方程的关系，覆盖退化情形、编队相对运动与平动点邻域坐标系的辨析。
 keywords: RSW, RTN, LVLH, NTW, VNC, VNC 坐标系, velocity-normal-conormal, 余法向, 共法向, Hill frame, Euler-Hill frame, 局部轨道坐标系, 相对运动, Clohessy-Wiltshire, 编队飞行, radial-transverse-normal
 aliases:
+  - LVLH frame
   - VNC 坐标系
   - VNC frame
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-12-10
+lastUpdated: 2026-12-15
 wechatShare:
   title: 航天器局部轨道坐标系（RSW/LVLH/VNC/Hill）
   desc: RSW、NTW、VNC 与 Hill/Euler-Hill 局部轨道系的定义与辨析。
