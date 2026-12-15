@@ -57,6 +57,7 @@ wechatShare:
 - [ΔV-TOF帕累托前沿](/glossary/dynamics/v-tof-pareto-front/)
 - [θ-r截面法](/glossary/dynamics/r-section-method/)
 - [三体 Lambert 问题](/glossary/dynamics/three-body-lambert-problem/)
+- [三体线性相对运动方程（3B-LERM）](/glossary/dynamics/3b-lerm/)
 - [三角平动点周期轨道族](/glossary/dynamics/periodic-orbit-family-at-triangular-libration-point/)
 - [三角平动点附近的长周期、短周期与双周期运动](/glossary/dynamics/long-period-motion/)
 - [三角平动点](/glossary/dynamics/l4-l5/)
