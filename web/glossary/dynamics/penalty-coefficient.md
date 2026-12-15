@@ -4,7 +4,7 @@ description: 最优控制性能指标中平衡碰撞概率项和燃料消耗项�
 keywords: 罚系数, Penalty Coefficient, 轨道设计, 最优控制, 动力学建模, 脉冲机动
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-12
+lastUpdated: 2026-12-15
 wechatShare:
   title: 罚系数（Penalty Coefficient）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -22,6 +22,8 @@ twitter:
 permalink: /glossary/dynamics/penalty-coefficient/
 related:
   - ref: navigation/collision-avoidance-maneuver
+    relation: related
+  - ref: dynamics/chance-constraint
     relation: related
 ---
 
@@ -45,3 +47,4 @@ related:
 - [Lyapunov轨道（Lyapunov Orbit）](/glossary/orbits/lyapunov-orbit/)
 - 状态转移矩阵（State Transition Matrix）
 - [碰撞规避机动（Collision Avoidance Maneuver, CAM）](/glossary/navigation/collision-avoidance-maneuver/)
+- [机会约束（Chance Constraint）](/glossary/dynamics/chance-constraint/)
