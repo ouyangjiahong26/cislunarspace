@@ -1,10 +1,10 @@
 ---
 title: 拟晕轨道（Quasi-Halo Orbit）
 description: 围绕晕轨道天平动的准周期平动点轨道，属 Lissajous 型解，像晕轨道一样保持排阻区。在圆型限制性三体问题中可用 Lindstedt-Poincaré 半解析方法计算并延拓到星历模型，为平动点任务提供比周期晕轨道更灵活的设计空间。
-keywords: 拟晕轨道, quasi-halo orbit, 准晕轨道, 晕轨道, Lissajous 轨道, 准周期轨道, 平动点
+keywords: 拟晕轨道, quasi-halo orbit, quasi-halo 轨道, 准晕轨道, 晕轨道, Lissajous 轨道, 准周期轨道, 平动点
 author: 天疆说
 date: 2026-10-01
-lastUpdated: 2026-11-12
+lastUpdated: 2026-12-15
 wechatShare:
   title: 拟晕轨道（Quasi-Halo Orbit）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -22,6 +22,7 @@ twitter:
 permalink: /glossary/orbits/quasi-halo-orbit/
 aliases:
   - quasi-halo orbit
+  - quasi-halo 轨道
   - 拟晕轨道
   - 准晕轨道
   - quasi-halo
