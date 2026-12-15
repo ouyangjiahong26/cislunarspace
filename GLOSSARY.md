@@ -126,6 +126,10 @@ kind 为 `glossary-category` 的 `TaxonomyNode`（今日：`glossary-meta.ts` �
 
 规则：派生工件任何时候都能从内容源重建（任何消费方都不得依赖它在 git 里的存在）。sync-figures 是把图片放进构建输出的唯一通道。
 
+### 页面路径（page path）
+
+站点上由 VuePress 生成的 HTML 页面地址，路径最后一段不带文件扩展名，可带尾斜杠，如 `/ai-chat` 与 `/glossary/dynamics/cr3bp/`。带扩展名的地址是静态资源或生成工件，`/api/ai/` 等前缀是代理接口，不属于页面路径。不存在页面路径的服务端跳转规则见 [ADR 0018](docs/adr/0018-unknown-page-redirect-home.md)。
+
 ### 地月空间（cislunar space）
 
 站点的主题域。主含义取《太空作战概论》经 NUDTpaper 第 1 章引用的概念性口径：地球空间与月球空间重叠的区域，地球空间以地球静止轨道高度（约 35 786 公里）为界分为近地空间与远地空间，月球空间以距月球中心 80 000 公里为界分为近月空间与远月空间。重叠定义不做几何化，两个划分点是文献约定，可定位性由工程对应句（大致从地球静止轨道高度以外延伸到月球以远）承担。入口页与 [ADR-0011](docs/adr/0011-cislunar-space-conceptual-definition.md) 是口径的权威文本。
