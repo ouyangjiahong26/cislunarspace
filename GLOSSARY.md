@@ -60,6 +60,12 @@
 
 _Avoid_: 检索索引、词典 API、glossary 索引
 
+### 词条示意图（Glossary figure）
+
+术语词条正文中解释几何关系、结构或运动特征的解释性矢量图，是内容源的组成部分。文件为 SVG，按词条路径放在 `web/glossary/figures/` 下，正文以 Markdown 图片语法加图注与来源引用，约定见 [ADR-0019](docs/adr/0019-glossary-figures.md)。
+
+_Avoid_: 配图、插图、笼统说 Image 或 figure
+
 ### AI route index（AI 路由索引）
 
 以 `/ai-chat-index.json` 伺服的生成型 AI 问答路线规划工件。按 `ChatIndexCategory` 分组。每个 `ChatIndexCategory` 含一个分组键加若干 `IndexRow`。每个 `IndexRow` 携带一条 AI 检索路径和标题。AI 路由索引只用于路线选择与有效链接约束（它不是完整答案语料，也不是侧边栏树的 Index kind）。

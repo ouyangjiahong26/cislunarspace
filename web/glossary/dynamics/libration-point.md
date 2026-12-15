@@ -4,7 +4,7 @@ description: 详细解析平动点（拉格朗日点）的定义、五个平动�
 keywords: 平动点, 拉格朗日点, Lagrange Point, Libration Point, 共线平动点, 三角平动点, L1, L2, L3, L4, L5, 地月空间
 author: 天疆说
 date: 2026-04-29
-lastUpdated: 2026-04-29
+lastUpdated: 2026-12-15
 wechatShare:
   title: 平动点（Libration Point / Lagrange Point）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -31,6 +31,10 @@ permalink: /glossary/dynamics/libration-point/
 ## 定义
 
 平动点（Libration Point），又称拉格朗日点（Lagrange Point），是圆型限制性三体问题（CR3BP）中的五个特解对应的位置。在质心旋转坐标系中，平动点处的速度和加速度均为零，即航天器在该点所受引力与离心力达到平衡\cite{szebehelyTheoryOrbitRestricted1967}。在惯性坐标系中，平动点绕质心的角速度与两天体绕质心的角速度相等。
+
+![地月系五个平动点示意图：地球与月球连线上的 L₁、L₂、L₃ 与构成等边三角形的 L₄、L₅](../figures/dynamics/libration-point/five-libration-points.svg)
+
+图注：质心旋转坐标系中的五个平动点，L₁、L₂、L₃ 位于两主天体连线上，L₄、L₅ 分别与地球、月球构成等边三角形。来源：本站绘制。
 
 ## 五个平动点
 

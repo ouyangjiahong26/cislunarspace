@@ -1,0 +1,47 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-labelledby="fig-title fig-desc">
+  <title id="fig-title">不变流形示意图</title>
+  <desc id="fig-desc">共线平动点附近周期轨道 Γ 的稳定流形 Wˢ 由左侧正向趋近轨道，不稳定流形 Wᵘ 由右侧正向离开轨道，流形在相空间中组成流形管。</desc>
+  <style>
+    .zh { font-family: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 15px; fill: #1f2937; }
+    .small { font-family: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: #1f2937; }
+    .math { font-family: "Times New Roman", "Noto Serif", serif; font-style: italic; font-size: 17px; fill: #1f2937; }
+    .axis { stroke: #1f2937; stroke-width: 1.7; fill: none; }
+    .aux { stroke: #9ca3af; stroke-width: 1.5; fill: none; stroke-dasharray: 6 5; }
+    .accent { stroke: #2563eb; stroke-width: 1.7; fill: none; }
+    .orbit { stroke: #1f2937; stroke-width: 2; fill: none; }
+    .dot { fill: #1f2937; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2937"/>
+    </marker>
+    <marker id="parrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect width="800" height="480" fill="#ffffff"/>
+  <path d="M 90,120 C 200,120 300,170 360,200" class="axis"/>
+  <path d="M 80,150 C 190,155 290,185 352,212" class="axis"/>
+  <path d="M 70,180 C 180,190 280,200 345,222" class="axis"/>
+  <path d="M 90,360 C 200,360 300,310 360,280" class="axis"/>
+  <path d="M 80,330 C 190,325 290,295 352,268" class="axis"/>
+  <path d="M 70,300 C 180,290 280,280 345,258" class="axis"/>
+  <path d="M 440,200 C 500,170 600,120 710,120" class="accent"/>
+  <path d="M 448,212 C 510,185 610,155 720,150" class="accent"/>
+  <path d="M 455,222 C 520,200 620,190 730,180" class="accent"/>
+  <path d="M 440,280 C 500,310 600,360 710,360" class="accent"/>
+  <path d="M 448,268 C 510,295 610,325 720,330" class="accent"/>
+  <path d="M 455,258 C 520,280 620,290 730,300" class="accent"/>
+  <ellipse cx="400" cy="240" rx="52" ry="92" class="orbit"/>
+  <line x1="222" y1="148" x2="278" y2="163" class="axis" marker-end="url(#arrow)"/>
+  <line x1="528" y1="152" x2="590" y2="141" class="accent" marker-end="url(#parrow)"/>
+  <circle cx="400" cy="240" r="3.5" class="dot"/>
+  <line x1="90" y1="56" x2="132" y2="56" class="axis"/>
+  <text x="142" y="61" class="zh">稳定流形 Wˢ</text>
+  <text x="80" y="82" class="small">t → +∞ 时趋近周期轨道 Γ</text>
+  <line x1="588" y1="56" x2="630" y2="56" class="accent"/>
+  <text x="640" y="61" class="zh">不稳定流形 Wᵘ</text>
+  <text x="720" y="82" text-anchor="end" class="small">t → −∞ 时趋近 Γ，正向时间离开</text>
+  <text x="400" y="385" text-anchor="middle" class="zh">周期轨道 Γ（绕共线平动点 L）</text>
+  <text x="400" y="448" text-anchor="middle" class="small">流形上的轨道在相空间中组成流形管，可用于构造低能转移与捕获轨道。</text>
+</svg>

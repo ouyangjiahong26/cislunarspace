@@ -4,7 +4,7 @@ description: 圆型限制性三体问题的标准参考系：原点在两主天�
 keywords: 会合坐标系, 旋转坐标系, synodic frame, rotating frame, 会合参考系, CR3BP, 地月旋转系, 日地旋转系, 平动点, 质心旋转坐标系
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-12-15
 wechatShare:
   title: 会合坐标系（Synodic Frame / Rotating Frame）
   desc: CR3BP 的标准参考系：原点在质心、随主天体连线同步旋转。
@@ -31,6 +31,10 @@ permalink: /glossary/fundamentals/synodic-frame/
 ## 定义
 
 会合坐标系（synodic frame，又称旋转坐标系 rotating frame、会合参考系）是圆型限制性三体问题（CR3BP）的标准参考系。原点取在两个主天体的公共质心（barycenter），x 轴沿两主天体连线，z 轴沿系统角动量方向（垂直于主天体轨道面），三者构成右手系，整个坐标系以两主天体的公转角速度（即次天体绕主天体的平均运动 $n$）同步旋转 \cite{valladoFundamentalsAstrodynamicsApplications2022} \cite{szebehelyTheoryOrbitRestricted1967}。
+
+![地月会合坐标系示意图：原点位于地月公共质心，x 轴由地球指向月球，z 轴沿角动量方向，坐标系以角速度 n 同步旋转](../figures/fundamentals/synodic-frame/earth-moon-synodic-frame.svg)
+
+图注：地月会合坐标系以地月公共质心为原点，x 轴由较大主天体地球指向较小主天体月球，z 轴沿系统角动量方向，坐标系以平均运动 n 与主天体连线同步旋转。无量纲化后地球与月球固定于 x 轴上的 P₁(−μ, 0, 0) 与 P₂(1−μ, 0, 0)。来源：本站绘制。
 
 旋转的代价是运动方程中多出科氏力项与离心力项。换回的好处是：两个主天体在此系中固定在 x 轴上不动，方程不再显含时间而成为自治系统，这是雅可比常数得以作为守恒量存在的几何根源，五个平动点也成为定常平衡点。平动点位置、零速度曲面、周期与拟周期轨道族、不变流形、庞加莱截面等 CR3BP 的一切动力学结构，都在会合系中表达和可视化。
 

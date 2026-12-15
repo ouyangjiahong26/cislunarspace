@@ -4,7 +4,7 @@ description: 在某一瞬时冻结摄动力后航天器遵循的开普勒椭圆�
 keywords: 吻切轨道根数, Osculating Orbital Elements, 开普勒根数, 平均根数, 拉格朗日行星方程, 高斯行星方程, 摄动理论, 吻切条件, 庞加莱截面, 轨道确定
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-12-12
+lastUpdated: 2026-12-15
 wechatShare:
   title: 吻切轨道根数（Osculating Orbital Elements）
   desc: 瞬时冻结摄动的开普勒根数：包含全部短/长周期变化，代表高精度实时轨迹。
@@ -36,6 +36,10 @@ related:
 ## 定义
 
 吻切轨道根数（osculating orbital elements，又称 osculating elements、吻切根数）是摄动轨道运动中每一时刻对应的瞬时开普勒轨道根数。Osculate 源自拉丁文 osculari（接吻），指该瞬时开普勒椭圆与实际摄动轨迹在当前位置相切 \cite{valladoFundamentalsAstrodynamicsApplications2022}。严格地说：若在时刻 $t$ 突然移除所有摄动力，航天器此后将以当前的位置 $\vec{r}$ 和速度 $\vec{v}$ 沿一个开普勒椭圆运动：这个椭圆就是该瞬时的吻切椭圆，其六个轨道根数即为吻切根数。
+
+![吻切轨道根数示意图：实际摄动轨迹与当前位置处相切的吻切椭圆，以及位置矢量 r 与速度矢量 v](../figures/fundamentals/osculating-orbital-elements/osculating-orbit-geometry.svg)
+
+图注：时刻 t 的吻切椭圆与当前位置处的实际摄动轨迹相切，两者共享同一位置矢量 r 与速度矢量 v。若在此时刻撤去全部摄动力，航天器将沿该开普勒椭圆继续运动。来源：本站绘制。
 
 吻切根数在时间上是变化的：它们包含了长期（secular）、长周期和短周期三类摄动效应，因此代表航天器的高精度瞬时轨迹，适用于实时指向、跟踪和确定等操作 \cite{valladoFundamentalsAstrodynamicsApplications2022}。
 

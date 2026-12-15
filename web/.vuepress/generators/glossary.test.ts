@@ -43,6 +43,26 @@ describe('定义段提取', () => {
   test('没有定义标题时返回空串', () => {
     expect(extractDefinition('## 相空间\n\n内容。\n')).toBe('');
   });
+
+  test('跳过图片行与图注段，不把示意图混入对外定义', () => {
+    const body = [
+      '## 定义',
+      '',
+      '第一句。',
+      '',
+      '![吻切轨道根数示意图：实际摄动轨迹与吻切椭圆](../figures/x/osculating-orbit-geometry.svg)',
+      '',
+      '图注：吻切椭圆与实际轨迹在当前位置相切。',
+      '来源：本站绘制。',
+      '',
+      '第二句。',
+      '',
+      '## 应用价值',
+      '',
+      '不要这段。',
+    ].join('\n');
+    expect(extractDefinition(body)).toBe('第一句。 第二句。');
+  });
 });
 
 describe('引用键与公式清理', () => {
