@@ -1,5 +1,5 @@
 import { describe, expect, it } from 'vitest';
-import { evalFiguresSync, selectAssetSamples } from './verify-dist';
+import { evalFiguresSync, isFigureAsset, selectAssetSamples } from './verify-dist';
 
 // ── selectAssetSamples ──────────────────────────────────────────────────────
 
@@ -102,5 +102,11 @@ describe('evalFiguresSync', () => {
       mdTexts: ['see image.png in the text'],
     });
     expect(r.orphanMissing).toEqual(['figures/dro/image.png']);
+  });
+
+  it('only counts image files as figures and skips generation scripts', () => {
+    expect(isFigureAsset('figures/orbits/nrho/9-2-south-nrho.svg')).toBe(true);
+    expect(isFigureAsset('figures/dro/image.PNG')).toBe(true);
+    expect(isFigureAsset('figures/dynamics/zero-velocity-surface/generate_zvc.py')).toBe(false);
   });
 });

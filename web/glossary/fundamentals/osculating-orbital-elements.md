@@ -39,7 +39,7 @@ related:
 
 ![吻切轨道根数示意图：实际摄动轨迹与当前位置处相切的吻切椭圆，以及位置矢量 r 与速度矢量 v](../figures/fundamentals/osculating-orbital-elements/osculating-orbit-geometry.svg)
 
-图注：时刻 t 的吻切椭圆与当前位置处的实际摄动轨迹相切，两者共享同一位置矢量 r 与速度矢量 v；若在此时刻撤去全部摄动力，航天器将沿该开普勒椭圆继续运动。来源：本站绘制。
+图注：时刻 t 的吻切椭圆与当前位置处的实际摄动轨迹相切，两者共享同一位置矢量 r 与速度矢量 v。若在此时刻撤去全部摄动力，航天器将沿该开普勒椭圆继续运动。来源：本站绘制。
 
 吻切根数在时间上是变化的：它们包含了长期（secular）、长周期和短周期三类摄动效应，因此代表航天器的高精度瞬时轨迹，适用于实时指向、跟踪和确定等操作 \cite{valladoFundamentalsAstrodynamicsApplications2022}。
 

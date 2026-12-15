@@ -68,7 +68,7 @@ def build() -> str:
     pieces = [
         '<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 560" width="800" height="560" role="img" aria-labelledby="fig-title fig-desc">',
         '  <title id="fig-title">零速度曲线示意图</title>',
-        '  <desc id="fig-desc">地月圆型限制性三体问题 xy 平面内的零速度曲线。C 等于 3.18 时 L₁ 处颈口刚好打开，地球区与月球区连通；C 等于 3.00 时 L₁、L₂、L₃ 均已开口，只剩 L₄、L₅ 两处禁飞岛。</desc>',
+        '  <desc id="fig-desc">地月圆型限制性三体问题 xy 平面内的零速度曲线。C 等于 3.18 时 L₁ 处颈口刚好打开，地球区与月球区连通。C 等于 3.00 时 L₁、L₂、L₃ 均已开口，只剩 L₄、L₅ 两处禁飞岛。</desc>',
         '  <style>',
         '    .zh { font-family: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 15px; fill: #1f2937; }',
         '    .small { font-family: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: #1f2937; }',
@@ -126,7 +126,7 @@ def build() -> str:
     pieces.append(f'  <text x="{ix5:.1f}" y="{iy5:.1f}" class="tiny">L₅ 禁飞岛</text>')
     pieces.append(f'  <line x1="{ix5 - 4:.1f}" y1="{iy5 - 4:.1f}" x2="{sx(right, lx5) + 4:.1f}" y2="{sy(ly5) + 3:.1f}" class="aux"/>')
     pieces.append('  <text x="400" y="506" text-anchor="middle" class="small">曲线为 xy 平面内的零速度曲线（ZVC，Ω = C/2），曲线围成的禁飞区（Ω &lt; C/2）内速度虚数。</text>')
-    pieces.append('  <text x="400" y="530" text-anchor="middle" class="small">C 不变时航天器不能穿越零速度曲线；跨越区域需施加 Δv 改变 C。示意，天体大小不成比例。</text>')
+    pieces.append('  <text x="400" y="530" text-anchor="middle" class="small">C 不变时航天器不能穿越零速度曲线。跨越区域需施加 Δv 改变 C。示意，天体大小不成比例。</text>')
     pieces.append('</svg>')
     return "\n".join(pieces) + "\n"
 

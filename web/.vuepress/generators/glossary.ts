@@ -58,16 +58,27 @@ export function splitTitle(title: string): { zh: string; en: string | null } {
 /**
  * 提取正文定义段，压缩为单段文本。
  * 标题接受「## 定义」及其变体（定义与分层、定义与数值等），取不到时返回空串，
- * 由调用方退回 frontmatter description。
+ * 由调用方退回 frontmatter description。定义段内的示意图行与图注段落不计入定义。
  */
 export function extractDefinition(body: string): string {
   const lines = body.split('\n');
   const start = lines.findIndex((line) => /^##\s*定义/.test(line));
   if (start === -1) return '';
   const collected: string[] = [];
+  let inCaption = false;
   for (let i = start + 1; i < lines.length; i += 1) {
-    if (/^## /.test(lines[i])) break;
-    collected.push(lines[i]);
+    const line = lines[i]!;
+    if (/^## /.test(line)) break;
+    if (inCaption) {
+      if (line.trim() === '') inCaption = false;
+      continue;
+    }
+    if (/^\s*!\[[^\]]*\]\([^)]+\)\s*$/.test(line) || /^\s*<img\b/i.test(line)) continue;
+    if (/^\s*图注[：:]/.test(line)) {
+      inCaption = true;
+      continue;
+    }
+    collected.push(line);
   }
   return collected.join(' ').replace(/\s+/g, ' ').trim();
 }

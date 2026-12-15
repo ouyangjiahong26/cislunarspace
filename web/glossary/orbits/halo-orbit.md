@@ -39,9 +39,9 @@ related:
 
 晕轨道是圆型限制性三体问题（CR3BP）中共线平动点（L1、L2、L3）附近的三维周期轨道 \cite{parkerDirectLunarHalo2008}。当平动点附近轨道的面内频率与面外频率相等时，平面 Lyapunov 族分岔出晕轨道族 \cite{gomezDynamicsMissionDesign2001Vol1,alessiLeavingMoonMeans2009}。也可以说晕轨道是 Lissajous 轨迹中两频率相等退化出的周期解 \cite{howellApplicationDynamicalSystems1997}。轨道在 yz 平面上的投影呈环状（halo 之名由此而来），关于 xz 平面对称，每圈两次垂直穿越该平面 \cite{gomezDynamicsMissionDesign2001Vol1,contiDesignHaloOrbit2025}。
 
-![晕轨道南北族示意图：L₂ 附近的北族与南族晕轨道关于 xy 平面互为镜像，单条轨道关于 xz 平面对称并两次穿越 xy 平面](../figures/orbits/halo-orbit/north-south-halo-families.svg)
+![晕轨道南北族示意图（yz 平面投影）：L₂ 附近北族与南族晕轨道关于 xy 平面互为镜像，单条轨道关于 xz 平面对称并每圈两次垂直穿越 xz 平面](../figures/orbits/halo-orbit/north-south-halo-families.svg)
 
-图注：地月旋转系中 L₂ 附近的晕轨道南北两族。远拱点位于 xy 平面以上者为北族（Class I），以下者为南族（Class II），两族关于 xy 平面互为镜像；单条晕轨道关于 xz 平面对称，每圈两次穿越 xy 平面。来源：本站绘制。
+图注：地月旋转系中 L₂ 附近的晕轨道南北两族（yz 平面投影）。单条晕轨道关于 xz 平面对称，每圈两次垂直穿越 xz 平面。远拱点位于 xy 平面以上者为北族（Class I），以下者为南族（Class II），两族关于 xy 平面互为镜像。来源：本站绘制。
 
 ## 南北族与类别
 

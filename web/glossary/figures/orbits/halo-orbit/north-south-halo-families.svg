@@ -1,6 +1,6 @@
 <svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 500" width="800" height="500" role="img" aria-labelledby="fig-title fig-desc">
-  <title id="fig-title">晕轨道南北族示意图</title>
-  <desc id="fig-desc">地月旋转系中 L₂ 附近的北族与南族晕轨道互为镜像，远拱点分别在 xy 平面上下，单条轨道关于 xz 平面对称并两次穿越 xy 平面。</desc>
+  <title id="fig-title">晕轨道南北族示意图（yz 平面投影）</title>
+  <desc id="fig-desc">地月旋转系中 L₂ 附近晕轨道南北两族的 yz 平面投影。单条晕轨道关于 xz 平面对称，每圈两次垂直穿越 xz 平面。远拱点位于 xy 平面以上者为北族，以下者为南族，两族关于 xy 平面互为镜像。</desc>
   <style>
     .zh { font-family: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 15px; fill: #1f2937; }
     .small { font-family: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: #1f2937; }
@@ -10,6 +10,7 @@
     .north { stroke: #1f2937; stroke-width: 2; fill: none; }
     .south { stroke: #2563eb; stroke-width: 2; fill: none; }
     .dot { fill: #1f2937; }
+    .sdot { fill: #2563eb; }
   </style>
   <defs>
     <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
@@ -22,19 +23,27 @@
   <rect width="800" height="500" fill="#ffffff"/>
   <line x1="70" y1="250" x2="725" y2="250" class="axis" marker-end="url(#arrow)"/>
   <line x1="400" y1="455" x2="400" y2="55" class="axis" marker-end="url(#arrow)"/>
-  <text x="740" y="244" class="math">x</text>
+  <text x="740" y="256" class="math">y</text>
   <text x="388" y="46" class="math">z</text>
-  <ellipse cx="415" cy="180" rx="112" ry="105" transform="rotate(18 415 180)" class="north"/>
-  <ellipse cx="415" cy="320" rx="112" ry="105" transform="rotate(-18 415 320)" class="south"/>
+  <text x="560" y="238" class="small">xy 平面（z = 0）</text>
+  <text x="412" y="76" class="small">xz 平面（y = 0）</text>
+  <ellipse cx="400" cy="220" rx="100" ry="75" class="north"/>
+  <ellipse cx="400" cy="280" rx="100" ry="75" class="south"/>
+  <circle cx="400" cy="145" r="3.5" class="dot"/>
+  <circle cx="400" cy="295" r="3.5" class="dot"/>
+  <circle cx="400" cy="205" r="3.5" class="sdot"/>
+  <circle cx="400" cy="355" r="3.5" class="sdot"/>
   <circle cx="400" cy="250" r="4.5" class="dot"/>
-  <text x="409" y="278" class="math">L₂</text>
-  <text x="590" y="238" class="small">xy 平面（z = 0）</text>
-  <text x="80" y="98" class="zh">北族</text>
-  <text x="80" y="120" class="small">远拱点在 xy 平面以上</text>
-  <line x1="196" y1="112" x2="296" y2="152" class="aux" marker-end="url(#arrow)"/>
+  <text x="412" y="270" class="math">L₂</text>
+  <text x="70" y="100" class="zh">北族</text>
+  <text x="70" y="122" class="small">远拱点位于 xy 平面以上</text>
+  <line x1="192" y1="116" x2="326" y2="170" class="aux" marker-end="url(#arrow)"/>
   <line x1="70" y1="364" x2="112" y2="364" class="south"/>
   <text x="122" y="370" class="zh">南族</text>
-  <text x="80" y="396" class="small">与北族关于 xy 平面互为镜像</text>
-  <line x1="196" y1="380" x2="312" y2="358" class="aux" marker-end="url(#parrow)"/>
-  <text x="400" y="475" text-anchor="middle" class="small">单条晕轨道关于 xz 平面对称，每圈两次穿越 xy 平面；示意，不成比例。</text>
+  <text x="70" y="398" class="small">与北族关于 xy 平面互为镜像</text>
+  <line x1="196" y1="388" x2="322" y2="332" class="aux" marker-end="url(#parrow)"/>
+  <text x="730" y="100" text-anchor="end" class="small">每条轨道关于 xz 平面对称</text>
+  <text x="730" y="122" text-anchor="end" class="small">每圈两次垂直穿越 xz 平面</text>
+  <line x1="555" y1="112" x2="408" y2="146" class="aux" marker-end="url(#arrow)"/>
+  <text x="400" y="475" text-anchor="middle" class="small">yz 平面投影示意，两族关于 xy 平面互为镜像，不成比例。</text>
 </svg>

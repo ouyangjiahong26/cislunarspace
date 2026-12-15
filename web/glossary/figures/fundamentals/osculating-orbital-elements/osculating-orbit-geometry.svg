@@ -33,5 +33,5 @@
   <line x1="535" y1="68" x2="496" y2="113" class="aux" marker-end="url(#arrow)"/>
   <text x="610" y="305" class="zh">实际摄动轨迹</text>
   <line x1="606" y1="292" x2="585" y2="228" class="aux" marker-end="url(#arrow)"/>
-  <text x="400" y="468" text-anchor="middle" class="small">撤去摄动力后，航天器从当前状态沿吻切椭圆运动；实际轨迹与该椭圆在当前位置相切。</text>
+  <text x="400" y="468" text-anchor="middle" class="small">撤去摄动力后，航天器从当前状态沿吻切椭圆运动。实际轨迹与该椭圆在当前位置相切。</text>
 </svg>

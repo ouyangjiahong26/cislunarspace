@@ -335,8 +335,15 @@ export interface FigureInput {
   hash: string;
 }
 
+export const FIGURE_EXTENSIONS = ['.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg'];
+
+/** 判断路径是否为需要同步进 dist 的图片文件，跳过同目录的生成脚本。 */
+export function isFigureAsset(filePath: string): boolean {
+  return FIGURE_EXTENSIONS.includes(path.extname(filePath).toLowerCase());
+}
+
 export interface FiguresInput {
-  /** All files under the source figures/ directories. */
+  /** All image files under the source figures/ directories. */
   figures: FigureInput[];
   /** All image files in dist, hashed. */
   distHashes: ReadonlyArray<{ rel: string; hash: string }>;
@@ -487,15 +494,17 @@ function verifyCurrent(distRoot: string): void {
     };
     for (const fdir of figuresDirs) {
       for (const srcFile of collectFiles(fdir)) {
+        if (!isFigureAsset(srcFile)) continue;
         figureFiles.push({ rel: path.relative(srcRoot, srcFile), abs: srcFile });
       }
     }
   }
   const { present, referencedMissing, orphanMissing } = evalFiguresSync({
     figures: figureFiles.map(({ rel, abs }) => ({ rel, hash: hashFile(abs) })),
-    distHashes: listFiles(distRoot, ['.png', '.jpg', '.jpeg', '.gif', '.webp', '.svg']).map(
-      (abs) => ({ rel: path.relative(distRoot, abs), hash: hashFile(abs) }),
-    ),
+    distHashes: listFiles(distRoot, FIGURE_EXTENSIONS).map((abs) => ({
+      rel: path.relative(distRoot, abs),
+      hash: hashFile(abs),
+    })),
     mdTexts: walkSiteMarkdown(webDir).map((f) => f.content),
   });
   record({
