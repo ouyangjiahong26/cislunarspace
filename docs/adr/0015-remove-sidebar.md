@@ -4,6 +4,8 @@
 日期：2026-12-14
 关联：web/.vuepress/theme/、web/.vuepress/sidebar/、[ADR 0001](0001-unified-taxonomy-module.md)、[ADR 0002](0002-organize-vuepress-support-code-by-responsibility.md)
 
+后续改版的栏目内导航要求见 [ADR 0017](0017-redesign-site-navigation-and-reading.md)。
+
 ## 背景
 
 站点一直用左侧侧边栏承载章节树、词典分类与全站导览：主题覆写 `@theme/VPSidebar.vue`，`Layout.vue` 里挂侧栏开关，`index.scss` 有一整套侧栏样式与级联动画，`config.ts` 通过 `buildSidebarConfigs()` 把路由映射到树形配置。维护者不需要这套导航，侧栏还占掉正文宽度，移动端要额外处理抽屉与遮罩。
