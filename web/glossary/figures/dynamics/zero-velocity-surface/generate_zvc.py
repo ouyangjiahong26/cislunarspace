@@ -3,7 +3,7 @@
 
 Plots the xy-plane zero-velocity curves (Omega = C/2) of the Earth-Moon
 CR3BP for C = 3.18 and C = 3.00, using marching-squares contours via
-matplotlib and embedding them in an SVG that follows ADR 0018.
+matplotlib and embedding them in an SVG that follows ADR 0019.
 """
 import matplotlib
 

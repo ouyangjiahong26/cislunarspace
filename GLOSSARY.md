@@ -62,7 +62,7 @@ _Avoid_: 检索索引、词典 API、glossary 索引
 
 ### 词条示意图（Glossary figure）
 
-术语词条正文中解释几何关系、结构或运动特征的解释性矢量图，是内容源的组成部分。文件为 SVG，按词条路径放在 `web/glossary/figures/` 下，正文以 Markdown 图片语法加图注与来源引用，约定见 [ADR-0018](docs/adr/0018-glossary-figures.md)。
+术语词条正文中解释几何关系、结构或运动特征的解释性矢量图，是内容源的组成部分。文件为 SVG，按词条路径放在 `web/glossary/figures/` 下，正文以 Markdown 图片语法加图注与来源引用，约定见 [ADR-0019](docs/adr/0019-glossary-figures.md)。
 
 _Avoid_: 配图、插图、笼统说 Image 或 figure
 
