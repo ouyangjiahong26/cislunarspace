@@ -4,6 +4,8 @@
 日期：2026-12-14
 关联：[ADR 0001](0001-unified-taxonomy-module.md)、web/README.md、web/.vuepress/theme/components/PortalHome.vue、web/.vuepress/theme/components/PageChrome.vue
 
+后续改版重新评估报媒版式，目标见 [ADR 0017](0017-redesign-site-navigation-and-reading.md)。
+
 ## 背景
 
 站点原先的首页是单列落地页，只列学习主线与查阅入口，文章页的标题层级与信息密度也偏弱。栏目之间缺少并列的入口，读者要从导航逐层往下点。维护者希望参考人民网的门户结构重做前端：报头下一条栏目导航，头条区加右栏，栏目按块并列，列表密排，文章页有面包屑与清晰的标题层级。
