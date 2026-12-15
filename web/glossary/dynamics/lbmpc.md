@@ -4,7 +4,7 @@ description: 在模型预测控制的滚动优化中加入基于辅助控制律�
 keywords: 李雅普诺夫模型预测控制, LBMPC, Lyapunov-based model predictive control, 收缩约束, 辅助控制律, 递归可行性, 轨道保持
 author: 天疆说
 date: 2026-11-06
-lastUpdated: 2026-11-06
+lastUpdated: 2026-12-15
 wechatShare:
   title: 李雅普诺夫模型预测控制（Lyapunov-Based Model Predictive Control）
   desc: 收缩约束、辅助控制律、递归可行性与稳定性，以及 Halo 轨道保持与航天器集群中的应用。
@@ -34,6 +34,8 @@ related:
   - ref: dynamics/linear-quadratic-optimal-control
     relation: related
   - ref: orbits/stationkeeping
+    relation: related
+  - ref: dynamics/chance-constraint
     relation: related
 ---
 
@@ -153,3 +155,4 @@ $$
 - [李雅普诺夫稳定性（Lyapunov Stability）](/glossary/dynamics/lyapunov-stability/)
 - [线性二次型最优控制与 Riccati 方程（LQR and Riccati Equation）](/glossary/dynamics/linear-quadratic-optimal-control/)
 - [轨道保持（Stationkeeping）](/glossary/orbits/stationkeeping/)
+- [机会约束（Chance Constraint）](/glossary/dynamics/chance-constraint/)

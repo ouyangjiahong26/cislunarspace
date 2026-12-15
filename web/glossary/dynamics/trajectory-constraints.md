@@ -4,7 +4,7 @@ description: 航天器轨道优化问题中约束的统一框架：终端/边界
 keywords: 轨道优化约束, trajectory constraints, 终端约束, 边界约束, 路径约束, 状态约束, 事件约束, 日食规避, 约束松弛, 多圈Lambert, 最优控制, 地月转移
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-12-15
 wechatShare:
   title: 轨道优化中的约束（Trajectory Constraints）
   desc: 终端/路径/状态/事件四类约束的数学结构与地月空间典型实例。
@@ -117,3 +117,4 @@ $$\boldsymbol{\Delta}_{\text{prop}} = \frac{T_{\max}}{m}\,\delta\,\bar{\delta}_e
 - [低能转移](/glossary/dynamics/low-energy-transfer/)
 - [三体 Lambert 问题](/glossary/dynamics/three-body-lambert-problem/)
 - [轨道保持（Station-Keeping）](/glossary/dynamics/station-keeping/)
+- [机会约束（Chance Constraint）](/glossary/dynamics/chance-constraint/)
