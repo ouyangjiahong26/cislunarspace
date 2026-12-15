@@ -1,7 +1,7 @@
 ---
 title: 希尔-克洛塞-威尔特希尔方程（Clohessy-Wiltshire Equations）
 description: 目标航天器位于圆参考轨道时描述追踪航天器相对运动的线性化方程，参考系取目标为原点、x 轴沿径向、z 轴沿轨道角动量、y 轴沿轨道切向，是交会对接相对运动分析与连续推力相对轨道设计的基础。
-keywords: 希尔-克洛塞-威尔特希尔方程, Clohessy-Wiltshire Equations, CW 方程, HCW 方程, Hill-Clohessy-Wiltshire, Hill's equations, 希尔方程, 相对运动, 交会对接, 线性化方程, 编队飞行
+keywords: 希尔-克洛塞-威尔特希尔方程, Clohessy-Wiltshire Equations, Clohessy–Wiltshire–Hill model, Clohessy-Wiltshire-Hill model, Clohessy-Wiltshire-Hill equations, CWH model, CWH 方程, CWH 模型, CW 方程, HCW 方程, Hill-Clohessy-Wiltshire, Hill's equations, 希尔方程, 相对运动, 交会对接, 线性化方程, 编队飞行
 aliases:
   - Clohessy-Wiltshire Equations
   - Clohessy-Wiltshire equations
@@ -11,12 +11,20 @@ aliases:
   - HCW 方程
   - Hill-Clohessy-Wiltshire equations
   - Hill–Clohessy–Wiltshire equations
+  - Clohessy–Wiltshire–Hill model
+  - Clohessy-Wiltshire-Hill model
+  - Clohessy–Wiltshire–Hill equations
+  - Clohessy-Wiltshire-Hill equations
+  - CWH model
+  - CWH equations
+  - CWH 方程
+  - CWH 模型
   - Hill's equations
   - 希尔方程
   - 希尔-克洛塞-威尔特希尔方程
 author: 天疆说
 date: 2026-12-10
-lastUpdated: 2026-12-12
+lastUpdated: 2026-12-15
 wechatShare:
   title: 希尔-克洛塞-威尔特希尔方程（Clohessy-Wiltshire Equations）
   desc: 圆参考轨道相对运动的线性化方程，交会对接分析的基础。
