@@ -6,6 +6,8 @@
 - Supersedes: 无
 - Superseded by: 无
 
+后续变更：[ADR 0018](0018-unknown-page-redirect-home.md) 把不存在的页面路径改为服务端跳转首页，本 ADR 中旧新闻 URL 直接 404 的约定不再适用，新闻模块的删除范围不变。
+
 ## Context
 
 Space News（航天动态）是站点最大的内容模块：zh 侧 675 篇文章约 240 MB、en 镜像 29 MB，由每小时运行的自动管线产出（搜索 到 筛选 再到 AI 写稿 再到 提交 再到 部署），配套 admin 管理面板、SpaceNewsHome/Archive/Article/Sidebar 组件、taxonomy 的 news-category 体系（15 个分类节点）、AI 路由索引与语境料中的新闻条目、月分片并行构建（sharded-build）与图片双拷（sync-figures）。

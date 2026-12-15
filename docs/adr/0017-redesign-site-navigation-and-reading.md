@@ -2,7 +2,9 @@
 
 状态：已接受
 日期：2026-12-14
-关联：GitHub issue #165、[ADR 0001](0001-unified-taxonomy-module.md)、[ADR 0009](0009-glossary-artifact-as-public-contract.md)、[ADR 0015](0015-remove-sidebar.md)、[ADR 0016](0016-portal-home-layout.md)
+关联：GitHub issue #165、[ADR 0001](0001-unified-taxonomy-module.md)、[ADR 0009](0009-glossary-artifact-as-public-contract.md)、[ADR 0015](0015-remove-sidebar.md)、[ADR 0016](0016-portal-home-layout.md)、[ADR 0018](0018-unknown-page-redirect-home.md)
+
+不存在页面路径的服务端跳转规则见 [ADR 0018](0018-unknown-page-redirect-home.md)，本 ADR 中旧网址兼容不作为验收条件的判断保持不变。
 
 ## 背景
 
