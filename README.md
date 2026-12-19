@@ -14,7 +14,7 @@
 
 本站面向希望系统了解该领域的学生、研究人员与工程人员。内容从空间范围与环境特征讲起，逐步进入轨道族、转移设计与工程实践，并提供术语、数据与算法工具供查阅。
 
-运行形态方面，本项目以开源仓库维护 cislunarspace.cn 主站：知识库内容与站点代码都在这个仓库，构建在 GitHub Actions 上完成，产物经 `scripts/deploy.sh` 发布到维护者自建的主机（SSH 别名 jump），服务器只提供静态文件服务，不做构建。
+本项目以开源仓库维护 cislunarspace.cn 主站，知识库内容与站点代码都在这个仓库。
 
 ## 内容组织
 
@@ -40,11 +40,11 @@
 | --- | --- |
 | [`web/`](web/) | VuePress 站点、主题、构建脚本与知识库内容 |
 | [`.github/`](.github/) | issue 与 PR 模板、GitHub Actions 流水线 |
-| [`admin/`](admin/) | 本地内容管理器，不参与线上部署 |
+| [`admin/`](admin/) | 本地内容管理器 |
 | [`docs/`](docs/) | 架构决策、内部协作约定与审计记录 |
-| [`scripts/`](scripts/) | 部署与内容校验脚本 |
+| [`scripts/`](scripts/) | 内容校验与维护脚本 |
 
-本地开发、检查与部署命令见[开发指南](docs/internal/develop.md)。领域词汇与分类法约定见 [`GLOSSARY.md`](GLOSSARY.md)，架构决策见 [`docs/adr/`](docs/adr/)。
+本地开发与检查命令见[开发指南](docs/internal/develop.md)。领域词汇与分类法约定见 [`GLOSSARY.md`](GLOSSARY.md)，架构决策见 [`docs/adr/`](docs/adr/)。
 
 ## 参与贡献
 
