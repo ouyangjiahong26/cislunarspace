@@ -30,7 +30,7 @@ permalink: /resources-tools/e2m2e/
 
 ### 任务入口
 
-公开入口按任务与能力并列组织。轨道设计用 `design_orbit`，星历传播用 `orbit_propagation`，轨道保持用 `control_orbit`，时空转换用 `TimeFrameSystem`，轨道库用 `Catalog`，参数取值查询用 `valid_ranges`。`design_orbit` 以 `kind` 区分单轨设计、轨道族延拓、参数扫描、转移设计、拟 DRO 设计与分支延拓、相对运动设计六类任务。
+公开入口按任务与能力并列组织。轨道设计用 `design_orbit`，星历传播用 `orbit_propagation`，轨道保持用 `control_orbit`，时空转换用 `TimeFrameSystem`，轨道库用 `Catalog`，参数取值查询用 `valid_ranges`。`design_orbit` 以 `kind` 区分单轨设计、轨道族延拓、参数扫描、转移设计、拟 DRO 单条设计、拟 DRO 分支延拓、相对运动设计七类任务。
 
 四种调用入口共用同一份工具清单与请求模型。工具清单由 `tool_inventory(default_tool_providers())` 生成，CLI 帮助与 MCP schema 都从请求模型派生。
 
@@ -45,8 +45,8 @@ permalink: /resources-tools/e2m2e/
 
 - 动力学模型：CR3BP、含太阳解析摄动的 BCR4BP、EPPR 星历脉动旋转系、星历 N 体。5.13.0 在算法层新增椭圆限制性三体系统 ERTBP 与拟双圆限制性四体系统 QBCP。
 - 积分与传播：Rust 积分器扩展、状态转移矩阵传播、事件检测、高精度星历外推。
-- 力模型：点质量引力、第三体引力与间接项、球谐重力场与固体潮、指数大气与 NRLMSISE00 大气阻力、炮弹模型与 ECOM 9 系数光压、圆锥阴影、有限推力与连续小推力、相对论修正。5.13.0 为固体潮增加可选的耗散分量。
-- 输出约定：公开接口使用 km、km/s、秒与 UTC，设计响应给出统一状态三元组、GCRS 初始状态、会合系与 GCRS 标称星历。
+- 力模型：点质量引力、第三体引力与间接项、球谐重力场与固体潮、指数大气、NRLMSISE00 大气阻力、炮弹模型、ECOM 9 系数光压、圆锥阴影、有限推力、连续小推力、相对论修正。5.13.0 为固体潮增加可选的耗散分量。
+- 输出约定：公开接口使用 km、km/s、秒、UTC，设计响应给出统一状态三元组、GCRS 初始状态、会合系与 GCRS 标称星历。
 
 ### 转移设计
 
@@ -62,7 +62,7 @@ permalink: /resources-tools/e2m2e/
 
 ### 轨道保持
 
-`control_orbit` 基于标称星历做蒙特卡洛保持仿真，支持目标点宽松、目标点严格、特征点三种控制律，以及叠加角动量管理的对应模式。输入可以引用轨道库记录或直接给星历，输出逐次机动、总速度增量统计与受控星历。
+`control_orbit` 基于标称星历做蒙特卡洛保持仿真，支持目标点宽松、目标点严格、特征点三种控制律，以及叠加角动量管理的对应模式。输入可以引用轨道库记录或直接给星历，输出逐次机动、总速度增量统计、受控星历。
 
 ### 时空坐标转换
 

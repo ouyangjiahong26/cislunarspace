@@ -2,7 +2,7 @@
 permalink: /resources-tools/
 title: 地月空间资源与工具
 description: 仿真软件、核心算法库、数据资源与计算平台索引。
-lastUpdated: 2026-10-17
+lastUpdated: 2026-12-19
 wechatShare:
   title: 地月空间资源与工具
   desc: 数据、代码库与数据集索引。
