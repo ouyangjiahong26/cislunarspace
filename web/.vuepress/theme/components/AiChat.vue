@@ -432,7 +432,7 @@
 </template>
 
 <script setup lang="ts">
-import { onBeforeUnmount, onMounted, ref, watch } from 'vue';
+import { onBeforeUnmount, onMounted, ref } from 'vue';
 import { useRouter } from 'vue-router';
 import { withBase } from '@vuepress/client';
 import { useChatSurface } from './composables/useChatSurface';
