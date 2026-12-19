@@ -21,7 +21,7 @@
       <circle cx="11" cy="11" r="8" />
       <path d="m21 21-4.35-4.35" />
     </svg>
-    <span class="site-search-label">搜索</span>
+    <span class="site-search-label">搜索地月空间入门指南</span>
     <kbd>/</kbd>
   </button>
 
@@ -113,8 +113,8 @@
         </ul>
 
         <footer class="site-search-footer">
-          <span>↑ ↓ 选择</span>
-          <span>Enter 打开</span>
+          <span>上下键选择</span>
+          <span>回车打开</span>
           <span>Esc 关闭</span>
         </footer>
       </section>
@@ -235,47 +235,6 @@ onBeforeUnmount(() => {
 </script>
 
 <style scoped>
-.site-search-trigger {
-  display: inline-flex;
-  align-items: center;
-  gap: 0.35rem;
-  height: 2rem;
-  margin-inline-start: 0.6rem;
-  padding: 0 0.55rem;
-  border: 1px solid var(--vp-c-border);
-  border-radius: var(--radius-md);
-  background: var(--vp-c-bg-alt);
-  color: var(--vp-c-text-mute);
-  font: inherit;
-  font-size: 0.82rem;
-  line-height: 1;
-  cursor: pointer;
-  transition:
-    color 0.2s var(--ease-smooth),
-    border-color 0.2s var(--ease-smooth),
-    background-color 0.2s var(--ease-smooth);
-}
-
-.site-search-trigger:hover {
-  color: var(--vp-c-text);
-  border-color: var(--vp-c-border-hard);
-  background: var(--vp-c-bg-elv);
-}
-
-.site-search-trigger:focus-visible {
-  outline: 2px solid var(--vp-c-accent);
-  outline-offset: 2px;
-}
-
-.site-search-trigger kbd {
-  padding: 0.1rem 0.3rem;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 4px;
-  color: var(--vp-c-text-subtle);
-  font-family: inherit;
-  font-size: 0.72rem;
-}
-
 .site-search-overlay {
   position: fixed;
   inset: 0;
@@ -283,9 +242,8 @@ onBeforeUnmount(() => {
   display: flex;
   align-items: flex-start;
   justify-content: center;
-  padding: 8vh 1rem 1rem;
-  background: rgb(0 0 0 / 42%);
-  backdrop-filter: blur(4px);
+  padding: 10vh 16px 16px;
+  background: var(--backdrop);
 }
 
 .site-search-dialog {
@@ -296,59 +254,87 @@ onBeforeUnmount(() => {
   overflow: hidden;
   border: 1px solid var(--vp-c-border);
   border-radius: var(--radius-xl);
-  background: var(--vp-c-bg);
+  background: var(--vp-c-bg-alt);
   color: var(--vp-c-text);
-  box-shadow: var(--shadow-xl);
+  box-shadow: var(--shadow-lg);
 }
 
 .site-search-header {
   display: flex;
   align-items: flex-start;
   justify-content: space-between;
-  gap: 1rem;
-  padding: 1rem 1.1rem 0.7rem;
-  border-bottom: 1px solid var(--vp-c-divider);
+  gap: 12px;
+  padding: 12px 16px 10px;
+  border-bottom: 1px solid var(--vp-c-border);
 }
 
 .site-search-kicker {
   margin: 0;
   color: var(--vp-c-text-subtle);
-  font-size: 0.76rem;
+  font-size: 11px;
+  line-height: 1.4;
 }
 
 .site-search-header h2 {
-  margin: 0.2rem 0 0;
-  font-size: 1.05rem;
+  margin: 2px 0 0;
+  color: var(--vp-c-text);
+  font-size: 14px;
+  font-weight: 600;
+  line-height: 1.4;
 }
 
 .site-search-close {
-  border: none;
-  background: transparent;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  height: 28px;
+  padding: 0 10px;
+  border: 1px solid var(--vp-c-border);
+  border-radius: var(--radius-md);
+  background: var(--vp-c-bg);
   color: var(--vp-c-text-mute);
-  font: inherit;
-  font-size: 0.82rem;
+  font-family: inherit;
+  font-size: 12px;
+  line-height: 1;
   cursor: pointer;
+  transition:
+    background-color 0.15s,
+    color 0.15s,
+    border-color 0.15s;
 }
 
 .site-search-close:hover {
+  border-color: var(--vp-c-border-hard);
+  background: var(--vp-c-bg-elv);
   color: var(--vp-c-text);
+}
+
+.site-search-close:focus-visible {
+  outline: 2px solid var(--c-ring);
+  outline-offset: 2px;
 }
 
 .site-search-field {
   display: flex;
   align-items: center;
-  gap: 0.65rem;
-  margin: 0.9rem 1rem 0.5rem;
-  padding: 0.65rem 0.85rem;
-  border: 1px solid var(--vp-c-border-hard);
-  border-radius: var(--radius-lg);
-  background: var(--vp-c-bg-alt);
-  color: var(--vp-c-text-mute);
+  gap: 8px;
+  height: 34px;
+  margin: 10px 12px 6px;
+  padding: 0 10px;
+  border: 1px solid var(--vp-c-border);
+  border-radius: var(--radius-md);
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-subtle);
 }
 
 .site-search-field:focus-within {
-  border-color: var(--vp-c-accent);
-  box-shadow: 0 0 0 2px var(--vp-c-accent-soft);
+  border-color: var(--c-ring);
+}
+
+.site-search-field svg {
+  flex: none;
+  width: 16px;
+  height: 16px;
 }
 
 .site-search-field input {
@@ -358,85 +344,91 @@ onBeforeUnmount(() => {
   background: transparent;
   color: var(--vp-c-text);
   font: inherit;
-  font-size: 1rem;
+  font-size: 13px;
+  line-height: 1;
+}
+
+.site-search-field input::placeholder {
+  color: var(--vp-c-text-subtle);
 }
 
 .site-search-state {
   margin: 0;
-  padding: 1rem 1.1rem 1.4rem;
-  color: var(--vp-c-text-mute);
-  font-size: 0.9rem;
+  padding: 14px 16px 18px;
+  color: var(--vp-c-text-subtle);
+  font-size: 13px;
+  line-height: 1.6;
 }
 
 .site-search-results {
   list-style: none;
   margin: 0;
-  padding: 0.4rem;
+  padding: 4px;
   overflow-y: auto;
 }
 
 .site-search-result {
   display: block;
-  padding: 0.65rem 0.75rem;
+  padding: 8px 10px;
   border-radius: var(--radius-md);
   color: var(--vp-c-text);
+  font-size: 13px;
   text-decoration: none;
+  transition:
+    background-color 0.15s,
+    color 0.15s;
 }
 
 .site-search-result:hover,
 .site-search-result.active {
   background: var(--vp-c-bg-elv);
+  text-decoration: none;
+}
+
+.site-search-result:focus-visible {
+  outline: 2px solid var(--c-ring);
+  outline-offset: -2px;
 }
 
 .site-search-result-head {
   display: flex;
   align-items: baseline;
   justify-content: space-between;
-  gap: 0.8rem;
+  gap: 12px;
 }
 
 .site-search-result-head strong {
-  font-size: 0.94rem;
+  font-size: 13px;
+  font-weight: 500;
 }
 
 .site-search-result-head span {
   color: var(--vp-c-text-subtle);
-  font-size: 0.76rem;
+  font-size: 11px;
   white-space: nowrap;
 }
 
 .site-search-result-snippet {
   display: block;
-  margin-top: 0.2rem;
+  margin-top: 2px;
   color: var(--vp-c-text-mute);
-  font-size: 0.82rem;
+  font-size: 12px;
   line-height: 1.55;
 }
 
 .site-search-footer {
   display: flex;
-  gap: 1rem;
-  padding: 0.6rem 1rem;
-  border-top: 1px solid var(--vp-c-divider);
+  flex-wrap: wrap;
+  gap: 12px;
+  padding: 8px 12px;
+  border-top: 1px solid var(--vp-c-border);
   color: var(--vp-c-text-subtle);
-  font-size: 0.76rem;
+  font-size: 11px;
 }
 
 @media (max-width: 719px) {
-  .site-search-label,
-  .site-search-trigger kbd {
-    display: none;
-  }
-
-  .site-search-trigger {
-    width: 2rem;
-    justify-content: center;
-    margin-inline-start: 0.3rem;
-    padding: 0;
-  }
-
   .site-search-overlay {
-    padding: 4vh 0.75rem 0.75rem;
+    padding: 4vh 12px 12px;
   }
 }
 </style>

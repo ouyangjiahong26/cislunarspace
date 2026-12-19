@@ -124,7 +124,7 @@
       <header class="chat-header">
         <button
           class="header-menu-btn"
-          :title="菜单"
+          title="菜单"
           @click="surface.ui.sidebarOpen.value = !surface.ui.sidebarOpen.value"
         >
           <svg
@@ -142,16 +142,19 @@
             <line x1="3" y1="18" x2="21" y2="18" />
           </svg>
         </button>
-        <h1 class="header-title">
-          <span
-            v-if="surface.state.isLoading.value && surface.state.loadingPhase.value === 'router'"
-            class="header-title-pulse"
-            >{{ surface.t('routerPhase') }}</span
-          >
-          <span v-else>{{ surface.t('toolbarTitle') }}</span>
-        </h1>
+        <div class="chat-heading">
+          <h1 class="header-title">
+            <span
+              v-if="surface.state.isLoading.value && surface.state.loadingPhase.value === 'router'"
+              class="header-title-pulse"
+              >{{ surface.t('routerPhase') }}</span
+            >
+            <span v-else>{{ surface.t('toolbarTitle') }}</span>
+          </h1>
+          <p class="header-desc">{{ surface.t('welcomeDesc') }}</p>
+        </div>
         <div class="header-actions">
-          <button class="header-icon-btn" :title="返回主页" @click="goHome">
+          <button class="header-icon-btn" title="返回主页" @click="goHome">
             <svg
               width="18"
               height="18"
@@ -229,63 +232,182 @@
         </div>
       </header>
 
-      <div ref="messagesContainer" class="chat-messages">
-        <div v-if="surface.state.messages.value.length === 0" class="chat-welcome">
-          <p class="welcome-eyebrow">{{ surface.t('welcomeEyebrow') }}</p>
-          <div class="welcome-icon-wrap">
-            <div class="welcome-icon">
-              <svg
-                width="44"
-                height="44"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="1.5"
-                stroke-linecap="round"
-                stroke-linejoin="round"
+      <div class="chat-card">
+        <div ref="messagesContainer" class="chat-messages">
+          <div v-if="surface.state.messages.value.length === 0" class="chat-welcome">
+            <p class="welcome-eyebrow">{{ surface.t('welcomeEyebrow') }}</p>
+            <h2 class="welcome-title">{{ surface.t('welcomeTitle') }}</h2>
+            <div class="suggested-grid">
+              <button
+                v-for="(question, index) in surface.ui.suggestedQuestions.value"
+                :key="index"
+                class="suggested-card"
+                :disabled="surface.state.isLoading.value"
+                @click="surface.sendSuggested(question)"
               >
-                <circle cx="12" cy="12" r="10" />
-                <path d="M9.09 9a3 3 0 0 1 5.83 1c0 2-3 3-3 3" />
-                <line x1="12" y1="17" x2="12.01" y2="17" />
-              </svg>
+                <span class="suggested-card-text">{{ question }}</span>
+              </button>
             </div>
           </div>
-          <h2 class="welcome-title">{{ surface.t('welcomeTitle') }}</h2>
-          <p class="welcome-desc">{{ surface.t('welcomeDesc') }}</p>
-          <div class="suggested-grid">
-            <button
-              v-for="(question, index) in surface.ui.suggestedQuestions.value"
-              :key="index"
-              class="suggested-card"
-              :disabled="surface.state.isLoading.value"
-              @click="surface.sendSuggested(question)"
+
+          <div
+            v-for="(message, index) in surface.state.messages.value"
+            :key="index"
+            :class="[
+              'chat-message',
+              message.role === 'user' ? 'user-message' : 'assistant-message',
+            ]"
+          >
+            <div
+              class="message-row"
+              :class="{ 'is-assistant-stack': message.role === 'assistant' }"
             >
-              <span class="suggested-card-text">{{ question }}</span>
-              <svg
-                class="suggested-card-arrow"
-                width="16"
-                height="16"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <line x1="5" y1="12" x2="19" y2="12" />
-                <polyline points="12 5 19 12 12 19" />
-              </svg>
-            </button>
+              <div v-if="message.role === 'assistant'" class="message-avatar assistant-avatar">
+                <svg
+                  width="20"
+                  height="20"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path
+                    d="M12 2a4 4 0 0 0-4 4v2H6a2 2 0 0 0-2 2v10h16V10a2 2 0 0 0-2-2h-2V6a4 4 0 0 0-4-4z"
+                  />
+                  <circle cx="9" cy="14" r="1" fill="currentColor" />
+                  <circle cx="15" cy="14" r="1" fill="currentColor" />
+                </svg>
+              </div>
+              <div v-if="message.role === 'assistant'" class="assistant-column">
+                <div
+                  v-if="message.processSteps && message.processSteps.length"
+                  class="assistant-process"
+                  aria-label="process"
+                >
+                  <p class="assistant-process-title">{{ surface.t('processTitle') }}</p>
+                  <ul class="assistant-process-list">
+                    <li
+                      v-for="(ps, pi) in message.processSteps"
+                      :key="pi"
+                      :class="['process-step', 'process-step--' + (ps.status || 'done')]"
+                    >
+                      <span class="process-step-icon" aria-hidden="true">
+                        <span class="process-step-dot"></span>
+                        <span class="process-step-check">&#10003;</span>
+                      </span>
+                      <div class="process-step-main">
+                        <span class="process-step-text">{{ ps.label }}</span>
+                        <span v-if="ps.detail" class="process-step-detail">{{ ps.detail }}</span>
+                      </div>
+                    </li>
+                  </ul>
+                </div>
+                <ChatReasoning
+                  :reasoning="message.reasoning || ''"
+                  :auto-open="
+                    surface.state.isLoading.value &&
+                    index === surface.state.messages.value.length - 1 &&
+                    !surface.ui.getMessageText(
+                      message,
+                      index,
+                      surface.state.messages.value,
+                      surface.state.isLoading.value,
+                    )
+                  "
+                  :title="surface.t('reasoningTitle')"
+                />
+                <div class="message-content assistant-content">
+                  <div
+                    v-html="
+                      surface.ui.renderMessageHtml(
+                        message,
+                        index,
+                        surface.state.messages.value,
+                        surface.state.isLoading.value,
+                      )
+                    "
+                  ></div>
+                  <div
+                    v-if="
+                      surface.state.isLoading.value &&
+                      message.role === 'assistant' &&
+                      !message.content &&
+                      !message.reasoning &&
+                      index === surface.state.messages.value.length - 1
+                    "
+                    class="typing-dots"
+                    role="status"
+                  >
+                    <span></span><span></span><span></span>
+                  </div>
+                  <div
+                    v-else-if="
+                      surface.state.isLoading.value &&
+                      message.role === 'assistant' &&
+                      message.reasoning &&
+                      !message.content &&
+                      index === surface.state.messages.value.length - 1
+                    "
+                    class="typing-dots typing-dots--after-reasoning"
+                    role="status"
+                    :aria-label="surface.t('answerStarting')"
+                  >
+                    <span></span><span></span><span></span>
+                  </div>
+                </div>
+              </div>
+              <div v-else class="message-content user-content">
+                {{
+                  surface.ui.getMessageText(
+                    message,
+                    index,
+                    surface.state.messages.value,
+                    surface.state.isLoading.value,
+                  )
+                }}
+              </div>
+              <div v-if="message.role === 'user'" class="message-avatar user-avatar">
+                <svg
+                  width="18"
+                  height="18"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="2"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
+                  <circle cx="12" cy="7" r="4" />
+                </svg>
+              </div>
+            </div>
           </div>
         </div>
 
-        <div
-          v-for="(message, index) in surface.state.messages.value"
-          :key="index"
-          :class="['chat-message', message.role === 'user' ? 'user-message' : 'assistant-message']"
-        >
-          <div class="message-row" :class="{ 'is-assistant-stack': message.role === 'assistant' }">
-            <div v-if="message.role === 'assistant'" class="message-avatar assistant-avatar">
+        <div class="chat-input-wrapper">
+          <div class="chat-input-box">
+            <textarea
+              v-model="surface.ui.userInput.value"
+              :placeholder="surface.t('inputPlaceholder')"
+              :aria-label="surface.t('inputPlaceholder')"
+              :disabled="surface.state.isLoading.value || !surface.state.config.value"
+              rows="1"
+              class="chat-textarea"
+              @keydown.enter.exact.prevent="surface.sendMessage"
+            ></textarea>
+            <button
+              class="send-btn"
+              :disabled="
+                surface.state.isLoading.value ||
+                !surface.ui.userInput.value.trim() ||
+                !surface.state.config.value
+              "
+              :title="surface.t('send')"
+              @click="surface.sendMessage"
+            >
               <svg
                 width="20"
                 height="20"
@@ -296,165 +418,21 @@
                 stroke-linecap="round"
                 stroke-linejoin="round"
               >
-                <path
-                  d="M12 2a4 4 0 0 0-4 4v2H6a2 2 0 0 0-2 2v10h16V10a2 2 0 0 0-2-2h-2V6a4 4 0 0 0-4-4z"
-                />
-                <circle cx="9" cy="14" r="1" fill="currentColor" />
-                <circle cx="15" cy="14" r="1" fill="currentColor" />
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
               </svg>
-            </div>
-            <div v-if="message.role === 'assistant'" class="assistant-column">
-              <div
-                v-if="message.processSteps && message.processSteps.length"
-                class="assistant-process"
-                aria-label="process"
-              >
-                <p class="assistant-process-title">{{ surface.t('processTitle') }}</p>
-                <ul class="assistant-process-list">
-                  <li
-                    v-for="(ps, pi) in message.processSteps"
-                    :key="pi"
-                    :class="['process-step', 'process-step--' + (ps.status || 'done')]"
-                  >
-                    <span class="process-step-icon" aria-hidden="true">
-                      <span class="process-step-dot"></span>
-                      <span class="process-step-check">&#10003;</span>
-                    </span>
-                    <div class="process-step-main">
-                      <span class="process-step-text">{{ ps.label }}</span>
-                      <span v-if="ps.detail" class="process-step-detail">{{ ps.detail }}</span>
-                    </div>
-                  </li>
-                </ul>
-              </div>
-              <ChatReasoning
-                :reasoning="message.reasoning || ''"
-                :auto-open="
-                  surface.state.isLoading.value &&
-                  index === surface.state.messages.value.length - 1 &&
-                  !surface.ui.getMessageText(
-                    message,
-                    index,
-                    surface.state.messages.value,
-                    surface.state.isLoading.value,
-                  )
-                "
-                :title="surface.t('reasoningTitle')"
-              />
-              <div class="message-content assistant-content">
-                <div
-                  v-html="
-                    surface.ui.renderMessageHtml(
-                      message,
-                      index,
-                      surface.state.messages.value,
-                      surface.state.isLoading.value,
-                    )
-                  "
-                ></div>
-                <div
-                  v-if="
-                    surface.state.isLoading.value &&
-                    message.role === 'assistant' &&
-                    !message.content &&
-                    !message.reasoning &&
-                    index === surface.state.messages.value.length - 1
-                  "
-                  class="typing-dots"
-                  role="status"
-                >
-                  <span></span><span></span><span></span>
-                </div>
-                <div
-                  v-else-if="
-                    surface.state.isLoading.value &&
-                    message.role === 'assistant' &&
-                    message.reasoning &&
-                    !message.content &&
-                    index === surface.state.messages.value.length - 1
-                  "
-                  class="typing-dots typing-dots--after-reasoning"
-                  role="status"
-                  :aria-label="surface.t('answerStarting')"
-                >
-                  <span></span><span></span><span></span>
-                </div>
-              </div>
-            </div>
-            <div v-else class="message-content user-content">
-              {{
-                surface.ui.getMessageText(
-                  message,
-                  index,
-                  surface.state.messages.value,
-                  surface.state.isLoading.value,
-                )
-              }}
-            </div>
-            <div v-if="message.role === 'user'" class="message-avatar user-avatar">
-              <svg
-                width="18"
-                height="18"
-                viewBox="0 0 24 24"
-                fill="none"
-                stroke="currentColor"
-                stroke-width="2"
-                stroke-linecap="round"
-                stroke-linejoin="round"
-              >
-                <path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2" />
-                <circle cx="12" cy="7" r="4" />
-              </svg>
-            </div>
+            </button>
           </div>
+          <p class="input-hint">AI 可能产生不准确的信息，按 Enter 发送</p>
+          <p v-if="surface.inputTooLong.value" class="input-too-long">消息已截断至 2000 字符。</p>
         </div>
-      </div>
-
-      <div class="chat-input-wrapper">
-        <div class="chat-input-box">
-          <textarea
-            v-model="surface.ui.userInput.value"
-            :placeholder="surface.t('inputPlaceholder')"
-            :aria-label="surface.t('inputPlaceholder')"
-            :disabled="surface.state.isLoading.value || !surface.state.config.value"
-            rows="1"
-            class="chat-textarea"
-            @keydown.enter.exact.prevent="surface.sendMessage"
-          ></textarea>
-          <button
-            class="send-btn"
-            :disabled="
-              surface.state.isLoading.value ||
-              !surface.ui.userInput.value.trim() ||
-              !surface.state.config.value
-            "
-            :title="surface.t('send')"
-            @click="surface.sendMessage"
-          >
-            <svg
-              width="20"
-              height="20"
-              viewBox="0 0 24 24"
-              fill="none"
-              stroke="currentColor"
-              stroke-width="2"
-              stroke-linecap="round"
-              stroke-linejoin="round"
-            >
-              <line x1="22" y1="2" x2="11" y2="13" />
-              <polygon points="22 2 15 22 11 13 2 9 22 2" />
-            </svg>
-          </button>
-        </div>
-        <p class="input-hint">AI 可能产生不准确的信息，按 Enter 发送</p>
-        <p v-if="surface.inputTooLong.value" class="input-too-long">消息已截断至 2000 字符。</p>
       </div>
     </main>
   </div>
 </template>
 
 <script setup lang="ts">
-import { ref } from 'vue';
+import { onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { useRouter } from 'vue-router';
 import { withBase } from '@vuepress/client';
 import { useChatSurface } from './composables/useChatSurface';
@@ -468,6 +446,38 @@ const router = useRouter();
 function goHome() {
   router.push(withBase('/'));
 }
+
+let previousDocumentTheme: string | null = null;
+let themeSynced = false;
+
+/** 聊天页使用独立明暗开关，站点令牌按 data-theme 属性切换。
+ *  进入页面时把开关状态同步到文档根，离开时恢复站点原有主题。 */
+function applyDocumentTheme(isDark: boolean): void {
+  if (typeof document === 'undefined' || !themeSynced) return;
+  document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
+}
+
+onMounted(() => {
+  if (typeof document === 'undefined') return;
+  previousDocumentTheme = document.documentElement.getAttribute('data-theme');
+  themeSynced = true;
+  applyDocumentTheme(surface.theme.isDark.value);
+});
+
+onBeforeUnmount(() => {
+  if (typeof document === 'undefined' || !themeSynced) return;
+  if (previousDocumentTheme === null) {
+    document.documentElement.removeAttribute('data-theme');
+  } else {
+    document.documentElement.setAttribute('data-theme', previousDocumentTheme);
+  }
+  themeSynced = false;
+});
+
+watch(
+  () => surface.theme.isDark.value,
+  (isDark) => applyDocumentTheme(isDark),
+);
 </script>
 
 <style scoped lang="scss">

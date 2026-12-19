@@ -1,19 +1,23 @@
 <template>
-  <div class="glossary-dict">
-    <div class="dict-toolbar">
-      <input v-model="keyword" class="dict-search" type="search" placeholder="搜索术语（中英）…" />
-      <div class="dict-cats">
-        <button class="dict-chip" :class="{ active: activeCat === null }" @click="activeCat = null">
-          全部 ({{ totalCount }})
+  <div class="glossary-dict board-card">
+    <div class="dict-toolbar board-toolbar">
+      <label class="toolbar-item dict-search-item">
+        <span>搜索</span>
+        <input v-model="keyword" class="dict-search" type="search" placeholder="中英文术语" />
+      </label>
+      <span class="toolbar-item dict-cat-label">分类</span>
+      <div class="seg dict-cats" role="group" aria-label="分类筛选">
+        <button type="button" :class="{ active: activeCat === null }" @click="activeCat = null">
+          全部（{{ totalCount }}）
         </button>
         <button
           v-for="c in categories"
           :key="c.slug"
-          class="dict-chip"
+          type="button"
           :class="{ active: activeCat === c.slug }"
           @click="activeCat = c.slug"
         >
-          {{ c.label }} ({{ c.entries.length }})
+          {{ c.label }}（{{ c.entries.length }}）
         </button>
       </div>
     </div>
@@ -23,18 +27,32 @@
     <template v-else>
       <p v-if="autoHide && !hasQuery" class="dict-msg">输入关键词或选择分类开始检索。</p>
       <section v-for="c in visibleCategories" :key="c.slug" class="dict-section">
-        <h3 :id="c.slug">
-          {{ c.label }}<span class="dict-count">（{{ c.entries.length }}）</span>
+        <h3 :id="c.slug" class="dict-section-title">
+          {{ c.label }}
+          <span class="dict-count">共 {{ c.entries.length }} 条</span>
         </h3>
-        <div v-for="e in filtered(c.entries)" :key="e.url || e.slug" class="dict-entry">
-          <div class="dict-titles">
-            <a v-if="e.url" class="dict-title" :href="e.url">{{ e.title }}</a>
-            <span v-else class="dict-title">{{ e.title }}</span>
-            <span v-if="e.otherTitle" class="dict-other">{{ e.otherTitle }}</span>
-          </div>
-          <p v-if="e.definition" class="dict-def">{{ e.definition }}</p>
+        <div v-if="filtered(c.entries).length" class="table-wrap">
+          <table class="board-table dict-table">
+            <thead>
+              <tr>
+                <th scope="col">术语</th>
+                <th scope="col">英文名</th>
+                <th scope="col">释义</th>
+              </tr>
+            </thead>
+            <tbody>
+              <tr v-for="e in filtered(c.entries)" :key="e.url || e.slug">
+                <td class="dict-cell-title">
+                  <a v-if="e.url" class="dict-title" :href="e.url">{{ e.title }}</a>
+                  <span v-else class="dict-title">{{ e.title }}</span>
+                </td>
+                <td class="dict-cell-other">{{ e.otherTitle || '' }}</td>
+                <td class="dict-cell-def">{{ e.definition }}</td>
+              </tr>
+            </tbody>
+          </table>
         </div>
-        <p v-if="filtered(c.entries).length === 0" class="dict-msg">本分类无匹配词条。</p>
+        <p v-else class="dict-msg dict-msg-inline">本分类无匹配词条。</p>
       </section>
       <p v-if="matchCount === 0 && (!autoHide || hasQuery)" class="dict-msg">没有匹配的词条。</p>
     </template>
@@ -110,145 +128,106 @@ onMounted(async () => {
 
 <style scoped>
 .glossary-dict {
-  margin-top: 1rem;
+  margin-top: 16px;
 }
 
-.dict-toolbar {
-  position: sticky;
-  top: 3rem;
-  z-index: 10;
-  padding: 0.7rem 0.85rem;
-  background: var(--c-bg-lighter);
-  border: 1px solid var(--c-border);
-  border-radius: 12px;
+.dict-search-item {
+  flex: 1 1 220px;
+  max-width: 360px;
 }
 
 .dict-search {
+  flex: 1;
   width: 100%;
-  box-sizing: border-box;
-  padding: 0.5rem 0.9rem;
-  font-size: 1rem;
-  color: var(--c-text);
-  background: var(--c-bg);
-  border: 1px solid var(--c-border);
-  border-radius: var(--radius-md);
-  outline: none;
-  transition: border-color 0.2s ease;
 }
 
 .dict-search::placeholder {
   color: var(--vp-c-text-subtle);
 }
 
-.dict-search:focus {
-  border-color: var(--vp-c-accent);
-  outline: 2px solid var(--vp-c-accent);
-  outline-offset: 2px;
+.dict-cat-label {
+  white-space: nowrap;
 }
 
 .dict-cats {
+  flex: 1 1 auto;
+}
+
+.dict-section + .dict-section {
+  border-top: 1px solid var(--vp-c-border);
+}
+
+.dict-section-title {
   display: flex;
-  flex-wrap: wrap;
-  gap: 0.4rem;
-  margin-top: 0.6rem;
-}
-
-.dict-chip {
-  padding: 0.18rem 0.8rem;
-  font-size: 0.85rem;
-  color: var(--vp-c-text-mute);
-  background: var(--c-bg);
-  border: 1px solid var(--c-border);
-  border-radius: var(--radius-pill);
-  cursor: pointer;
-  transition:
-    background-color 0.2s ease,
-    border-color 0.2s ease,
-    color 0.2s ease;
-}
-
-.dict-chip:hover {
+  align-items: baseline;
+  gap: 8px;
+  margin: 0;
+  padding: 10px 12px;
   color: var(--vp-c-text);
-  border-color: var(--vp-c-border-hard);
-}
-
-.dict-chip:focus-visible {
-  outline: 2px solid var(--vp-c-accent);
-  outline-offset: 2px;
-}
-
-.dict-chip.active {
-  color: var(--vp-c-accent-text);
-  background: var(--vp-c-accent);
-  border-color: var(--vp-c-accent);
-}
-
-.dict-chip.active:hover {
-  background: var(--vp-c-accent-hover);
-  border-color: var(--vp-c-accent-hover);
-}
-
-.dict-section {
-  margin-top: 1.6rem;
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.4;
 }
 
 .dict-count {
-  color: var(--vp-c-text-mute);
-  font-weight: normal;
-  font-size: 0.9em;
+  color: var(--vp-c-text-subtle);
+  font-size: 11px;
+  font-weight: 400;
 }
 
-.dict-entry {
-  padding: 0.75rem 0.9rem;
-  margin-bottom: 0.5rem;
-  background: var(--c-bg-lighter);
-  border: 1px solid var(--c-border);
-  border-radius: var(--radius-lg);
+.dict-table {
+  min-width: 34rem;
 }
 
-.dict-titles {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: baseline;
-  gap: 0.5rem;
+.dict-table th:nth-child(1) {
+  width: 26%;
+}
+
+.dict-table th:nth-child(2) {
+  width: 18%;
 }
 
 .dict-title {
-  font-weight: 600;
-  font-size: 1.05rem;
-  color: var(--c-text);
+  color: var(--vp-c-text);
+  font-weight: 500;
 }
 
-a.dict-title {
-  color: inherit;
+[vp-content] a.dict-title {
+  color: var(--vp-c-text);
   text-decoration: none;
+  transition: color 0.15s;
 }
 
-a.dict-title:hover {
+[vp-content] a.dict-title:hover {
   color: var(--c-link);
   text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
-a.dict-title:focus-visible {
-  border-radius: var(--radius-sm);
-  outline: 2px solid var(--vp-c-accent);
-  outline-offset: 2px;
+.dict-cell-title {
+  vertical-align: top;
 }
 
-.dict-other {
+.dict-cell-other {
+  color: var(--vp-c-text-subtle);
+  vertical-align: top;
+}
+
+.dict-cell-def {
   color: var(--vp-c-text-mute);
-  font-size: 0.88rem;
-}
-
-.dict-def {
-  margin: 0.3rem 0 0;
-  color: var(--vp-c-text-mute);
-  font-size: 0.92rem;
-  line-height: 1.65;
+  line-height: 1.6;
+  vertical-align: top;
 }
 
 .dict-msg {
-  color: var(--vp-c-text-mute);
-  padding: 0.8rem 0;
+  margin: 0;
+  padding: 16px 12px;
+  color: var(--vp-c-text-subtle);
+  font-size: 13px;
+  line-height: 1.6;
+}
+
+.dict-msg-inline {
+  padding: 12px;
 }
 </style>

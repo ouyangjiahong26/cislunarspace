@@ -10,15 +10,8 @@
   inset: 0;
   z-index: 100;
   overflow: hidden;
-  background: linear-gradient(165deg, oklch(0.967 0.001 286.375) 0%, oklch(1 0 0) 100%);
-}
-
-html[data-chat-theme='dark'] .ai-chat-layout {
-  background: linear-gradient(
-    165deg,
-    oklch(0.141 0.005 285.823) 0%,
-    oklch(0.21 0.006 285.885) 100%
-  );
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text);
 }
 
 .ai-chat-layout .theme-default-content,
@@ -32,8 +25,7 @@ html[data-chat-theme='dark'] .ai-chat-layout {
 .ai-chat-layout .page-nav,
 .ai-chat-layout .page-meta,
 .ai-chat-layout .page-footer,
-.ai-chat-layout [class*='page-bottom'],
-.ai-chat-layout .theme-default-content h1 {
+.ai-chat-layout [class*='page-bottom'] {
   display: none !important;
 }
 </style>

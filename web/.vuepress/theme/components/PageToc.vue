@@ -1,53 +1,54 @@
 <template>
-  <aside v-if="!isWideSurface && headerList.length" class="page-toc">
-    <div class="page-toc-inner">
-      <div class="page-toc-title">{{ pageTitle }}</div>
-      <hr class="page-toc-divider" />
-      <nav class="page-toc-nav">
-        <ul class="page-toc-list">
-          <li
-            v-for="header in headerList"
-            :key="header.id"
-            class="page-toc-item"
-            :class="{ active: activeId === header.id }"
-          >
-            <a
-              :href="'#' + header.id"
-              class="page-toc-link"
-              :class="{ active: activeId === header.id }"
-              @click.prevent="scrollTo(header.id)"
-            >
-              {{ header.text }}
-            </a>
-            <ul v-if="header.children.length" class="page-toc-sublist">
-              <li
-                v-for="child in header.children"
-                :key="child.id"
-                class="page-toc-item"
-                :class="{ active: activeId === child.id }"
-              >
-                <a
-                  :href="'#' + child.id"
-                  class="page-toc-link page-toc-link-sub"
-                  :class="{ active: activeId === child.id }"
-                  @click.prevent="scrollTo(child.id)"
-                >
-                  {{ child.text }}
-                </a>
-              </li>
-            </ul>
-          </li>
-        </ul>
-      </nav>
+  <nav
+    v-if="!isWideSurface && headerList.length"
+    class="rail-toc"
+    :class="{ collapsed }"
+    aria-label="目录"
+  >
+    <div class="rail-toc-head">
+      <span class="rail-toc-title">目录</span>
+      <button
+        type="button"
+        class="rail-toc-toggle"
+        :aria-expanded="!collapsed"
+        @click="collapsed = !collapsed"
+      >
+        {{ collapsed ? '显示' : '隐藏' }}
+      </button>
     </div>
-  </aside>
+    <ol v-if="!collapsed" class="rail-toc-list">
+      <li v-for="header in headerList" :key="header.id">
+        <a
+          class="rail-toc-link"
+          :class="{ active: activeId === header.id }"
+          :href="'#' + header.id"
+          @click.prevent="scrollTo(header.id)"
+        >
+          <span class="rail-toc-number">{{ header.number }}</span>
+          <span class="rail-toc-text">{{ header.text }}</span>
+        </a>
+        <ol v-if="header.children.length" class="rail-toc-sublist">
+          <li v-for="child in header.children" :key="child.id">
+            <a
+              class="rail-toc-link"
+              :class="{ active: activeId === child.id }"
+              :href="'#' + child.id"
+              @click.prevent="scrollTo(child.id)"
+            >
+              <span class="rail-toc-number">{{ child.number }}</span>
+              <span class="rail-toc-text">{{ child.text }}</span>
+            </a>
+          </li>
+        </ol>
+      </li>
+    </ol>
+  </nav>
 </template>
 
 <script setup lang="ts">
 import { ref, computed, onMounted, onBeforeUnmount, watch, nextTick } from 'vue';
-import { useRoute } from 'vuepress/client';
-import { onContentUpdated } from 'vuepress/client';
-import { usePage } from 'vuepress/client';
+import { useRoute } from 'vue-router';
+import { onContentUpdated, usePage } from 'vuepress/client';
 import { isWideSurface as hasWideSurfaceClass } from '../navigation/page-navigation';
 import type { PageData } from '../utils/types';
 
@@ -55,18 +56,20 @@ interface TocHeader {
   id: string;
   text: string;
   level: number;
+  number: string;
   children: TocHeader[];
 }
+
+/** 顶部栏高度加一点余量，锚点跳转后标题不被顶栏遮住 */
+const NAV_HEIGHT = 67;
 
 const route = useRoute();
 const page = usePage();
 const activeId = ref('');
 const headerList = ref<TocHeader[]>([]);
-const pageTitle = computed(() => {
-  return (page.value as PageData).title || '';
-});
+const collapsed = ref(false);
 
-// 文献发表看板页（pageClass: publication-board-page）不渲染右侧目录，为宽看板让位
+// 文献发表看板页与门户首页是宽表面，不渲染目录
 const isWideSurface = computed(() =>
   hasWideSurfaceClass((page.value as PageData).frontmatter?.pageClass),
 );
@@ -76,11 +79,10 @@ function extractHeaders(): TocHeader[] {
     document.querySelector('[vp-content]') || document.querySelector('.theme-default-content');
   if (!content) return [];
 
-  const headingElements = content.querySelectorAll('h2, h3');
   const result: TocHeader[] = [];
   let currentH2: TocHeader | null = null;
 
-  headingElements.forEach((el) => {
+  content.querySelectorAll('h2, h3').forEach((el) => {
     const id = el.getAttribute('id');
     if (!id) return;
     const text = (el.textContent || '').replace(/^#\s*/, '').trim();
@@ -89,27 +91,27 @@ function extractHeaders(): TocHeader[] {
     const level = parseInt(el.tagName[1], 10);
 
     if (level === 2) {
-      currentH2 = { id, text, level, children: [] };
+      currentH2 = { id, text, level, number: String(result.length + 1), children: [] };
       result.push(currentH2);
-    } else if (level === 3) {
-      if (currentH2) {
-        currentH2.children.push({ id, text, level, children: [] });
-      } else {
-        result.push({ id, text, level, children: [] });
-      }
+    } else if (level === 3 && currentH2) {
+      currentH2.children.push({
+        id,
+        text,
+        level,
+        number: `${currentH2.number}.${currentH2.children.length + 1}`,
+        children: [],
+      });
     }
   });
-
   return result;
 }
 
 function scrollTo(id: string) {
   const el = document.getElementById(id);
   if (el) {
-    const navHeight = 60;
-    const top = el.getBoundingClientRect().top + window.scrollY - navHeight;
+    const top = el.getBoundingClientRect().top + window.scrollY - NAV_HEIGHT;
     window.scrollTo({ top, behavior: 'smooth' });
-    history.pushState(null, '', '#' + id); // pushState 保留历史条目，支持后退到上一个 TOC 锚点
+    history.pushState(null, '', '#' + id); // pushState 保留历史条目，支持后退到上一个目录锚点
     activeId.value = id;
   }
 }
@@ -123,12 +125,10 @@ function updateActive() {
     }
   }
   if (!allIds.length) return;
-
-  const navHeight = 70;
   let current = allIds[0];
   for (const id of allIds) {
     const el = document.getElementById(id);
-    if (el && el.getBoundingClientRect().top <= navHeight + 10) {
+    if (el && el.getBoundingClientRect().top <= NAV_HEIGHT + 10) {
       current = id;
     }
   }
@@ -176,124 +176,87 @@ watch(
 );
 </script>
 
-<style lang="scss">
-.page-toc {
-  position: fixed;
-  top: calc(var(--navbar-height, 3.6rem) + 1rem);
-  right: 1.5rem;
-  width: 220px;
-  max-height: calc(100vh - var(--navbar-height, 3.6rem) - 2rem);
-  z-index: 10;
-  box-sizing: border-box;
+<style scoped>
+.rail-toc {
+  position: sticky;
+  top: calc(var(--app-bar-h) + 16px);
+  max-height: calc(100vh - var(--app-bar-h) - 32px);
+  margin-top: 16px;
+  padding-top: 12px;
+  overflow-y: auto;
+  border-top: 1px solid var(--vp-c-border);
+  font-size: 14px;
+}
 
-  @media (max-width: 1435px) {
+.rail-toc-head {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 8px;
+  margin-bottom: 6px;
+}
+
+.rail-toc-title {
+  color: var(--vp-c-text);
+  font-weight: 700;
+}
+
+.rail-toc-toggle {
+  padding: 0;
+  border: 0;
+  background: none;
+  color: var(--c-link);
+  font: inherit;
+  cursor: pointer;
+}
+
+.rail-toc-toggle:hover {
+  text-decoration: underline;
+}
+
+.rail-toc-list,
+.rail-toc-sublist {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.rail-toc-sublist {
+  padding-inline-start: 16px;
+}
+
+.rail-toc-link {
+  display: flex;
+  gap: 6px;
+  padding: 3px 0;
+  color: var(--c-link);
+  line-height: 1.4;
+  text-decoration: none;
+}
+
+.rail-toc-link:hover {
+  text-decoration: underline;
+}
+
+.rail-toc-link.active {
+  color: var(--vp-c-text);
+  font-weight: 700;
+}
+
+.rail-toc-number {
+  flex: none;
+  color: var(--vp-c-text-subtle);
+  font-variant-numeric: tabular-nums;
+}
+
+.rail-toc-link.active .rail-toc-number {
+  color: inherit;
+}
+
+/* 窄屏与中等宽度下目录改在正文顶部折叠显示 */
+@media (max-width: 1199px) {
+  .rail-toc {
     display: none;
   }
-}
-
-.page-toc-inner {
-  padding: 16px;
-  border-left: 1px solid var(--vp-c-border);
-  max-height: calc(100vh - var(--navbar-height, 3.6rem) - 4rem);
-  overflow-y: auto;
-  overflow-x: hidden;
-  scrollbar-width: thin;
-  scrollbar-color: var(--scrollbar-thumb) transparent;
-  transition: border-color 0.3s var(--ease-smooth);
-
-  &:hover {
-    border-left-color: var(--vp-c-accent);
-  }
-
-  &::-webkit-scrollbar {
-    width: 4px;
-  }
-  &::-webkit-scrollbar-track {
-    background: transparent;
-  }
-  &::-webkit-scrollbar-thumb {
-    background-color: var(--scrollbar-thumb);
-    border-radius: var(--radius-pill);
-  }
-  &::-webkit-scrollbar-thumb:hover {
-    background-color: var(--scrollbar-thumb-hover);
-  }
-}
-
-.page-toc-title {
-  font-size: 0.85rem;
-  font-weight: 600;
-  color: var(--vp-c-text);
-  overflow: hidden;
-  white-space: nowrap;
-  text-overflow: ellipsis;
-}
-
-.page-toc-divider {
-  border: none;
-  border-top: 1px solid var(--vp-c-divider);
-  margin: 0.5rem 0 0.75rem;
-}
-
-.page-toc-nav {
-  font-size: 0.8rem;
-}
-
-.page-toc-list,
-.page-toc-sublist {
-  list-style: none;
-  padding-left: 0;
-  margin: 0;
-}
-
-.page-toc-sublist {
-  padding-left: 0.75rem;
-}
-
-.page-toc-item {
-  margin-top: 6px;
-
-  &:first-child {
-    margin-top: 0;
-  }
-}
-
-.page-toc-link {
-  display: block;
-  color: var(--vp-c-text-mute);
-  text-decoration: none;
-  line-height: 1.4;
-  font-weight: 400;
-  overflow: hidden;
-  white-space: nowrap;
-  text-overflow: ellipsis;
-  transition:
-    color 0.25s var(--ease-smooth),
-    padding-left 0.25s var(--ease-out-expo),
-    background-color 0.25s var(--ease-smooth);
-  border-radius: var(--radius-sm);
-  padding: 2px 6px;
-  margin-left: -6px;
-
-  &:hover {
-    color: var(--vp-c-text);
-    background: var(--vp-c-accent-soft);
-  }
-
-  &:focus-visible {
-    outline: 2px solid var(--vp-c-accent);
-    outline-offset: 2px;
-  }
-
-  &.active {
-    color: var(--vp-c-text);
-    font-weight: 600;
-    background: var(--vp-c-accent-soft);
-    padding-left: 10px;
-  }
-}
-
-.page-toc-link-sub {
-  font-size: 0.9em;
 }
 </style>

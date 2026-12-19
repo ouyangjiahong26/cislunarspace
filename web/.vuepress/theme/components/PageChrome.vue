@@ -1,35 +1,47 @@
 <template>
-  <div v-if="visible" class="page-chrome">
-    <nav class="page-crumbs" aria-label="面包屑">
-      <template v-for="(crumb, index) in crumbs" :key="crumb.path ?? crumb.label">
-        <span v-if="index > 0" class="crumb-sep" aria-hidden="true">/</span>
-        <a v-if="crumb.path && index < crumbs.length - 1" :href="crumb.path">{{ crumb.label }}</a>
-        <span v-else class="crumb-current" aria-current="page">{{ crumb.label }}</span>
-      </template>
+  <header v-if="visible" class="page-titlebar">
+    <h1 class="first-heading">{{ title }}</h1>
+    <nav class="page-tabs" aria-label="页面工具">
+      <div class="page-tabs-left">
+        <a class="page-tab is-current" :href="path" aria-current="page">页面</a>
+        <a class="page-tab" :href="issueUrl" target="_blank" rel="noopener noreferrer">报告问题</a>
+      </div>
+      <div class="page-tabs-right">
+        <span class="page-tab is-current" aria-current="page">阅读</span>
+        <a
+          v-if="editLink"
+          class="page-tab"
+          :href="editLink.link"
+          target="_blank"
+          rel="noopener noreferrer"
+          >{{ editLink.text }}</a
+        >
+        <CopyPageButton />
+      </div>
     </nav>
-    <p v-if="updated" class="page-meta">最近更新 {{ updated }}</p>
-  </div>
+    <p class="site-sub">地月空间入门指南，开放的中文知识库</p>
+  </header>
 </template>
 
 <script setup lang="ts">
 import { computed } from 'vue';
 import { usePage, useRoute } from 'vuepress/client';
-import { buildBreadcrumbs } from '../navigation/page-navigation';
+import { useEditLink } from '@theme/useEditLink';
+import CopyPageButton from './CopyPageButton.vue';
 
 const route = useRoute();
 const page = usePage();
+const editLink = useEditLink();
 
 const path = computed(() => route.path);
 const visible = computed(
   () => path.value !== '/' && !path.value.startsWith('/ai-chat') && path.value !== '/404.html',
 );
-const pageTitle = computed(() => ((page.value as { title?: string }).title || '').trim());
-const crumbs = computed(() => buildBreadcrumbs(path.value, pageTitle.value));
-const updated = computed(() => {
-  const fm = (page.value as { frontmatter?: Record<string, unknown> }).frontmatter ?? {};
-  const value = fm.lastUpdated ?? fm.date;
-  if (typeof value !== 'string' || !value) return '';
-  const match = value.match(/^\d{4}-\d{2}-\d{2}/);
-  return match ? match[0] : value;
-});
+const title = computed(() => ((page.value as { title?: string }).title || '').trim());
+const issueUrl = computed(
+  () =>
+    `https://github.com/ouyangjiahong26/cislunarspace/issues/new?title=${encodeURIComponent(
+      `反馈：${title.value}`,
+    )}`,
+);
 </script>

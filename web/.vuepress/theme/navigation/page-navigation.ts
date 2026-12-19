@@ -327,3 +327,43 @@ export function buildRelatedPages(
     .filter((item) => !samePath(item.path, route) && !samePath(item.path, section.path))
     .slice(0, 6);
 }
+
+export interface SiteNavigationSection {
+  id: string;
+  label: string;
+  path: string;
+  /** 当前页面就是板块入口页 */
+  current: boolean;
+  /** 当前页面落在该板块内 */
+  active: boolean;
+  items: SectionNavigationItem[];
+}
+
+/** 左侧目录栏的板块顺序，按建议学习顺序排列 */
+const SITE_SECTION_ORDER = [
+  'what-is-cislunarspace',
+  'background',
+  'cislunar-orbits',
+  'research-frontiers',
+  'resources-tools',
+];
+
+export function buildSiteNavigation(
+  path: string,
+  taxonomy: TaxonomyModule = defaultTaxonomy,
+): SiteNavigationSection[] {
+  const route = normalizeRoute(path);
+  const activeSection = findSectionNode(route, taxonomy);
+  return taxonomy
+    .byKind('section', null)
+    .filter((section) => section.path)
+    .sort((a, b) => SITE_SECTION_ORDER.indexOf(a.id) - SITE_SECTION_ORDER.indexOf(b.id))
+    .map((section) => ({
+      id: section.id,
+      label: section.label,
+      path: normalizeRoute(section.path as string),
+      current: samePath(section.path, route),
+      active: activeSection?.id === section.id,
+      items: childrenNavigation(section, route, taxonomy, 0),
+    }));
+}

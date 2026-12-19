@@ -69,89 +69,102 @@ const visible = computed(() => {
 <style scoped>
 .page-footer-nav {
   max-width: var(--content-width);
-  margin: 2.2rem auto 0;
-  padding: 0 clamp(1rem, 2.8vw, 2.5rem);
-}
-
-.footer-nav-card {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-  min-width: 0;
-  max-width: 22rem;
-  padding: 0.75rem 0.9rem;
-  border: 1px solid var(--vp-c-border);
-  background: var(--vp-c-bg);
-  color: var(--vp-c-text);
-  text-decoration: none;
-  transition:
-    border-color 0.2s var(--ease-smooth),
-    background-color 0.2s var(--ease-smooth);
+  margin: 24px auto 0;
+  padding: 0 clamp(16px, 2.8vw, 32px);
 }
 
 .page-footer-nav.is-adjacent {
   display: grid;
   grid-template-columns: minmax(0, 1fr) minmax(0, 1fr);
-  gap: 0.9rem;
+  gap: 10px;
 }
 
-.footer-nav-card:last-child {
-  justify-self: end;
+.footer-nav-card,
+[vp-content] a.footer-nav-card {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+  min-width: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--vp-c-border);
+  border-radius: var(--radius-lg);
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text);
+  text-decoration: none;
+  transition:
+    border-color 0.15s,
+    color 0.15s;
 }
 
-.footer-nav-card:hover {
+.footer-nav-card:hover,
+[vp-content] a.footer-nav-card:hover {
   border-color: var(--vp-c-border-hard);
-  background: var(--vp-c-bg-elv);
+  text-decoration: none;
+}
+
+.footer-nav-card:focus-visible {
+  outline: 2px solid var(--c-ring);
+  outline-offset: 2px;
 }
 
 .footer-nav-card span {
   color: var(--vp-c-text-subtle);
-  font-size: 0.75rem;
+  font-size: 12px;
+  line-height: 1.4;
 }
 
 .footer-nav-card strong {
-  font-size: 0.92rem;
+  color: var(--vp-c-text);
+  font-size: 13px;
+  font-weight: 500;
   line-height: 1.5;
 }
 
 .footer-related {
-  padding: 0.9rem 1rem;
+  padding: 12px 16px;
   border: 1px solid var(--vp-c-border);
-  background: var(--vp-c-bg-elv);
+  border-radius: var(--radius-lg);
+  background: var(--vp-c-bg);
 }
 
 .footer-related-title {
-  margin: 0 0 0.6rem;
+  margin: 0 0 8px;
   color: var(--vp-c-text-mute);
-  font-size: 0.82rem;
-  font-weight: 700;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1.4;
 }
 
 .footer-related-grid {
   display: grid;
   grid-template-columns: repeat(auto-fit, minmax(12rem, 1fr));
-  gap: 0.45rem 1rem;
+  gap: 6px 16px;
 }
 
-.footer-related-grid a {
+.footer-related-grid a,
+[vp-content] .footer-related-grid a {
+  color: var(--vp-c-text-mute);
+  font-size: 13px;
+  line-height: 1.5;
+  text-decoration: none;
+  transition: color 0.15s;
+}
+
+.footer-related-grid a:hover,
+[vp-content] .footer-related-grid a:hover {
   color: var(--vp-c-text);
-  font-size: 0.88rem;
   text-decoration: none;
 }
 
-.footer-related-grid a:hover {
-  color: var(--vp-c-accent);
+.footer-related-grid a:focus-visible {
+  outline: 2px solid var(--c-ring);
+  outline-offset: 2px;
+  border-radius: var(--radius-sm);
 }
 
 @media (max-width: 719px) {
   .page-footer-nav.is-adjacent {
     grid-template-columns: minmax(0, 1fr);
-  }
-
-  .footer-nav-card,
-  .footer-nav-card:last-child {
-    max-width: none;
-    justify-self: stretch;
   }
 }
 </style>

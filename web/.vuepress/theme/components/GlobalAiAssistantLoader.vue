@@ -8,8 +8,8 @@
       @click="load"
     >
       <svg
-        width="22"
-        height="22"
+        width="18"
+        height="18"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
@@ -24,6 +24,7 @@
         <circle cx="9" cy="14" r="1" fill="currentColor" />
         <circle cx="15" cy="14" r="1" fill="currentColor" />
       </svg>
+      <span class="assistant-fab-label">AI 助手</span>
     </button>
   </div>
   <GlobalAiAssistant v-else :start-open="true" />
@@ -43,37 +44,54 @@ function load(): void {
 <style scoped>
 .assistant-loader {
   position: fixed;
-  right: 1.25rem;
-  bottom: 1.25rem;
+  right: 20px;
+  bottom: 20px;
   z-index: 90;
 }
 
 .assistant-fab {
-  display: flex;
+  display: inline-flex;
   align-items: center;
   justify-content: center;
-  width: 52px;
-  height: 52px;
-  border: none;
-  border-radius: 50%;
+  gap: 8px;
+  height: auto;
+  padding: 10px 16px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-pill);
   background: var(--vp-c-accent);
   color: var(--vp-c-accent-text);
+  font-family: inherit;
+  font-size: var(--font-ui);
+  font-weight: 600;
+  line-height: 1;
+  white-space: nowrap;
   cursor: pointer;
-  box-shadow: var(--shadow-md);
+  box-shadow: var(--shadow-lg);
   transition:
-    transform 0.2s ease,
-    box-shadow 0.2s ease,
-    background 0.2s ease;
+    background-color 0.15s,
+    color 0.15s,
+    border-color 0.15s;
 }
 
 .assistant-fab:hover {
-  transform: translateY(-2px);
   background: var(--vp-c-accent-hover);
-  box-shadow: var(--shadow-lg);
 }
 
 .assistant-fab:focus-visible {
-  outline: 2px solid var(--vp-c-accent);
+  outline: 2px solid var(--c-ring);
   outline-offset: 2px;
+}
+
+.assistant-fab svg {
+  flex-shrink: 0;
+  width: 18px;
+  height: 18px;
+}
+
+@media (max-width: 720px) {
+  .assistant-loader {
+    right: 14px;
+    bottom: calc(14px + env(safe-area-inset-bottom));
+  }
 }
 </style>

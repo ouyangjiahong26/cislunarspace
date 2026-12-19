@@ -1,21 +1,11 @@
 <template>
   <div v-if="visible" class="reading-nav-wrap">
-    <template v-if="sectionNav && showSectionNav">
-      <nav class="reading-nav reading-nav-desktop" aria-label="栏目内导航">
-        <div class="reading-nav-head">
-          <span>本栏目</span>
-          <a :href="sectionNav.path">{{ sectionNav.label }}</a>
-        </div>
-        <SectionNavTree :items="sectionNav.items" />
-      </nav>
+    <details v-if="sectionNav && showSectionNav" class="reading-nav">
+      <summary>栏目内导航：{{ sectionNav.label }}</summary>
+      <SectionNavTree :items="sectionNav.items" />
+    </details>
 
-      <details class="reading-nav reading-nav-mobile">
-        <summary>栏目内导航：{{ sectionNav.label }}</summary>
-        <SectionNavTree :items="sectionNav.items" />
-      </details>
-    </template>
-
-    <details v-if="headings.length" class="reading-toc-mobile">
+    <details v-if="headings.length" class="reading-toc">
       <summary>本页目录（{{ headings.length }}）</summary>
       <ul class="reading-toc-list">
         <li
@@ -102,56 +92,39 @@ onBeforeUnmount(() => {
 <style scoped>
 .reading-nav-wrap {
   max-width: var(--content-width);
-  margin: 0 auto;
-  padding: 0.8rem clamp(1rem, 2.8vw, 2.5rem) 0;
+  padding-top: 12px;
 }
 
-.reading-nav {
+.reading-nav,
+.reading-toc {
+  display: none;
   border: 1px solid var(--vp-c-border);
+  border-radius: var(--radius-md);
   background: var(--vp-c-bg-elv);
-  font-size: 0.82rem;
+  font-size: 14px;
 }
 
-.reading-nav-desktop {
-  display: grid;
-  grid-template-columns: 10.5rem minmax(0, 1fr);
-  gap: 0.9rem 1.2rem;
-  max-height: 18rem;
-  overflow: auto;
-  padding: 0.75rem 0.9rem;
-  border-radius: var(--radius-lg);
+.reading-toc {
+  margin-top: 8px;
 }
 
-.reading-nav-head {
-  display: flex;
-  flex-direction: column;
-  gap: 0.2rem;
-  padding-inline-end: 0.8rem;
-  border-inline-end: 1px solid var(--vp-c-divider);
-  color: var(--vp-c-text-subtle);
-}
-
-.reading-nav-head span {
-  font-size: 0.72rem;
-  letter-spacing: 0.08em;
-}
-
-.reading-nav-head a {
+.reading-nav summary,
+.reading-toc summary {
+  padding: 8px 12px;
   color: var(--vp-c-text);
-  font-family: var(--font-serif);
-  font-size: 0.95rem;
-  font-weight: 700;
-  text-decoration: none;
+  font-weight: 500;
+  cursor: pointer;
 }
 
-.reading-nav-head a:hover {
-  color: var(--vp-c-accent);
+.reading-nav[open] :deep(.reading-nav-list),
+.reading-toc[open] .reading-toc-list {
+  padding: 0 12px 10px;
 }
 
 .reading-nav :deep(.reading-nav-list) {
   display: grid;
-  grid-template-columns: repeat(auto-fit, minmax(10.5rem, 1fr));
-  gap: 0.2rem 1rem;
+  grid-template-columns: repeat(auto-fit, minmax(11rem, 1fr));
+  gap: 2px 16px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -159,107 +132,75 @@ onBeforeUnmount(() => {
 
 .reading-nav :deep(.reading-nav-list.is-child) {
   display: block;
-  margin-top: 0.18rem;
-  padding-inline-start: 0.75rem;
-  border-inline-start: 1px solid var(--vp-c-divider);
+  margin-top: 2px;
+  padding-inline-start: 10px;
+  border-inline-start: 1px solid var(--vp-c-border);
 }
 
 .reading-nav :deep(.reading-nav-item) {
   min-width: 0;
   margin: 0;
-  line-height: 1.55;
+  line-height: 1.5;
 }
 
 .reading-nav :deep(.reading-nav-item a),
 .reading-nav :deep(.reading-nav-group) {
   display: block;
-  padding: 0.15rem 0.25rem;
-  color: var(--vp-c-text-mute);
+  padding: 3px 6px;
+  border-radius: var(--radius-sm);
+  color: var(--c-link);
   text-decoration: none;
   overflow-wrap: anywhere;
 }
 
 .reading-nav :deep(.reading-nav-item a:hover) {
-  color: var(--vp-c-text);
-  background: var(--vp-c-bg-alt);
+  text-decoration: underline;
 }
 
 .reading-nav :deep(.reading-nav-item a[aria-current='page']) {
   color: var(--vp-c-text);
   font-weight: 700;
-  background: var(--vp-c-bg-alt);
 }
 
 .reading-nav :deep(.reading-nav-group) {
-  color: var(--vp-c-text-subtle);
-  font-weight: 600;
-}
-
-.reading-nav-mobile,
-.reading-toc-mobile {
-  display: none;
-  border-radius: var(--radius-lg);
-}
-
-.reading-nav-mobile summary,
-.reading-toc-mobile summary {
-  padding: 0.55rem 0.75rem;
-  color: var(--vp-c-text);
-  font-weight: 600;
-  cursor: pointer;
-}
-
-.reading-nav-mobile[open] :deep(.reading-nav-list),
-.reading-toc-mobile[open] .reading-toc-list {
-  padding: 0.2rem 0.75rem 0.75rem;
-}
-
-.reading-nav-mobile {
-  border: 1px solid var(--vp-c-border);
-  background: var(--vp-c-bg-elv);
-  font-size: 0.85rem;
-}
-
-.reading-toc-mobile {
-  margin-top: 0.5rem;
-  border: 1px solid var(--vp-c-border);
-  background: var(--vp-c-bg);
+  color: var(--vp-c-text-mute);
 }
 
 .reading-toc-list {
   margin: 0;
+  padding: 0;
   list-style: none;
 }
 
 .reading-toc-list li {
-  margin: 0.25rem 0;
+  margin: 2px 0;
 }
 
 .reading-toc-list li.is-sub {
-  padding-inline-start: 0.9rem;
+  padding-inline-start: 16px;
 }
 
 .reading-toc-list a {
-  color: var(--vp-c-text-mute);
+  display: block;
+  padding: 3px 6px;
+  color: var(--c-link);
   text-decoration: none;
 }
 
 .reading-toc-list a:hover {
-  color: var(--vp-c-text);
+  text-decoration: underline;
 }
 
+/* 左侧目录栏在窄屏收成抽屉，栏目导航改在正文顶部折叠显示 */
 @media (max-width: 1023px) {
-  .reading-nav-desktop {
-    display: none;
-  }
-
-  .reading-nav-mobile {
+  .reading-nav {
     display: block;
   }
 }
 
-@media (max-width: 1435px) {
-  .reading-toc-mobile {
+/* 左侧目录放不下时，本页目录改在正文顶部折叠显示 */
+@media (max-width: 1199px) {
+  .reading-toc {
     display: block;
   }
 }

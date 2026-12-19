@@ -15,309 +15,320 @@
     ></div>
 
     <template v-else>
-      <div v-if="filtered.length" class="pub-stats">
-        <div class="pub-stat">
-          <span class="pub-stat-value">{{ filtered.length }}</span>
-          <span class="pub-stat-label">文献总数</span>
+      <div v-if="filtered.length" class="stat-grid">
+        <div class="stat">
+          <span class="stat-label">文献总数</span>
+          <span class="stat-value">{{ filtered.length }}</span>
         </div>
-        <div class="pub-stat">
-          <span class="pub-stat-value">{{ venueCount }}</span>
-          <span class="pub-stat-label">出版载体</span>
+        <div class="stat">
+          <span class="stat-label">出版载体</span>
+          <span class="stat-value">{{ venueCount }}</span>
         </div>
-        <div class="pub-stat">
-          <span class="pub-stat-value">{{ yearCount }}</span>
-          <span class="pub-stat-label">覆盖年份</span>
+        <div class="stat">
+          <span class="stat-label">覆盖年份</span>
+          <span class="stat-value">{{ yearCount }}</span>
         </div>
-        <div class="pub-stat">
-          <span class="pub-stat-value">{{ completenessPercent }}%</span>
-          <span class="pub-stat-label">字段完整率</span>
+        <div class="stat">
+          <span class="stat-label">字段完整率</span>
+          <span class="stat-value">{{ completenessPercent }}%</span>
         </div>
       </div>
 
-      <div class="pub-toolbar">
-        <div role="tablist" class="pub-view-tabs" aria-label="视图切换" @keydown="onTablistKeydown">
-          <button
-            v-for="tab in VIEW_TABS"
-            :id="`pub-view-${tab.value}`"
-            :key="tab.value"
-            ref="tabButtons"
-            type="button"
-            role="tab"
-            class="pub-pill"
-            :class="{ 'is-active': state.view === tab.value }"
-            :aria-selected="state.view === tab.value"
-            :aria-controls="`pub-panel-${tab.value}`"
-            :tabindex="state.view === tab.value ? 0 : -1"
-            @click="setView(tab.value)"
+      <div class="board-card pub-board-card">
+        <div class="board-toolbar pub-toolbar">
+          <div
+            role="tablist"
+            class="seg pub-view-tabs"
+            aria-label="视图切换"
+            @keydown="onTablistKeydown"
           >
-            {{ tab.label }}
-          </button>
+            <button
+              v-for="tab in VIEW_TABS"
+              :id="`pub-view-${tab.value}`"
+              :key="tab.value"
+              ref="tabButtons"
+              type="button"
+              role="tab"
+              :class="{ active: state.view === tab.value }"
+              :aria-selected="state.view === tab.value"
+              :aria-controls="`pub-panel-${tab.value}`"
+              :tabindex="state.view === tab.value ? 0 : -1"
+              @click="setView(tab.value)"
+            >
+              {{ tab.label }}
+            </button>
+          </div>
+          <div
+            v-if="state.view === 'board'"
+            class="seg pub-group-tabs"
+            role="group"
+            aria-label="分组方式"
+          >
+            <button
+              v-for="option in GROUP_TABS"
+              :key="option.value"
+              type="button"
+              :class="{ active: state.group === option.value }"
+              :aria-pressed="state.group === option.value"
+              @click="setGroup(option.value)"
+            >
+              {{ option.label }}
+            </button>
+          </div>
+          <span class="spacer"></span>
+          <p class="pub-summary">
+            共 <span class="pub-count">{{ filtered.length }}</span> 条文献
+          </p>
         </div>
+
+        <div class="pub-filters">
+          <label class="pub-filter pub-filter-query">
+            <span class="pub-filter-label">关键词</span>
+            <input
+              type="search"
+              :value="state.query"
+              placeholder="标题、作者、载体、DOI"
+              @input="setFilter({ query: ($event.target as HTMLInputElement).value })"
+            />
+          </label>
+          <label class="pub-filter">
+            <span class="pub-filter-label">出版载体</span>
+            <select :value="state.venue" @change="setFilter({ venue: readSelect($event) })">
+              <option value="">全部载体</option>
+              <option v-for="opt in venueOptList" :key="opt.key" :value="opt.key">
+                {{ opt.label }}
+              </option>
+            </select>
+          </label>
+          <label class="pub-filter">
+            <span class="pub-filter-label">年份</span>
+            <select :value="state.year" @change="setFilter({ year: readSelect($event) })">
+              <option value="">全部年份</option>
+              <option v-for="opt in yearOptList" :key="opt.key" :value="opt.key">
+                {{ opt.label }}
+              </option>
+            </select>
+          </label>
+          <label class="pub-filter">
+            <span class="pub-filter-label">月份</span>
+            <select :value="state.month" @change="setFilter({ month: readSelect($event) })">
+              <option value="">全部月份</option>
+              <option v-for="opt in monthOptList" :key="opt.key" :value="opt.key">
+                {{ opt.label }}
+              </option>
+            </select>
+          </label>
+          <button type="button" class="pub-btn" @click="clearFilters">清除筛选</button>
+        </div>
+
+        <div v-if="!filtered.length" class="empty-state pub-empty">
+          <p>没有符合当前筛选条件的文献。</p>
+          <button type="button" class="pub-btn" @click="clearFilters">清除筛选</button>
+        </div>
+
         <div
-          v-if="state.view === 'board'"
-          class="pub-group-tabs"
-          role="group"
-          aria-label="分组方式"
+          v-show="state.view === 'board' && filtered.length > 0"
+          id="pub-panel-board"
+          role="tabpanel"
+          aria-labelledby="pub-view-board"
+          class="pub-board"
         >
-          <button
-            v-for="option in GROUP_TABS"
-            :key="option.value"
-            type="button"
-            class="pub-pill pub-pill-sm"
-            :class="{ 'is-active': state.group === option.value }"
-            :aria-pressed="state.group === option.value"
-            @click="setGroup(option.value)"
-          >
-            {{ option.label }}
-          </button>
+          <section v-for="group in boardGroups" :key="group.key" class="pub-column">
+            <header class="pub-column-head">
+              <h3 class="pub-column-title">{{ group.label }}</h3>
+              <span class="pub-column-count">{{ group.entries.length }}</span>
+              <button
+                type="button"
+                class="pub-column-filter"
+                :aria-label="`只看${group.label}`"
+                @click="applyGroupFilter(group.key)"
+              >
+                筛选
+              </button>
+            </header>
+            <article v-for="entry in visibleEntries(group)" :key="entry.id" class="pub-card">
+              <p class="pub-card-title">{{ entry.title }}</p>
+              <p v-if="entry.authors.length" class="pub-card-authors">
+                {{ displayAuthors(entry) }}
+              </p>
+              <p class="pub-card-meta">
+                <span>{{ formatWhen(entry) }}</span>
+                <span v-if="entry.venue">{{ entry.venue }}</span>
+              </p>
+              <details class="pub-card-record">
+                <summary>著录信息（GB/T 7714）</summary>
+                <p>{{ entry.formatted }}</p>
+              </details>
+              <p v-if="entry.doi || entry.url" class="pub-card-links">
+                <a
+                  v-if="entry.doi"
+                  :href="publicationDoiUrl(entry.doi)"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >DOI</a
+                >
+                <a v-if="entry.url" :href="entry.url" target="_blank" rel="noopener noreferrer"
+                  >原文链接</a
+                >
+              </p>
+            </article>
+            <button
+              v-if="group.entries.length > visibleCount(group.key)"
+              type="button"
+              class="pub-column-more"
+              @click="showMore(group.key)"
+            >
+              再显示 12 条（剩余 {{ group.entries.length - visibleCount(group.key) }} 条）
+            </button>
+          </section>
         </div>
-      </div>
 
-      <div class="pub-filters">
-        <label class="pub-filter pub-filter-query">
-          <span class="pub-filter-label">关键词</span>
-          <input
-            type="search"
-            :value="state.query"
-            placeholder="标题、作者、载体、DOI"
-            @input="setFilter({ query: ($event.target as HTMLInputElement).value })"
-          />
-        </label>
-        <label class="pub-filter">
-          <span class="pub-filter-label">出版载体</span>
-          <select :value="state.venue" @change="setFilter({ venue: readSelect($event) })">
-            <option value="">全部载体</option>
-            <option v-for="opt in venueOptList" :key="opt.key" :value="opt.key">
-              {{ opt.label }}
-            </option>
-          </select>
-        </label>
-        <label class="pub-filter">
-          <span class="pub-filter-label">年份</span>
-          <select :value="state.year" @change="setFilter({ year: readSelect($event) })">
-            <option value="">全部年份</option>
-            <option v-for="opt in yearOptList" :key="opt.key" :value="opt.key">
-              {{ opt.label }}
-            </option>
-          </select>
-        </label>
-        <label class="pub-filter">
-          <span class="pub-filter-label">月份</span>
-          <select :value="state.month" @change="setFilter({ month: readSelect($event) })">
-            <option value="">全部月份</option>
-            <option v-for="opt in monthOptList" :key="opt.key" :value="opt.key">
-              {{ opt.label }}
-            </option>
-          </select>
-        </label>
-        <button type="button" class="pub-btn" @click="clearFilters">清除筛选</button>
-      </div>
-
-      <p class="pub-summary">
-        共 <span class="pub-count">{{ filtered.length }}</span> 条文献
-      </p>
-
-      <div v-if="!filtered.length" class="pub-empty">
-        <p>没有符合当前筛选条件的文献。</p>
-        <button type="button" class="pub-btn" @click="clearFilters">清除筛选</button>
-      </div>
-
-      <div
-        v-show="state.view === 'board' && filtered.length > 0"
-        id="pub-panel-board"
-        role="tabpanel"
-        aria-labelledby="pub-view-board"
-        class="pub-board"
-      >
-        <section v-for="group in boardGroups" :key="group.key" class="pub-column">
-          <header class="pub-column-head">
-            <h3 class="pub-column-title">{{ group.label }}</h3>
-            <span class="pub-column-count">{{ group.entries.length }}</span>
+        <div
+          v-show="state.view === 'table' && filtered.length > 0"
+          id="pub-panel-table"
+          role="tabpanel"
+          aria-labelledby="pub-view-table"
+          class="pub-table-area"
+        >
+          <div v-if="!isNarrow" class="table-wrap">
+            <table class="board-table pub-table">
+              <thead>
+                <tr>
+                  <th scope="col">题名</th>
+                  <th scope="col">作者</th>
+                  <th scope="col">出版载体</th>
+                  <th scope="col">发表时间</th>
+                  <th scope="col">操作</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr v-for="entry in pageEntries" :key="entry.id">
+                  <td>
+                    <p class="pub-table-title">{{ entry.title }}</p>
+                    <p class="pub-table-type">{{ typeLabel(entry.type) }}</p>
+                  </td>
+                  <td>{{ displayAuthors(entry) }}</td>
+                  <td>{{ entry.venue ?? '未注明载体' }}</td>
+                  <td>{{ formatWhen(entry) }}</td>
+                  <td>
+                    <p class="pub-card-links">
+                      <a
+                        v-if="entry.doi"
+                        :href="publicationDoiUrl(entry.doi)"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >DOI</a
+                      >
+                      <a
+                        v-if="entry.url"
+                        :href="entry.url"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        >原文链接</a
+                      >
+                    </p>
+                  </td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+          <ul v-else class="pub-table-cards">
+            <li v-for="entry in pageEntries" :key="entry.id" class="pub-card">
+              <p class="pub-card-title">{{ entry.title }}</p>
+              <p class="pub-table-type">{{ typeLabel(entry.type) }}</p>
+              <p v-if="entry.authors.length" class="pub-card-authors">
+                {{ displayAuthors(entry) }}
+              </p>
+              <p class="pub-card-meta">
+                <span>{{ formatWhen(entry) }}</span>
+                <span v-if="entry.venue">{{ entry.venue }}</span>
+              </p>
+              <p v-if="entry.doi || entry.url" class="pub-card-links">
+                <a
+                  v-if="entry.doi"
+                  :href="publicationDoiUrl(entry.doi)"
+                  target="_blank"
+                  rel="noopener noreferrer"
+                  >DOI</a
+                >
+                <a v-if="entry.url" :href="entry.url" target="_blank" rel="noopener noreferrer"
+                  >原文链接</a
+                >
+              </p>
+            </li>
+          </ul>
+          <nav class="pub-pagination" aria-label="表格分页">
             <button
               type="button"
-              class="pub-column-filter"
-              :aria-label="`只看${group.label}`"
-              @click="applyGroupFilter(group.key)"
+              class="pub-btn"
+              :disabled="state.page <= 1"
+              @click="goPage(state.page - 1)"
             >
-              筛选
+              上一页
             </button>
-          </header>
-          <article v-for="entry in visibleEntries(group)" :key="entry.id" class="pub-card">
-            <p class="pub-card-title">{{ entry.title }}</p>
-            <p v-if="entry.authors.length" class="pub-card-authors">
-              {{ displayAuthors(entry) }}
-            </p>
-            <p class="pub-card-meta">
-              <span>{{ formatWhen(entry) }}</span>
-              <span v-if="entry.venue">{{ entry.venue }}</span>
-            </p>
-            <details class="pub-card-record">
-              <summary>著录信息（GB/T 7714）</summary>
-              <p>{{ entry.formatted }}</p>
-            </details>
-            <p v-if="entry.doi || entry.url" class="pub-card-links">
-              <a
-                v-if="entry.doi"
-                :href="publicationDoiUrl(entry.doi)"
-                target="_blank"
-                rel="noopener noreferrer"
-                >DOI</a
-              >
-              <a v-if="entry.url" :href="entry.url" target="_blank" rel="noopener noreferrer"
-                >原文链接</a
-              >
-            </p>
-          </article>
-          <button
-            v-if="group.entries.length > visibleCount(group.key)"
-            type="button"
-            class="pub-column-more"
-            @click="showMore(group.key)"
-          >
-            再显示 12 条（剩余 {{ group.entries.length - visibleCount(group.key) }} 条）
-          </button>
-        </section>
-      </div>
+            <span class="pub-pagination-status"> 第 {{ state.page }} / {{ totalPages }} 页 </span>
+            <button
+              type="button"
+              class="pub-btn"
+              :disabled="state.page >= totalPages"
+              @click="goPage(state.page + 1)"
+            >
+              下一页
+            </button>
+          </nav>
+        </div>
 
-      <div
-        v-show="state.view === 'table' && filtered.length > 0"
-        id="pub-panel-table"
-        role="tabpanel"
-        aria-labelledby="pub-view-table"
-        class="pub-table-area"
-      >
-        <table v-if="!isNarrow" class="pub-table">
-          <thead>
-            <tr>
-              <th scope="col">题名</th>
-              <th scope="col">作者</th>
-              <th scope="col">出版载体</th>
-              <th scope="col">发表时间</th>
-              <th scope="col">操作</th>
-            </tr>
-          </thead>
-          <tbody>
-            <tr v-for="entry in pageEntries" :key="entry.id">
-              <td>
-                <p class="pub-table-title">{{ entry.title }}</p>
-                <p class="pub-table-type">{{ typeLabel(entry.type) }}</p>
-              </td>
-              <td>{{ displayAuthors(entry) }}</td>
-              <td>{{ entry.venue ?? '未注明载体' }}</td>
-              <td>{{ formatWhen(entry) }}</td>
-              <td>
-                <p class="pub-card-links">
-                  <a
-                    v-if="entry.doi"
-                    :href="publicationDoiUrl(entry.doi)"
-                    target="_blank"
-                    rel="noopener noreferrer"
-                    >DOI</a
-                  >
-                  <a v-if="entry.url" :href="entry.url" target="_blank" rel="noopener noreferrer"
-                    >原文链接</a
-                  >
-                </p>
-              </td>
-            </tr>
-          </tbody>
-        </table>
-        <ul v-else class="pub-table-cards">
-          <li v-for="entry in pageEntries" :key="entry.id" class="pub-card">
-            <p class="pub-card-title">{{ entry.title }}</p>
-            <p class="pub-table-type">{{ typeLabel(entry.type) }}</p>
-            <p v-if="entry.authors.length" class="pub-card-authors">
-              {{ displayAuthors(entry) }}
-            </p>
-            <p class="pub-card-meta">
-              <span>{{ formatWhen(entry) }}</span>
-              <span v-if="entry.venue">{{ entry.venue }}</span>
-            </p>
-            <p v-if="entry.doi || entry.url" class="pub-card-links">
-              <a
-                v-if="entry.doi"
-                :href="publicationDoiUrl(entry.doi)"
-                target="_blank"
-                rel="noopener noreferrer"
-                >DOI</a
-              >
-              <a v-if="entry.url" :href="entry.url" target="_blank" rel="noopener noreferrer"
-                >原文链接</a
-              >
-            </p>
-          </li>
-        </ul>
-        <nav class="pub-pagination" aria-label="表格分页">
-          <button
-            type="button"
-            class="pub-btn"
-            :disabled="state.page <= 1"
-            @click="goPage(state.page - 1)"
-          >
-            上一页
-          </button>
-          <span class="pub-pagination-status"> 第 {{ state.page }} / {{ totalPages }} 页 </span>
-          <button
-            type="button"
-            class="pub-btn"
-            :disabled="state.page >= totalPages"
-            @click="goPage(state.page + 1)"
-          >
-            下一页
-          </button>
-        </nav>
-      </div>
-
-      <div
-        v-show="state.view === 'charts' && filtered.length > 0"
-        id="pub-panel-charts"
-        role="tabpanel"
-        aria-labelledby="pub-view-charts"
-        class="pub-charts"
-      >
-        <section class="pub-chart" aria-label="按年份发表数量">
-          <h3 class="pub-chart-title">按年份发表数量</h3>
-          <ul class="pub-chart-list">
-            <li v-for="row in yearCounts" :key="row.key" class="pub-chart-row">
-              <span class="pub-chart-label">{{ row.label }}</span>
-              <span class="pub-chart-count">{{ row.count }}</span>
-              <span class="pub-chart-percent">{{ percentOf(row.count) }}</span>
-              <span class="pub-chart-track" aria-hidden="true">
-                <span
-                  class="pub-chart-bar"
-                  :style="{ width: barWidth(row.count, maxYearCount) }"
-                ></span>
-              </span>
-              <button type="button" class="pub-btn" @click="viewBy('year', row.key)">
-                查看文献
-              </button>
-            </li>
-          </ul>
-        </section>
-        <section class="pub-chart" aria-label="按月份发表数量">
-          <h3 class="pub-chart-title">按月份发表数量</h3>
-          <ul class="pub-chart-list">
-            <li v-for="row in monthCounts" :key="row.key" class="pub-chart-row">
-              <span class="pub-chart-label">{{ row.label }}</span>
-              <span class="pub-chart-count">{{ row.count }}</span>
-              <span class="pub-chart-percent">{{ percentOf(row.count) }}</span>
-              <span class="pub-chart-track" aria-hidden="true">
-                <span
-                  class="pub-chart-bar"
-                  :style="{ width: barWidth(row.count, maxMonthCount) }"
-                ></span>
-              </span>
-              <button
-                v-if="row.count > 0"
-                type="button"
-                class="pub-btn"
-                @click="viewBy('month', row.key)"
-              >
-                查看文献
-              </button>
-            </li>
-          </ul>
-        </section>
+        <div
+          v-show="state.view === 'charts' && filtered.length > 0"
+          id="pub-panel-charts"
+          role="tabpanel"
+          aria-labelledby="pub-view-charts"
+          class="pub-charts"
+        >
+          <section class="pub-chart" aria-label="按年份发表数量">
+            <h3 class="pub-chart-title">按年份发表数量</h3>
+            <ul class="pub-chart-list">
+              <li v-for="row in yearCounts" :key="row.key" class="pub-chart-row">
+                <span class="pub-chart-label">{{ row.label }}</span>
+                <span class="pub-chart-count">{{ row.count }}</span>
+                <span class="pub-chart-percent">{{ percentOf(row.count) }}</span>
+                <span class="pub-chart-track" aria-hidden="true">
+                  <span
+                    class="pub-chart-bar"
+                    :style="{ width: barWidth(row.count, maxYearCount) }"
+                  ></span>
+                </span>
+                <button type="button" class="pub-btn" @click="viewBy('year', row.key)">
+                  查看文献
+                </button>
+              </li>
+            </ul>
+          </section>
+          <section class="pub-chart" aria-label="按月份发表数量">
+            <h3 class="pub-chart-title">按月份发表数量</h3>
+            <ul class="pub-chart-list">
+              <li v-for="row in monthCounts" :key="row.key" class="pub-chart-row">
+                <span class="pub-chart-label">{{ row.label }}</span>
+                <span class="pub-chart-count">{{ row.count }}</span>
+                <span class="pub-chart-percent">{{ percentOf(row.count) }}</span>
+                <span class="pub-chart-track" aria-hidden="true">
+                  <span
+                    class="pub-chart-bar"
+                    :style="{ width: barWidth(row.count, maxMonthCount) }"
+                  ></span>
+                </span>
+                <button
+                  v-if="row.count > 0"
+                  type="button"
+                  class="pub-btn"
+                  @click="viewBy('month', row.key)"
+                >
+                  查看文献
+                </button>
+              </li>
+            </ul>
+          </section>
+        </div>
       </div>
     </template>
   </div>
@@ -584,33 +595,31 @@ watch([totalPages, ready], ([pages, isReady]) => {
 </script>
 
 <style scoped lang="scss">
-.publication-board {
-  --pub-focus: 2px solid var(--vp-c-accent);
-
-  button:focus-visible,
-  a:focus-visible,
-  input:focus-visible,
-  select:focus-visible,
-  summary:focus-visible {
-    outline: var(--pub-focus);
-    outline-offset: 2px;
-  }
-}
-
 .pub-btn {
-  padding: 0.45rem 1rem;
-  border: 1px solid var(--c-border);
-  border-radius: var(--radius-pill);
-  background: var(--c-bg-light);
-  color: var(--c-text);
-  font-size: 0.875rem;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  gap: 6px;
+  height: 30px;
+  padding: 0 10px;
+  border: 1px solid var(--vp-c-border);
+  border-radius: var(--radius-md);
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text);
+  font-family: inherit;
+  font-size: 12px;
+  font-weight: 500;
+  line-height: 1;
+  white-space: nowrap;
   cursor: pointer;
   transition:
-    background 0.15s ease,
-    border-color 0.15s ease;
+    background-color 0.15s,
+    color 0.15s,
+    border-color 0.15s;
 
   &:hover:not(:disabled) {
-    border-color: var(--vp-c-accent);
+    border-color: var(--vp-c-border-hard);
+    background: var(--vp-c-bg-elv);
   }
 
   &:disabled {
@@ -620,178 +629,146 @@ watch([totalPages, ready], ([pages, isReady]) => {
 }
 
 .pub-skeleton {
-  height: 24rem;
-  border-radius: 20px;
-  background: var(--c-bg-lighter);
+  height: 20rem;
+  border: 1px solid var(--vp-c-border);
+  border-radius: var(--radius-lg);
+  background: var(--vp-c-bg-elv);
 }
 
-.pub-error,
-.pub-empty {
+.pub-error {
   display: flex;
   flex-direction: column;
   align-items: flex-start;
-  gap: 0.75rem;
-  padding: 1.5rem;
-  border-radius: 20px;
-  background: var(--c-bg-lighter);
+  gap: 10px;
+  padding: 16px;
+  border: 1px solid var(--vp-c-border);
+  border-radius: var(--radius-lg);
+  background: var(--vp-c-bg-alt);
 
   p {
     margin: 0;
+    color: var(--vp-c-text-subtle);
+    font-size: 13px;
+    line-height: 1.6;
   }
 }
 
-.pub-stats {
-  display: grid;
-  grid-template-columns: repeat(4, minmax(0, 1fr));
-  gap: 0.75rem;
-  margin-bottom: 1rem;
+.pub-summary {
+  margin: 0;
+  color: var(--vp-c-text-subtle);
+  font-size: 12px;
+  line-height: 1.4;
+  white-space: nowrap;
 }
 
-.pub-stat {
-  display: flex;
-  flex-direction: column;
-  gap: 0.25rem;
-  padding: 1rem 1.25rem;
-  border-radius: 20px;
-  background: var(--c-bg-lighter);
-}
-
-.pub-stat-value {
-  font-size: 1.5rem;
-  font-weight: 700;
-  font-variant-numeric: tabular-nums;
+.pub-count {
   color: var(--vp-c-text);
-}
-
-.pub-stat-label {
-  font-size: 0.8125rem;
-  color: var(--vp-c-text-mute);
-}
-
-.pub-toolbar {
-  display: flex;
-  flex-wrap: wrap;
-  align-items: center;
-  gap: 0.75rem;
-  padding: 0.5rem;
-  border-radius: 20px;
-  background: var(--c-bg-lighter);
-  margin-bottom: 0.75rem;
-}
-
-.pub-view-tabs,
-.pub-group-tabs {
-  display: flex;
-  gap: 0.25rem;
-}
-
-.pub-pill {
-  padding: 0.45rem 1.1rem;
-  border: 0;
-  border-radius: var(--radius-pill);
-  background: transparent;
-  color: var(--vp-c-text-mute);
-  font-size: 0.875rem;
-  cursor: pointer;
-  transition:
-    background 0.15s ease,
-    color 0.15s ease;
-
-  &:hover {
-    color: var(--vp-c-text);
-  }
-
-  &.is-active {
-    background: var(--vp-c-accent);
-    color: var(--vp-c-accent-text);
-  }
-}
-
-.pub-pill-sm {
-  padding: 0.35rem 0.85rem;
-  font-size: 0.8125rem;
+  font-weight: 500;
+  font-variant-numeric: tabular-nums;
 }
 
 .pub-filters {
   display: flex;
   flex-wrap: wrap;
-  align-items: flex-end;
-  gap: 0.75rem;
-  padding: 1rem;
-  border-radius: 20px;
-  background: var(--c-bg-lighter);
-  margin-bottom: 0.75rem;
+  align-items: center;
+  gap: 8px 10px;
+  padding: 10px 12px;
+  border-bottom: 1px solid var(--vp-c-border);
 }
 
 .pub-filter {
-  display: flex;
-  flex-direction: column;
-  gap: 0.35rem;
+  display: inline-flex;
+  align-items: center;
+  gap: 6px;
   min-width: 0;
+  margin: 0;
+  color: var(--vp-c-text-subtle);
+  font-size: 12px;
 }
 
 .pub-filter-label {
-  font-size: 0.8125rem;
-  color: var(--vp-c-text-mute);
+  color: var(--vp-c-text-subtle);
+  font-size: 12px;
+  white-space: nowrap;
 }
 
 .pub-filter input,
 .pub-filter select {
-  min-width: 9rem;
-  max-width: 100%;
-  width: 14rem;
-  padding: 0.45rem 0.7rem;
-  border: 1px solid var(--c-border);
+  height: 30px;
+  padding: 0 10px;
+  border: 1px solid var(--vp-c-border);
   border-radius: var(--radius-md);
-  background: var(--c-bg-light);
-  color: var(--c-text);
-  font-size: 0.875rem;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text);
+  font-family: inherit;
+  font-size: 12px;
+  transition: border-color 0.15s;
+}
+
+.pub-filter input {
+  width: 14rem;
+  min-width: 9rem;
+}
+
+.pub-filter select {
+  width: auto;
+  min-width: 8rem;
+  max-width: 220px;
+}
+
+.pub-filter input:focus,
+.pub-filter select:focus {
+  border-color: var(--c-ring);
 }
 
 .pub-filter-query {
   flex: 1 1 16rem;
+  max-width: 24rem;
 
   input {
     width: 100%;
   }
 }
 
-.pub-summary {
-  margin: 0 0 1rem;
-  font-size: 0.875rem;
-  color: var(--vp-c-text-mute);
-}
+.pub-empty {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  padding: 32px 16px;
 
-.pub-count {
-  font-variant-numeric: tabular-nums;
-  color: var(--vp-c-text);
-  font-weight: 600;
+  p {
+    margin: 0;
+    color: var(--vp-c-text-subtle);
+    font-size: 13px;
+    line-height: 1.6;
+  }
 }
 
 .pub-board {
   display: flex;
-  gap: 1rem;
+  gap: 10px;
   overflow-x: auto;
-  padding-bottom: 1rem;
+  padding: 12px;
   -webkit-overflow-scrolling: touch;
 }
 
 .pub-column {
-  flex: 0 0 20rem;
   display: flex;
+  flex: 0 0 19rem;
   flex-direction: column;
-  gap: 0.75rem;
-  padding: 1rem;
-  background: var(--c-bg-lighter);
-  border: 0;
-  border-radius: 20px;
+  gap: 8px;
   min-width: 0;
+  padding: 10px;
+  border: 1px solid var(--vp-c-border);
+  border-radius: var(--radius-md);
+  background: var(--vp-c-bg-elv);
 }
 
 .pub-column-head {
   display: flex;
   align-items: center;
-  gap: 0.5rem;
+  gap: 6px;
 }
 
 .pub-column-title {
@@ -799,79 +776,93 @@ watch([totalPages, ready], ([pages, isReady]) => {
   margin: 0;
   min-width: 0;
   overflow-wrap: anywhere;
-  font-size: 0.9375rem;
-  font-weight: 600;
   color: var(--vp-c-text);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
 }
 
 .pub-column-count {
+  color: var(--vp-c-text-subtle);
+  font-size: 11px;
   font-variant-numeric: tabular-nums;
-  font-size: 0.8125rem;
-  color: var(--vp-c-text-mute);
 }
 
 .pub-column-filter {
-  padding: 0.15rem 0.6rem;
-  border: 1px solid var(--c-border);
-  border-radius: var(--radius-pill);
-  background: var(--c-bg-light);
+  height: 24px;
+  padding: 0 8px;
+  border: 1px solid var(--vp-c-border);
+  border-radius: var(--radius-sm);
+  background: var(--vp-c-bg);
   color: var(--vp-c-text-mute);
-  font-size: 0.75rem;
+  font-family: inherit;
+  font-size: 11px;
+  line-height: 1;
   cursor: pointer;
+  transition:
+    background-color 0.15s,
+    color 0.15s,
+    border-color 0.15s;
 
   &:hover {
+    border-color: var(--vp-c-border-hard);
+    background: var(--vp-c-bg-elv);
     color: var(--vp-c-text);
-    border-color: var(--vp-c-accent);
   }
 }
 
 .pub-card {
   display: flex;
   flex-direction: column;
-  gap: 0.4rem;
-  padding: 1rem;
-  background: var(--c-bg-light);
-  border: 1px solid var(--c-border);
-  border-radius: 12px;
+  gap: 4px;
   min-width: 0;
+  margin: 0;
+  padding: 10px 12px;
+  border: 1px solid var(--vp-c-border);
+  border-radius: var(--radius-md);
+  background: var(--vp-c-bg-alt);
 }
 
 .pub-card-title {
   margin: 0;
-  font-size: 0.9375rem;
-  font-weight: 600;
-  line-height: 1.45;
   color: var(--vp-c-text);
+  font-size: 13px;
+  font-weight: 500;
+  line-height: 1.5;
   overflow-wrap: anywhere;
 }
 
 .pub-card-authors {
   margin: 0;
-  font-size: 0.8125rem;
   color: var(--vp-c-text-mute);
+  font-size: 12px;
+  line-height: 1.5;
   overflow-wrap: anywhere;
 }
 
 .pub-card-meta {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.25rem 0.75rem;
+  gap: 2px 10px;
   margin: 0;
-  font-size: 0.8125rem;
-  color: var(--vp-c-text-mute);
+  color: var(--vp-c-text-subtle);
+  font-size: 12px;
+  line-height: 1.5;
 }
 
 .pub-card-record {
-  font-size: 0.8125rem;
-  color: var(--vp-c-text-mute);
+  color: var(--vp-c-text-subtle);
+  font-size: 12px;
+  line-height: 1.5;
 
   summary {
-    cursor: pointer;
     color: var(--c-link);
+    cursor: pointer;
   }
 
   p {
-    margin: 0.5rem 0 0;
+    margin: 6px 0 0;
+    color: var(--vp-c-text-mute);
     line-height: 1.6;
     overflow-wrap: anywhere;
   }
@@ -879,114 +870,113 @@ watch([totalPages, ready], ([pages, isReady]) => {
 
 .pub-card-links {
   display: flex;
-  gap: 0.75rem;
+  flex-wrap: wrap;
+  gap: 10px;
   margin: 0;
-  font-size: 0.8125rem;
+  font-size: 12px;
+  line-height: 1.5;
+}
 
-  a {
-    color: var(--c-link);
-  }
+[vp-content] .pub-card-links a {
+  color: var(--c-link);
+  text-decoration: none;
+}
+
+[vp-content] .pub-card-links a:hover {
+  text-decoration: underline;
+  text-underline-offset: 2px;
 }
 
 .pub-column-more {
-  padding: 0.45rem;
-  border: 1px dashed var(--c-border);
+  height: 30px;
+  padding: 0 10px;
+  border: 1px solid var(--vp-c-border);
   border-radius: var(--radius-md);
-  background: transparent;
+  background: var(--vp-c-bg);
   color: var(--vp-c-text-mute);
-  font-size: 0.8125rem;
+  font-family: inherit;
+  font-size: 12px;
   cursor: pointer;
+  transition:
+    background-color 0.15s,
+    color 0.15s,
+    border-color 0.15s;
 
   &:hover {
+    border-color: var(--vp-c-border-hard);
+    background: var(--vp-c-bg-elv);
     color: var(--vp-c-text);
-    border-color: var(--vp-c-accent);
   }
 }
 
 .pub-table-area {
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
-}
-
-.pub-table {
-  width: 100%;
-  border-collapse: collapse;
-  font-size: 0.875rem;
-
-  th,
-  td {
-    padding: 0.65rem 0.9rem;
-    border-bottom: 1px solid var(--c-border);
-    text-align: start;
-    vertical-align: top;
-    overflow-wrap: anywhere;
-  }
-
-  thead th {
-    background: var(--vp-c-bg-elv);
-    color: var(--vp-c-text);
-    font-weight: 600;
-    border-bottom: 1px solid var(--c-border-dark);
-  }
 }
 
 .pub-table-title {
   margin: 0;
-  font-weight: 600;
   color: var(--vp-c-text);
+  font-weight: 500;
+  line-height: 1.5;
 }
 
 .pub-table-type {
-  margin: 0.15rem 0 0;
-  font-size: 0.75rem;
+  margin: 2px 0 0;
   color: var(--vp-c-text-subtle);
+  font-size: 11px;
+  line-height: 1.4;
 }
 
 .pub-table-cards {
   display: flex;
   flex-direction: column;
-  gap: 0.75rem;
+  gap: 8px;
   margin: 0;
-  padding: 0;
+  padding: 12px;
   list-style: none;
 }
 
 .pub-pagination {
   display: flex;
   align-items: center;
-  gap: 0.75rem;
+  gap: 8px;
+  padding: 10px 12px;
+  border-top: 1px solid var(--vp-c-border);
 }
 
 .pub-pagination-status {
+  color: var(--vp-c-text-subtle);
+  font-size: 12px;
   font-variant-numeric: tabular-nums;
-  font-size: 0.875rem;
-  color: var(--vp-c-text-mute);
 }
 
 .pub-charts {
   display: flex;
   flex-direction: column;
-  gap: 1rem;
+  gap: 10px;
+  padding: 12px;
 }
 
 .pub-chart {
-  padding: 1.25rem;
-  border-radius: 20px;
-  background: var(--c-bg-lighter);
+  padding: 12px;
+  border: 1px solid var(--vp-c-border);
+  border-radius: var(--radius-lg);
+  background: var(--vp-c-bg);
 }
 
 .pub-chart-title {
-  margin: 0 0 1rem;
-  font-size: 1rem;
-  font-weight: 600;
+  margin: 0 0 8px;
   color: var(--vp-c-text);
+  font-size: 13px;
+  font-weight: 600;
+  line-height: 1.4;
 }
 
 .pub-chart-list {
   display: flex;
   flex-direction: column;
-  gap: 0.5rem;
+  gap: 6px;
   margin: 0;
   padding: 0;
   list-style: none;
@@ -994,10 +984,12 @@ watch([totalPages, ready], ([pages, isReady]) => {
 
 .pub-chart-row {
   display: grid;
-  grid-template-columns: 6rem 3.5rem 3.5rem 1fr auto;
+  grid-template-columns: 4.5rem 3rem 3.5rem minmax(4rem, 1fr) auto;
   align-items: center;
-  gap: 0.75rem;
-  font-size: 0.875rem;
+  gap: 8px;
+  margin: 0;
+  padding: 4px 0;
+  font-size: 12px;
 }
 
 .pub-chart-label {
@@ -1007,6 +999,9 @@ watch([totalPages, ready], ([pages, isReady]) => {
 .pub-chart-count,
 .pub-chart-percent {
   font-variant-numeric: tabular-nums;
+}
+
+.pub-chart-count {
   color: var(--vp-c-text);
 }
 
@@ -1015,10 +1010,10 @@ watch([totalPages, ready], ([pages, isReady]) => {
 }
 
 .pub-chart-track {
-  height: 0.625rem;
-  border-radius: var(--radius-pill);
-  background: var(--vp-c-control);
+  height: 6px;
   overflow: hidden;
+  border-radius: var(--radius-pill);
+  background: var(--vp-c-bg-elv);
 }
 
 .pub-chart-bar {
@@ -1026,12 +1021,11 @@ watch([totalPages, ready], ([pages, isReady]) => {
   height: 100%;
   border-radius: var(--radius-pill);
   background: var(--vp-c-accent);
-  transition: width 0.3s ease;
 }
 
 @media (max-width: 719px) {
-  .pub-stats {
-    grid-template-columns: repeat(2, minmax(0, 1fr));
+  .pub-summary {
+    white-space: normal;
   }
 
   .pub-filters {
@@ -1040,27 +1034,32 @@ watch([totalPages, ready], ([pages, isReady]) => {
   }
 
   .pub-filter input,
-  .pub-filter select {
+  .pub-filter select,
+  .pub-filter-query {
     width: 100%;
+    max-width: none;
+  }
+
+  .pub-filter-query {
+    flex-basis: auto;
+  }
+
+  .pub-board {
+    padding: 10px;
+  }
+
+  .pub-column {
+    flex-basis: min(19rem, 86vw);
   }
 
   .pub-chart-row {
-    grid-template-columns: 4.5rem 3rem 3rem 1fr;
-    gap: 0.5rem;
+    grid-template-columns: 4rem 2.5rem 3rem minmax(3rem, 1fr);
+    gap: 6px;
 
     .pub-btn {
       grid-column: 1 / -1;
       justify-self: start;
     }
-  }
-}
-
-@media (prefers-reduced-motion: reduce) {
-  .publication-board *,
-  .publication-board *::before,
-  .publication-board *::after {
-    transition: none !important;
-    animation: none !important;
   }
 }
 </style>
