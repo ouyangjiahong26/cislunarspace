@@ -43,6 +43,11 @@ function buildDictionary(): DictCategory[] {
   }
 }
 
+function bibKeys(): Set<string> {
+  const bib = fs.readFileSync(path.join(webDir, '.vuepress', 'ref.bib'), 'utf-8');
+  return new Set([...bib.matchAll(/^@\w+\{([^,]+),/gm)].map((match) => match[1]!.trim()));
+}
+
 describe('issue #181: 术语表可按 costate mapping 检索协态映射词条', () => {
   const categories = buildDictionary();
   const entries = categories.flatMap((category) => category.entries);
@@ -71,13 +76,19 @@ describe('issue #181: 术语表可按 costate mapping 检索协态映射词条',
 
   it('词条定义覆盖坐标间映射与伪谱乘子映射并带可解析引用', () => {
     const entry = entries.find((item) => item.slug === 'costate-mapping');
-    expect(entry?.definition).toContain('协态');
+    expect(entry?.definition).toContain('雅可比矩阵');
+    expect(entry?.definition).toContain('Gauss 与 Radau 配点');
+    expect(entry?.definition).toContain('KKT 条件');
+    expect(entry?.definition).not.toContain('\\cite{');
     expect(entry?.citations).toEqual(
       expect.arrayContaining([
         'taheriCostateMappingIndirect2021',
         'zhangZeroInitialGuessAlgorithm2025',
       ]),
     );
+    const keys = bibKeys();
+    expect(entry?.citations?.length).toBeGreaterThan(0);
+    for (const key of entry?.citations ?? []) expect(keys.has(key)).toBe(true);
   });
 
   it('按 costate mapping、costate map 与协态映射都能命中协态映射词条', () => {
