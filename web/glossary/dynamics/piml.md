@@ -4,7 +4,7 @@ description: 把控制方程、守恒律等物理知识嵌入机器学习训练�
 keywords: 物理信息机器学习, PIML, 物理信息神经网络, PINN, 科学机器学习, 物理约束, 残差损失, 软约束, 硬约束, 代理模型, 初轨确定, 不确定性传播
 author: 天疆说
 date: 2026-10-27
-lastUpdated: 2026-11-05
+lastUpdated: 2026-12-19
 wechatShare:
   title: 物理信息机器学习（Physics-Informed Machine Learning）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -31,6 +31,8 @@ related:
   - ref: dynamics/goodings-method
     relation: related
   - ref: dynamics/single-hidden-layer-neural-network
+    relation: related
+  - ref: dynamics/long-short-term-memory
     relation: related
 ---
 
@@ -99,3 +101,4 @@ Schiassi 等 2021 把物理信息极值函数连接理论（physics-informed ext
 - [差分动态规划与灵敏度矩阵方法](/glossary/dynamics/hddp/)
 - [Gooding 方法与轨道边值问题数值求解器](/glossary/dynamics/goodings-method/)
 - [单隐层神经网络（Single-Hidden-Layer Neural Network）](/glossary/dynamics/single-hidden-layer-neural-network/)
+- [长短期记忆网络（Long Short-Term Memory）](/glossary/dynamics/long-short-term-memory/)
