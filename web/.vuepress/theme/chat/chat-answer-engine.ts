@@ -64,11 +64,12 @@ export interface AnswerEngineDeps {
   contextManager: ChatContextManager;
 }
 
+/** 站点索引只列路径。标题已出现在页面节选与链接文本里，重复标题会让提示词多出大半体积。 */
 function buildIndexText(categories: ChatIndexCategory[]): string {
   return categories
     .map((cat) => {
-      const entries = cat.entries.map((e) => `- ${e.title}: ${e.path}`).join('\n');
-      return `### ${cat.category}\n${entries}`;
+      const paths = cat.entries.map((e) => e.path).join('\n');
+      return `### ${cat.category}\n${paths}`;
     })
     .join('\n');
 }

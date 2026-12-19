@@ -126,6 +126,36 @@ describe('ChatSession', () => {
     vi.unstubAllGlobals();
   });
 
+  it('starts loading site context while the router is running', async () => {
+    const router = createRouterStub({ paths: ['/cislunar-orbits/'] });
+    let releaseContext: (value: SiteContext) => void = () => {};
+    const contextManager: ChatContextManager = {
+      loadContext: vi.fn(
+        () =>
+          new Promise<SiteContext>((resolve) => {
+            releaseContext = resolve;
+          }),
+      ),
+    };
+    const session = new ChatSession(config, siteIndex, {
+      router,
+      answerEngine: createAnswerEngineStub().engine,
+      transport: createTransportStub(),
+      contextManager,
+    });
+
+    const pending = session.route(
+      '什么是地月轨道？',
+      [],
+      createCallbacks(),
+      new AbortController().signal,
+    );
+
+    expect(contextManager.loadContext).toHaveBeenCalledTimes(1);
+    releaseContext({});
+    await pending;
+  });
+
   it('routes through an injected router before requesting an answer', async () => {
     const router = createRouterStub({ paths: ['/cislunar-orbits/'] });
     const { engine, buildSpy } = createAnswerEngineStub({
@@ -172,6 +202,7 @@ describe('ChatSession', () => {
       }),
       expect.any(AbortSignal),
     );
+    expect(callbacks.onProcessStep).toHaveBeenCalledWith('stepAnswer');
     expect(callbacks.onComplete).toHaveBeenCalledWith('地月轨道回答', '');
     expect(callbacks.onError).not.toHaveBeenCalled();
   });

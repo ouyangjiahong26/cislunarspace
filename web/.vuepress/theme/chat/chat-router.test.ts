@@ -93,6 +93,26 @@ describe('chat-router', () => {
       );
     });
 
+    it('prefers routerReasoningEffort over reasoningEffort', async () => {
+      const transport = createTransport({
+        choices: [{ message: { content: '{"paths": ["/cislunar-orbits/"]}' } }],
+      });
+      const router = createLLMRouter({ transport });
+
+      await router.route({
+        ...routerParams,
+        config: { ...config, reasoningEffort: 'low', routerReasoningEffort: 'none' },
+        callbacks: createCallbacks(),
+        signal: new AbortController().signal,
+      });
+
+      expect(transport.completeJson).toHaveBeenCalledWith(
+        '/api/ai',
+        expect.objectContaining({ reasoning_effort: 'none' }),
+        expect.anything(),
+      );
+    });
+
     it('includes the reading context in the router user message', async () => {
       const transport = createTransport({
         choices: [{ message: { content: '{"paths": ["/cislunar-orbits/"]}' } }],

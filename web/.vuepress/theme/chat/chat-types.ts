@@ -8,6 +8,8 @@ export interface NormalizedConfig {
   model: string;
   /** 思考层级（OpenAI/DeepSeek reasoning_effort），不设则由后端默认。 */
   reasoningEffort?: string;
+  /** 路由阶段的思考层级，不设时沿用 reasoningEffort。 */
+  routerReasoningEffort?: string;
   routerTemperature: number;
   twoPhaseRetrieval: boolean;
   twoPhaseContextCharBudget: number;

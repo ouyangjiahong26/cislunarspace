@@ -147,8 +147,10 @@
             <span
               v-if="surface.state.isLoading.value && surface.state.loadingPhase.value === 'router'"
               class="header-title-pulse"
-              >{{ surface.t('routerPhase') }}</span
             >
+              <span class="header-title-spinner" aria-hidden="true"></span>
+              <span>{{ surface.t('routerPhase') }}</span>
+            </span>
             <span v-else>{{ surface.t('toolbarTitle') }}</span>
           </h1>
           <p class="header-desc">{{ surface.t('welcomeDesc') }}</p>
@@ -283,26 +285,53 @@
               <div v-if="message.role === 'assistant'" class="assistant-column">
                 <div
                   v-if="message.processSteps && message.processSteps.length"
-                  class="assistant-process"
+                  :class="[
+                    'assistant-process',
+                    {
+                      'assistant-process--running':
+                        hasRunningStep(message.processSteps) || isMessagePending(index),
+                    },
+                  ]"
                   aria-label="process"
                 >
-                  <p class="assistant-process-title">{{ surface.t('processTitle') }}</p>
-                  <ul class="assistant-process-list">
+                  <div class="assistant-process-header">
+                    <p class="assistant-process-title">{{ surface.t('processTitle') }}</p>
+                    <span class="assistant-process-state" role="status">
+                      {{
+                        hasRunningStep(message.processSteps) || isMessagePending(index)
+                          ? surface.t('processRunning')
+                          : surface.t('processDone')
+                      }}
+                    </span>
+                  </div>
+                  <ol class="assistant-process-list">
                     <li
                       v-for="(ps, pi) in message.processSteps"
                       :key="pi"
                       :class="['process-step', 'process-step--' + (ps.status || 'done')]"
                     >
                       <span class="process-step-icon" aria-hidden="true">
-                        <span class="process-step-dot"></span>
-                        <span class="process-step-check">&#10003;</span>
+                        <svg
+                          v-if="ps.status !== 'running'"
+                          width="12"
+                          height="12"
+                          viewBox="0 0 20 20"
+                          fill="none"
+                          stroke="currentColor"
+                          stroke-width="2.4"
+                          stroke-linecap="round"
+                          stroke-linejoin="round"
+                        >
+                          <polyline points="4.5 10.5 8.5 14.5 15.5 6.5" />
+                        </svg>
+                        <span v-else class="process-step-spinner"></span>
                       </span>
                       <div class="process-step-main">
                         <span class="process-step-text">{{ ps.label }}</span>
                         <span v-if="ps.detail" class="process-step-detail">{{ ps.detail }}</span>
                       </div>
                     </li>
-                  </ul>
+                  </ol>
                 </div>
                 <ChatReasoning
                   :reasoning="message.reasoning || ''"
@@ -318,7 +347,17 @@
                   "
                   :title="surface.t('reasoningTitle')"
                 />
-                <div class="message-content assistant-content">
+                <div
+                  v-if="
+                    !(
+                      surface.state.isLoading.value &&
+                      index === surface.state.messages.value.length - 1 &&
+                      !message.content &&
+                      !message.reasoning
+                    )
+                  "
+                  class="message-content assistant-content"
+                >
                   <div
                     v-html="
                       surface.ui.renderMessageHtml(
@@ -331,19 +370,6 @@
                   ></div>
                   <div
                     v-if="
-                      surface.state.isLoading.value &&
-                      message.role === 'assistant' &&
-                      !message.content &&
-                      !message.reasoning &&
-                      index === surface.state.messages.value.length - 1
-                    "
-                    class="typing-dots"
-                    role="status"
-                  >
-                    <span></span><span></span><span></span>
-                  </div>
-                  <div
-                    v-else-if="
                       surface.state.isLoading.value &&
                       message.role === 'assistant' &&
                       message.reasoning &&
@@ -443,6 +469,14 @@ const messagesContainer = ref<HTMLDivElement | null>(null);
 const surface = useChatSurface(messagesContainer);
 
 const router = useRouter();
+
+function hasRunningStep(steps: Array<{ status?: string }> = []) {
+  return steps.some((step) => step.status === 'running');
+}
+
+function isMessagePending(index: number) {
+  return surface.state.isLoading.value && index === surface.state.messages.value.length - 1;
+}
 
 function goHome() {
   router.push(withBase('/'));

@@ -74,6 +74,18 @@ describe('sanitizeClientConfig', () => {
       'reasoningEffort',
     );
   });
+
+  it('trims routerReasoningEffort and drops empty or non-string values', () => {
+    expect(
+      sanitizeClientConfig({ model: 'm', routerReasoningEffort: ' none ' }).routerReasoningEffort,
+    ).toBe('none');
+    expect(sanitizeClientConfig({ model: 'm', routerReasoningEffort: '' })).not.toHaveProperty(
+      'routerReasoningEffort',
+    );
+    expect(sanitizeClientConfig({ model: 'm', routerReasoningEffort: false })).not.toHaveProperty(
+      'routerReasoningEffort',
+    );
+  });
 });
 
 describe('loadChatConfig retry', () => {

@@ -1,4 +1,5 @@
 {
   "model": "cn:deepseek-v4.1-flash",
-  "reasoningEffort": "low"
+  "reasoningEffort": "low",
+  "routerReasoningEffort": "none"
 }

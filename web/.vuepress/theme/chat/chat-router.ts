@@ -90,6 +90,7 @@ export function createLLMRouter(deps: LLMRouterDeps): ChatRouter {
 
       const mapText = buildSiteMapText(siteIndex);
       const routerUser = buildRouterUserMessage(history, question, readingContext);
+      const routerReasoningEffort = config.routerReasoningEffort ?? config.reasoningEffort;
 
       callbacks.onProcessStep('stepNav');
 
@@ -99,7 +100,7 @@ export function createLLMRouter(deps: LLMRouterDeps): ChatRouter {
           config.apiEndpoint,
           {
             model: config.routerModel || config.model,
-            ...(config.reasoningEffort ? { reasoning_effort: config.reasoningEffort } : {}),
+            ...(routerReasoningEffort ? { reasoning_effort: routerReasoningEffort } : {}),
             max_tokens: 800,
             temperature: config.routerTemperature ?? 0.2,
             messages: [
