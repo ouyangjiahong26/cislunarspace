@@ -1,9 +1,11 @@
 import { describe, expect, it } from 'vitest';
 import { createTaxonomyModule } from '../../taxonomy/module';
 import type { TaxonomyNode } from '../../taxonomy/types';
+import { GLOSSARY_ROOT_ID, taxonomy as siteTaxonomy } from '../../taxonomy/index';
 import {
   buildAdjacentPages,
   buildBreadcrumbs,
+  buildPortalGlossaryLinks,
   buildRelatedPages,
   buildSectionNavigation,
   buildSiteNavigation,
@@ -450,5 +452,80 @@ describe('English navigation fallback', () => {
         onlyNrhoExists,
       ),
     ).toEqual([{ label: 'L2 NRHO', path: '/cislunar-orbits/nrho/l2-nrho/' }]);
+  });
+});
+
+describe('buildPortalGlossaryLinks', () => {
+  const publishedSlugs = [
+    'fundamentals',
+    'dynamics',
+    'orbits',
+    'navigation',
+    'observation',
+    'communication',
+    'programs',
+    'other',
+  ];
+  const publishedRoute = (path: string) =>
+    publishedSlugs.some((slug) => path === `/glossary/${slug}/`);
+
+  it('keeps only glossary categories with an existing route on the Chinese homepage', () => {
+    const links = buildPortalGlossaryLinks(
+      siteTaxonomy.children(GLOSSARY_ROOT_ID),
+      'zh',
+      publishedRoute,
+    );
+    expect(links).toEqual([
+      { label: '基础概念', path: '/glossary/fundamentals/' },
+      { label: '动力学与数学基础', path: '/glossary/dynamics/' },
+      { label: '任务轨道', path: '/glossary/orbits/' },
+      { label: '导航技术与系统', path: '/glossary/navigation/' },
+      { label: '天文观测技术', path: '/glossary/observation/' },
+      { label: '通信', path: '/glossary/communication/' },
+      { label: '计划与项目', path: '/glossary/programs/' },
+      { label: '其他技术', path: '/glossary/other/' },
+    ]);
+  });
+
+  it('uses the existing English route fallback without hiding published categories', () => {
+    const categories: TaxonomyNode[] = [
+      {
+        id: 'glossary/fundamentals',
+        kind: 'glossary-category',
+        label: '基础概念',
+        labelEn: 'Fundamentals',
+        path: null,
+        order: 10,
+        parentId: 'glossary',
+        meta: { slug: 'fundamentals' },
+      },
+      {
+        id: 'glossary/dynamics',
+        kind: 'glossary-category',
+        label: '动力学与数学基础',
+        labelEn: 'Dynamics and Mathematics',
+        path: null,
+        order: 20,
+        parentId: 'glossary',
+        meta: { slug: 'dynamics' },
+      },
+      {
+        id: 'glossary/doctrine',
+        kind: 'glossary-category',
+        label: '军事太空条令',
+        labelEn: 'Military Space Doctrine',
+        path: null,
+        order: 30,
+        parentId: 'glossary',
+        meta: { slug: 'doctrine' },
+      },
+    ];
+    const routeExists = (path: string) =>
+      path === '/glossary/fundamentals/' || path === '/en/glossary/dynamics/';
+
+    expect(buildPortalGlossaryLinks(categories, 'en', routeExists)).toEqual([
+      { label: 'Fundamentals', path: '/glossary/fundamentals/' },
+      { label: 'Dynamics and Mathematics', path: '/en/glossary/dynamics/' },
+    ]);
   });
 });

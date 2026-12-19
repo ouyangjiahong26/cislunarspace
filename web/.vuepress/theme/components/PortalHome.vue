@@ -113,7 +113,7 @@
 import { computed } from 'vue';
 import { GLOSSARY_ROOT_ID, taxonomy } from '../../taxonomy/index';
 import type { TaxonomyNode } from '../../taxonomy/types';
-import { SITE_SECTION_ORDER } from '../navigation/page-navigation';
+import { SITE_SECTION_ORDER, buildPortalGlossaryLinks } from '../navigation/page-navigation';
 import { localizedLabel, localizePath, type SiteLocale } from '../../utils/locale';
 import { useSiteI18n } from '../i18n';
 
@@ -190,13 +190,7 @@ const bands = computed<PortalBand[]>(() =>
 );
 
 const glossaryCategories = computed<PortalLink[]>(() =>
-  taxonomy
-    .children(GLOSSARY_ROOT_ID)
-    .filter((node) => node.kind === 'glossary-category')
-    .map((node) => ({
-      label: localizedLabel(node, locale.value),
-      path: localizePath(`/glossary/${String(node.meta?.slug ?? '')}/`, locale.value, routeExists),
-    })),
+  buildPortalGlossaryLinks(taxonomy.children(GLOSSARY_ROOT_ID), locale.value, routeExists),
 );
 
 const toolEntries = computed<PortalLink[]>(
