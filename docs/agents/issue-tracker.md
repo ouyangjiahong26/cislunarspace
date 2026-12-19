@@ -80,6 +80,18 @@ gh pr merge <n> --squash --delete-branch \
 
 squash 合并后本地分支的提交不在 base 历史中，清理本地分支用 `git branch -D`。
 
+## 分支规则
+
+`master` 的规则集 `master review gate` 只在 GitHub 平台上配置，状态为 active，仓库内没有 `.github/rulesets/` 入库文件，本节按线上规则书写，不提供同步命令。规则要求：
+
+- 变更必须经 pull request 合入。
+- 需要 1 个批准、CODEOWNERS 评审、末次推送批准、未归因改动额外批准，推送后撤销过期批准。
+- 必需状态检查 `lint`，strict 模式关闭。
+- 禁止强推等非快进更新，禁止删除分支。
+- 合并方式只允许 squash。
+
+线上规则集不要求解决全部评审会话（`required_review_thread_resolution` 为 `false`）。`评审与检查读取契约` 中合并前确认无未解决会话是工作流要求，比平台门禁更严。
+
 ## CI 与 Release
 
 流水线在 `.github/workflows/` 定义。`lint.yml` 跑 markdownlint、prettier、eslint 与 release 清理脚本的测试，pull request 触发，也可被调用。`deploy.yml` 在 master 推送后先调用 `lint.yml`，通过后构建站点并调用 `scripts/deploy.sh` 发布到 jump 主机，站点 cislunarspace.cn 由该主机的静态文件服务提供。
@@ -103,7 +115,7 @@ ADR 0007 的共用 Project 面板不恢复（ADR 0012），跨仓推进按各仓
 
 - 可见性：仓库转公开。转之前过一遍提交历史，确认没有密钥、私有语料或受第三方限制的内容。
 - 标签：`type/*` 五种、`kind/*` 六种、`area/*` 七种、`status::*` 七种、`priority::*` 四种，以及分诊标签 `needs-triage`、`needs-info`、`ready-for-agent`、`ready-for-human`。
-- 分支保护：master 要求 1 个批准、CODEOWNERS 评审、必需检查 `lint / lint`、会话解决、禁强推。合并方式只留 squash，合并后自动删分支。
+- 分支保护：master 的规则集 `master review gate` 要求 PR、1 个批准、CODEOWNERS 评审、末次推送批准、必需检查 `lint`、禁强推与删除，推送后撤销过期批准。合并方式只留 squash，合并后自动删分支。
 - Actions：secrets 写 `CISLUNSPACE_SSH_TARGET`、`DEPLOY_SSH_PRIVATE_KEY`、`DEPLOY_SSH_KNOWN_HOSTS`，environment 名为 `production`。
 - Discussions 关闭。
 - 本地 origin 指向 GitHub。
@@ -111,6 +123,13 @@ ADR 0007 的共用 Project 面板不恢复（ADR 0012），跨仓推进按各仓
 ## 历史归档
 
 2026-12-14 之前的 issue 与 MR 在极狐 GitLab 的 [cislunarspace/cislunarspace](https://jihulab.com/cislunarspace/cislunarspace)，只读保留。新工单不进极狐。需要引用旧讨论时按标题检索，并在新 issue 正文里写明原编号。
+
+## 产品验证
+
+`qa-loop` 与 `issue-pipeline` 从这里取产品验证的方式。本站点是 VuePress 静态站点，没有按 PR 的预览部署，产品验证按命令产物进行。
+
+- 证据形态：`命令产物`。
+- 证据命令：`cd web && npm run build` 与 `cd web && npm run test`，构建产物在 `web/.vuepress/dist`。
 
 ## 当技能说「发布到 issue tracker」时
 
