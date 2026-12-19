@@ -37,7 +37,7 @@ interface InlineHeading {
 
 const route = useRoute();
 const page = usePage();
-const { t } = useSiteI18n();
+const { t, routeExists } = useSiteI18n();
 const headings = ref<InlineHeading[]>([]);
 
 const visible = computed(() => {
@@ -50,7 +50,9 @@ const templateKind = computed(() =>
 const showSectionNav = computed(() =>
   ['long-article', 'section-index', 'glossary-entry'].includes(templateKind.value),
 );
-const sectionNav = computed(() => buildSectionNavigation(route.path));
+const sectionNav = computed(() =>
+  buildSectionNavigation(route.path, undefined, undefined, routeExists),
+);
 
 function extractHeadings(): InlineHeading[] {
   const content =

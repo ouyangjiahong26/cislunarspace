@@ -17,12 +17,12 @@ import { useSiteI18n } from '../i18n';
 
 const route = useRoute();
 const page = usePage();
-const { t } = useSiteI18n();
+const { t, routeExists } = useSiteI18n();
 
 const crumbs = computed(() => {
   const frontmatter = (page.value as { frontmatter?: Record<string, unknown> }).frontmatter ?? {};
   if (classifyPageTemplate(route.path, frontmatter) === 'special') return [];
   const pageTitle = ((page.value as { title?: string }).title || '').trim();
-  return buildBreadcrumbs(route.path, pageTitle).slice(1);
+  return buildBreadcrumbs(route.path, pageTitle, undefined, undefined, routeExists).slice(1);
 });
 </script>

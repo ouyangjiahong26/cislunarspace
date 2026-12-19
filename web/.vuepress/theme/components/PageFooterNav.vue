@@ -40,13 +40,13 @@ import { stripLocalePrefix } from '../../utils/locale';
 
 const route = useRoute();
 const page = usePage();
-const { t } = useSiteI18n();
+const { t, routeExists } = useSiteI18n();
 
 const templateKind = computed(() =>
   classifyPageTemplate(route.path, (page.value as PageData).frontmatter ?? {}),
 );
-const adjacent = computed(() => buildAdjacentPages(route.path));
-const related = computed(() => buildRelatedPages(route.path));
+const adjacent = computed(() => buildAdjacentPages(route.path, undefined, routeExists));
+const related = computed(() => buildRelatedPages(route.path, undefined, undefined, routeExists));
 const mode = computed(() =>
   templateKind.value === 'long-article'
     ? 'adjacent'

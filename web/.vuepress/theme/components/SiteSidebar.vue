@@ -67,17 +67,17 @@ import { stripLocalePrefix } from '../../utils/locale';
 import { useSiteI18n } from '../i18n';
 
 const route = useRoute();
-const { t, path } = useSiteI18n();
+const { t, path, routeExists } = useSiteI18n();
 
 const repoUrl = SITE_REPO_URL;
 const issueUrl = `${SITE_REPO_URL}/issues/new/`;
 
 const purePath = computed(() => stripLocalePrefix(route.path));
-const sections = computed(() => buildSiteNavigation(route.path));
+const sections = computed(() => buildSiteNavigation(route.path, undefined, routeExists));
 const isHome = computed(() => purePath.value === '/');
 const glossary = computed(() => {
   const active = purePath.value.startsWith('/glossary/');
-  const nav = active ? buildSectionNavigation(route.path) : null;
+  const nav = active ? buildSectionNavigation(route.path, undefined, undefined, routeExists) : null;
   return {
     current: purePath.value === '/glossary/',
     active,

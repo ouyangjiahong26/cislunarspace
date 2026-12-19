@@ -143,7 +143,7 @@ const SECTION_IMAGES: Record<string, string> = {
 
 const SUB_LIMIT = 4;
 
-const { locale, t, path } = useSiteI18n();
+const { locale, t, path, routeExists } = useSiteI18n();
 
 function entryOf(node: TaxonomyNode, loc: SiteLocale): PortalEntry | null {
   if (!node.path) return null;
@@ -153,11 +153,11 @@ function entryOf(node: TaxonomyNode, loc: SiteLocale): PortalEntry | null {
     .filter((child) => child.path && !(child.kind === 'index' && child.path === node.path))
     .map((child) => ({
       label: localizedLabel(child, loc),
-      path: localizePath(child.path as string, loc),
+      path: localizePath(child.path as string, loc, routeExists),
     }));
   return {
     label: localizedLabel(node, loc),
-    path: localizePath(node.path, loc),
+    path: localizePath(node.path, loc, routeExists),
     description: typeof description === 'string' ? description : undefined,
     sub: children.slice(0, SUB_LIMIT),
     more: children.length > SUB_LIMIT,
@@ -172,7 +172,7 @@ const sections = computed(() =>
     .map((section) => ({
       id: section.id,
       label: localizedLabel(section, locale.value),
-      path: localizePath(section.path as string, locale.value),
+      path: localizePath(section.path as string, locale.value, routeExists),
     })),
 );
 
@@ -195,7 +195,7 @@ const glossaryCategories = computed<PortalLink[]>(() =>
     .filter((node) => node.kind === 'glossary-category')
     .map((node) => ({
       label: localizedLabel(node, locale.value),
-      path: localizePath(`/glossary/${String(node.meta?.slug ?? '')}/`, locale.value),
+      path: localizePath(`/glossary/${String(node.meta?.slug ?? '')}/`, locale.value, routeExists),
     })),
 );
 
@@ -207,7 +207,7 @@ const toolEntries = computed<PortalLink[]>(
         node.path
           ? {
               label: localizedLabel(node, locale.value),
-              path: localizePath(node.path, locale.value),
+              path: localizePath(node.path, locale.value, routeExists),
             }
           : null,
       )

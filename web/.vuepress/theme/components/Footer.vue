@@ -39,11 +39,10 @@ import { computed } from 'vue';
 import { usePage } from 'vuepress/client';
 import footerConfig from '../data/footer';
 import type { PageData } from '../utils/types';
-import { localizePath } from '../../utils/locale';
 import { useSiteI18n } from '../i18n';
 
 const page = usePage();
-const { locale, t } = useSiteI18n();
+const { locale, t, path } = useSiteI18n();
 
 const branding = footerConfig.branding;
 const brandingName = computed(() => (locale.value === 'en' ? branding.nameEn : branding.nameZh));
@@ -63,7 +62,7 @@ const placeLinks = computed(() =>
     .flatMap((section) => section.links)
     .map((link) => ({
       label: locale.value === 'en' ? link.labelEn : link.label,
-      href: localizePath(link.href, locale.value),
+      href: path(link.href),
     })),
 );
 const currentYear = computed(() => String(new Date().getFullYear()));

@@ -13,13 +13,16 @@
 import { computed } from 'vue';
 import { useRoute } from 'vue-router';
 import { localizePath, stripLocalePrefix } from '../../utils/locale';
-import { useSiteLocale } from '../i18n';
+import { useSiteLocale, useRouteExists } from '../i18n';
 
 const route = useRoute();
 const locale = useSiteLocale();
+const routeExists = useRouteExists();
 const targetLocale = computed(() => (locale.value === 'en' ? 'zh' : 'en'));
 const target = computed(() =>
-  locale.value === 'en' ? stripLocalePrefix(route.path) : localizePath(route.path, 'en'),
+  locale.value === 'en'
+    ? stripLocalePrefix(route.path)
+    : localizePath(route.path, 'en', routeExists),
 );
 const ariaLabel = computed(() =>
   targetLocale.value === 'en' ? 'Switch to English' : '切换到中文',

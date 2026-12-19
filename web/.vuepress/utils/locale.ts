@@ -6,6 +6,9 @@
 
 export type SiteLocale = 'zh' | 'en';
 
+/** 判断站内目标路径是否存在对应页面。 */
+export type RouteExists = (path: string) => boolean;
+
 export const EN_PREFIX = '/en/';
 
 /** 从站内路径判断语言。带查询串或锚点的路径按首个 ? 或 # 之前的部分判断。 */
@@ -25,13 +28,15 @@ export function stripLocalePrefix(path: string): string {
 /**
  * 把中文根路径映射到指定语言的路径。
  * 外链（http/https）、锚点、已带前缀的路径原样返回。
+ * 传入 routeExists 时，英文目标页面尚未生成的情况下退回中文路径。
  */
-export function localizePath(path: string, locale: SiteLocale): string {
+export function localizePath(path: string, locale: SiteLocale, routeExists?: RouteExists): string {
   if (locale === 'zh') return path;
   if (!path.startsWith('/') || path.startsWith('//')) return path;
   if (path === '/en' || path.startsWith(EN_PREFIX)) return path;
-  if (path === '/') return EN_PREFIX;
-  return `/en${path}`;
+  const candidate = path === '/' ? EN_PREFIX : `/en${path}`;
+  if (routeExists && !routeExists(candidate)) return path;
+  return candidate;
 }
 
 /** 取节点的当前语言标签：英文优先 labelEn，缺失时退回中文 label。 */
