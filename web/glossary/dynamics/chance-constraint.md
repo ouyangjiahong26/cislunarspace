@@ -4,7 +4,7 @@ description: 随机优化与控制中的一类概率约束，含随机变量的�
 keywords: 机会约束, chance constraint, 概率约束, 机会约束模型预测控制, 随机模型预测控制, 分布鲁棒优化, 轨迹优化, 航天器交会对接
 author: 天疆说
 date: 2026-12-15
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-19
 wechatShare:
   title: 机会约束（Chance Constraint）
   desc: 含随机变量的约束按给定概率成立：概率形式、单约束与联合约束、主要求解途径及航天器交会对接应用。
@@ -34,6 +34,8 @@ related:
   - ref: dynamics/lbmpc
     relation: related
   - ref: dynamics/penalty-coefficient
+    relation: related
+  - ref: dynamics/distributionally-robust-optimization
     relation: related
 ---
 
@@ -119,3 +121,4 @@ Li 与 Zhang 研究三维航天器交会对接的随机模型预测控制，考�
 - [碰撞规避机动（Collision Avoidance Maneuver, CAM）](/glossary/navigation/collision-avoidance-maneuver/)
 - [李雅普诺夫模型预测控制（Lyapunov-Based Model Predictive Control）](/glossary/dynamics/lbmpc/)
 - [罚系数（Penalty Coefficient）](/glossary/dynamics/penalty-coefficient/)
+- [分布鲁棒优化（Distributionally Robust Optimization）](/glossary/dynamics/distributionally-robust-optimization/)

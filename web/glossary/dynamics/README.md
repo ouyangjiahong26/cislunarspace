@@ -4,7 +4,7 @@ description: 多体动力学、平动点轨道、最优控制、数值积分与�
 keywords: 术语词典, 动力学与数学基础, dynamics
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-12-15
+lastUpdated: 2026-12-19
 permalink: /glossary/dynamics/
 wechatShare:
   title: 地月空间术语词典：动力学与数学基础
@@ -411,3 +411,4 @@ wechatShare:
 - [相位重调（Rephasing）](/glossary/dynamics/rephasing/)
 - [平均相对轨道要素（Mean Relative Orbital Elements）](/glossary/dynamics/mean-relative-orbital-elements/)
 - [机会约束（Chance Constraint）](/glossary/dynamics/chance-constraint/)
+- [分布鲁棒优化（Distributionally Robust Optimization）](/glossary/dynamics/distributionally-robust-optimization/)
