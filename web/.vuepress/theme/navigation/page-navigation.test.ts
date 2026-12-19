@@ -10,6 +10,7 @@ import {
   buildSectionNavigation,
   buildSiteNavigation,
   classifyPageTemplate,
+  isPortalCardSection,
   isWideSurface,
 } from './page-navigation';
 
@@ -527,5 +528,15 @@ describe('buildPortalGlossaryLinks', () => {
       { label: 'Fundamentals', path: '/glossary/fundamentals/' },
       { label: 'Dynamics and Mathematics', path: '/en/glossary/dynamics/' },
     ]);
+  });
+});
+
+describe('isPortalCardSection', () => {
+  it('把背景知识降级为学习路径节点，不放入首页栏目卡片', () => {
+    expect(isPortalCardSection('background')).toBe(false);
+    expect(isPortalCardSection('what-is-cislunarspace')).toBe(true);
+    expect(isPortalCardSection('cislunar-orbits')).toBe(true);
+    expect(isPortalCardSection('research-frontiers')).toBe(true);
+    expect(isPortalCardSection('resources-tools')).toBe(true);
   });
 });

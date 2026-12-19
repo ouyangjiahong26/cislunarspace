@@ -413,6 +413,13 @@ export interface SiteNavigationSection {
   items: SectionNavigationItem[];
 }
 
+const LEARNING_PATH_ONLY_SECTION_IDS = new Set(['background']);
+
+/** 背景知识降级为建议学习顺序节点，不再占一个首页栏目卡片。 */
+export function isPortalCardSection(sectionId: string): boolean {
+  return !LEARNING_PATH_ONLY_SECTION_IDS.has(sectionId);
+}
+
 /** 板块顺序，按建议学习顺序排列。左侧目录栏与门户首页共用 */
 export const SITE_SECTION_ORDER = [
   'what-is-cislunarspace',
