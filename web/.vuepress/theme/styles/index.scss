@@ -55,8 +55,9 @@ html:root {
   padding: 0 24px;
 }
 
-/* 只有带目录栏的页面才分两列，404 等不挂目录栏的页面保持单列 */
-.vp-theme-container:has(> .site-rail) {
+/* 只有带目录栏的页面才分两列。容器由 Layout.vue 打上 has-rail 类，
+   404 等不挂目录栏的页面保持单列 */
+.vp-theme-container.has-rail {
   display: grid;
   grid-template-columns: var(--rail-width) minmax(0, 1fr);
   column-gap: 24px;
@@ -1512,7 +1513,7 @@ a.stat:hover {
     visibility: hidden;
   }
 
-  .vp-theme-container:has(> .site-rail) {
+  .vp-theme-container.has-rail {
     grid-template-columns: minmax(0, 1fr);
   }
 

@@ -1,5 +1,5 @@
 <template>
-  <Layout>
+  <Layout class="has-rail">
     <template #navbar>
       <AppNavbar />
     </template>
