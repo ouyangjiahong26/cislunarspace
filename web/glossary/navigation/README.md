@@ -4,7 +4,7 @@ description: 导航、制导与控制，含导航星座、测量体制与自主�
 keywords: 术语词典, 导航技术与系统, navigation
 author: 天疆说
 date: 2026-10-18
-lastUpdated: 2026-12-09
+lastUpdated: 2026-12-19
 permalink: /glossary/navigation/
 wechatShare:
   title: 地月空间术语词典：导航技术与系统
@@ -106,3 +106,4 @@ wechatShare:
 - [事件相机（Event Camera）](/glossary/navigation/event-camera/)
 - [对比度最大化（Contrast Maximization, CMax）](/glossary/navigation/contrast-maximization/)
 - [扭曲事件图像（Image of Warped Events, IWE）](/glossary/navigation/image-of-warped-events/)
+- [可变距离指向矢量（Variable Range Pointing Vector）](/glossary/navigation/variable-range-pointing-vector/)
