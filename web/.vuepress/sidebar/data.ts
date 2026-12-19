@@ -222,7 +222,7 @@ export const sidebarSections: SidebarSection[] = [
     label: '数据与工具',
     children: [
       { slug: 'datasets', label: '空间数据集' },
-      { slug: 'e2m2e', label: 'E2M2E 轨道设计库' },
+      { slug: 'e2m2e', label: 'E2M2E 地月空间工具集' },
       { slug: 'glossary-api', label: '词典数据接口' },
     ],
   },
