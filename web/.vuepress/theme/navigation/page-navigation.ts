@@ -447,3 +447,24 @@ export function buildSiteNavigation(
       items: childrenNavigation(section, route, taxonomy, 0, locale, routeExists),
     }));
 }
+
+export interface PortalGlossaryLink {
+  label: string;
+  path: string;
+}
+
+/** 首页术语词典卡片入口：只保留存在实际页面（含英文路径回退）的分类。 */
+export function buildPortalGlossaryLinks(
+  categories: readonly TaxonomyNode[],
+  locale: SiteLocale,
+  routeExists: RouteExists,
+): PortalGlossaryLink[] {
+  return categories
+    .filter((node) => node.kind === 'glossary-category')
+    .map((node) => {
+      const slug = String(node.meta?.slug ?? '');
+      const path = localizePath(`/glossary/${slug}/`, locale, routeExists);
+      return { label: localizedLabel(node, locale), path };
+    })
+    .filter((link) => routeExists(link.path));
+}
