@@ -4,7 +4,7 @@ description: 最优控制中与状态变量对偶的拉格朗日乘子。覆盖�
 keywords: 协态变量, 共轭变量, 伴随变量, Costate Variables, Adjoint Equations, 拉格朗日乘子, 庞特里亚金极值原理, 协态归一化, 协态控制变换, 间接法, 两点边值问题
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-12-19
 wechatShare:
   title: 协态变量与共轭方程（Costate Variables and Adjoint Equations）
   desc: 最优控制中与状态对偶的隐变量：定义、伴随方程、归一化与协态-控制变换。
@@ -20,6 +20,9 @@ twitter:
   description: 最优控制中与状态变量对偶的拉格朗日乘子。覆盖协态/共轭变量、伴随方程、协态归一化、协态-控制变换及其在地月空间小推力轨迹优化（间接法）中的应用。
   image: /logo.png
 permalink: /glossary/dynamics/co-state-variables/
+related:
+  - ref: dynamics/costate-mapping
+    relation: related
 ---
 
 # 协态变量与共轭方程（Costate Variables and Adjoint Equations）
@@ -78,3 +81,4 @@ $$H=L+\boldsymbol{\lambda}_r^{\!\top}\mathbf{v}+\boldsymbol{\lambda}_v^{\!\top}(
 - [Bang-bang 控制](/glossary/dynamics/bang-bang-control/)
 - [同伦方法（Homotopy Method）](/glossary/dynamics/homotopy-method/)
 - [间接法（Indirect Methods）](/glossary/dynamics/indirect-methods/)
+- [协态映射（Costate Mapping）](/glossary/dynamics/costate-mapping/)
