@@ -102,6 +102,10 @@ export async function decodeStream(
     if (e instanceof Error && e.name === 'AbortError') throw e;
     callbacks.onError(e instanceof Error ? e : new Error(String(e)));
   } finally {
-    reader.cancel().catch(() => {});
+    try {
+      Promise.resolve(reader.cancel()).catch(() => {});
+    } catch {
+      // Ignore synchronous cancel errors so cleanup never masks the result.
+    }
   }
 }
