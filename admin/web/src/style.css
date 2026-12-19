@@ -10,6 +10,7 @@
   --radius-md: 8px;
   --radius-lg: 10px;
   --radius-xl: 14px;
+  --radius-pill: 9999px;
   --radius-stat: 20px;
 
   /* 顶部导航栏总高，56px 内容区加 1px 下边框 */
@@ -265,7 +266,7 @@ code {
   flex: none;
   padding: 3px 7px;
   border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
   color: var(--muted-foreground);
   font-size: 10px;
   line-height: 1;
@@ -515,7 +516,7 @@ code {
   height: 20px;
   padding: 0 8px;
   border: 1px solid transparent;
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
   font-size: 12px;
   font-weight: 500;
   letter-spacing: 0.01em;
@@ -651,7 +652,7 @@ code {
 .drop-target {
   padding: 4px 10px;
   border: 1px solid var(--border);
-  border-radius: 999px;
+  border-radius: var(--radius-pill);
   background: var(--card);
   color: var(--foreground);
   font-size: 12px;
@@ -777,13 +778,18 @@ code {
 /* ---------- 窄屏 ---------- */
 
 @media (max-width: 720px) {
-  .app-nav {
-    display: none;
+  /* 顶部栏改为按内容定高并允许换行，浏览与回收站入口在窄窗口下保持可达 */
+  .app-bar-inner {
+    flex-wrap: wrap;
+    gap: 6px 10px;
+    height: auto;
+    padding: 8px 12px;
   }
 
-  .app-bar-inner {
-    gap: 8px;
-    padding: 0 12px;
+  /* 窄窗口只留品牌图标，名称与版本徽标让位给导航与操作区 */
+  .brand-text,
+  .brand-version {
+    display: none;
   }
 
   .app-main {

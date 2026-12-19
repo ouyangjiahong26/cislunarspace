@@ -1,6 +1,8 @@
 /**
  * Footer Configuration
  */
+import { SITE_REPO_URL } from './site';
+
 export default {
   branding: {
     nameZh: '地月空间入门指南',
@@ -24,9 +26,7 @@ export default {
       ],
     },
   ],
-  social: [
-    { label: 'GitHub', href: 'https://github.com/ouyangjiahong26/cislunarspace', icon: 'github' },
-  ],
+  social: [{ label: 'GitHub', href: SITE_REPO_URL, icon: 'github' }],
   friendLinks: [
     {
       label: '智慧学习助手 UStudy',

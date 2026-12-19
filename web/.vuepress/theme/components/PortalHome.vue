@@ -87,6 +87,7 @@
 <script setup lang="ts">
 import { GLOSSARY_ROOT_ID, taxonomy } from '../../taxonomy/index';
 import type { TaxonomyNode } from '../../taxonomy/types';
+import { SITE_SECTION_ORDER } from '../navigation/page-navigation';
 
 interface PortalLink {
   label: string;
@@ -106,14 +107,6 @@ interface PortalBand {
   image?: string;
   entries: PortalEntry[];
 }
-
-const SECTION_ORDER = [
-  'what-is-cislunarspace',
-  'background',
-  'cislunar-orbits',
-  'research-frontiers',
-  'resources-tools',
-];
 
 const SECTION_IMAGES: Record<string, string> = {
   'what-is-cislunarspace': '/environment/地月空间环境示意图.png',
@@ -141,7 +134,7 @@ function entryOf(node: TaxonomyNode): PortalEntry | null {
 const sections = taxonomy
   .byKind('section', null)
   .filter((section) => section.path)
-  .sort((a, b) => SECTION_ORDER.indexOf(a.id) - SECTION_ORDER.indexOf(b.id));
+  .sort((a, b) => SITE_SECTION_ORDER.indexOf(a.id) - SITE_SECTION_ORDER.indexOf(b.id));
 
 const bands: PortalBand[] = sections.map((section) => ({
   id: section.id,

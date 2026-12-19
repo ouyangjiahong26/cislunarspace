@@ -271,7 +271,7 @@ onBeforeUnmount(() => {
 .site-search-kicker {
   margin: 0;
   color: var(--vp-c-text-subtle);
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.4;
 }
 
@@ -404,7 +404,7 @@ onBeforeUnmount(() => {
 
 .site-search-result-head span {
   color: var(--vp-c-text-subtle);
-  font-size: 11px;
+  font-size: 12px;
   white-space: nowrap;
 }
 
@@ -423,7 +423,7 @@ onBeforeUnmount(() => {
   padding: 8px 12px;
   border-top: 1px solid var(--vp-c-border);
   color: var(--vp-c-text-subtle);
-  font-size: 11px;
+  font-size: 12px;
 }
 
 @media (max-width: 719px) {

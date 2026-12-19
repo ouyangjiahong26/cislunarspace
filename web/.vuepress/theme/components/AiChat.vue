@@ -1,5 +1,5 @@
 <template>
-  <div :class="['ai-chat-root', { dark: surface.theme.isDark.value }]">
+  <div class="ai-chat-root">
     <aside :class="['chat-sidebar', { 'sidebar-open': surface.ui.sidebarOpen.value }]">
       <div class="sidebar-header">
         <button
@@ -436,6 +436,7 @@ import { onBeforeUnmount, onMounted, ref, watch } from 'vue';
 import { useRouter } from 'vue-router';
 import { withBase } from '@vuepress/client';
 import { useChatSurface } from './composables/useChatSurface';
+import { useDocumentThemeSync } from '../composables/useDocumentThemeSync';
 import ChatReasoning from './ChatReasoning.vue';
 
 const messagesContainer = ref<HTMLDivElement | null>(null);
@@ -447,37 +448,8 @@ function goHome() {
   router.push(withBase('/'));
 }
 
-let previousDocumentTheme: string | null = null;
-let themeSynced = false;
-
-/** 聊天页使用独立明暗开关，站点令牌按 data-theme 属性切换。
- *  进入页面时把开关状态同步到文档根，离开时恢复站点原有主题。 */
-function applyDocumentTheme(isDark: boolean): void {
-  if (typeof document === 'undefined' || !themeSynced) return;
-  document.documentElement.setAttribute('data-theme', isDark ? 'dark' : 'light');
-}
-
-onMounted(() => {
-  if (typeof document === 'undefined') return;
-  previousDocumentTheme = document.documentElement.getAttribute('data-theme');
-  themeSynced = true;
-  applyDocumentTheme(surface.theme.isDark.value);
-});
-
-onBeforeUnmount(() => {
-  if (typeof document === 'undefined' || !themeSynced) return;
-  if (previousDocumentTheme === null) {
-    document.documentElement.removeAttribute('data-theme');
-  } else {
-    document.documentElement.setAttribute('data-theme', previousDocumentTheme);
-  }
-  themeSynced = false;
-});
-
-watch(
-  () => surface.theme.isDark.value,
-  (isDark) => applyDocumentTheme(isDark),
-);
+// 聊天页使用独立明暗开关，同步到文档根让站点令牌跟随切换，离开时恢复站点主题
+useDocumentThemeSync(surface.theme.isDark);
 </script>
 
 <style scoped lang="scss">

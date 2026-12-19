@@ -171,7 +171,7 @@ onMounted(async () => {
 
 .dict-count {
   color: var(--vp-c-text-subtle);
-  font-size: 11px;
+  font-size: 12px;
   font-weight: 400;
 }
 

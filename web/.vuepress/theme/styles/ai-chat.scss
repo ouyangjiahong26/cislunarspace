@@ -1,5 +1,5 @@
-/* AI 问答页。颜色全部取自站点令牌，深色由 AiChat.vue 同步到文档根的
-   data-theme 属性触发，不再维护独立的色板。 */
+/* AI 问答页。颜色全部取自站点令牌，深色由 AiChat.vue 把聊天页的明暗开关
+   同步到文档根的 data-theme 属性触发。 */
 
 .ai-chat-root {
   display: flex;

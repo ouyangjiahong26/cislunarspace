@@ -19,28 +19,7 @@
             :aria-current="section.current ? 'page' : undefined"
             >{{ section.label }}</a
           >
-          <ul v-if="section.items.length" class="rail-children">
-            <li v-for="item in section.items" :key="item.id">
-              <a
-                v-if="item.path"
-                :href="item.path"
-                :aria-current="item.current ? 'page' : undefined"
-                >{{ item.label }}</a
-              >
-              <span v-else class="rail-group">{{ item.label }}</span>
-              <ul v-if="section.active && item.children.length" class="rail-grandchildren">
-                <li v-for="child in item.children" :key="child.id">
-                  <a
-                    v-if="child.path"
-                    :href="child.path"
-                    :aria-current="child.current ? 'page' : undefined"
-                    >{{ child.label }}</a
-                  >
-                  <span v-else class="rail-group">{{ child.label }}</span>
-                </li>
-              </ul>
-            </li>
-          </ul>
+          <RailTree v-if="section.active" :items="section.items" />
         </li>
         <li>
           <a
@@ -49,17 +28,7 @@
             :aria-current="glossary.current ? 'page' : undefined"
             >术语词典</a
           >
-          <ul v-if="glossary.active && glossary.items.length" class="rail-children">
-            <li v-for="item in glossary.items" :key="item.id">
-              <a
-                v-if="item.path"
-                :href="item.path"
-                :aria-current="item.current ? 'page' : undefined"
-                >{{ item.label }}</a
-              >
-              <span v-else class="rail-group">{{ item.label }}</span>
-            </li>
-          </ul>
+          <RailTree v-if="glossary.active" :items="glossary.items" />
         </li>
       </ul>
 
@@ -83,12 +52,14 @@ import { computed, onBeforeUnmount, onMounted, watch } from 'vue';
 import { useRoute } from 'vue-router';
 import { buildSectionNavigation, buildSiteNavigation } from '../navigation/page-navigation';
 import PageToc from './PageToc.vue';
+import RailTree from './RailTree.vue';
 import { siteSidebarOpen, toggleSiteSidebar } from './site-sidebar-state';
+import { SITE_REPO_URL } from '../data/site';
 
 const route = useRoute();
 
-const repoUrl = 'https://github.com/ouyangjiahong26/cislunarspace';
-const issueUrl = `${repoUrl}/issues/new`;
+const repoUrl = SITE_REPO_URL;
+const issueUrl = `${SITE_REPO_URL}/issues/new/`;
 
 const sections = computed(() => buildSiteNavigation(route.path));
 const isHome = computed(() => route.path === '/');

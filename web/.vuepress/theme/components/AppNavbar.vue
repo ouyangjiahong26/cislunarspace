@@ -39,13 +39,7 @@
 
       <div class="site-header-end">
         <a class="header-link" href="/ai-chat">AI 问答</a>
-        <a
-          class="header-link"
-          href="https://github.com/ouyangjiahong26/cislunarspace"
-          target="_blank"
-          rel="noopener noreferrer"
-          >GitHub</a
-        >
+        <a class="header-link" :href="repoUrl" target="_blank" rel="noopener noreferrer">GitHub</a>
         <VPToggleColorModeButton v-if="themeLocale.colorModeSwitch" />
       </div>
     </div>
@@ -57,6 +51,8 @@ import { useData } from '@theme/useData';
 import VPToggleColorModeButton from '@theme/VPToggleColorModeButton.vue';
 import SiteSearch from './SiteSearch.vue';
 import { siteSidebarOpen, toggleSiteSidebar } from './site-sidebar-state';
+import { SITE_REPO_URL } from '../data/site';
 
 const { themeLocale } = useData();
+const repoUrl = SITE_REPO_URL;
 </script>

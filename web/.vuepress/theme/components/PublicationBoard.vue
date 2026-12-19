@@ -784,7 +784,7 @@ watch([totalPages, ready], ([pages, isReady]) => {
 
 .pub-column-count {
   color: var(--vp-c-text-subtle);
-  font-size: 11px;
+  font-size: 12px;
   font-variant-numeric: tabular-nums;
 }
 
@@ -796,7 +796,7 @@ watch([totalPages, ready], ([pages, isReady]) => {
   background: var(--vp-c-bg);
   color: var(--vp-c-text-mute);
   font-family: inherit;
-  font-size: 11px;
+  font-size: 13px;
   line-height: 1;
   cursor: pointer;
   transition:
@@ -924,7 +924,7 @@ watch([totalPages, ready], ([pages, isReady]) => {
 .pub-table-type {
   margin: 2px 0 0;
   color: var(--vp-c-text-subtle);
-  font-size: 11px;
+  font-size: 12px;
   line-height: 1.4;
 }
 

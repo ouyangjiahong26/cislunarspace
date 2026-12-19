@@ -12,15 +12,14 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import { usePage, useRoute } from 'vuepress/client';
-import { buildBreadcrumbs } from '../navigation/page-navigation';
+import { buildBreadcrumbs, classifyPageTemplate } from '../navigation/page-navigation';
 
 const route = useRoute();
 const page = usePage();
 
 const crumbs = computed(() => {
-  if (route.path === '/' || route.path.startsWith('/ai-chat') || route.path === '/404.html') {
-    return [];
-  }
+  const frontmatter = (page.value as { frontmatter?: Record<string, unknown> }).frontmatter ?? {};
+  if (classifyPageTemplate(route.path, frontmatter) === 'special') return [];
   const pageTitle = ((page.value as { title?: string }).title || '').trim();
   return buildBreadcrumbs(route.path, pageTitle).slice(1);
 });

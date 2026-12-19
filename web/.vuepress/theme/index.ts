@@ -9,7 +9,6 @@ export default ((options) => {
     clientConfigFile: path.resolve(__dirname, 'client.ts'),
     alias: {
       '@theme/Layout.vue': path.resolve(__dirname, 'layouts/Layout.vue'),
-      '@theme/VPNavbar.vue': path.resolve(__dirname, 'components/AppNavbar.vue'),
     },
   };
 }) as Theme;

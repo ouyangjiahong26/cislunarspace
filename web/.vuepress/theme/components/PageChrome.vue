@@ -28,6 +28,8 @@ import { computed } from 'vue';
 import { usePage, useRoute } from 'vuepress/client';
 import { useEditLink } from '@theme/useEditLink';
 import CopyPageButton from './CopyPageButton.vue';
+import { SITE_REPO_URL } from '../data/site';
+import { classifyPageTemplate } from '../navigation/page-navigation';
 
 const route = useRoute();
 const page = usePage();
@@ -35,13 +37,14 @@ const editLink = useEditLink();
 
 const path = computed(() => route.path);
 const visible = computed(
-  () => path.value !== '/' && !path.value.startsWith('/ai-chat') && path.value !== '/404.html',
+  () =>
+    classifyPageTemplate(
+      route.path,
+      (page.value as { frontmatter?: Record<string, unknown> }).frontmatter,
+    ) !== 'special',
 );
 const title = computed(() => ((page.value as { title?: string }).title || '').trim());
 const issueUrl = computed(
-  () =>
-    `https://github.com/ouyangjiahong26/cislunarspace/issues/new?title=${encodeURIComponent(
-      `反馈：${title.value}`,
-    )}`,
+  () => `${SITE_REPO_URL}/issues/new?title=${encodeURIComponent(`反馈：${title.value}`)}`,
 );
 </script>

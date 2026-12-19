@@ -429,7 +429,7 @@ const columns = computed(() => [
     <div class="page-head">
       <div>
         <h1>内容浏览</h1>
-        <p class="page-desc">浏览、搜索与整理站点内容，拖动术语条目可修改分类。</p>
+        <p class="page-desc">浏览、搜索、整理站点内容，拖动术语条目可修改分类。</p>
       </div>
       <div class="page-actions">
         <n-button v-if="type === 'glossary'" @click="openCatManager(type)">分类管理</n-button>

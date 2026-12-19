@@ -91,9 +91,7 @@
   --shadow-xl: var(--shadow-lg);
 
   /* ---- 缓动函数 ---- */
-  --ease-out-expo: cubic-bezier(0.16, 1, 0.3, 1);
   --ease-out-back: cubic-bezier(0.34, 1.56, 0.64, 1);
-  --ease-smooth: cubic-bezier(0.4, 0, 0.2, 1);
 
   /* ---- 顶部栏：50px 内容区加 1px 下边框 ---- */
   --navbar-height: 3.125rem;
@@ -103,7 +101,6 @@
   /* ---- 版式：左侧栏 15rem，正文列最宽 56rem（按页面模板放宽）---- */
   --rail-width: 15rem;
   --content-reading-max: 56rem;
-  --content-page-gutter: 1.5rem;
 
   /* ---- 滚动条 ---- */
   --scrollbar-thumb: #d4d4d8;

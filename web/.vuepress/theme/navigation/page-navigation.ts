@@ -339,8 +339,8 @@ export interface SiteNavigationSection {
   items: SectionNavigationItem[];
 }
 
-/** 左侧目录栏的板块顺序，按建议学习顺序排列 */
-const SITE_SECTION_ORDER = [
+/** 板块顺序，按建议学习顺序排列。左侧目录栏与门户首页共用 */
+export const SITE_SECTION_ORDER = [
   'what-is-cislunarspace',
   'background',
   'cislunar-orbits',

@@ -544,7 +544,7 @@ onBeforeUnmount(() => {
   background: var(--vp-c-bg);
   color: var(--vp-c-text);
   font-family: inherit;
-  font-size: 12px;
+  font-size: 13px;
 }
 
 .cr3bp-select select:focus {

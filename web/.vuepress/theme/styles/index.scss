@@ -50,12 +50,16 @@ html:root {
 }
 
 .vp-theme-container {
-  display: grid;
-  grid-template-columns: var(--rail-width) minmax(0, 1fr);
-  column-gap: 24px;
   max-width: 100rem;
   margin: 0 auto;
   padding: 0 24px;
+}
+
+/* 只有带目录栏的页面才分两列，404 等不挂目录栏的页面保持单列 */
+.vp-theme-container:has(> .site-rail) {
+  display: grid;
+  grid-template-columns: var(--rail-width) minmax(0, 1fr);
+  column-gap: 24px;
 }
 
 .vp-theme-container > .vp-page {
@@ -324,15 +328,13 @@ body {
 
 .rail-list,
 .rail-tree,
-.rail-children,
-.rail-grandchildren {
+.rail-children {
   margin: 0;
   padding: 0;
   list-style: none;
 }
 
-.rail-children,
-.rail-grandchildren {
+.rail-children {
   padding-inline-start: 14px;
 }
 
@@ -441,8 +443,9 @@ body {
    正文排版
    ============================================ */
 
-/* 有标题栏的页面，正文里的一级标题由标题栏承担 */
-.vp-page:has(> .page-titlebar) [vp-content] h1 {
+/* 有标题栏的页面，正文里的一级标题由标题栏承担。用相邻选择器而不是 :has()，
+   安卓微信内置浏览器的旧内核不支持 :has() */
+.page-titlebar ~ [vp-content] h1 {
   display: none;
 }
 
@@ -1509,8 +1512,11 @@ a.stat:hover {
     visibility: hidden;
   }
 
-  .vp-theme-container {
+  .vp-theme-container:has(> .site-rail) {
     grid-template-columns: minmax(0, 1fr);
+  }
+
+  .vp-theme-container {
     padding: 0 16px;
   }
 
