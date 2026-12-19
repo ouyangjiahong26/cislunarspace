@@ -17,7 +17,7 @@ aliases:
   - KKT 乘子
 author: 天疆说
 date: 2026-12-12
-lastUpdated: 2026-12-12
+lastUpdated: 2026-12-19
 wechatShare:
   title: 卡罗需-库恩-塔克条件（Karush-Kuhn-Tucker Conditions）
   desc: 约束非线性规划的一阶必要条件，直接法轨迹优化的求解对象。
@@ -45,6 +45,8 @@ related:
   - ref: dynamics/pontryagins-maximum-principle
     relation: related
   - ref: dynamics/lagrange-relaxation
+    relation: related
+  - ref: dynamics/costate-mapping
     relation: related
 ---
 
@@ -100,3 +102,4 @@ $$
 - [平稳性条件（Stationarity Condition）](/glossary/dynamics/stationarity-condition/)
 - [庞特里亚金极大值原理（Pontryagin's Maximum Principle）](/glossary/dynamics/pontryagins-maximum-principle/)
 - [拉格朗日松弛（Lagrange Relaxation）](/glossary/dynamics/lagrange-relaxation/)
+- [协态映射（Costate Mapping）](/glossary/dynamics/costate-mapping/)

@@ -4,7 +4,7 @@ description: 直接法的重要分支：用单一高阶全局 Lagrange 多项式
 keywords: 伪谱法, Pseudospectral Method, GPM, Gauss Pseudospectral Method, RPM, Radau Pseudospectral Method, LPM, Lobatto Pseudospectral Method, Chebyshev, Lagrange 插值, Legendre-Gauss, 谱收敛, hp 自适应, GPOPS-II, DIDO, covector mapping
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-12-12
+lastUpdated: 2026-12-19
 wechatShare:
   title: 伪谱法（Pseudospectral Method）
   desc: 全局 Lagrange 多项式 + Legendre 正交节点：谱收敛与协态映射定理。
@@ -20,6 +20,9 @@ twitter:
   description: 直接法的重要分支：用单一高阶全局 Lagrange 多项式逼近状态与控制，配点取 Legendre-Gauss/Radau/Lobatto 节点。谱收敛、covector mapping。覆盖 GPM、RPM、LPM、Chebyshev 变体及 GPOPS-II。
   image: /logo.png
 permalink: /glossary/dynamics/pseudospectral-method/
+related:
+  - ref: dynamics/costate-mapping
+    relation: related
 ---
 
 # 伪谱法（Pseudospectral Method）
@@ -115,3 +118,4 @@ GPOPS-II、SPARTAN 等工具内置 hp 自适应。对强 bang-bang 问题，近�
 - [同伦法（Homotopy Method）](/glossary/dynamics/homotopy-method/)
 - [Legendre-Clebsch 条件（Legendre-Clebsch Condition）](/glossary/fundamentals/conjugate-point/)
 - [卡罗需-库恩-塔克条件（Karush-Kuhn-Tucker Conditions）](/glossary/dynamics/kkt-system/)
+- [协态映射（Costate Mapping）](/glossary/dynamics/costate-mapping/)

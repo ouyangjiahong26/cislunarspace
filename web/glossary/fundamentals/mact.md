@@ -4,12 +4,15 @@ description: 将小推力轨道优化中的协态变量非线性映射至几何�
 keywords: 映射伴随控制变换, MACT, 最优控制, 间接法, 小推力转移
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-13
+lastUpdated: 2026-12-19
 wechatShare:
   title: 映射伴随控制变换
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
   image: /logo.png
 permalink: /glossary/fundamentals/mact/
+related:
+  - ref: dynamics/costate-mapping
+    relation: related
 ---
 
 # 映射伴随控制变换
@@ -41,3 +44,4 @@ MACT 技术的物理机制与工程价值体现为：
 - [伴随控制变换（Adjoint Control Transformation）](/glossary/dynamics/adjoint-control-transformation/)
 - [伴随方法（Adjoint Method）](/glossary/dynamics/adjoint-method/)
 - [微分修正（Differential Correction）](/glossary/dynamics/differential-correction/)
+- [协态映射（Costate Mapping）](/glossary/dynamics/costate-mapping/)

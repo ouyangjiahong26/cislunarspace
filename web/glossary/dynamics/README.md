@@ -412,3 +412,4 @@ wechatShare:
 - [平均相对轨道要素（Mean Relative Orbital Elements）](/glossary/dynamics/mean-relative-orbital-elements/)
 - [机会约束（Chance Constraint）](/glossary/dynamics/chance-constraint/)
 - [分布鲁棒优化（Distributionally Robust Optimization）](/glossary/dynamics/distributionally-robust-optimization/)
+- [协态映射（Costate Mapping）](/glossary/dynamics/costate-mapping/)

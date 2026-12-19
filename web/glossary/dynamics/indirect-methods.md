@@ -4,7 +4,7 @@ description: 轨迹优化间接法的统一框架：从庞特里亚金极值原�
 keywords: 间接法, Indirect Methods, 庞特里亚金极值原理, 两点边值问题, 打靶法, 间接配点, 间接启发式, 混合直接间接, 多阶段构型, IMF, 自由变量约束法, 协态归一化, 切换点检测, 跳跃条件
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-03
+lastUpdated: 2026-12-19
 wechatShare:
   title: 间接法（Indirect Methods）
   desc: 从 PMP 到 TPBVP 再到打靶求解：轨迹优化间接法的完整框架与变体。
@@ -20,6 +20,9 @@ twitter:
   description: 轨迹优化间接法的统一框架：庞特里亚金极值原理导出状态-协态 Hamilton 正则方程，构造两点边值问题，再用打靶/配点/启发式/混合策略求解。
   image: /logo.png
 permalink: /glossary/dynamics/indirect-methods/
+related:
+  - ref: dynamics/costate-mapping
+    relation: related
 ---
 
 # 间接法（Indirect Methods）
@@ -155,6 +158,7 @@ $$
 - [微分修正（Differential Correction）](/glossary/dynamics/differential-correction/)：自由变量-约束法背后的牛顿迭代
 - [配点法（Collocation）](/glossary/dynamics/collocation/)：间接配点把状态-协态方程转成代数方程组
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)：地月间接法优化的动力学背景
+- [协态映射（Costate Mapping）](/glossary/dynamics/costate-mapping/)：直接法乘子与连续协态之间的换算
 
 ## 参考文献
 
