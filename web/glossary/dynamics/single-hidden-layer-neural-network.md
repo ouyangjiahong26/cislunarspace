@@ -4,7 +4,7 @@ description: 只含一个隐藏层的前馈神经网络。隐藏层对输入的�
 keywords: 单隐层神经网络, SHLNN, single-hidden-layer neural network, 前馈神经网络, 通用逼近定理, 自适应控制, 深空编队飞行
 author: 天疆说
 date: 2026-11-05
-lastUpdated: 2026-11-05
+lastUpdated: 2026-12-19
 wechatShare:
   title: 单隐层神经网络（Single-Hidden-Layer Neural Network）
   desc: 单隐层前馈网络的结构、通用逼近定理、Lyapunov 在线权值更新、深空编队控制用法。
@@ -35,6 +35,8 @@ related:
   - ref: dynamics/pseudo-control-hedging
     relation: related
   - ref: dynamics/lyapunov-stability
+    relation: related
+  - ref: dynamics/long-short-term-memory
     relation: related
 ---
 
@@ -146,3 +148,4 @@ Yang 等把单隐层神经网络自适应控制器作为深空编队飞行的基
 - [物理信息机器学习（Physics-Informed Machine Learning）](/glossary/dynamics/piml/)
 - [伪控制补偿（Pseudo-Control Hedging）](/glossary/dynamics/pseudo-control-hedging/)
 - [李雅普诺夫稳定性（Lyapunov Stability）](/glossary/dynamics/lyapunov-stability/)
+- [长短期记忆网络（Long Short-Term Memory）](/glossary/dynamics/long-short-term-memory/)
