@@ -86,11 +86,11 @@
 - 审慎依赖：优先现有依赖和标准库。新增依赖前确认必要性、维护状态和成本，并说明理由。
 - 清楚沟通：说明做了什么、为什么、验证结果和已知风险。对不确定性给出具体事实，提交信息描述实际改动。
 
-## Agent skills
+## Agent 协议
 
-工程技能的仓库级配置存放在 `docs/agents/`，共三份。对应技能启动时先读对应文件，文件缺失时按其提示补跑 `/setup-skills`。
+本仓库工程技能的配置入口。`triage`、`code-review`、`open-pr`、`merge-pr` 等技能运行时读取：
 
-- `docs/agents/issue-tracker.md`：GitHub issue 与 pull request（`gh` CLI）的全部约定，外部 PR 也作为分诊入口，含状态与优先级标签、看板视图、评审与检查契约、合并方式、CI、Release 命令和平台侧一次性初始化清单。消费者：`/open-pr`、`/merge-pr`、`/issue-pipeline`、`/triage`。
+- `docs/agents/issue-tracker.md`：GitHub issue 与 pull request（`gh` CLI）的全部约定，外部 PR 也作为分诊入口，含状态与优先级标签、看板视图、评审与检查契约、合并方式、分支规则、CI、Release 命令、产品验证和平台侧一次性初始化清单。消费者：`/open-pr`、`/merge-pr`、`/issue-pipeline`、`/triage`。
 - `docs/agents/triage-labels.md`：两个分诊分类角色（bug / enhancement）与五个状态角色（needs-triage / needs-info / ready-for-agent / ready-for-human / wontfix）到本仓标签字符串的映射。消费者：`/triage`。wontfix 映射到 `status::no-action` 标签，关闭前打上。
 - `docs/agents/domain.md`：工程技能探索前先读根 `GLOSSARY.md`（或按 `GLOSSARY-MAP.md` 选上下文）与 `docs/adr/`，输出按术语表用词、与 ADR 冲突须标注。消费者：`/domain-modeling`、`/grill-with-docs`、`/tdd`、`/diagnosing-bugs`、`/triage`。
 
