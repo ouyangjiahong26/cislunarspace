@@ -220,6 +220,33 @@ describe('generateGlossaryDictionary', () => {
     expect(bySlug.nrho.aliases).toBeUndefined();
   });
 
+  test("真实 Gooding 方法词条通过别名可检索到 Gooding's algorithm", () => {
+    const files: MarkdownFile[] = [
+      {
+        absPath: '/web/glossary/dynamics/goodings-method.md',
+        relPath: 'glossary/dynamics/goodings-method.md',
+        content: fs.readFileSync(
+          path.resolve(process.cwd(), 'glossary/dynamics/goodings-method.md'),
+          'utf8',
+        ),
+      },
+    ];
+    const scan = buildGlossaryScan(files, 'zh');
+
+    generateGlossaryDictionary(files, scan, tmpDir);
+
+    const written = JSON.parse(
+      fs.readFileSync(path.join(tmpDir, 'public', 'glossary-dictionary.json'), 'utf8'),
+    );
+    const entry = written.categories
+      .flatMap(
+        (category: { entries: Array<{ slug: string; aliases?: string[] }> }) => category.entries,
+      )
+      .find((item: { slug: string }) => item.slug === 'goodings-method');
+
+    expect(entry.aliases).toContain("Gooding's algorithm");
+  });
+
   test('英文 locale 写入 glossary-dictionary-en.json 并保留完整英文标题', () => {
     const files: MarkdownFile[] = [
       markdown(

@@ -20,6 +20,8 @@ twitter:
   description: 本词条合并讲解 Gooding Lambert 算法、Gooding 三视线初轨确定方案、Householder/Powell/双点迭代根求解、拟线性化方法与 Halo 轨道保持的阻尼二分修正。给出各方法的算法定位、收敛性与适用场景。
   image: /logo.png
 permalink: /glossary/dynamics/goodings-method/
+aliases:
+  - Gooding's algorithm
 ---
 
 # Gooding 方法与轨道边值问题数值求解器
