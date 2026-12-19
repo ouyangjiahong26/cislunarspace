@@ -1,5 +1,5 @@
 <template>
-  <section class="subscribe-card">
+  <section class="subscribe-card card">
     <div class="subscribe-card__inner">
       <p class="subscribe-card__desc">
         每天一封邮件，从本站收录的论文里挑一个学术词，给出音标、释义、论文原文例句与三个造句任务。适合地月空间、轨道动力学方向的研究与写作练习。
@@ -19,7 +19,7 @@
             required
             :disabled="submitting"
           />
-          <button class="subscribe-card__button" type="submit" :disabled="submitting">
+          <button class="subscribe-card__button btn" type="submit" :disabled="submitting">
             {{ submitting ? '提交中' : '订阅' }}
           </button>
         </div>
@@ -78,48 +78,48 @@ async function submit() {
 
 <style scoped>
 .subscribe-card {
-  margin: 2rem 0;
-  border: 1px solid var(--c-border);
-  border-radius: var(--radius-xl);
-  background: var(--c-bg-lighter);
+  margin: 24px 0;
+  padding: 0;
 }
 
 .subscribe-card__inner {
-  padding: 1.4rem 1.5rem;
+  padding: 14px 16px;
 }
 
 .subscribe-card__desc {
-  margin: 0 0 1rem;
-  line-height: 1.75;
-  color: var(--c-text);
-  font-size: 0.95rem;
+  margin: 0 0 10px;
+  color: var(--vp-c-text);
+  font-size: 14px;
+  line-height: 1.7;
 }
 
 .subscribe-card__label {
   display: block;
-  margin-bottom: 0.4rem;
-  font-size: 0.85rem;
-  color: var(--c-text-light);
+  margin-bottom: 6px;
+  color: var(--vp-c-text-mute);
+  font-size: 12px;
+  font-weight: 500;
 }
 
 .subscribe-card__row {
   display: flex;
-  gap: 0.6rem;
   flex-wrap: wrap;
+  gap: 8px;
 }
 
 .subscribe-card__input {
   flex: 1 1 16rem;
   min-width: 0;
-  padding: 0.55rem 0.75rem;
-  border: 1px solid var(--c-border);
+  height: 34px;
+  padding: 0 10px;
+  border: 1px solid var(--vp-c-border);
   border-radius: var(--radius-md);
-  font-size: 0.95rem;
   background: var(--vp-c-bg);
-  color: var(--c-text);
-  transition:
-    border-color 0.2s,
-    outline-color 0.2s;
+  color: var(--vp-c-text);
+  font-family: inherit;
+  font-size: 13px;
+  line-height: 1.4;
+  transition: border-color 0.15s;
 }
 
 .subscribe-card__input::placeholder {
@@ -127,31 +127,13 @@ async function submit() {
 }
 
 .subscribe-card__input:focus {
-  border-color: var(--vp-c-accent);
-  outline: 2px solid var(--vp-c-accent);
+  border-color: var(--c-ring);
+  outline: 2px solid var(--c-ring);
   outline-offset: 1px;
 }
 
 .subscribe-card__button {
-  padding: 0.55rem 1.3rem;
-  border: 1px solid transparent;
-  border-radius: var(--radius-pill);
-  background: var(--vp-c-accent);
-  color: var(--vp-c-accent-text);
-  font-size: 0.95rem;
-  cursor: pointer;
-  transition:
-    background-color 0.2s,
-    border-color 0.2s;
-}
-
-.subscribe-card__button:hover:not(:disabled) {
-  background: var(--vp-c-accent-hover);
-}
-
-.subscribe-card__button:focus-visible {
-  outline: 2px solid var(--vp-c-accent);
-  outline-offset: 2px;
+  flex: none;
 }
 
 .subscribe-card__button:disabled {
@@ -160,20 +142,20 @@ async function submit() {
 }
 
 .subscribe-card__note {
-  margin: 0.7rem 0 0;
-  font-size: 0.82rem;
-  line-height: 1.7;
-  color: var(--c-text-light);
+  margin: 8px 0 0;
+  color: var(--vp-c-text-subtle);
+  font-size: 12px;
+  line-height: 1.6;
 }
 
 .subscribe-card__message {
-  margin: 0.6rem 0 0;
-  font-size: 0.88rem;
-  line-height: 1.7;
+  margin: 8px 0 0;
+  font-size: 12px;
+  line-height: 1.6;
 }
 
 .subscribe-card__message.is-done {
-  color: var(--vp-c-text);
+  color: var(--c-success);
   font-weight: 500;
 }
 

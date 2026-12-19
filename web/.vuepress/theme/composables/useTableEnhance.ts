@@ -163,6 +163,10 @@ function wrapTable(table: HTMLTableElement, index0: number) {
 
   const sc = document.createElement('div');
   sc.className = 'vp-table-scroll';
+  // 滚动容器可聚焦，纯键盘用户才能横向滚动宽表
+  sc.tabIndex = 0;
+  sc.setAttribute('role', 'region');
+  sc.setAttribute('aria-label', t('表格内容', 'Table content'));
   const parent = table.parentNode;
   if (!parent) return;
   parent.insertBefore(block, table);

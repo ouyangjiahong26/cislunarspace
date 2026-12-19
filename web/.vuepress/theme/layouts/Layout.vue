@@ -1,19 +1,21 @@
 <template>
-  <Layout>
-    <template #navbar-after>
-      <SiteSearch />
+  <Layout class="has-rail">
+    <template #navbar>
+      <AppNavbar />
+    </template>
+    <template #sidebar>
+      <SiteSidebar />
     </template>
     <template #page-top>
       <PageChrome />
       <ReadingNav />
     </template>
     <template #page-bottom>
+      <PageCategories />
       <PageFooterNav />
-      <CopyPageButton />
       <Footer />
     </template>
   </Layout>
-  <PageToc />
   <GlobalAiAssistantLoader />
 </template>
 
@@ -22,14 +24,14 @@ import { onMounted, onBeforeUnmount, watch, nextTick } from 'vue';
 import { useRoute } from 'vue-router';
 import { usePage } from 'vuepress/client';
 import Layout from '@vuepress/theme-default/dist/client/layouts/Layout.vue';
+import AppNavbar from '../components/AppNavbar.vue';
+import SiteSidebar from '../components/SiteSidebar.vue';
 import Footer from '../components/Footer.vue';
-import PageToc from '../components/PageToc.vue';
-import CopyPageButton from '../components/CopyPageButton.vue';
+import PageCategories from '../components/PageCategories.vue';
+import PageFooterNav from '../components/PageFooterNav.vue';
 import GlobalAiAssistantLoader from '../components/GlobalAiAssistantLoader.vue';
 import PageChrome from '../components/PageChrome.vue';
-import SiteSearch from '../components/SiteSearch.vue';
 import ReadingNav from '../components/ReadingNav.vue';
-import PageFooterNav from '../components/PageFooterNav.vue';
 import { setupMathCopy, teardownMathCopy } from '../composables/useMathCopy';
 import {
   enhanceContentTables,
@@ -82,24 +84,6 @@ onBeforeUnmount(() => {
 </script>
 
 <style lang="scss">
-/* ---- 页面切换淡入 ---- */
-.page {
-  animation: pageFadeIn 0.35s var(--ease-smooth);
-}
-
-@keyframes pageFadeIn {
-  from {
-    opacity: 0;
-    transform: translateY(6px);
-  }
-  to {
-    opacity: 1;
-    transform: translateY(0);
-  }
-}
-</style>
-
-<style lang="scss">
 .math-block-wrapper {
   position: relative;
 }
@@ -115,36 +99,38 @@ onBeforeUnmount(() => {
   width: 28px;
   height: 28px;
   padding: 0;
-  border: none;
-  border-radius: 6px;
-  background: transparent;
-  color: var(--c-text-lighter);
+  border: 1px solid var(--vp-c-border);
+  border-radius: var(--radius-sm);
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-subtle);
   cursor: pointer;
   opacity: 0;
   transition:
-    opacity 0.25s var(--ease-smooth),
-    color 0.25s var(--ease-smooth),
-    background 0.25s var(--ease-smooth),
-    transform 0.2s var(--ease-smooth);
+    opacity 0.15s,
+    color 0.15s,
+    background-color 0.15s,
+    border-color 0.15s;
 }
 
-.math-block-wrapper:hover .math-copy-btn {
+.math-block-wrapper:hover .math-copy-btn,
+.math-copy-btn:focus-visible {
   opacity: 1;
 }
 
 .math-copy-btn:hover {
-  background: var(--c-bg-light);
-  color: var(--c-text);
+  background: var(--vp-c-bg-elv);
+  color: var(--vp-c-text);
 }
 
 .math-copy-btn.copied {
-  color: var(--c-brand);
-  transform: translateY(-50%) scale(1.1);
+  border-color: var(--c-success-border);
+  background: var(--c-success-bg);
+  color: var(--c-success);
 }
 
 @media (max-width: 768px) {
   .math-copy-btn {
-    opacity: 0.4;
+    opacity: 1;
   }
 }
 

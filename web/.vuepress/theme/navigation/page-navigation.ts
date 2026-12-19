@@ -327,3 +327,48 @@ export function buildRelatedPages(
     .filter((item) => !samePath(item.path, route) && !samePath(item.path, section.path))
     .slice(0, 6);
 }
+
+export interface SiteNavigationSection {
+  id: string;
+  label: string;
+  path: string;
+  /** 当前页面就是板块入口页 */
+  current: boolean;
+  /** 当前页面落在该板块内 */
+  active: boolean;
+  items: SectionNavigationItem[];
+}
+
+/** 板块顺序，按建议学习顺序排列。左侧目录栏与门户首页共用 */
+export const SITE_SECTION_ORDER = [
+  'what-is-cislunarspace',
+  'background',
+  'cislunar-orbits',
+  'research-frontiers',
+  'resources-tools',
+];
+
+export function buildSiteNavigation(
+  path: string,
+  taxonomy: TaxonomyModule = defaultTaxonomy,
+): SiteNavigationSection[] {
+  const route = normalizeRoute(path);
+  const activeSection = findSectionNode(route, taxonomy);
+  // 不在顺序表里的板块排在表内板块之后，彼此保持 taxonomy 的原顺序
+  const rank = (id: string) => {
+    const index = SITE_SECTION_ORDER.indexOf(id);
+    return index === -1 ? SITE_SECTION_ORDER.length : index;
+  };
+  return taxonomy
+    .byKind('section', null)
+    .filter((section) => section.path)
+    .sort((a, b) => rank(a.id) - rank(b.id) || a.order - b.order)
+    .map((section) => ({
+      id: section.id,
+      label: section.label,
+      path: normalizeRoute(section.path as string),
+      current: samePath(section.path, route),
+      active: activeSection?.id === section.id,
+      items: childrenNavigation(section, route, taxonomy, 0),
+    }));
+}

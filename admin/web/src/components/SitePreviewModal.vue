@@ -71,12 +71,15 @@ watch(
     style="max-width: 1100px; width: 92vw"
     @update:show="emit('update:show', $event)"
   >
-    <div class="scope-line" style="margin-bottom: 10px">
-      <code>{{ path }}</code>
-      <template v-if="route"> → <code>{{ route }}</code></template>
+    <div class="preview-path">
+      <code class="code-text">{{ path }}</code>
+      <template v-if="route">
+        <span class="preview-route-label">对应路由</span>
+        <code class="code-text">{{ route }}</code>
+      </template>
     </div>
 
-    <div v-if="phase === 'checking' || phase === 'starting'" style="text-align: center; padding: 48px 0">
+    <div v-if="phase === 'checking' || phase === 'starting'" class="preview-loading">
       <n-spin />
       <div class="scope-line" style="margin-top: 12px">
         {{ phase === 'checking' ? '正在检查预览服务…' : '正在启动站点预览服务，首次启动可能需要几十秒…' }}
@@ -86,7 +89,7 @@ watch(
     <template v-else-if="phase === 'stopped'">
       <n-alert type="info" style="margin-bottom: 12px">
         整站预览依赖站点的 VuePress dev server（<code>web/</code> 下 <code>npm run dev</code>），当前未运行。
-        点击下方按钮由管理器代为启动；启动日志见 <code>admin/logs/site-preview.log</code>。
+        点击下方按钮由管理器代为启动，启动日志见 <code>admin/logs/site-preview.log</code>。
       </n-alert>
       <div style="text-align: center">
         <n-button type="primary" @click="startServer">启动站点预览服务</n-button>
@@ -101,10 +104,7 @@ watch(
     </n-alert>
 
     <template v-else>
-      <iframe
-        :src="frameUrl"
-        style="width: 100%; height: 72vh; border: 1px solid rgba(128, 128, 128, 0.25); border-radius: 8px; background: #fff"
-      ></iframe>
+      <iframe :src="frameUrl" class="preview-frame"></iframe>
     </template>
 
     <template #footer>
@@ -115,3 +115,31 @@ watch(
     </template>
   </n-modal>
 </template>
+
+<style scoped>
+.preview-path {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: center;
+  gap: 6px;
+  margin-bottom: 10px;
+}
+
+.preview-route-label {
+  color: var(--muted-foreground);
+  font-size: 12px;
+}
+
+.preview-loading {
+  padding: 48px 0;
+  text-align: center;
+}
+
+.preview-frame {
+  width: 100%;
+  height: 72vh;
+  border: 1px solid var(--border);
+  border-radius: var(--radius-md);
+  background: var(--card);
+}
+</style>

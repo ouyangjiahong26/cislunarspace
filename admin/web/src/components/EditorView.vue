@@ -1,11 +1,10 @@
 <script setup>
-import { ref, onMounted, onBeforeUnmount } from 'vue';
+import { ref, computed, onMounted, onBeforeUnmount } from 'vue';
 import YAML from 'yaml';
 import {
   NButton,
   NInput,
   NCheckbox,
-  NTag,
   NAlert,
   NSkeleton,
   NCollapse,
@@ -34,6 +33,9 @@ const kind = ref('glossary');
 const saving = ref(false);
 const validating = ref(false);
 const dirty = ref(false);
+
+// 模板与各编辑函数共用同一个文档对象，单独取别名便于阅读
+const side = computed(() => doc.value);
 
 const FIELDS = [
   { key: 'title', label: '标题 title' },
@@ -142,7 +144,7 @@ async function validateNow() {
     const r = await api.validate({ frontmatterRaw: doc.value.yamlText });
     const all = r.errors || [];
     if (all.length) {
-      message.error('校验未通过：' + all.join('；'));
+      message.error('校验未通过：' + all.join('，'));
     } else {
       message.success('frontmatter 校验通过。');
     }
@@ -163,7 +165,7 @@ async function saveNow() {
     dirty.value = false;
     // 重新加载，刷新 orig 基线
     const data = await api.content(props.path);
-    initSides(data);
+    initDoc(data);
   } catch (err) {
     message.error(err.message);
   } finally {
@@ -279,16 +281,19 @@ function applyAi(text, mode) {
 
 <template>
   <div>
-    <div class="toolbar" style="justify-content: space-between">
-      <div style="display: flex; align-items: center; gap: 10px">
-        <n-button size="small" @click="backToList">← 返回列表</n-button>
-        <span style="font-weight: 600; font-size: 15px">
+    <div class="page-head">
+      <div>
+        <h1>
           编辑 · {{ kind === 'glossary' ? 'Glossary' : '知识库' }}
-        </span>
-        <n-tag v-if="dirty" size="small" type="warning" :bordered="false">未保存</n-tag>
+          <span v-if="dirty" class="badge warning">未保存</span>
+        </h1>
+        <p class="page-desc">
+          <code class="code-text">{{ doc?.path || path }}</code>
+          <span class="save-hint">Ctrl/⌘+S 保存</span>
+        </p>
       </div>
-      <div style="display: flex; gap: 10px; align-items: center">
-        <span class="muted" style="font-size: 12px">Ctrl/⌘+S 保存</span>
+      <div class="page-actions">
+        <n-button @click="backToList">返回列表</n-button>
         <n-button :loading="validating" :disabled="!dirty" @click="validateNow">
           校验 YAML
         </n-button>
@@ -296,7 +301,7 @@ function applyAi(text, mode) {
           <template #trigger>
             <n-button @click="showSitePreview = true">预览</n-button>
           </template>
-          预览展示的是已保存内容；当前有未保存修改，保存后刷新预览
+          预览展示的是已保存内容，当前有未保存修改，保存后刷新预览
         </n-tooltip>
         <n-button type="primary" :loading="saving" :disabled="!dirty" @click="saveNow">
           保存
@@ -304,7 +309,7 @@ function applyAi(text, mode) {
       </div>
     </div>
 
-    <div v-if="loading">
+    <div v-if="loading" class="board-card editor-loading">
       <n-skeleton text :repeat="2" />
       <n-skeleton text style="width: 60%; margin-top: 8px" />
       <n-skeleton height="200px" style="margin-top: 16px" />
@@ -314,11 +319,11 @@ function applyAi(text, mode) {
     <template v-else-if="doc">
       <div class="editor-grid">
         <n-card size="small">
-          <div style="display: flex; align-items: center; gap: 8px; margin-bottom: 10px; flex-wrap: wrap">
-            <code class="path-cell" style="max-width: none">{{ doc.path }}</code>
+          <div class="editor-path">
+            <code class="code-text">{{ doc.path }}</code>
           </div>
 
-          <n-alert v-if="side.rawTouched" type="warning" style="margin-bottom: 10px">
+          <n-alert v-if="side.rawTouched" type="warning" style="margin-bottom: 12px">
             正在手动编辑原始 YAML，表单快捷编辑已停用。
             <n-button size="tiny" style="margin-left: 8px" @click="resetRaw(side)">
               回到表单生成
@@ -326,53 +331,58 @@ function applyAi(text, mode) {
           </n-alert>
 
           <!-- 常用字段表单 -->
-          <div
-            v-for="field in FIELDS"
-            :key="field.key"
-            style="margin-bottom: 8px"
-            @mouseup="captureSel(side, field.key, $event)"
-            @keyup="captureSel(side, field.key, $event)"
-          >
-            <div class="scope-line" style="margin-bottom: 3px; display: flex; align-items: center; justify-content: space-between">
-              <span>{{ field.label }}</span>
-              <n-button
-                v-if="field.type !== 'checkbox'"
-                text
-                size="tiny"
-                title="选中文字后点我，与 AI 对话润色"
-                @click="openAi(side, field.key, field.label)"
-              >
-                ✨ AI
-              </n-button>
+          <div class="editor-fields">
+            <div
+              v-for="field in FIELDS"
+              :key="field.key"
+              class="field"
+              :class="{ 'field-wide': field.wide }"
+              @mouseup="captureSel(side, field.key, $event)"
+              @keyup="captureSel(side, field.key, $event)"
+            >
+              <div class="field-label-row">
+                <span class="field-label">{{ field.label }}</span>
+                <n-button
+                  v-if="field.type !== 'checkbox'"
+                  text
+                  size="tiny"
+                  title="选中文字后点我，与 AI 对话润色"
+                  @click="openAi(side, field.key, field.label)"
+                >
+                  AI 润色
+                </n-button>
+              </div>
+              <n-checkbox
+                v-if="field.type === 'checkbox'"
+                :checked="side.form[field.key]"
+                :disabled="side.rawTouched"
+                @update:checked="side.form[field.key] = $event; patchForm(side, field)"
+              />
+              <n-input
+                v-else
+                :value="side.form[field.key]"
+                :disabled="side.rawTouched"
+                @update:value="side.form[field.key] = $event; patchForm(side, field)"
+              />
             </div>
-            <n-checkbox
-              v-if="field.type === 'checkbox'"
-              :checked="side.form[field.key]"
-              :disabled="side.rawTouched"
-              @update:checked="side.form[field.key] = $event; patchForm(side, field)"
-            />
-            <n-input
-              v-else
-              size="small"
-              :value="side.form[field.key]"
-              :disabled="side.rawTouched"
-              @update:value="side.form[field.key] = $event; patchForm(side, field)"
-            />
           </div>
 
           <!-- 原始 YAML -->
           <n-collapse style="margin-top: 4px">
             <n-collapse-item name="yaml">
               <template #header>
-                <span style="display: flex; align-items: center; gap: 8px">
-                  原始 YAML frontmatter（高级）
+                <span
+                  class="field-label-row"
+                  style="margin: 0; justify-content: flex-start; gap: 8px"
+                >
+                  <span class="field-label">原始 YAML frontmatter（高级）</span>
                   <n-button
                     text
                     size="tiny"
                     title="选中文字后点我，与 AI 对话润色"
                     @click.stop="openAi(side, 'yaml', '原始 YAML frontmatter')"
                   >
-                    ✨ AI
+                    AI 润色
                   </n-button>
                 </span>
               </template>
@@ -398,15 +408,15 @@ function applyAi(text, mode) {
             @mouseup="captureSel(side, 'body', $event)"
             @keyup="captureSel(side, 'body', $event)"
           >
-            <div class="scope-line" style="margin-bottom: 3px; display: flex; align-items: center; justify-content: space-between">
-              <span>正文 markdown</span>
+            <div class="field-label-row">
+              <span class="field-label">正文 markdown</span>
               <n-button
                 text
                 size="tiny"
                 title="选中文字后点我，与 AI 对话润色"
                 @click="openAi(side, 'body', '正文 markdown')"
               >
-                ✨ AI
+                AI 润色
               </n-button>
             </div>
             <n-input
@@ -427,9 +437,42 @@ function applyAi(text, mode) {
 </template>
 
 <style scoped>
+.save-hint {
+  margin-left: 8px;
+  color: var(--muted-foreground);
+}
+
+.editor-loading {
+  padding: 16px;
+}
+
 .editor-grid {
   display: grid;
-  grid-template-columns: 1fr 1fr;
+  grid-template-columns: minmax(0, 1fr);
   gap: 16px;
+}
+
+.editor-path {
+  margin-bottom: 12px;
+}
+
+.editor-fields {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 10px 16px;
+}
+
+.field {
+  min-width: 0;
+}
+
+.field-wide {
+  grid-column: 1 / -1;
+}
+
+@media (max-width: 720px) {
+  .editor-fields {
+    grid-template-columns: minmax(0, 1fr);
+  }
 }
 </style>

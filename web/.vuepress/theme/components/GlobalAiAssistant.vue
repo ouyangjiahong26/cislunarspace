@@ -9,14 +9,15 @@
       @click="openPanel"
     >
       <svg
-        width="22"
-        height="22"
+        width="18"
+        height="18"
         viewBox="0 0 24 24"
         fill="none"
         stroke="currentColor"
         stroke-width="2"
         stroke-linecap="round"
         stroke-linejoin="round"
+        aria-hidden="true"
       >
         <path
           d="M12 2a4 4 0 0 0-4 4v2H6a2 2 0 0 0-2 2v10h16V10a2 2 0 0 0-2-2h-2V6a4 4 0 0 0-4-4z"
@@ -24,11 +25,15 @@
         <circle cx="9" cy="14" r="1" fill="currentColor" />
         <circle cx="15" cy="14" r="1" fill="currentColor" />
       </svg>
+      <span class="assistant-fab-label">AI 助手</span>
     </button>
 
     <div v-else class="assistant-panel" role="dialog" :aria-label="t('assistantTitle')">
       <header class="assistant-header">
-        <span class="assistant-header-title">{{ t('assistantTitle') }}</span>
+        <div class="assistant-header-title">
+          <span class="assistant-header-name">{{ t('assistantTitle') }}</span>
+          <span class="assistant-header-sub">结合本站内容回答</span>
+        </div>
         <div class="assistant-header-actions">
           <button
             class="assistant-icon-btn"
@@ -217,10 +222,10 @@ import ChatReasoning from './ChatReasoning.vue';
 import type { ReadingContext } from '../chat/chat-types';
 
 /**
- * 全局 AI 助手：挂在默认 Layout 上的浮窗交互表面。复用 useChatSurface
- * （引擎接线、历史、i18n、消息渲染），额外维护两件事：
- * - 阅读上下文：当前路由命中 AI 路由索引时注入，供两阶段检索加权当前页。
- * - 面板开合：浮窗状态不持久化，刷新后收起（第一版约定）。
+ * 全局 AI 助手浮窗，挂在默认 Layout 上。
+ * 复用 useChatSurface 处理引擎接线、历史、i18n 与消息渲染。
+ * 额外维护阅读上下文，当前路由命中 AI 路由索引时注入，供两阶段检索加权当前页。
+ * 面板开合状态不持久化，刷新后收起。
  */
 const inputRef = ref<HTMLTextAreaElement | null>(null);
 const messagesContainer = ref<HTMLDivElement | null>(null);

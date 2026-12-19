@@ -209,7 +209,15 @@ function draw() {
   const inView = (x: number, y: number) =>
     x >= view.minX && x <= view.maxX && y >= view.minY && y <= view.maxY;
 
-  const color = getComputedStyle(canvas).color || '#555';
+  const rootStyle = getComputedStyle(document.documentElement);
+  const color = getComputedStyle(canvas).color;
+  const token = (name: string) => rootStyle.getPropertyValue(name).trim() || color;
+  const orbitColor = token('--c-warning');
+  const earthColor = token('--c-link');
+  const moonColor = token('--vp-c-text-subtle');
+  const librationColor = token('--c-success');
+  const pointFill = token('--vp-c-bg');
+  const fontFamily = token('--font-family');
   const last = Math.min(cursor.value, pointCount.value - 1);
 
   const strokePath = (limit: number, color: string, width: number) => {
@@ -228,8 +236,10 @@ function draw() {
     ctx.stroke();
   };
 
-  strokePath(pointCount.value - 1, 'rgba(232, 89, 12, 0.18)', 1.2);
-  strokePath(last, '#e8590c', 1.6);
+  ctx.globalAlpha = 0.18;
+  strokePath(pointCount.value - 1, orbitColor, 1.2);
+  ctx.globalAlpha = 1;
+  strokePath(last, orbitColor, 1.6);
 
   const drawBody = (x: number, y: number, r: number, fill: string, label: string) => {
     if (!inView(x, y)) return;
@@ -240,25 +250,25 @@ function draw() {
     ctx.fillStyle = fill;
     ctx.fill();
     ctx.fillStyle = color;
-    ctx.font = '12px ui-sans-serif, system-ui, sans-serif';
+    ctx.font = `12px ${fontFamily}`;
     ctx.fillText(label, px + r + 4, py - r - 2);
   };
 
-  drawBody(-mu.value, 0, 4, '#1c7ed6', '地球');
-  drawBody(1 - mu.value, 0, 3, '#868e96', '月球');
+  drawBody(-mu.value, 0, 4, earthColor, '地球');
+  drawBody(1 - mu.value, 0, 3, moonColor, '月球');
   const librationPoints = families.value?.libration_points;
   if (librationPoints) {
-    drawBody(librationPoints.l1, 0, 2.5, '#7048e8', 'L1');
-    drawBody(librationPoints.l2, 0, 2.5, '#7048e8', 'L2');
+    drawBody(librationPoints.l1, 0, 2.5, librationColor, 'L1');
+    drawBody(librationPoints.l2, 0, 2.5, librationColor, 'L2');
   }
 
   const cx = sx(wasm.point_x(last));
   const cy = sy(wasm.point_y(last));
   ctx.beginPath();
   ctx.arc(cx, cy, 4, 0, Math.PI * 2);
-  ctx.fillStyle = '#fff';
+  ctx.fillStyle = pointFill;
   ctx.fill();
-  ctx.strokeStyle = '#e8590c';
+  ctx.strokeStyle = orbitColor;
   ctx.lineWidth = 2;
   ctx.stroke();
 }
@@ -432,8 +442,8 @@ onBeforeUnmount(() => {
       </label>
 
       <div class="cr3bp-actions">
-        <button type="button" @click="toggle">{{ playLabel }}</button>
-        <button type="button" @click="reset">重置</button>
+        <button type="button" class="btn secondary small" @click="toggle">{{ playLabel }}</button>
+        <button type="button" class="btn secondary small" @click="reset">重置</button>
       </div>
     </div>
 
@@ -447,24 +457,26 @@ onBeforeUnmount(() => {
 
 <style scoped>
 .cr3bp-demo {
-  margin: 1.5rem 0;
-  padding: 1rem;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 8px;
-  background: var(--vp-c-bg-soft);
+  margin: 20px 0;
+  padding: 14px 16px;
+  border: 1px solid var(--vp-c-border);
+  border-radius: var(--radius-lg);
+  background: var(--vp-c-bg-alt);
   content-visibility: auto;
   contain-intrinsic-size: auto 600px;
 }
 
 .cr3bp-header h3 {
-  margin: 0 0 0.35rem;
-  font-size: 1.05rem;
+  margin: 0 0 4px;
+  color: var(--vp-c-text);
+  font-size: 14px;
+  font-weight: 600;
 }
 
 .cr3bp-header p {
-  margin: 0 0 0.75rem;
-  color: var(--vp-c-text-2);
-  font-size: 0.9rem;
+  margin: 0 0 10px;
+  color: var(--vp-c-text-subtle);
+  font-size: 12px;
   line-height: 1.6;
 }
 
@@ -472,16 +484,17 @@ onBeforeUnmount(() => {
   position: relative;
   aspect-ratio: 2 / 1;
   min-height: 260px;
-  border-radius: 6px;
-  background: var(--vp-c-bg);
   overflow: hidden;
+  border: 1px solid var(--vp-c-border);
+  border-radius: var(--radius-md);
+  background: var(--vp-c-bg);
 }
 
 .cr3bp-canvas-wrap canvas {
   display: block;
   width: 100%;
   height: 100%;
-  color: var(--vp-c-text-1);
+  color: var(--vp-c-text);
 }
 
 .cr3bp-overlay {
@@ -490,81 +503,77 @@ onBeforeUnmount(() => {
   display: grid;
   place-items: center;
   margin: 0;
-  padding: 1rem;
-  color: var(--vp-c-text-2);
-  font-size: 0.9rem;
+  padding: 16px;
+  background: var(--vp-c-bg);
+  color: var(--vp-c-text-subtle);
+  font-size: 12px;
+  line-height: 1.6;
   text-align: center;
 }
 
 .cr3bp-controls {
   display: flex;
   flex-wrap: wrap;
-  gap: 0.75rem;
   align-items: center;
-  margin-top: 0.85rem;
+  gap: 8px 10px;
+  margin-top: 10px;
+  padding-top: 10px;
+  border-top: 1px solid var(--vp-c-border);
 }
 
 .cr3bp-actions {
   display: flex;
-  gap: 0.4rem;
+  gap: 6px;
 }
 
-.cr3bp-controls button {
-  padding: 0.35rem 0.7rem;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 6px;
-  background: var(--vp-c-bg);
-  color: var(--vp-c-text-1);
-  font-size: 0.85rem;
-  cursor: pointer;
-}
-
-.cr3bp-select {
-  display: flex;
-  gap: 0.4rem;
+.cr3bp-select,
+.cr3bp-slider {
+  display: inline-flex;
   align-items: center;
-  font-size: 0.85rem;
-  color: var(--vp-c-text-2);
+  gap: 6px;
+  margin: 0;
+  color: var(--vp-c-text-subtle);
+  font-size: 12px;
 }
 
 .cr3bp-select select {
-  padding: 0.35rem 0.5rem;
-  border: 1px solid var(--vp-c-divider);
-  border-radius: 6px;
+  height: 30px;
+  padding: 0 10px;
+  border: 1px solid var(--vp-c-border);
+  border-radius: var(--radius-md);
   background: var(--vp-c-bg);
-  color: var(--vp-c-text-1);
-  font-size: 0.85rem;
+  color: var(--vp-c-text);
+  font-family: inherit;
+  font-size: 13px;
 }
 
-.cr3bp-slider {
-  display: flex;
-  gap: 0.4rem;
-  align-items: center;
-  font-size: 0.85rem;
-  color: var(--vp-c-text-2);
+.cr3bp-select select:focus {
+  border-color: var(--c-ring);
 }
 
 .cr3bp-slider input[type='range'] {
   width: 180px;
+  accent-color: var(--vp-c-accent);
 }
 
 .cr3bp-slider output {
   min-width: 5.5rem;
-  color: var(--vp-c-text-1);
+  color: var(--vp-c-text);
+  font-size: 12px;
   font-variant-numeric: tabular-nums;
+}
+
+.cr3bp-note,
+.cr3bp-status {
+  margin: 8px 0 0;
+  color: var(--vp-c-text-subtle);
+  font-size: 12px;
+  line-height: 1.6;
 }
 
 @media (max-width: 520px) {
   .cr3bp-slider input[type='range'] {
     width: 120px;
   }
-}
-
-.cr3bp-note,
-.cr3bp-status {
-  margin: 0.6rem 0 0;
-  color: var(--vp-c-text-2);
-  font-size: 0.82rem;
-  line-height: 1.6;
 }
 </style>

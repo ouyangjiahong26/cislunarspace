@@ -1,6 +1,11 @@
 <template>
   <div v-if="show" class="copy-page-bottom">
-    <button class="copy-page-btn" :class="{ copied: isCopied }" @click="copyPage">
+    <button
+      class="copy-page-btn btn secondary small"
+      :class="{ copied: isCopied }"
+      type="button"
+      @click="copyPage"
+    >
       <svg
         v-if="!isCopied"
         xmlns="http://www.w3.org/2000/svg"
@@ -55,8 +60,8 @@ async function copyPage() {
     timer = setTimeout(() => {
       isCopied.value = false;
     }, 2000);
-  } catch (e) {
-    // Copy failed silently: user can manually select text
+  } catch {
+    // 复制失败时静默返回，用户可以手动选中文本复制。
   }
 }
 
@@ -70,41 +75,32 @@ onBeforeUnmount(() => {
   display: flex;
   align-items: center;
   justify-content: flex-end;
-  padding: 0 2.5rem;
-  margin-bottom: 1rem;
+  box-sizing: border-box;
+  max-width: var(--content-width);
+  margin: 10px auto 16px;
+  padding: 0 clamp(16px, 2.8vw, 32px);
 }
 
-.copy-page-btn {
-  display: inline-flex;
-  align-items: center;
-  gap: 6px;
-  padding: 8px 16px;
-  border: 1px solid var(--c-border);
-  border-radius: var(--radius-pill);
-  background: var(--c-bg);
-  color: var(--c-text-light);
-  font-size: 0.85rem;
-  cursor: pointer;
-  transition:
-    color 0.2s,
-    background-color 0.2s,
-    border-color 0.2s;
+.copy-page-btn svg {
+  flex: none;
+  width: 14px;
+  height: 14px;
+}
 
-  &:hover {
-    color: var(--c-text);
-    border-color: var(--vp-c-border-hard);
-    background: var(--vp-c-control-hover);
-  }
+.copy-page-btn.copied {
+  border-color: var(--c-success-border);
+  background: var(--c-success-bg);
+  color: var(--c-success);
+}
 
-  &:focus-visible {
-    outline: 2px solid var(--vp-c-accent);
-    outline-offset: 2px;
-  }
+.copy-page-btn.copied:hover {
+  border-color: var(--c-success-border);
+  background: var(--c-success-bg);
+  color: var(--c-success);
+}
 
-  &.copied {
-    color: var(--c-text);
-    border-color: var(--vp-c-border-hard);
-    background: var(--vp-c-accent-soft);
-  }
+.copy-page-btn:focus-visible {
+  outline: 2px solid var(--c-ring);
+  outline-offset: 2px;
 }
 </style>

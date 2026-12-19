@@ -8,7 +8,6 @@ import AiChatLayout from './layouts/AiChatLayout.vue';
 import type { PageData } from './utils/types';
 import { normalizePageMetadata } from '../utils/page-metadata';
 import { updateOgMeta } from './composables/useOgMeta';
-import { useScrollReveal } from './composables/useScrollReveal';
 
 import { resolvers } from '@vuepress/client';
 
@@ -53,8 +52,6 @@ export default defineClientConfig({
       if (!savedPosition && to.path === from.path && !to.hash) return false;
       return originalScrollBehavior ? originalScrollBehavior(to, from, savedPosition) : false;
     };
-
-    useScrollReveal();
 
     function setupShare() {
       if (typeof window === 'undefined') return;
