@@ -50,7 +50,7 @@ Issue 分五类，各有一套模板，按要提交的内容选择：
 
 issue 打上状态标签即进对应视图，换标签即推进。GitHub 不自动移除同 scope 的旧标签，换牌要在同一次编辑里移除旧值并加上新值，漏掉会出现两个状态标签，按标签过滤的视图随之失准。`status::done` 与 `status::no-action` 是终态，分别对应正常关闭与不处理关闭（GitHub 没有关闭原因字段，由状态标签承担）。重开的 Issue 换回 `status::inbox`。换牌动作（关闭前换终态、重开回 inbox、提 PR 换 in-review）由维护者执行，平台不自动联动。优先级用 `priority::p0` 到 `priority::p3` 标签，可不设。视图地址形如 `https://github.com/ouyangjiahong26/cislunarspace/issues?q=is%3Aissue+is%3Aopen+label%3A%22status%3A%3Ainbox%22`，换掉标签名即切列。
 
-姊妹仓 [e2m2e](https://github.com/cislunarspace/e2m2e) 与 [transfer-orbit-design](https://github.com/cislunarspace/transfer-orbit-design) 同样在 GitHub，各自按标签推进。ADR 0007 的共用 Project 面板不恢复（见 [ADR 0012](docs/adr/0012-migrate-back-to-github.md)），跨仓工作按各仓的标签视图看。
+姊妹仓 [e2m2e](https://github.com/ouyangjiahong26/e2m2e) 与 [transfer-orbit-design](https://github.com/cislunarspace/transfer-orbit-design) 同样在 GitHub，各自按标签推进。ADR 0007 的共用 Project 面板不恢复（见 [ADR 0012](docs/adr/0012-migrate-back-to-github.md)），跨仓工作按各仓的标签视图看。
 
 ## 正文写作约定
 
