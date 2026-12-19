@@ -414,3 +414,4 @@ wechatShare:
 - [分布鲁棒优化（Distributionally Robust Optimization）](/glossary/dynamics/distributionally-robust-optimization/)
 - [协态映射（Costate Mapping）](/glossary/dynamics/costate-mapping/)
 - [长短期记忆网络（Long Short-Term Memory）](/glossary/dynamics/long-short-term-memory/)
+- [等周重构（Isoperimetric Reformulation）](/glossary/dynamics/isoperimetric-reformulation/)
