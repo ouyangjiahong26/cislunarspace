@@ -4,7 +4,7 @@ description: 用高精度数值积分得到的天体位置/速度数据表，以
 keywords: 数值历表, 分析历表, 星历, JPL DE, DE430, DE440, Chebyshev 多项式, 完整历表模型, 高保真星历模型, 地月平动点, 轨道预报
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-12-19
 wechatShare:
   title: 数值历表（Numerical Ephemeris）与完整历表模型
   desc: JPL DE 系列星历、Chebyshev 分块存储、与 CR3BP 互补的 n 体高保真验证环境。
@@ -20,6 +20,8 @@ twitter:
   description: 用高精度数值积分得到的天体位置/速度数据表，以 Chebyshev 多项式系数分块存储、按需插值。JPL DE 系列是事实标准。覆盖分析历表对比与由它构建的完整历表模型。
   image: /logo.png
 permalink: /glossary/fundamentals/numerical-ephemeris/
+aliases:
+  - high-fidelity ephemeris model
 related:
   - ref: orbits/dynamical-substitute
     relation: related
