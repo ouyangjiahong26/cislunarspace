@@ -24,7 +24,7 @@ permalink: /resources-tools/e2m2e/
 
 # e2m2e: Earth to Moon, Moon to Earth
 
-[e2m2e](https://github.com/ouyangjiahong26/e2m2e)（Earth to Moon, Moon to Earth）是一个地月空间工具集，承载地月空间各类任务所需的算法。只要任务发生在地月空间，所需算法和能力都可以在 e2m2e 中找到并按任务组合，并以稳定、高保真的方式实现。项目提供进程内 Python、CLI、MCP 服务端与 GUI sidecar 四种调用入口，计算密集路径由 Rust 扩展承担，采用 Apache 2.0 协议开源。本文按 e2m2e 5.13.0 说明。
+[e2m2e](https://github.com/ouyangjiahong26/e2m2e) 是一个地月空间工具集，承载地月空间各类任务所需的算法。只要任务发生在地月空间，所需算法和能力都可以在 e2m2e 中找到并按任务组合，并以稳定、高保真的方式实现。e2m2e 是 Earth to Moon, Moon to Earth 的缩写。项目提供进程内 Python、CLI、MCP 服务端、GUI sidecar 四种调用入口，计算密集路径由 Rust 扩展承担，采用 Apache 2.0 协议开源。本文按 e2m2e 5.13.0 说明。
 
 ## 核心功能
 
@@ -36,12 +36,12 @@ permalink: /resources-tools/e2m2e/
 
 ### 轨道设计与轨道族
 
-- 周期与拟周期轨道：DRO、直接顺行轨道、顺行与逆行低月轨、Halo、NRHO、Lyapunov、共线点与 L4/L5 三频 Lissajous、轴向与垂直族、共振轨道、三角点短周期与长周期族、L4/L5 马蹄轨道、椭圆冻结月球轨道、近地低轨、中轨与大椭圆轨道。
+- 周期与拟周期轨道：DRO、直接顺行轨道、顺行低月轨、逆行低月轨、Halo、NRHO、Lyapunov、共线点 Lissajous、L4/L5 三频 Lissajous、轴向族、垂直族、共振轨道、三角点短周期族、三角点长周期族、L4/L5 马蹄轨道、椭圆冻结月球轨道、近地低轨、近地中轨、近地大椭圆轨道。
 - 设计算法：CR3BP 初猜、族延拓、微分修正、分段打靶与多重打靶、星历修正、参数扫描。
 - 拟 DRO 与相对运动：拟 DRO 单条设计与单分支延拓通过 `quasi_dro_design` 与 `quasi_dro_continuation` 任务暴露，名义轨道加相对位置节点的设计通过 `relative_motion_design` 任务暴露。
 - 研究级能力：不变环面、邻域编队、轨道分类与轨道特征分析保留在 `e2m2e.algorithm` 算法层。
 
-### 动力学、力模型与传播
+### 动力学、力模型、传播
 
 - 动力学模型：CR3BP、含太阳解析摄动的 BCR4BP、EPPR 星历脉动旋转系、星历 N 体。5.13.0 在算法层新增椭圆限制性三体系统 ERTBP 与拟双圆限制性四体系统 QBCP。
 - 积分与传播：Rust 积分器扩展、状态转移矩阵传播、事件检测、高精度星历外推。
@@ -58,7 +58,7 @@ permalink: /resources-tools/e2m2e/
 - `patched_conic`：月心 B 平面或双曲渐近线参数化的圆锥曲线拼接。
 - `low_thrust`：基于 Q-law 分段与打靶配点的连续小推力转移。
 
-算法层另含 Lambert 求解、多脉冲优化与主矢量检验、不变流形与庞加莱截面等工具。行星际多借力链搜索与多段低推力预设计已迁至独立仓库 [e2m2e-interplanetary](https://github.com/ouyangjiahong26/e2m2e-interplanetary)。
+算法层另含 Lambert 求解、多脉冲优化、主矢量检验、不变流形、庞加莱截面等工具。行星际多借力链搜索与多段低推力预设计已迁至独立仓库 [e2m2e-interplanetary](https://github.com/ouyangjiahong26/e2m2e-interplanetary)。
 
 ### 轨道保持
 
@@ -70,7 +70,7 @@ permalink: /resources-tools/e2m2e/
 
 ### 轨道库
 
-`Catalog` 把设计结果按一轨一记录保存为记录，提供查询、取回、标注、导出、删除与术语清单接口。记录同时保存 CR3BP 参考轨道与星历修正后的任务轨道数组段。库目录需要显式配置，任务结果可以按需自动入库。
+`Catalog` 把设计结果按一轨一记录保存为记录，提供查询、取回、标注、导出、删除、术语清单接口。记录同时保存 CR3BP 参考轨道与星历修正后的任务轨道数组段。库目录需要显式配置，任务结果可以按需自动入库。
 
 ## 支持的轨道类型
 
@@ -88,7 +88,7 @@ permalink: /resources-tools/e2m2e/
 | 共振轨道 | `resonant_orbit` | 共振轨道族 |
 | 三角点周期族 | `l4_short_period_orbit`、`l4_long_period_orbit`、`l4_horseshoe` 及其 L5 对应族 | 短周期、长周期与马蹄轨道 |
 | 椭圆冻结月球轨道 | `elliptical_lunar_frozen_orbit` | 环月椭圆冻结轨道 |
-| 近地轨道 | `low_earth_orbit`、`medium_earth_orbit`、`highly_elliptical_orbit` | 近地低轨、中轨与大椭圆轨道 |
+| 近地轨道 | `low_earth_orbit`、`medium_earth_orbit`、`highly_elliptical_orbit` | 近地低轨、近地中轨、近地大椭圆轨道 |
 
 每条请求的合法区间用 `valid_ranges` 查询。
 
@@ -199,16 +199,16 @@ cd e2m2e
 make dev
 ```
 
-`make dev` 会准备 Python 依赖、CSPICE、必装的 SPICE 内核与 Rust 扩展，内核下载失败时命令中止。Windows 用户需要先安装 `make`，例如使用 Scoop。不要直接运行 `uv sync`，项目约定的 Python 命令使用 `uv run --no-sync`。
+`make dev` 会准备 Python 依赖、CSPICE、必装的 SPICE 内核、Rust 扩展，内核下载失败时命令中止。Windows 用户需要先安装 `make`，例如使用 Scoop。不要直接运行 `uv sync`，项目约定的 Python 命令使用 `uv run --no-sync`。
 
 ## 项目架构
 
 仓库按数据层、Rust 数值层、算法层、接口层组织，依赖由外向内单向。
 
-- `e2m2e/data/` 是数据层，负责常数、SPICE 内核数据、坐标系数据、类型模板与轨道库存储。
-- Rust 工作空间包含 `e2m2e-da`、`e2m2e-dyn`、`e2m2e-forces`、`e2m2e-integrators`、`e2m2e-propagation`、`e2m2e-spice` 6 个 crate，承担积分、传播、力模型、动力学、星历与轨道表征的数值路径。
+- `e2m2e/data/` 是数据层，负责常数、SPICE 内核数据、坐标系数据、类型模板、轨道库存储。
+- Rust 工作空间包含 `e2m2e-da`、`e2m2e-dyn`、`e2m2e-forces`、`e2m2e-integrators`、`e2m2e-propagation`、`e2m2e-spice` 6 个 crate，承担积分、传播、力模型、动力学、星历、轨道表征的数值路径。
 - `e2m2e/algorithm/` 是算法层，编排动力学与力模型、轨道族、微分修正、转移、轨道保持、环面等算法。
-- `e2m2e/api/` 是接口层，提供任务函数、`TimeFrameSystem`、`Catalog`、CLI、MCP、sidecar 与请求模型。
+- `e2m2e/api/` 是接口层，提供任务函数、`TimeFrameSystem`、`Catalog`、CLI、MCP、sidecar、请求模型。
 
 ## 相关资源
 
