@@ -6,6 +6,7 @@ import {
   buildBreadcrumbs,
   buildRelatedPages,
   buildSectionNavigation,
+  buildSiteNavigation,
   classifyPageTemplate,
   isWideSurface,
 } from './page-navigation';
@@ -257,6 +258,39 @@ describe('buildAdjacentPages', () => {
       previous: { label: 'L2 点 NRHO', path: '/cislunar-orbits/nrho/l2-nrho/' },
       next: null,
     });
+  });
+});
+
+describe('buildSiteNavigation', () => {
+  it('按建议学习顺序列出板块，并标记当前板块与当前页', () => {
+    const sections = buildSiteNavigation('/cislunar-orbits/nrho/l1-nrho/', taxonomy);
+    // 夹具里地月空间轨道的 id 是 orbits，不在学习顺序表内，排在表内板块之后
+    expect(sections.map((section) => section.id)).toEqual([
+      'what-is-cislunarspace',
+      'orbits',
+      'tools',
+    ]);
+    const orbits = sections[1]!;
+    expect(orbits.current).toBe(false);
+    expect(orbits.active).toBe(true);
+    expect(orbits.items[0]).toMatchObject({
+      label: 'NRHO 近直线晕轨道',
+      current: false,
+    });
+    expect(orbits.items[0]!.children[0]).toMatchObject({
+      label: 'L1 点 NRHO',
+      current: true,
+    });
+  });
+
+  it('板块入口页把板块本身标为当前页', () => {
+    const sections = buildSiteNavigation('/what-is-cislunarspace/', taxonomy);
+    expect(sections[0]).toMatchObject({ current: true, active: true });
+  });
+
+  it('不在任何板块内的页面不标记任何板块', () => {
+    const sections = buildSiteNavigation('/references/', taxonomy);
+    expect(sections.every((section) => !section.current && !section.active)).toBe(true);
   });
 });
 

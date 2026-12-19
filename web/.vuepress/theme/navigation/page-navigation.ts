@@ -354,10 +354,15 @@ export function buildSiteNavigation(
 ): SiteNavigationSection[] {
   const route = normalizeRoute(path);
   const activeSection = findSectionNode(route, taxonomy);
+  // 不在顺序表里的板块排在表内板块之后，彼此保持 taxonomy 的原顺序
+  const rank = (id: string) => {
+    const index = SITE_SECTION_ORDER.indexOf(id);
+    return index === -1 ? SITE_SECTION_ORDER.length : index;
+  };
   return taxonomy
     .byKind('section', null)
     .filter((section) => section.path)
-    .sort((a, b) => SITE_SECTION_ORDER.indexOf(a.id) - SITE_SECTION_ORDER.indexOf(b.id))
+    .sort((a, b) => rank(a.id) - rank(b.id) || a.order - b.order)
     .map((section) => ({
       id: section.id,
       label: section.label,
