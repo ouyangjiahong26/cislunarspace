@@ -113,7 +113,11 @@
 import { computed } from 'vue';
 import { GLOSSARY_ROOT_ID, taxonomy } from '../../taxonomy/index';
 import type { TaxonomyNode } from '../../taxonomy/types';
-import { SITE_SECTION_ORDER, buildPortalGlossaryLinks } from '../navigation/page-navigation';
+import {
+  SITE_SECTION_ORDER,
+  buildPortalGlossaryLinks,
+  isPortalCardSection,
+} from '../navigation/page-navigation';
 import { localizedLabel, localizePath, type SiteLocale } from '../../utils/locale';
 import { useSiteI18n } from '../i18n';
 
@@ -177,16 +181,18 @@ const sections = computed(() =>
 );
 
 const bands = computed<PortalBand[]>(() =>
-  sections.value.map((section) => ({
-    id: section.id,
-    label: section.label,
-    path: section.path,
-    image: SECTION_IMAGES[section.id],
-    entries: taxonomy
-      .children(section.id)
-      .map((node) => entryOf(node, locale.value))
-      .filter(Boolean) as PortalEntry[],
-  })),
+  sections.value
+    .filter((section) => isPortalCardSection(section.id))
+    .map((section) => ({
+      id: section.id,
+      label: section.label,
+      path: section.path,
+      image: SECTION_IMAGES[section.id],
+      entries: taxonomy
+        .children(section.id)
+        .map((node) => entryOf(node, locale.value))
+        .filter(Boolean) as PortalEntry[],
+    })),
 );
 
 const glossaryCategories = computed<PortalLink[]>(() =>

@@ -36,7 +36,20 @@ export const sidebarSections: SidebarSection[] = [
     slug: 'what-is-cislunarspace',
     label: '什么是地月空间',
     labelEn: 'What Is Cislunar Space',
-    children: [{ slug: 'environment', label: '地月空间环境' }],
+    children: [
+      { slug: 'scope-definition', label: '空间范围与定义', labelEn: 'Scope and Definition' },
+      { slug: 'environment', label: '地月空间环境', labelEn: 'Cislunar Environment' },
+      {
+        slug: 'physical-features',
+        label: '核心物理环境特征',
+        labelEn: 'Core Physical Environment Features',
+      },
+      {
+        slug: 'strategic-value',
+        label: '战略与应用价值',
+        labelEn: 'Strategic and Application Value',
+      },
+    ],
   },
 
   // ── 轨道 ──

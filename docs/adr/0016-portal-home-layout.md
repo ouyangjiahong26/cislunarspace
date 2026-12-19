@@ -4,7 +4,7 @@
 日期：2026-12-14
 关联：[ADR 0001](0001-unified-taxonomy-module.md)、web/README.md、web/.vuepress/theme/components/PortalHome.vue、web/.vuepress/theme/components/PageChrome.vue
 
-后续改版重新评估报媒版式，目标见 [ADR 0017](0017-redesign-site-navigation-and-reading.md)。
+后续改版重新评估报媒版式，目标见 [ADR 0017](0017-redesign-site-navigation-and-reading.md)。背景知识的栏目展示方式由 [ADR 0020](0020-sparse-section-content.md) 调整为建议学习顺序节点。
 
 ## 背景
 
