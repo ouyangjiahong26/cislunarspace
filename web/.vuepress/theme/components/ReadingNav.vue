@@ -1,12 +1,12 @@
 <template>
   <div v-if="visible" class="reading-nav-wrap">
     <details v-if="sectionNav && showSectionNav" class="reading-nav">
-      <summary>栏目内导航：{{ sectionNav.label }}</summary>
+      <summary>{{ t('栏目内导航：', 'Section navigation: ') }}{{ sectionNav.label }}</summary>
       <SectionNavTree :items="sectionNav.items" />
     </details>
 
     <details v-if="headings.length" class="reading-toc">
-      <summary>本页目录（{{ headings.length }}）</summary>
+      <summary>{{ t('本页目录', 'On this page') }} ({{ headings.length }})</summary>
       <ul class="reading-toc-list">
         <li
           v-for="heading in headings"
@@ -26,6 +26,8 @@ import { onContentUpdated, usePage, useRoute } from 'vuepress/client';
 import SectionNavTree from './SectionNavTree.vue';
 import { buildSectionNavigation, classifyPageTemplate } from '../navigation/page-navigation';
 import type { PageData } from '../utils/types';
+import { useSiteI18n } from '../i18n';
+import { stripLocalePrefix } from '../../utils/locale';
 
 interface InlineHeading {
   id: string;
@@ -35,18 +37,22 @@ interface InlineHeading {
 
 const route = useRoute();
 const page = usePage();
+const { t, routeExists } = useSiteI18n();
 const headings = ref<InlineHeading[]>([]);
 
-const visible = computed(
-  () => route.path !== '/' && !route.path.startsWith('/ai-chat') && route.path !== '/404.html',
-);
+const visible = computed(() => {
+  const pure = stripLocalePrefix(route.path);
+  return pure !== '/' && !pure.startsWith('/ai-chat') && pure !== '/404.html';
+});
 const templateKind = computed(() =>
   classifyPageTemplate(route.path, (page.value as PageData).frontmatter ?? {}),
 );
 const showSectionNav = computed(() =>
   ['long-article', 'section-index', 'glossary-entry'].includes(templateKind.value),
 );
-const sectionNav = computed(() => buildSectionNavigation(route.path));
+const sectionNav = computed(() =>
+  buildSectionNavigation(route.path, undefined, undefined, routeExists),
+);
 
 function extractHeadings(): InlineHeading[] {
   const content =

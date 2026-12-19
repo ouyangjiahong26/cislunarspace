@@ -3,7 +3,11 @@ import path from 'path';
 import { buildGlossaryScan } from '../intakes/glossary-intake.ts';
 import { parseFrontmatterAndBody } from '../utils/frontmatter-parser.ts';
 import type { MarkdownFile } from '../utils/markdown-walker.ts';
-import { glossaryCategories } from '../taxonomy/adapters/glossary-categories.ts';
+import {
+  glossaryCategories,
+  glossaryCategoriesEn,
+} from '../taxonomy/adapters/glossary-categories.ts';
+import type { SiteLocale } from '../utils/locale.ts';
 import type { GlossaryScanEntry, GlossaryScan } from '../sidebar/types.ts';
 
 /**
@@ -11,15 +15,18 @@ import type { GlossaryScanEntry, GlossaryScan } from '../sidebar/types.ts';
  * 不落盘 sidebar-glossary.auto.json：glossary 页面不在构建范围
  * （config.ts pagePatterns 排除），sidebar 树无消费者（ADR-0004）。
  */
-export function generateGlossaryArtifacts(files: MarkdownFile[]): GlossaryScan {
-  const glossaryScan = buildGlossaryScan(files);
+export function generateGlossaryArtifacts(
+  files: MarkdownFile[],
+  locale: SiteLocale = 'zh',
+): GlossaryScan {
+  const glossaryScan = buildGlossaryScan(files, locale);
 
   const byCategory = new Map<string, number>();
   for (const entry of glossaryScan.entries) {
     byCategory.set(entry.category.label, (byCategory.get(entry.category.label) || 0) + 1);
   }
   console.log(
-    `Glossary scan: ${glossaryScan.entries.length} entries in ${byCategory.size} categories`,
+    `Glossary scan (${locale}): ${glossaryScan.entries.length} entries in ${byCategory.size} categories`,
   );
 
   return glossaryScan;
@@ -60,9 +67,10 @@ export function splitTitle(title: string): { zh: string; en: string | null } {
  * 标题接受「## 定义」及其变体（定义与分层、定义与数值等），取不到时返回空串，
  * 由调用方退回 frontmatter description。定义段内的示意图行与图注段落不计入定义。
  */
-export function extractDefinition(body: string): string {
+export function extractDefinition(body: string, locale: SiteLocale = 'zh'): string {
   const lines = body.split('\n');
-  const start = lines.findIndex((line) => /^##\s*定义/.test(line));
+  const heading = locale === 'en' ? /^##\s*Definition\b/i : /^##\s*定义/;
+  const start = lines.findIndex((line) => heading.test(line));
   if (start === -1) return '';
   const collected: string[] = [];
   let inCaption = false;
@@ -74,7 +82,7 @@ export function extractDefinition(body: string): string {
       continue;
     }
     if (/^\s*!\[[^\]]*\]\([^)]+\)\s*$/.test(line) || /^\s*<img\b/i.test(line)) continue;
-    if (/^\s*图注[：:]/.test(line)) {
+    if (/^\s*(图注|Figure caption|Caption)[：:]/i.test(line)) {
       inCaption = true;
       continue;
     }
@@ -104,7 +112,7 @@ export function stripCitationsAndMath(text: string): string {
     .replace(/\\\([\s\S]*?\\\)/g, ' ')
     .replace(/\$([^$]*)\$/g, '$1')
     .replace(/\s+/g, ' ')
-    .replace(/\s+([，。、；：）])/g, '$1')
+    .replace(/\s+([，。、；：）.,;:!?])/g, '$1')
     .trim();
 }
 
@@ -119,23 +127,30 @@ export function parseKeywords(value: unknown): string[] | undefined {
   return list.length > 0 ? Array.from(new Set(list)) : undefined;
 }
 
-function entryRelPath(entry: GlossaryScanEntry): string {
-  return entry.path.replace(/^\/glossary\//, '').replace(/\/$/, '');
+function entryRelPath(entry: GlossaryScanEntry, locale: SiteLocale = 'zh'): string {
+  const prefix = locale === 'en' ? /^\/en\/glossary\// : /^\/glossary\//;
+  return entry.path.replace(prefix, '').replace(/\/$/, '');
 }
 
-function buildDictionary(files: MarkdownFile[], entries: GlossaryScanEntry[]): DictCategory[] {
+function buildDictionary(
+  files: MarkdownFile[],
+  entries: GlossaryScanEntry[],
+  locale: SiteLocale = 'zh',
+): DictCategory[] {
   // 键用分类加词条 slug：跨分类存在同名 slug，裸 slug 会互相覆盖。
+  const prefix = locale === 'en' ? 'en/glossary/' : 'glossary/';
   const contentByRelPath = new Map<string, string>();
   for (const f of files) {
-    if (f.relPath.startsWith('glossary/') && !f.relPath.endsWith('README.md')) {
-      contentByRelPath.set(f.relPath.slice('glossary/'.length).replace(/\.md$/, ''), f.content);
+    if (f.relPath.startsWith(prefix) && !f.relPath.endsWith('README.md')) {
+      contentByRelPath.set(f.relPath.slice(prefix.length).replace(/\.md$/, ''), f.content);
     }
   }
 
   const byCategory = new Map<string, DictEntry[]>();
   for (const entry of entries) {
-    const raw = contentByRelPath.get(entryRelPath(entry));
+    const raw = contentByRelPath.get(entryRelPath(entry, locale));
     let title = entry.title;
+    let otherTitle: string | null = locale === 'en' ? null : splitTitle(entry.title).en;
     let definition = '';
     let url = entry.path;
     let keywords: string[] | undefined;
@@ -144,12 +159,19 @@ function buildDictionary(files: MarkdownFile[], entries: GlossaryScanEntry[]): D
 
     if (raw) {
       const { frontmatter, body } = parseFrontmatterAndBody(raw);
-      const rawDefinition = extractDefinition(body);
+      const rawDefinition = extractDefinition(body, locale);
       const sourceText = rawDefinition || String(frontmatter.description ?? '');
       definition = stripCitationsAndMath(sourceText);
       citations = extractCitations(rawDefinition);
       if (citations.length === 0) citations = undefined;
-      title = splitTitle(String(frontmatter.title ?? entry.title)).zh;
+      const fullTitle = String(frontmatter.title ?? entry.title);
+      if (locale === 'en') {
+        title = fullTitle.trim();
+        otherTitle = null;
+      } else {
+        title = splitTitle(fullTitle).zh;
+        otherTitle = splitTitle(entry.title).en;
+      }
       if (frontmatter.permalink) url = String(frontmatter.permalink);
       keywords = parseKeywords(frontmatter.keywords);
       aliases = Array.isArray(frontmatter.aliases)
@@ -162,7 +184,7 @@ function buildDictionary(files: MarkdownFile[], entries: GlossaryScanEntry[]): D
     byCategory.get(catSlug)!.push({
       slug: entry.slug,
       title,
-      otherTitle: splitTitle(entry.title).en,
+      otherTitle,
       definition,
       url,
       ...(keywords ? { keywords } : {}),
@@ -172,33 +194,37 @@ function buildDictionary(files: MarkdownFile[], entries: GlossaryScanEntry[]): D
   }
 
   const categories: DictCategory[] = [];
-  for (const cat of glossaryCategories) {
+  const categoryList = locale === 'en' ? glossaryCategoriesEn : glossaryCategories;
+  const collator = locale === 'en' ? 'en' : 'zh';
+  for (const cat of categoryList) {
     const list = byCategory.get(cat.slug);
     if (!list || list.length === 0) continue;
     categories.push({
       slug: cat.slug,
       label: cat.label,
-      entries: list.sort((a, b) => a.title.localeCompare(b.title, 'zh')),
+      entries: list.sort((a, b) => a.title.localeCompare(b.title, collator)),
     });
   }
   return categories;
 }
 
-/** 生成客户端词典数据 public/glossary-dictionary.json。 */
+/** 生成客户端词典数据 public/glossary-dictionary.json 或 glossary-dictionary-en.json。 */
 export function generateGlossaryDictionary(
   files: MarkdownFile[],
   scan: GlossaryScan,
   outDir: string,
+  locale: SiteLocale = 'zh',
 ): void {
-  const data = { categories: buildDictionary(files, scan.entries) };
+  const data = { categories: buildDictionary(files, scan.entries, locale) };
   const publicDir = path.join(outDir, 'public');
   if (!fs.existsSync(publicDir)) fs.mkdirSync(publicDir, { recursive: true });
-  const target = path.join(publicDir, 'glossary-dictionary.json');
+  const filename = locale === 'en' ? 'glossary-dictionary-en.json' : 'glossary-dictionary.json';
+  const target = path.join(publicDir, filename);
   fs.writeFileSync(target, JSON.stringify(data));
   const count = data.categories.reduce((n, c) => n + c.entries.length, 0);
   const cited = data.categories.reduce(
     (n, c) => n + c.entries.filter((e) => (e.citations?.length ?? 0) > 0).length,
     0,
   );
-  console.log(`Generated glossary-dictionary.json (${count} entries, ${cited} with citations)`);
+  console.log(`Generated ${filename} (${count} entries, ${cited} with citations)`);
 }

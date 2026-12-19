@@ -3,17 +3,17 @@
     v-if="!isWideSurface && headerList.length"
     class="rail-toc"
     :class="{ collapsed }"
-    aria-label="目录"
+    :aria-label="t('目录', 'Contents')"
   >
     <div class="rail-toc-head">
-      <span class="rail-toc-title">目录</span>
+      <span class="rail-toc-title">{{ t('目录', 'Contents') }}</span>
       <button
         type="button"
         class="rail-toc-toggle"
         :aria-expanded="!collapsed"
         @click="collapsed = !collapsed"
       >
-        {{ collapsed ? '显示' : '隐藏' }}
+        {{ collapsed ? t('显示', 'Show') : t('隐藏', 'Hide') }}
       </button>
     </div>
     <ol v-if="!collapsed" class="rail-toc-list">
@@ -51,6 +51,7 @@ import { useRoute } from 'vue-router';
 import { onContentUpdated, usePage } from 'vuepress/client';
 import { isWideSurface as hasWideSurfaceClass } from '../navigation/page-navigation';
 import type { PageData } from '../utils/types';
+import { useSiteI18n } from '../i18n';
 
 interface TocHeader {
   id: string;
@@ -65,6 +66,7 @@ const NAV_HEIGHT = 67;
 
 const route = useRoute();
 const page = usePage();
+const { t } = useSiteI18n();
 const activeId = ref('');
 const headerList = ref<TocHeader[]>([]);
 const collapsed = ref(false);

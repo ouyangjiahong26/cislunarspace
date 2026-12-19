@@ -58,4 +58,68 @@ describe('buildSiteSearchIndex', () => {
       '围绕平动点的周期轨道。',
     );
   });
+
+  it('indexes English routes, section labels, and English glossary definitions', () => {
+    const entries = buildSiteSearchIndex([
+      {
+        absPath: '/tmp/en/README.md',
+        relPath: 'en/README.md',
+        content: '---\ntitle: Cislunar Space\n---\n\n# Cislunar Space\n\nPortal home.\n',
+      },
+      {
+        absPath: '/tmp/en/ai-chat.md',
+        relPath: 'en/ai-chat.md',
+        content: '---\ntitle: AI Q&A\n---\n\n# AI Q&A\n\nAsk the assistant.\n',
+      },
+      {
+        absPath: '/tmp/en/GLOSSARY.md',
+        relPath: 'en/GLOSSARY.md',
+        content: '---\ntitle: Glossary\n---\n\n# Glossary\n\nIndex.\n',
+      },
+      {
+        absPath: '/tmp/en/cislunar-orbits/nrho.md',
+        relPath: 'en/cislunar-orbits/nrho.md',
+        content:
+          '---\ntitle: Near Rectilinear Halo Orbit\npermalink: /en/cislunar-orbits/nrho/\nkeywords: NRHO, Gateway\n---\n\n# NRHO\n\n## Dynamics\n\nRequires Mascon modeling\\cite{key}.\n',
+      },
+      {
+        absPath: '/tmp/en/glossary/dynamics/foo.md',
+        relPath: 'en/glossary/dynamics/foo.md',
+        content:
+          '---\ntitle: Automatic Differentiation\npermalink: /en/glossary/dynamics/foo/\nkeywords: AD\n---\n\n# Automatic Differentiation\n\n## Definition\n\nA numerical technique.\n\n## Details\n\nLong body text excluded from the index.\n',
+      },
+    ]);
+
+    expect(entries).toHaveLength(5);
+    expect(entries.map((entry) => entry.path)).toEqual(
+      expect.arrayContaining([
+        '/en/',
+        '/en/GLOSSARY.html',
+        '/en/ai-chat',
+        '/en/cislunar-orbits/nrho/',
+        '/en/glossary/dynamics/foo/',
+      ]),
+    );
+    expect(entries.find((entry) => entry.path === '/en/')).toMatchObject({ section: 'Home' });
+    expect(entries.find((entry) => entry.path === '/en/ai-chat')).toMatchObject({
+      section: 'Site tools',
+    });
+    expect(entries.find((entry) => entry.path === '/en/cislunar-orbits/nrho/')).toMatchObject({
+      title: 'Near Rectilinear Halo Orbit',
+      section: 'Cislunar Orbits',
+      headings: ['Dynamics'],
+      keywords: 'NRHO, Gateway',
+    });
+    expect(entries.find((entry) => entry.path === '/en/cislunar-orbits/nrho/')?.text).toContain(
+      'Mascon',
+    );
+    expect(entries.find((entry) => entry.path === '/en/cislunar-orbits/nrho/')?.text).not.toContain(
+      '\\cite',
+    );
+    expect(entries.find((entry) => entry.path === '/en/glossary/dynamics/foo/')).toMatchObject({
+      section: 'Glossary',
+      keywords: 'AD',
+      text: 'A numerical technique.',
+    });
+  });
 });

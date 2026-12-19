@@ -1,9 +1,18 @@
 import {
   glossaryCategories as defaultGlossaryCategories,
+  glossaryCategoriesEn,
   type GlossaryCategoryMeta,
 } from '../../taxonomy/adapters/glossary-categories';
 import { taxonomy as defaultTaxonomy } from '../../taxonomy/index';
 import type { TaxonomyModule, TaxonomyNode } from '../../taxonomy/types';
+import {
+  localeFromPath,
+  localizePath,
+  localizedLabel,
+  stripLocalePrefix,
+  type RouteExists,
+  type SiteLocale,
+} from '../../utils/locale';
 
 export type PageTemplateKind =
   'special' | 'long-article' | 'section-index' | 'glossary-entry' | 'tool-page';
@@ -44,6 +53,14 @@ function normalizeRoute(path: string): string {
 function samePath(a: string | null, b: string | null): boolean {
   if (!a || !b) return false;
   return normalizeRoute(a) === normalizeRoute(b);
+}
+
+function categoriesFor(
+  locale: SiteLocale,
+  provided?: readonly GlossaryCategoryMeta[],
+): readonly GlossaryCategoryMeta[] {
+  if (provided) return provided;
+  return locale === 'en' ? glossaryCategoriesEn : defaultGlossaryCategories;
 }
 
 function findSectionNode(route: string, taxonomy: TaxonomyModule): TaxonomyNode | null {
@@ -97,15 +114,17 @@ function childrenNavigation(
   route: string,
   taxonomy: TaxonomyModule,
   depth: number,
+  locale: SiteLocale,
+  routeExists?: RouteExists,
 ): SectionNavigationItem[] {
   const items: SectionNavigationItem[] = [];
   for (const child of taxonomy.children(parent.id)) {
     if (child.kind === 'index' && samePath(child.path, parent.path)) continue;
-    const children = childrenNavigation(child, route, taxonomy, depth + 1);
+    const children = childrenNavigation(child, route, taxonomy, depth + 1, locale, routeExists);
     items.push({
       id: child.id,
-      label: child.label,
-      path: child.path,
+      label: localizedLabel(child, locale),
+      path: child.path === null ? null : localizePath(child.path, locale, routeExists),
       depth,
       current: samePath(child.path, route),
       children,
@@ -117,13 +136,20 @@ function childrenNavigation(
 function readingOrder(
   section: TaxonomyNode,
   taxonomy: TaxonomyModule,
-): Array<{ label: string; path: string }> {
-  const result: Array<{ label: string; path: string }> = [];
+  locale: SiteLocale,
+  routeExists?: RouteExists,
+): Array<{ label: string; path: string; basePath: string }> {
+  const result: Array<{ label: string; path: string; basePath: string }> = [];
   const push = (node: TaxonomyNode) => {
     if (!node.path) return;
+    const basePath = normalizeRoute(node.path);
     const last = result[result.length - 1];
-    if (last && samePath(last.path, node.path)) return;
-    result.push({ label: node.label, path: normalizeRoute(node.path) });
+    if (last && samePath(last.basePath, basePath)) return;
+    result.push({
+      label: localizedLabel(node, locale),
+      path: localizePath(basePath, locale, routeExists),
+      basePath,
+    });
   };
 
   const visit = (parent: TaxonomyNode) => {
@@ -164,7 +190,8 @@ export function classifyPageTemplate(
   frontmatter: Record<string, unknown> = {},
   taxonomy: TaxonomyModule = defaultTaxonomy,
 ): PageTemplateKind {
-  const route = normalizeRoute(path);
+  const locale = localeFromPath(path);
+  const route = normalizeRoute(stripLocalePrefix(path));
   if (route === '/' || route === '/404.html' || route.startsWith('/ai-chat')) return 'special';
 
   const exact = findExactNode(route, taxonomy);
@@ -182,9 +209,10 @@ export function classifyPageTemplate(
 
   if (route === '/glossary/') return 'section-index';
   const glossaryCategorySlug = route.match(/^\/glossary\/([^/]+)\/$/)?.[1];
+  const categories = categoriesFor(locale);
   if (
     glossaryCategorySlug &&
-    defaultGlossaryCategories.some((category) => category.slug === glossaryCategorySlug)
+    categories.some((category) => category.slug === glossaryCategorySlug)
   ) {
     return 'section-index';
   }
@@ -197,24 +225,33 @@ export function buildBreadcrumbs(
   path: string,
   pageTitle: string,
   taxonomy: TaxonomyModule = defaultTaxonomy,
-  glossaryCategories: readonly GlossaryCategoryMeta[] = defaultGlossaryCategories,
+  glossaryCategories?: readonly GlossaryCategoryMeta[],
+  routeExists?: RouteExists,
 ): Breadcrumb[] {
-  const route = normalizeRoute(path);
-  const crumbs: Breadcrumb[] = [{ label: '首页', path: '/' }];
+  const locale = localeFromPath(path);
+  const route = normalizeRoute(stripLocalePrefix(path));
+  const categories = categoriesFor(locale, glossaryCategories);
+  const homeLabel = locale === 'en' ? 'Home' : '首页';
+  const glossaryLabel = locale === 'en' ? 'Glossary' : '术语词典';
+  const crumbs: Breadcrumb[] = [{ label: homeLabel, path: localizePath('/', locale, routeExists) }];
   if (route === '/') return crumbs;
 
   if (route.startsWith('/glossary/')) {
-    crumbs.push({ label: '术语词典', path: '/glossary/' });
+    crumbs.push({
+      label: glossaryLabel,
+      path: localizePath('/glossary/', locale, routeExists),
+    });
     if (isGlossaryEntry(route)) {
-      const category = glossaryCategoryForPath(route, glossaryCategories);
+      const category = glossaryCategoryForPath(route, categories);
       if (category) {
-        const categoryPath = `/glossary/${category.slug}/`;
+        const baseCategoryPath = `/glossary/${category.slug}/`;
+        const categoryPath = localizePath(baseCategoryPath, locale, routeExists);
         crumbs.push({ label: category.label, path: categoryPath });
-        if (!samePath(categoryPath, route) && pageTitle) {
-          crumbs.push({ label: pageTitle, path: route });
+        if (!samePath(baseCategoryPath, route) && pageTitle) {
+          crumbs.push({ label: pageTitle, path: localizePath(route, locale, routeExists) });
         }
       } else if (pageTitle) {
-        crumbs.push({ label: pageTitle, path: route });
+        crumbs.push({ label: pageTitle, path: localizePath(route, locale, routeExists) });
       }
     }
     return dedupeBreadcrumbs(crumbs);
@@ -224,22 +261,26 @@ export function buildBreadcrumbs(
   if (exact) {
     for (const node of collectAncestors(exact, taxonomy)) {
       if (node.kind === 'navbar-root') continue;
-      const label = node.kind === 'page' && pageTitle ? pageTitle : node.label;
-      crumbs.push({ label, path: node.path });
+      const label = node.kind === 'page' && pageTitle ? pageTitle : localizedLabel(node, locale);
+      crumbs.push({
+        label,
+        path:
+          node.path === null ? null : localizePath(normalizeRoute(node.path), locale, routeExists),
+      });
     }
     const last = crumbs[crumbs.length - 1];
-    if (pageTitle && (!last || !samePath(last.path, route))) {
-      crumbs.push({ label: pageTitle, path: route });
+    if (pageTitle && (!last || !samePath(stripLocalePrefix(last.path ?? ''), route))) {
+      crumbs.push({ label: pageTitle, path: localizePath(route, locale, routeExists) });
     }
     return dedupeBreadcrumbs(crumbs);
   }
 
-  const fallback: Record<string, string> = {
-    '/references/': '参考文献',
-    '/GLOSSARY.html': 'GLOSSARY',
-  };
+  const fallback: Record<string, string> =
+    locale === 'en'
+      ? { '/references/': 'References', '/GLOSSARY.html': 'GLOSSARY' }
+      : { '/references/': '参考文献', '/GLOSSARY.html': 'GLOSSARY' };
   const label = fallback[route] ?? pageTitle;
-  if (label) crumbs.push({ label, path: route });
+  if (label) crumbs.push({ label, path: localizePath(route, locale, routeExists) });
   return dedupeBreadcrumbs(crumbs);
 }
 
@@ -247,7 +288,16 @@ function dedupeBreadcrumbs(crumbs: Breadcrumb[]): Breadcrumb[] {
   const result: Breadcrumb[] = [];
   for (const crumb of crumbs) {
     const previous = result[result.length - 1];
-    if (previous && previous.label === crumb.label && samePath(previous.path, crumb.path)) continue;
+    if (
+      previous &&
+      previous.label === crumb.label &&
+      samePath(
+        previous.path ? stripLocalePrefix(previous.path) : null,
+        crumb.path ? stripLocalePrefix(crumb.path) : null,
+      )
+    ) {
+      continue;
+    }
     result.push(crumb);
   }
   return result;
@@ -256,17 +306,20 @@ function dedupeBreadcrumbs(crumbs: Breadcrumb[]): Breadcrumb[] {
 export function buildSectionNavigation(
   path: string,
   taxonomy: TaxonomyModule = defaultTaxonomy,
-  glossaryCategories: readonly GlossaryCategoryMeta[] = defaultGlossaryCategories,
+  glossaryCategories?: readonly GlossaryCategoryMeta[],
+  routeExists?: RouteExists,
 ): SectionNavigation | null {
-  const route = normalizeRoute(path);
+  const locale = localeFromPath(path);
+  const route = normalizeRoute(stripLocalePrefix(path));
   if (route.startsWith('/glossary/')) {
+    const categories = categoriesFor(locale, glossaryCategories);
     return {
-      label: '术语词典',
-      path: '/glossary/',
-      items: glossaryCategories.map((category) => ({
+      label: locale === 'en' ? 'Glossary' : '术语词典',
+      path: localizePath('/glossary/', locale, routeExists),
+      items: categories.map((category) => ({
         id: `glossary/${category.slug}`,
         label: category.label,
-        path: `/glossary/${category.slug}/`,
+        path: localizePath(`/glossary/${category.slug}/`, locale, routeExists),
         depth: 0,
         current: route.startsWith(`/glossary/${category.slug}/`),
         children: [],
@@ -277,39 +330,56 @@ export function buildSectionNavigation(
   const section = findSectionNode(route, taxonomy);
   if (!section || !section.path) return null;
   return {
-    label: section.label,
-    path: normalizeRoute(section.path),
-    items: childrenNavigation(section, route, taxonomy, 0),
+    label: localizedLabel(section, locale),
+    path: localizePath(normalizeRoute(section.path), locale, routeExists),
+    items: childrenNavigation(section, route, taxonomy, 0, locale, routeExists),
   };
 }
 
 export function buildAdjacentPages(
   path: string,
   taxonomy: TaxonomyModule = defaultTaxonomy,
+  routeExists?: RouteExists,
 ): AdjacentPages {
-  const route = normalizeRoute(path);
+  const locale = localeFromPath(path);
+  const route = normalizeRoute(stripLocalePrefix(path));
   const section = findSectionNode(route, taxonomy);
   if (!section) return { previous: null, next: null };
-  const order = readingOrder(section, taxonomy);
-  const index = order.findIndex((item) => samePath(item.path, route));
+  const order = readingOrder(section, taxonomy, locale, routeExists);
+  const index = order.findIndex((item) => samePath(item.basePath, route));
   if (index === -1) return { previous: null, next: null };
+  const previous = order[index - 1];
+  const next = order[index + 1];
   return {
-    previous: order[index - 1] ?? null,
-    next: order[index + 1] ?? null,
+    previous: previous ? { label: previous.label, path: previous.path } : null,
+    next: next ? { label: next.label, path: next.path } : null,
   };
 }
 
 export function buildRelatedPages(
   path: string,
   taxonomy: TaxonomyModule = defaultTaxonomy,
-  glossaryCategories: readonly GlossaryCategoryMeta[] = defaultGlossaryCategories,
+  glossaryCategories?: readonly GlossaryCategoryMeta[],
+  routeExists?: RouteExists,
 ): Array<{ label: string; path: string }> {
-  const route = normalizeRoute(path);
+  const locale = localeFromPath(path);
+  const route = normalizeRoute(stripLocalePrefix(path));
+  const categories = categoriesFor(locale, glossaryCategories);
   if (isGlossaryEntry(route)) {
-    const category = glossaryCategoryForPath(route, glossaryCategories);
+    const category = glossaryCategoryForPath(route, categories);
     return [
-      ...(category ? [{ label: category.label, path: `/glossary/${category.slug}/` }] : []),
-      { label: '术语词典', path: '/glossary/' },
+      ...(category
+        ? [
+            {
+              label: category.label,
+              path: localizePath(`/glossary/${category.slug}/`, locale, routeExists),
+            },
+          ]
+        : []),
+      {
+        label: locale === 'en' ? 'Glossary' : '术语词典',
+        path: localizePath('/glossary/', locale, routeExists),
+      },
     ];
   }
 
@@ -320,12 +390,16 @@ export function buildRelatedPages(
     const siblings = taxonomy
       .children(exact.parentId)
       .filter((node) => node.path && !samePath(node.path, route))
-      .map((node) => ({ label: node.label, path: normalizeRoute(node.path as string) }));
+      .map((node) => ({
+        label: localizedLabel(node, locale),
+        path: localizePath(normalizeRoute(node.path as string), locale, routeExists),
+      }));
     if (siblings.length) return siblings.slice(0, 6);
   }
-  return readingOrder(section, taxonomy)
-    .filter((item) => !samePath(item.path, route) && !samePath(item.path, section.path))
-    .slice(0, 6);
+  return readingOrder(section, taxonomy, locale, routeExists)
+    .filter((item) => !samePath(item.basePath, route) && !samePath(item.basePath, section.path))
+    .slice(0, 6)
+    .map((item) => ({ label: item.label, path: item.path }));
 }
 
 export interface SiteNavigationSection {
@@ -351,10 +425,11 @@ export const SITE_SECTION_ORDER = [
 export function buildSiteNavigation(
   path: string,
   taxonomy: TaxonomyModule = defaultTaxonomy,
+  routeExists?: RouteExists,
 ): SiteNavigationSection[] {
-  const route = normalizeRoute(path);
+  const locale = localeFromPath(path);
+  const route = normalizeRoute(stripLocalePrefix(path));
   const activeSection = findSectionNode(route, taxonomy);
-  // 不在顺序表里的板块排在表内板块之后，彼此保持 taxonomy 的原顺序
   const rank = (id: string) => {
     const index = SITE_SECTION_ORDER.indexOf(id);
     return index === -1 ? SITE_SECTION_ORDER.length : index;
@@ -365,10 +440,10 @@ export function buildSiteNavigation(
     .sort((a, b) => rank(a.id) - rank(b.id) || a.order - b.order)
     .map((section) => ({
       id: section.id,
-      label: section.label,
-      path: normalizeRoute(section.path as string),
+      label: localizedLabel(section, locale),
+      path: localizePath(normalizeRoute(section.path as string), locale, routeExists),
       current: samePath(section.path, route),
       active: activeSection?.id === section.id,
-      items: childrenNavigation(section, route, taxonomy, 0),
+      items: childrenNavigation(section, route, taxonomy, 0, locale, routeExists),
     }));
 }

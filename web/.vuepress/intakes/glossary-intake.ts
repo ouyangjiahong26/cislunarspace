@@ -3,29 +3,34 @@
  */
 import path from 'path';
 import { parseFrontmatterAndBody } from '../utils/frontmatter-parser.js';
-import { categoryRegistry } from '../taxonomy/adapters/glossary-categories.js';
+import { categoryRegistry, categoryRegistryEn } from '../taxonomy/adapters/glossary-categories.js';
 import { taxonomy, GLOSSARY_ROOT_ID } from '../taxonomy/index.js';
 import type { MarkdownFile } from '../utils/markdown-walker.js';
+import type { SiteLocale } from '../utils/locale.ts';
 import type { GlossaryScan, GlossaryScanEntry } from '../sidebar/types.ts';
 
-export function buildGlossaryScan(files: MarkdownFile[]): GlossaryScan {
+export function buildGlossaryScan(files: MarkdownFile[], locale: SiteLocale = 'zh'): GlossaryScan {
   const isReadme = (f: MarkdownFile) => path.basename(f.relPath).startsWith('README');
+  const prefix = locale === 'en' ? 'en/glossary/' : 'glossary/';
 
-  const glossaryFiles = files.filter((f) => f.relPath.startsWith('glossary/') && !isReadme(f));
+  const glossaryFiles = files.filter((f) => f.relPath.startsWith(prefix) && !isReadme(f));
 
   const glossaryRootNode = taxonomy.get(GLOSSARY_ROOT_ID);
-  const base = glossaryRootNode.path!;
+  const rootPath = glossaryRootNode.path!;
+  const base = locale === 'en' ? `/en${rootPath}` : rootPath;
+  const registry = locale === 'en' ? categoryRegistryEn : categoryRegistry;
 
   const entries: GlossaryScanEntry[] = [];
 
   for (const file of glossaryFiles.sort((a, b) => a.relPath.localeCompare(b.relPath))) {
-    const parts = file.relPath.split('/');
-    // 接受 glossary/<cat>/<slug>.md 与 glossary/<cat>/<sub>/<slug>.md 两种深度
-    if (parts.length !== 3 && parts.length !== 4) continue;
-    const categorySlug = parts.slice(1, -1).join('/');
+    const rest = file.relPath.slice(prefix.length);
+    const parts = rest.split('/');
+    // 接受 <cat>/<slug>.md 与 <cat>/<sub>/<slug>.md 两种深度
+    if (parts.length !== 2 && parts.length !== 3) continue;
+    const categorySlug = parts.slice(0, -1).join('/');
     const filename = parts[parts.length - 1];
     const slug = filename.replace(/\.md$/i, '');
-    const category = categoryRegistry.getBySlug(categorySlug);
+    const category = registry.getBySlug(categorySlug);
     if (!category) continue;
 
     const { frontmatter } = parseFrontmatterAndBody(file.content);

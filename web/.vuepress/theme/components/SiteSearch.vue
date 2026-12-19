@@ -2,7 +2,7 @@
   <button
     type="button"
     class="site-search-trigger"
-    aria-label="搜索全站"
+    :aria-label="t('搜索全站', 'Search site')"
     :aria-expanded="siteSearchOpen"
     aria-controls="site-search-dialog"
     @click="openSiteSearch"
@@ -21,7 +21,9 @@
       <circle cx="11" cy="11" r="8" />
       <path d="m21 21-4.35-4.35" />
     </svg>
-    <span class="site-search-label">搜索地月空间入门指南</span>
+    <span class="site-search-label">{{
+      t('搜索地月空间入门指南', 'Search Cislunar Space Guide')
+    }}</span>
     <kbd>/</kbd>
   </button>
 
@@ -41,16 +43,18 @@
       >
         <header class="site-search-header">
           <div>
-            <p class="site-search-kicker">全站搜索</p>
-            <h2 id="site-search-title">搜索章节、术语与工具</h2>
+            <p class="site-search-kicker">{{ t('全站搜索', 'Site search') }}</p>
+            <h2 id="site-search-title">
+              {{ t('搜索章节、术语与工具', 'Search sections, glossary, and tools') }}
+            </h2>
           </div>
           <button
             type="button"
             class="site-search-close"
-            aria-label="关闭搜索"
+            :aria-label="t('关闭搜索', 'Close search')"
             @click="closeSiteSearch"
           >
-            关闭
+            {{ t('关闭', 'Close') }}
           </button>
         </header>
 
@@ -73,24 +77,45 @@
             ref="inputEl"
             v-model="query"
             type="search"
-            placeholder="输入关键词，多个词用空格分隔"
+            :placeholder="t('输入关键词，多个词用空格分隔', 'Enter keywords separated by spaces')"
             autocomplete="off"
             spellcheck="false"
-            aria-label="搜索全站"
+            :aria-label="t('搜索全站', 'Search site')"
             @keydown.down.prevent="move(1)"
             @keydown.up.prevent="move(-1)"
             @keydown.enter.prevent="goActive"
           />
         </div>
 
-        <p v-if="loading" class="site-search-state">正在加载全站索引…</p>
-        <p v-else-if="error" class="site-search-state">搜索索引加载失败，请稍后重试。</p>
-        <p v-else-if="!query.trim()" class="site-search-state">
-          可搜索章节正文、术语定义、别名与关键词。按 Esc 关闭。
+        <p v-if="loading" class="site-search-state">
+          {{ t('正在加载全站索引…', 'Loading site index…') }}
         </p>
-        <p v-else-if="results.length === 0" class="site-search-state">没有匹配结果。</p>
+        <p v-else-if="error" class="site-search-state">
+          {{
+            t(
+              '搜索索引加载失败，请稍后重试。',
+              'Failed to load the search index. Please try again later.',
+            )
+          }}
+        </p>
+        <p v-else-if="!query.trim()" class="site-search-state">
+          {{
+            t(
+              '可搜索章节正文、术语定义、别名与关键词。按 Esc 关闭。',
+              'Search section text, glossary definitions, aliases, and keywords. Press Esc to close.',
+            )
+          }}
+        </p>
+        <p v-else-if="results.length === 0" class="site-search-state">
+          {{ t('没有匹配结果。', 'No matches found.') }}
+        </p>
 
-        <ul v-else class="site-search-results" role="listbox" aria-label="搜索结果">
+        <ul
+          v-else
+          class="site-search-results"
+          role="listbox"
+          :aria-label="t('搜索结果', 'Search results')"
+        >
           <li v-for="(result, index) in results" :key="result.path">
             <a
               :href="result.path"
@@ -113,9 +138,9 @@
         </ul>
 
         <footer class="site-search-footer">
-          <span>上下键选择</span>
-          <span>回车打开</span>
-          <span>Esc 关闭</span>
+          <span>{{ t('上下键选择', 'Arrow keys to select') }}</span>
+          <span>{{ t('回车打开', 'Enter to open') }}</span>
+          <span>{{ t('Esc 关闭', 'Esc to close') }}</span>
         </footer>
       </section>
     </div>
@@ -127,9 +152,12 @@ import { computed, nextTick, onBeforeUnmount, onMounted, ref, watch } from 'vue'
 import { useRoute, useRouter } from 'vuepress/client';
 import { searchSite, type SiteSearchEntry, type SiteSearchResult } from '../search/search-engine';
 import { closeSiteSearch, openSiteSearch, siteSearchOpen } from '../search/site-search-state';
+import { localeFromPath } from '../../utils/locale';
+import { useSiteI18n } from '../i18n';
 
 const route = useRoute();
 const router = useRouter();
+const { locale, t } = useSiteI18n();
 const inputEl = ref<HTMLInputElement | null>(null);
 const mounted = ref(false);
 const query = ref('');
@@ -140,7 +168,13 @@ const activeIndex = ref(0);
 let indexPromise: Promise<void> | null = null;
 let previousOverflow = '';
 
-const results = computed<SiteSearchResult[]>(() => searchSite(entries.value, query.value, 8));
+const results = computed<SiteSearchResult[]>(() =>
+  searchSite(
+    entries.value.filter((entry) => localeFromPath(entry.path) === locale.value),
+    query.value,
+    8,
+  ),
+);
 
 function loadIndex(): Promise<void> {
   if (entries.value.length > 0) return Promise.resolve();

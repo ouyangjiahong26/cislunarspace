@@ -1,12 +1,10 @@
 /**
  * Glossary categories adapter: derives the historical `glossaryCategories`
  * shape from the unified taxonomy module via the TaxonomyViewEngine.
- *
- * The engine provides sorted children of the glossary root. The projection
- * extracts slug, labels, and sibling order.
  */
 import { engine as defaultEngine, GLOSSARY_ROOT_ID, createViewEngine } from '..';
 import type { TaxonomyModule, TaxonomyNode } from '../types';
+import { localizedLabel, type SiteLocale } from '../../utils/locale';
 
 export interface GlossaryCategoryMeta {
   /** 路径形 slug：顶级分类为 'orbits'，子分类为 'orbits/halo' */
@@ -41,11 +39,10 @@ function slugFor(node: TaxonomyNode): string {
   return node.id.replace(/^glossary\//, '');
 }
 
-/**
- * 列出全部 glossary-category 节点（顶级 + 一层子分类）。
- * walk 的深度优先序保证子分类紧跟其父分类之后。
- */
-export function buildGlossaryCategories(taxonomyModule?: TaxonomyModule): GlossaryCategoryMeta[] {
+export function buildGlossaryCategories(
+  taxonomyModule?: TaxonomyModule,
+  locale: SiteLocale = 'zh',
+): GlossaryCategoryMeta[] {
   const viewEngine = taxonomyModule ? createViewEngine(taxonomyModule) : defaultEngine;
   return viewEngine
     .fromRoot(GLOSSARY_ROOT_ID)
@@ -53,7 +50,7 @@ export function buildGlossaryCategories(taxonomyModule?: TaxonomyModule): Glossa
     .walk()
     .map((vn) => ({
       slug: slugFor(vn.node),
-      label: vn.node.label,
+      label: localizedLabel(vn.node, locale),
       order: vn.node.order,
       parentSlug:
         vn.node.parentId && vn.node.parentId !== GLOSSARY_ROOT_ID
@@ -63,4 +60,6 @@ export function buildGlossaryCategories(taxonomyModule?: TaxonomyModule): Glossa
 }
 
 export const glossaryCategories = buildGlossaryCategories();
+export const glossaryCategoriesEn = buildGlossaryCategories(undefined, 'en');
 export const categoryRegistry = new GlossaryCategoryRegistry(glossaryCategories);
+export const categoryRegistryEn = new GlossaryCategoryRegistry(glossaryCategoriesEn);

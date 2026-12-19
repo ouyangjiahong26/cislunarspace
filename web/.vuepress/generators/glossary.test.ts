@@ -2,6 +2,7 @@ import { describe, expect, test, beforeEach, afterEach } from 'vitest';
 import fs from 'fs';
 import os from 'os';
 import path from 'path';
+import { buildGlossaryScan } from '../intakes/glossary-intake';
 import {
   extractCitations,
   extractDefinition,
@@ -217,5 +218,72 @@ describe('generateGlossaryDictionary', () => {
     );
     expect(bySlug.aro.aliases).toEqual(['轴向共振']);
     expect(bySlug.nrho.aliases).toBeUndefined();
+  });
+
+  test('英文 locale 写入 glossary-dictionary-en.json 并保留完整英文标题', () => {
+    const files: MarkdownFile[] = [
+      markdown(
+        'en/glossary/orbits/foo.md',
+        'title: Automatic Differentiation (AD)\npermalink: /en/glossary/orbits/foo/\nkeywords: AD, autodiff',
+        '## Definition\n\nA numerical technique \\cite{foo2020}.\n',
+      ),
+    ];
+    const scan: GlossaryScan = {
+      entries: [
+        {
+          slug: 'foo',
+          title: 'Automatic Differentiation (AD)',
+          path: '/en/glossary/orbits/foo/',
+          category: { slug: 'orbits', label: 'Mission Orbits', order: 3, parentSlug: null },
+        },
+      ],
+    };
+
+    generateGlossaryDictionary(files, scan, tmpDir, 'en');
+
+    const written = JSON.parse(
+      fs.readFileSync(path.join(tmpDir, 'public', 'glossary-dictionary-en.json'), 'utf8'),
+    );
+    expect(written.categories).toHaveLength(1);
+    expect(written.categories[0].label).toBe('Mission Orbits');
+    expect(written.categories[0].entries[0]).toMatchObject({
+      slug: 'foo',
+      title: 'Automatic Differentiation (AD)',
+      otherTitle: null,
+      definition: 'A numerical technique.',
+      url: '/en/glossary/orbits/foo/',
+      keywords: ['AD', 'autodiff'],
+      citations: ['foo2020'],
+    });
+  });
+});
+
+describe('英文词典扫描与定义段', () => {
+  test('extractDefinition 按英文 Definition 标题取定义段', () => {
+    const body =
+      '## Definition\n\nA periodic orbit around a libration point.\n\n## Applications\n\nSkip.';
+    expect(extractDefinition(body, 'en')).toBe('A periodic orbit around a libration point.');
+  });
+
+  test('buildGlossaryScan 扫描 en/glossary 并给出英文分类与带前缀路径', () => {
+    const files: MarkdownFile[] = [
+      markdown('en/glossary/orbits/README.md', 'title: Mission Orbits', '# Mission Orbits\n'),
+      markdown(
+        'en/glossary/orbits/halo.md',
+        'title: Halo Orbit',
+        '## Definition\n\nA periodic orbit.\n',
+      ),
+      markdown('glossary/orbits/halo.md', 'title: 晕轨道', '## 定义\n\n甲。\n'),
+    ];
+
+    const scan = buildGlossaryScan(files, 'en');
+
+    expect(scan.entries).toHaveLength(1);
+    expect(scan.entries[0]).toMatchObject({
+      slug: 'halo',
+      title: 'Halo Orbit',
+      path: '/en/glossary/orbits/halo/',
+      category: { slug: 'orbits', label: 'Mission Orbits' },
+    });
   });
 });

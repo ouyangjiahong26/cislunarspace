@@ -2,10 +2,17 @@
   <section class="subscribe-card card">
     <div class="subscribe-card__inner">
       <p class="subscribe-card__desc">
-        每天一封邮件，从本站收录的论文里挑一个学术词，给出音标、释义、论文原文例句与三个造句任务。适合地月空间、轨道动力学方向的研究与写作练习。
+        {{
+          t(
+            '每天一封邮件，从本站收录的论文里挑一个学术词，给出音标、释义、论文原文例句与三个造句任务。适合地月空间、轨道动力学方向的研究与写作练习。',
+            'One email a day featuring an academic term from papers collected on this site, with pronunciation, definition, an example sentence from the original paper, and three sentence-writing tasks. Ideal for research and writing practice in cislunar space and orbital dynamics.',
+          )
+        }}
       </p>
       <form class="subscribe-card__form" @submit.prevent="submit">
-        <label class="subscribe-card__label" for="subscribe-email">邮箱地址</label>
+        <label class="subscribe-card__label" for="subscribe-email">{{
+          t('邮箱地址', 'Email address')
+        }}</label>
         <div class="subscribe-card__row">
           <input
             id="subscribe-email"
@@ -20,12 +27,17 @@
             :disabled="submitting"
           />
           <button class="subscribe-card__button btn" type="submit" :disabled="submitting">
-            {{ submitting ? '提交中' : '订阅' }}
+            {{ submitting ? t('提交中', 'Submitting') : t('订阅', 'Subscribe') }}
           </button>
         </div>
       </form>
       <p class="subscribe-card__note">
-        提交后会收到一封确认信，点过确认链接才算订阅完成。每封邮件都带退订链接，随时可以退出。
+        {{
+          t(
+            '提交后会收到一封确认信，点过确认链接才算订阅完成。每封邮件都带退订链接，随时可以退出。',
+            'After submitting, you will receive a confirmation email. Your subscription is complete once you click the confirmation link. Every email includes an unsubscribe link, so you can opt out at any time.',
+          )
+        }}
       </p>
       <p v-if="message" class="subscribe-card__message" :class="`is-${status}`" role="status">
         {{ message }}
@@ -36,9 +48,11 @@
 
 <script setup lang="ts">
 import { ref } from 'vue';
+import { useSiteI18n } from '../i18n';
 
 type Status = 'idle' | 'done' | 'error';
 
+const { locale, t } = useSiteI18n();
 const email = ref('');
 const submitting = ref(false);
 const status = ref<Status>('idle');
@@ -61,15 +75,24 @@ async function submit() {
     };
     if (res.ok) {
       status.value = 'done';
-      message.value = data.message || '确认信已发出，请到邮箱点确认链接。';
+      message.value =
+        locale.value === 'zh'
+          ? data.message || '确认信已发出，请到邮箱点确认链接。'
+          : t(
+              '确认信已发出，请到邮箱点确认链接。',
+              'Confirmation email sent. Please click the confirmation link in your inbox.',
+            );
       email.value = '';
     } else {
       status.value = 'error';
-      message.value = data.detail || data.message || '提交失败，请稍后再试。';
+      message.value =
+        locale.value === 'zh'
+          ? data.detail || data.message || '提交失败，请稍后再试。'
+          : t('提交失败，请稍后再试。', 'Submission failed. Please try again later.');
     }
   } catch {
     status.value = 'error';
-    message.value = '网络异常，请稍后再试。';
+    message.value = t('网络异常，请稍后再试。', 'Network error. Please try again later.');
   } finally {
     submitting.value = false;
   }

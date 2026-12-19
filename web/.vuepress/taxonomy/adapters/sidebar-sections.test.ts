@@ -20,6 +20,7 @@ const fixtureNodes: TaxonomyNode[] = [
     id: 'orbits',
     kind: 'section',
     label: '轨道',
+    labelEn: 'Orbits',
     path: '/orbits/',
     order: 10,
     parentId: null,
@@ -36,6 +37,7 @@ const fixtureNodes: TaxonomyNode[] = [
     id: 'orbits/near-earth',
     kind: 'group',
     label: '近地轨道',
+    labelEn: 'Near-Earth Orbits',
     path: '/orbits/near-earth/',
     order: 20,
     parentId: 'orbits',
@@ -110,5 +112,15 @@ describe('sidebar-sections adapter', () => {
     const group = children[2] as { text: string; children: unknown[] };
     expect(group.text).toBe('近地轨道');
     expect(group.children).toContain('/orbits/near-earth/leo/');
+  });
+
+  it('localizes labels and paths for the English locale', () => {
+    const sections = buildAllSectionSidebars(fixtureModule, 'en');
+    expect(sections.orbits.text).toBe('Orbits');
+    const sidebar = buildSectionSidebar('orbits', fixtureModule, 'en');
+    expect(sidebar.children?.[0]).toBe('/en/orbits/');
+    expect(sidebar.children?.[1]).toBe('/en/orbits/');
+    expect((sidebar.children?.[2] as { text: string }).text).toBe('Near-Earth Orbits');
+    expect(sidebar.children?.[3]).toBe('/en/orbits/deep-space/');
   });
 });

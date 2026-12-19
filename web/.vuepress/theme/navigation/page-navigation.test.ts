@@ -314,3 +314,141 @@ describe('buildRelatedPages', () => {
     ]);
   });
 });
+
+describe('English navigation fallback', () => {
+  const englishNodes: TaxonomyNode[] = [
+    {
+      id: 'orbits',
+      kind: 'section',
+      label: '地月空间轨道',
+      labelEn: 'Cislunar Orbits',
+      path: '/cislunar-orbits/',
+      order: 10,
+      parentId: null,
+    },
+    {
+      id: 'orbits/nrho',
+      kind: 'group',
+      label: 'NRHO 近直线晕轨道',
+      labelEn: 'NRHO',
+      path: '/cislunar-orbits/nrho/',
+      order: 10,
+      parentId: 'orbits',
+    },
+    {
+      id: 'orbits/nrho/l1',
+      kind: 'page',
+      label: 'L1 点 NRHO',
+      labelEn: 'L1 NRHO',
+      path: '/cislunar-orbits/nrho/l1-nrho/',
+      order: 10,
+      parentId: 'orbits/nrho',
+    },
+    {
+      id: 'orbits/nrho/l2',
+      kind: 'page',
+      label: 'L2 点 NRHO',
+      labelEn: 'L2 NRHO',
+      path: '/cislunar-orbits/nrho/l2-nrho/',
+      order: 20,
+      parentId: 'orbits/nrho',
+    },
+  ];
+  const englishTaxonomy = createTaxonomyModule(englishNodes);
+  const englishCategories = [
+    { slug: 'dynamics', label: 'Dynamics and Mathematics', order: 20, parentSlug: null },
+  ];
+  const onlyNrhoExists = (path: string) => path === '/en/cislunar-orbits/nrho/';
+
+  it('falls back to Chinese paths in breadcrumbs when an English target is missing', () => {
+    expect(
+      buildBreadcrumbs(
+        '/en/cislunar-orbits/nrho/',
+        'NRHO',
+        englishTaxonomy,
+        englishCategories,
+        onlyNrhoExists,
+      ),
+    ).toEqual([
+      { label: 'Home', path: '/' },
+      { label: 'Cislunar Orbits', path: '/cislunar-orbits/' },
+      { label: 'NRHO', path: '/en/cislunar-orbits/nrho/' },
+    ]);
+  });
+
+  it('falls back in section and site navigation while keeping existing English routes', () => {
+    const sectionNav = buildSectionNavigation(
+      '/en/cislunar-orbits/nrho/',
+      englishTaxonomy,
+      englishCategories,
+      onlyNrhoExists,
+    );
+    expect(sectionNav?.label).toBe('Cislunar Orbits');
+    expect(sectionNav?.path).toBe('/cislunar-orbits/');
+    expect(sectionNav?.items[0]).toMatchObject({
+      label: 'NRHO',
+      path: '/en/cislunar-orbits/nrho/',
+      current: true,
+    });
+
+    const orbits = buildSiteNavigation(
+      '/en/cislunar-orbits/nrho/',
+      englishTaxonomy,
+      onlyNrhoExists,
+    )[0];
+    expect(orbits).toMatchObject({
+      id: 'orbits',
+      label: 'Cislunar Orbits',
+      path: '/cislunar-orbits/',
+      active: true,
+    });
+  });
+
+  it('falls back to Chinese glossary paths when English glossary pages are missing', () => {
+    expect(
+      buildBreadcrumbs(
+        '/en/glossary/dynamics/foo/',
+        'Foo',
+        englishTaxonomy,
+        englishCategories,
+        onlyNrhoExists,
+      ),
+    ).toEqual([
+      { label: 'Home', path: '/' },
+      { label: 'Glossary', path: '/glossary/' },
+      { label: 'Dynamics and Mathematics', path: '/glossary/dynamics/' },
+      { label: 'Foo', path: '/glossary/dynamics/foo/' },
+    ]);
+  });
+
+  it('falls back in adjacent reading order while keeping existing English targets', () => {
+    expect(
+      buildAdjacentPages('/en/cislunar-orbits/nrho/', englishTaxonomy, onlyNrhoExists),
+    ).toEqual({
+      previous: { label: 'Cislunar Orbits', path: '/cislunar-orbits/' },
+      next: { label: 'L1 NRHO', path: '/cislunar-orbits/nrho/l1-nrho/' },
+    });
+  });
+
+  it('falls back in related pages for English glossary entries and sibling pages', () => {
+    expect(
+      buildRelatedPages(
+        '/en/glossary/dynamics/foo/',
+        englishTaxonomy,
+        englishCategories,
+        onlyNrhoExists,
+      ),
+    ).toEqual([
+      { label: 'Dynamics and Mathematics', path: '/glossary/dynamics/' },
+      { label: 'Glossary', path: '/glossary/' },
+    ]);
+    expect(
+      buildRelatedPages(
+        '/en/cislunar-orbits/nrho/l1-nrho/',
+        englishTaxonomy,
+        englishCategories,
+        onlyNrhoExists,
+      ),
+    ).toEqual([{ label: 'L2 NRHO', path: '/cislunar-orbits/nrho/l2-nrho/' }]);
+  });
+});
