@@ -18,7 +18,7 @@ function routePathFor(relPath: string, frontmatter: Frontmatter): string {
     return withLeading.endsWith('/') ? withLeading : `${withLeading}/`;
   }
   if (relPath === 'README.md') return '/';
-  if (relPath.endsWith('/README.md')) return `/${relPath.slice(0, -'README.md'.length)}/`;
+  if (relPath.endsWith('/README.md')) return `/${relPath.slice(0, -'/README.md'.length)}/`;
   if (relPath === 'ai-chat.md') return '/ai-chat';
   if (relPath === 'GLOSSARY.md') return '/GLOSSARY.html';
   if (relPath === 'en/ai-chat.md') return '/en/ai-chat';

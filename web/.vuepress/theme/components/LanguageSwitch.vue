@@ -1,5 +1,6 @@
 <template>
   <a
+    v-if="show"
     class="header-link language-switch"
     :href="target"
     :aria-label="ariaLabel"
@@ -27,4 +28,5 @@ const target = computed(() =>
 const ariaLabel = computed(() =>
   targetLocale.value === 'en' ? 'Switch to English' : '切换到中文',
 );
+const show = computed(() => target.value !== route.path);
 </script>

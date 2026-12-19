@@ -335,6 +335,24 @@ describe('English navigation fallback', () => {
       order: 10,
       parentId: 'orbits',
     },
+    {
+      id: 'orbits/nrho/l1',
+      kind: 'page',
+      label: 'L1 点 NRHO',
+      labelEn: 'L1 NRHO',
+      path: '/cislunar-orbits/nrho/l1-nrho/',
+      order: 10,
+      parentId: 'orbits/nrho',
+    },
+    {
+      id: 'orbits/nrho/l2',
+      kind: 'page',
+      label: 'L2 点 NRHO',
+      labelEn: 'L2 NRHO',
+      path: '/cislunar-orbits/nrho/l2-nrho/',
+      order: 20,
+      parentId: 'orbits/nrho',
+    },
   ];
   const englishTaxonomy = createTaxonomyModule(englishNodes);
   const englishCategories = [
@@ -401,5 +419,36 @@ describe('English navigation fallback', () => {
       { label: 'Dynamics and Mathematics', path: '/glossary/dynamics/' },
       { label: 'Foo', path: '/glossary/dynamics/foo/' },
     ]);
+  });
+
+  it('falls back in adjacent reading order while keeping existing English targets', () => {
+    expect(
+      buildAdjacentPages('/en/cislunar-orbits/nrho/', englishTaxonomy, onlyNrhoExists),
+    ).toEqual({
+      previous: { label: 'Cislunar Orbits', path: '/cislunar-orbits/' },
+      next: { label: 'L1 NRHO', path: '/cislunar-orbits/nrho/l1-nrho/' },
+    });
+  });
+
+  it('falls back in related pages for English glossary entries and sibling pages', () => {
+    expect(
+      buildRelatedPages(
+        '/en/glossary/dynamics/foo/',
+        englishTaxonomy,
+        englishCategories,
+        onlyNrhoExists,
+      ),
+    ).toEqual([
+      { label: 'Dynamics and Mathematics', path: '/glossary/dynamics/' },
+      { label: 'Glossary', path: '/glossary/' },
+    ]);
+    expect(
+      buildRelatedPages(
+        '/en/cislunar-orbits/nrho/l1-nrho/',
+        englishTaxonomy,
+        englishCategories,
+        onlyNrhoExists,
+      ),
+    ).toEqual([{ label: 'L2 NRHO', path: '/cislunar-orbits/nrho/l2-nrho/' }]);
   });
 });

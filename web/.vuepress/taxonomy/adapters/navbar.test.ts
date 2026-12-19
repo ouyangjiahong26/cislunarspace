@@ -26,6 +26,7 @@ const fixtureNodes: TaxonomyNode[] = [
     id: 'navbar/tools',
     kind: 'group',
     label: '工具',
+    labelEn: 'Tools',
     path: null,
     order: 10,
     parentId: 'navbar',
@@ -34,6 +35,7 @@ const fixtureNodes: TaxonomyNode[] = [
     id: 'navbar/tools/satellite',
     kind: 'navbar-link',
     label: '卫星仿真',
+    labelEn: 'Satellite Simulation',
     path: '/satellite/',
     order: 10,
     parentId: 'navbar/tools',
@@ -42,6 +44,7 @@ const fixtureNodes: TaxonomyNode[] = [
     id: 'navbar/glossary',
     kind: 'navbar-link',
     label: '术语词典',
+    labelEn: 'Glossary',
     path: '/glossary/',
     order: 20,
     parentId: 'navbar',
@@ -88,5 +91,20 @@ describe('navbar adapter', () => {
     expect(dropdown.text).toBe('工具');
     expect(dropdown.children?.map((c) => c.text)).toEqual(['卫星仿真']);
     expect(dropdown.children?.map((c) => c.link)).toEqual(['/satellite/']);
+  });
+
+  it('localizes labels and internal links for the English locale', () => {
+    const navbar = buildNavbar(fixtureModule, 'en') as Array<{
+      text: string;
+      link?: string;
+      children?: Array<{ text: string; link?: string }>;
+    }>;
+    expect(navbar.map((item) => item.text)).toEqual(['Tools', 'Glossary', 'GitHub']);
+    expect(navbar[0]?.children?.[0]).toEqual({
+      text: 'Satellite Simulation',
+      link: '/en/satellite/',
+    });
+    expect(navbar.find((item) => item.text === 'Glossary')?.link).toBe('/en/glossary/');
+    expect(navbar.find((item) => item.text === 'GitHub')?.link).toBe('https://github.com/example');
   });
 });

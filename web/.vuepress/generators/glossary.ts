@@ -112,7 +112,7 @@ export function stripCitationsAndMath(text: string): string {
     .replace(/\\\([\s\S]*?\\\)/g, ' ')
     .replace(/\$([^$]*)\$/g, '$1')
     .replace(/\s+/g, ' ')
-    .replace(/\s+([，。、；：）])/g, '$1')
+    .replace(/\s+([，。、；：）.,;:!?])/g, '$1')
     .trim();
 }
 
