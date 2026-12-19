@@ -76,6 +76,11 @@ export function sanitizeClientConfig(raw: unknown): NormalizedConfig {
   } else {
     delete next.reasoningEffort;
   }
+  if (typeof next.routerReasoningEffort === 'string' && next.routerReasoningEffort.trim()) {
+    next.routerReasoningEffort = next.routerReasoningEffort.trim();
+  } else {
+    delete next.routerReasoningEffort;
+  }
   if (!next.routerModel) {
     next.routerModel = next.model as string;
   }

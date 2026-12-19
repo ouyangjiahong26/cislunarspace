@@ -8,10 +8,14 @@ import {
 } from './chat-prompts';
 
 describe('buildAnswerRulesBlock', () => {
-  it('returns Chinese rules', () => {
+  it('returns Chinese rules with the writing requirements', () => {
     const result = buildAnswerRulesBlock();
     expect(result).toContain('地月空间入门指南');
     expect(result).toContain('中文');
+    expect(result).toContain('弯引号');
+    expect(result).toContain('不堆砌细节');
+    expect(result).not.toContain('「');
+    expect(result).not.toContain('」');
   });
 });
 

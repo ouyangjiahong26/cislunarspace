@@ -90,6 +90,28 @@ describe('chat-router', () => {
         '/api/ai',
         expect.objectContaining({ reasoning_effort: 'low' }),
         expect.anything(),
+        expect.objectContaining({ timeoutMs: 30000 }),
+      );
+    });
+
+    it('prefers routerReasoningEffort over reasoningEffort', async () => {
+      const transport = createTransport({
+        choices: [{ message: { content: '{"paths": ["/cislunar-orbits/"]}' } }],
+      });
+      const router = createLLMRouter({ transport });
+
+      await router.route({
+        ...routerParams,
+        config: { ...config, reasoningEffort: 'low', routerReasoningEffort: 'none' },
+        callbacks: createCallbacks(),
+        signal: new AbortController().signal,
+      });
+
+      expect(transport.completeJson).toHaveBeenCalledWith(
+        '/api/ai',
+        expect.objectContaining({ reasoning_effort: 'none' }),
+        expect.anything(),
+        expect.objectContaining({ timeoutMs: 30000 }),
       );
     });
 

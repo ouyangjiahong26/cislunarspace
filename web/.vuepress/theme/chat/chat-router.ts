@@ -56,6 +56,9 @@ export interface LLMRouterDeps {
   transport: ChatTransport;
 }
 
+/** 路由只负责选页，超过这个时间就回退到关键词匹配，避免整个问答卡在选页阶段。 */
+const ROUTER_TIMEOUT_MS = 30000;
+
 /** Pure-keyword router: no LLM call. Used as a default and as the
  *  fallback when the LLM router fails or returns no usable paths. */
 export function createKeywordRouter(): ChatRouter {
@@ -90,6 +93,7 @@ export function createLLMRouter(deps: LLMRouterDeps): ChatRouter {
 
       const mapText = buildSiteMapText(siteIndex);
       const routerUser = buildRouterUserMessage(history, question, readingContext);
+      const routerReasoningEffort = config.routerReasoningEffort ?? config.reasoningEffort;
 
       callbacks.onProcessStep('stepNav');
 
@@ -99,7 +103,7 @@ export function createLLMRouter(deps: LLMRouterDeps): ChatRouter {
           config.apiEndpoint,
           {
             model: config.routerModel || config.model,
-            ...(config.reasoningEffort ? { reasoning_effort: config.reasoningEffort } : {}),
+            ...(routerReasoningEffort ? { reasoning_effort: routerReasoningEffort } : {}),
             max_tokens: 800,
             temperature: config.routerTemperature ?? 0.2,
             messages: [
@@ -112,6 +116,7 @@ export function createLLMRouter(deps: LLMRouterDeps): ChatRouter {
             stream: false,
           },
           signal,
+          { timeoutMs: ROUTER_TIMEOUT_MS },
         )) as { choices?: Array<{ message?: { content?: string } }> };
         rawRouter = data?.choices?.[0]?.message?.content || '';
       } catch (err) {

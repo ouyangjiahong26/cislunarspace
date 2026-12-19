@@ -8,6 +8,8 @@ const strings: Record<string, string> = {
   send: '发送',
   routerPhase: '正在匹配全站相关页面…',
   processTitle: '处理过程',
+  processRunning: '处理中',
+  processDone: '已完成',
   reasoningTitle: '思考过程',
   answerStarting: '开始输出回答',
   stepNav: '全站导览，匹配相关页面',

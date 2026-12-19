@@ -60,6 +60,11 @@ export class ChatSession {
     signal: AbortSignal,
     readingContext?: ReadingContext,
   ): Promise<void> {
+    // 路由只耗时在模型上，正文语料可在路由进行时并行拉取，命中后直接使用缓存。
+    if (this.cfg.twoPhaseRetrieval !== false && this.flatIndex.length > 0) {
+      void this.contextManager.loadContext(signal).catch(() => {});
+    }
+
     const paths = await runRoutingPhase({
       question,
       history,
@@ -157,12 +162,10 @@ async function runRoutingPhase(input: RoutingPhaseInput): Promise<string[] | nul
       callbacks: toRouterCallbacks(callbacks),
       signal: input.signal,
     });
-    callbacks.onProcessStepComplete('stepNav', '已选');
     return mergeReadingContextPath(decision.paths, readingContext, flatIndex);
   } catch (err) {
     if (err instanceof Error && err.name === 'AbortError') throw err;
     callbacks.onProcessStepComplete('stepNav', '导览未成功');
-    callbacks.onProcessStep('stepAnswer');
     return mergeReadingContextPath([], readingContext, flatIndex);
   }
 }
@@ -190,7 +193,7 @@ async function runAnswerPhase(input: AnswerPhaseInput): Promise<void> {
     signal: input.signal,
   });
 
-  if (!phase.usedTwoPhase) input.callbacks.onProcessStep('stepAnswer');
+  input.callbacks.onProcessStep('stepAnswer');
 
   const useStream = (phase.payload as { stream?: boolean }).stream !== false;
   try {

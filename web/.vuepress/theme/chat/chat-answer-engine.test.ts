@@ -75,6 +75,8 @@ describe('chat-answer-engine', () => {
         stream: boolean;
       };
       expect(payload.model).toBe('answer-model');
+      expect(phase.systemPrompt).toContain('### 轨道\n/cislunar-orbits/');
+      expect(phase.systemPrompt).not.toContain('地月轨道: /cislunar-orbits/');
       expect(payload.messages[0]).toEqual({ role: 'system', content: phase.systemPrompt });
       expect(payload.messages[1].content).toBe('m2');
       expect(payload.messages[2].content).toBe('a2');
