@@ -1,10 +1,10 @@
 ---
 title: 配点法（Collocation）
 description: 把微分方程与最优控制问题离散为代数方程的一类原则：在每个区间选取配点，用插值多项式逼近状态，要求插值解在配点上满足原方程，得到缺陷约束。覆盖缺陷约束的一般形式，梯形、Hermite-Simpson、Gauss-Lobatto 与 Gauss 配点的精度与稀疏结构，直接配点、间接配点、正交配点与伪谱法的分工，以及与打靶法的辨析和地月低推力转移中的用法。
-keywords: 配点法, Collocation, collocation method, 配点, 配点节点, 缺陷约束, Defect Constraint, 正交配点, 谱配点, 直接配点, 间接配点, 梯形格式, Hermite-Simpson, Gauss-Lobatto, 非线性规划, NLP
+keywords: 配点法, Collocation, collocation method, Collocation Point, 配点, 配点节点, 缺陷约束, Defect Constraint, 正交配点, 谱配点, 直接配点, 间接配点, 梯形格式, Hermite-Simpson, Gauss-Lobatto, 非线性规划, NLP
 author: 天疆说
 date: 2026-10-28
-lastUpdated: 2026-11-12
+lastUpdated: 2026-12-19
 wechatShare:
   title: 配点法（Collocation）
   desc: 用配点与插值多项式把连续问题转成代数方程：格式、精度、稀疏结构与工程用法。
@@ -24,6 +24,8 @@ aliases:
   - Collocation
   - collocation method
   - Collocation Method
+  - collocation point
+  - collocation points
   - 配点方法
 related:
   - ref: dynamics/direct-methods
