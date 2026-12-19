@@ -4,7 +4,7 @@ description: 一次观测的观测值与计算值之差，计算值由当前估�
 keywords: O-C 残差, OC residual, 观测残差, observation-minus-computation residual, 轨道确定, 初轨确定, 最小二乘, 可接受域
 author: 天疆说
 date: 2026-10-23
-lastUpdated: 2026-10-23
+lastUpdated: 2026-12-19
 wechatShare:
   title: O-C 残差（OC Residual）
   desc: 观测减计算的差值，衡量轨道解与观测符合程度的基本量度，也是可接受域初轨确定的目标函数。
@@ -29,6 +29,8 @@ related:
   - ref: navigation/very-short-arc
     relation: related
   - ref: dynamics/differential-correction
+    relation: related
+  - ref: navigation/variable-range-pointing-vector
     relation: related
 ---
 
@@ -70,3 +72,4 @@ $$
 
 - [极短弧（Very Short Arc）](/glossary/navigation/very-short-arc/)
 - [微分修正与打靶法](/glossary/dynamics/differential-correction/)
+- [可变距离指向矢量（Variable Range Pointing Vector）](/glossary/navigation/variable-range-pointing-vector/)

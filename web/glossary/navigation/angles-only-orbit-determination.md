@@ -44,6 +44,8 @@ related:
     relation: related
   - ref: navigation/orbit-improvement
     relation: related
+  - ref: navigation/variable-range-pointing-vector
+    relation: related
 ---
 
 # 纯角度定轨（Angles-Only Orbit Determination）
@@ -80,3 +82,4 @@ $$\alpha = \arctan \frac{\rho_y}{\rho_x}, \qquad \beta = \arctan \frac{\rho_z}{\
 - [空间目标威胁评估（Space Threat Assessment）](/glossary/observation/space-threat-assessment/)
 - [六分仪（Sextant）](/glossary/navigation/sextant/)
 - [拉普拉斯方法（Laplace Method）](/glossary/dynamics/laplace-method/)
+- [可变距离指向矢量（Variable Range Pointing Vector）](/glossary/navigation/variable-range-pointing-vector/)

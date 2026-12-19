@@ -4,7 +4,7 @@ description: 观测弧段极短、观测信息严重不足的观测条件。光�
 keywords: 极短弧, Very Short Arc, VSA, 甚短弧, 初轨确定, 可接受域, 空间目标监视
 author: 天疆说
 date: 2026-10-23
-lastUpdated: 2026-10-23
+lastUpdated: 2026-12-19
 wechatShare:
   title: 极短弧（Very Short Arc）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -28,6 +28,8 @@ related:
   - ref: navigation/multiple-solutions-phenomenon
     relation: related
   - ref: fundamentals/lamberts-problem
+    relation: related
+  - ref: navigation/variable-range-pointing-vector
     relation: related
 ---
 
@@ -58,3 +60,4 @@ related:
 
 - [多解现象（Multiple Solutions Phenomenon）](/glossary/navigation/multiple-solutions-phenomenon/)
 - [兰伯特问题（Lambert's Problem）](/glossary/fundamentals/lamberts-problem/)
+- [可变距离指向矢量（Variable Range Pointing Vector）](/glossary/navigation/variable-range-pointing-vector/)
