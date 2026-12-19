@@ -1,16 +1,20 @@
 <template>
   <div class="rail-mask" :class="{ open: siteSidebarOpen }" @click="toggleSiteSidebar(false)" />
   <aside id="site-rail" class="site-rail" :class="{ open: siteSidebarOpen }">
-    <nav class="rail-menu" aria-label="主菜单">
-      <h3>导航</h3>
+    <nav class="rail-menu" :aria-label="t('主菜单', 'Main menu')">
+      <h3>{{ t('导航', 'Navigation') }}</h3>
       <ul class="rail-list">
         <li>
-          <a href="/" :aria-current="isHome ? 'page' : undefined">首页</a>
+          <a :href="path('/')" :aria-current="isHome ? 'page' : undefined">{{
+            t('首页', 'Home')
+          }}</a>
         </li>
-        <li><a href="/ai-chat">AI 问答</a></li>
+        <li>
+          <a :href="path('/ai-chat')">{{ t('AI 问答', 'AI Q&A') }}</a>
+        </li>
       </ul>
 
-      <h3>目录</h3>
+      <h3>{{ t('目录', 'Contents') }}</h3>
       <ul class="rail-tree">
         <li v-for="section in sections" :key="section.id">
           <a
@@ -24,21 +28,25 @@
         <li>
           <a
             class="rail-section"
-            href="/glossary/"
+            :href="path('/glossary/')"
             :aria-current="glossary.current ? 'page' : undefined"
-            >术语词典</a
+            >{{ t('术语词典', 'Glossary') }}</a
           >
           <RailTree v-if="glossary.active" :items="glossary.items" />
         </li>
       </ul>
 
-      <h3>参与</h3>
+      <h3>{{ t('参与', 'Contribute') }}</h3>
       <ul class="rail-list">
         <li>
-          <a :href="repoUrl" target="_blank" rel="noopener noreferrer">在 GitHub 查看</a>
+          <a :href="repoUrl" target="_blank" rel="noopener noreferrer">{{
+            t('在 GitHub 查看', 'View on GitHub')
+          }}</a>
         </li>
         <li>
-          <a :href="issueUrl" target="_blank" rel="noopener noreferrer">报告问题</a>
+          <a :href="issueUrl" target="_blank" rel="noopener noreferrer">{{
+            t('报告问题', 'Report an issue')
+          }}</a>
         </li>
       </ul>
     </nav>
@@ -55,19 +63,23 @@ import PageToc from './PageToc.vue';
 import RailTree from './RailTree.vue';
 import { siteSidebarOpen, toggleSiteSidebar } from './site-sidebar-state';
 import { SITE_REPO_URL } from '../data/site';
+import { stripLocalePrefix } from '../../utils/locale';
+import { useSiteI18n } from '../i18n';
 
 const route = useRoute();
+const { t, path } = useSiteI18n();
 
 const repoUrl = SITE_REPO_URL;
 const issueUrl = `${SITE_REPO_URL}/issues/new/`;
 
+const purePath = computed(() => stripLocalePrefix(route.path));
 const sections = computed(() => buildSiteNavigation(route.path));
-const isHome = computed(() => route.path === '/');
+const isHome = computed(() => purePath.value === '/');
 const glossary = computed(() => {
-  const active = route.path.startsWith('/glossary/');
+  const active = purePath.value.startsWith('/glossary/');
   const nav = active ? buildSectionNavigation(route.path) : null;
   return {
-    current: route.path === '/glossary/',
+    current: purePath.value === '/glossary/',
     active,
     items: nav?.items ?? [],
   };

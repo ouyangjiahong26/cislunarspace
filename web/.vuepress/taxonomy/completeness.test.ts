@@ -24,6 +24,7 @@ describe('taxonomy content completeness', () => {
       .filter(
         (file) =>
           !file.relPath.startsWith('glossary/') &&
+          !file.relPath.startsWith('en/') &&
           !SPECIAL_ROOT_FILES.has(file.relPath) &&
           !file.relPath.startsWith('public/'),
       )

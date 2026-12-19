@@ -14,8 +14,10 @@ const webRoot = path.join(__dirname, '..');
 
 export function runGenerationCli(): void {
   const allFiles = walkSiteMarkdown(webRoot);
-  const glossaryScan = generateGlossaryArtifacts(allFiles);
-  generateGlossaryDictionary(allFiles, glossaryScan, __dirname);
+  const glossaryScan = generateGlossaryArtifacts(allFiles, 'zh');
+  generateGlossaryDictionary(allFiles, glossaryScan, __dirname, 'zh');
+  const glossaryScanEn = generateGlossaryArtifacts(allFiles, 'en');
+  generateGlossaryDictionary(allFiles, glossaryScanEn, __dirname, 'en');
   generateAiChatArtifacts(allFiles, glossaryScan, __dirname);
   generateSiteSearchIndex(allFiles, __dirname);
 

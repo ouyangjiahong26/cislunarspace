@@ -1,11 +1,18 @@
 <template>
   <footer class="site-footer">
     <ul class="footer-info">
-      <li v-if="updated">本页最后编辑于 {{ updated }}。</li>
+      <li v-if="updated">
+        {{ t('本页最后编辑于', 'Last edited on') }} {{ updated }}{{ locale === 'en' ? '.' : '。' }}
+      </li>
       <li>
-        本站内容采用 Apache 2.0 许可，代码与内容托管在
+        {{
+          t(
+            '本站内容采用 Apache 2.0 许可，代码与内容托管在',
+            'Site content is licensed under Apache 2.0. Code and content are hosted on',
+          )
+        }}
         <a :href="github.href" target="_blank" rel="noopener noreferrer">{{ github.label }}</a
-        >。
+        >{{ locale === 'en' ? '.' : '。' }}
       </li>
     </ul>
     <ul class="footer-places">
@@ -13,7 +20,7 @@
         <a :href="link.href">{{ link.label }}</a>
       </li>
       <li class="footer-friends">
-        友情链接：
+        {{ t('友情链接：', 'Links:') }}
         <template v-for="(link, index) in friendLinks" :key="link.href">
           <span v-if="index > 0" aria-hidden="true">·</span>
           <a :href="link.href" target="_blank" rel="noopener noreferrer">{{ link.label }}</a>
@@ -21,7 +28,7 @@
       </li>
     </ul>
     <p class="footer-copyright">
-      © {{ currentYear }} {{ branding.nameZh }} ·
+      © {{ currentYear }} {{ brandingName }} ·
       <a :href="copyright.href" target="_blank" rel="noopener noreferrer">{{ copyright.name }}</a>
     </p>
   </footer>
@@ -32,17 +39,33 @@ import { computed } from 'vue';
 import { usePage } from 'vuepress/client';
 import footerConfig from '../data/footer';
 import type { PageData } from '../utils/types';
+import { localizePath } from '../../utils/locale';
+import { useSiteI18n } from '../i18n';
 
 const page = usePage();
+const { locale, t } = useSiteI18n();
 
 const branding = footerConfig.branding;
-const friendLinks = footerConfig.friendLinks;
+const brandingName = computed(() => (locale.value === 'en' ? branding.nameEn : branding.nameZh));
+const friendLinks = computed(() =>
+  footerConfig.friendLinks.map((link) => ({
+    href: link.href,
+    label: locale.value === 'en' ? link.labelEn : link.label,
+  })),
+);
 const copyright = footerConfig.copyright;
 const github = footerConfig.social.find((item) => item.icon === 'github') ?? {
   label: 'GitHub',
   href: '#',
 };
-const placeLinks = footerConfig.sections.flatMap((section) => section.links);
+const placeLinks = computed(() =>
+  footerConfig.sections
+    .flatMap((section) => section.links)
+    .map((link) => ({
+      label: locale.value === 'en' ? link.labelEn : link.label,
+      href: localizePath(link.href, locale.value),
+    })),
+);
 const currentYear = computed(() => String(new Date().getFullYear()));
 const updated = computed(() => {
   const fm = (page.value as PageData).frontmatter ?? {};

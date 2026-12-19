@@ -6,6 +6,7 @@ import type { MarkdownFile } from '../utils/markdown-walker.ts';
 import { taxonomy as defaultTaxonomy } from '../taxonomy/index.ts';
 import type { TaxonomyModule } from '../taxonomy/types.ts';
 import type { SiteSearchEntry } from '../theme/search/search-engine.ts';
+import { localeFromPath, localizedLabel, stripLocalePrefix } from '../utils/locale.ts';
 
 const CONTENT_TEXT_LIMIT = 12000;
 const GLOSSARY_DEFINITION_LIMIT = 800;
@@ -20,6 +21,8 @@ function routePathFor(relPath: string, frontmatter: Frontmatter): string {
   if (relPath.endsWith('/README.md')) return `/${relPath.slice(0, -'README.md'.length)}/`;
   if (relPath === 'ai-chat.md') return '/ai-chat';
   if (relPath === 'GLOSSARY.md') return '/GLOSSARY.html';
+  if (relPath === 'en/ai-chat.md') return '/en/ai-chat';
+  if (relPath === 'en/GLOSSARY.md') return '/en/GLOSSARY.html';
   return `/${relPath.replace(/\.md$/i, '')}/`;
 }
 
@@ -43,9 +46,10 @@ function extractHeadings(body: string): string[] {
     .filter(Boolean);
 }
 
-function extractGlossaryDefinition(body: string): string {
+function extractGlossaryDefinition(body: string, locale: 'zh' | 'en' = 'zh'): string {
   const lines = body.split('\n');
-  const start = lines.findIndex((line) => /^##\s*定义/.test(line));
+  const heading = locale === 'en' ? /^##\s*Definition\b/i : /^##\s*定义/;
+  const start = lines.findIndex((line) => heading.test(line));
   if (start === -1) return '';
   const collected: string[] = [];
   for (let index = start + 1; index < lines.length; index += 1) {
@@ -64,15 +68,20 @@ function searchableText(body: string): string {
 }
 
 function sectionLabelFor(route: string, taxonomy: TaxonomyModule): string {
-  if (route.startsWith('/glossary')) return '术语词典';
-  if (route === '/') return '首页';
-  if (route.startsWith('/ai-chat') || route.startsWith('/references')) return '站点工具';
+  const locale = localeFromPath(route);
+  const pure = stripLocalePrefix(route);
+  if (pure.startsWith('/glossary')) return locale === 'en' ? 'Glossary' : '术语词典';
+  if (pure === '/') return locale === 'en' ? 'Home' : '首页';
+  if (pure.startsWith('/ai-chat') || pure.startsWith('/references')) {
+    return locale === 'en' ? 'Site tools' : '站点工具';
+  }
 
   const section = taxonomy
     .byKind('section', null)
-    .filter((node) => node.path && route.startsWith(node.path))
+    .filter((node) => node.path && pure.startsWith(node.path))
     .sort((a, b) => (b.path?.length ?? 0) - (a.path?.length ?? 0))[0];
-  return section?.label ?? '站点内容';
+  if (section) return localizedLabel(section, locale);
+  return locale === 'en' ? 'Site content' : '站点内容';
 }
 
 export function buildSiteSearchIndex(
@@ -85,9 +94,13 @@ export function buildSiteSearchIndex(
     if (frontmatter.draft === true) continue;
 
     const route = routePathFor(file.relPath, frontmatter);
-    const isGlossary = file.relPath.startsWith('glossary/') && !file.relPath.endsWith('README.md');
+    const isEnglish = file.relPath.startsWith('en/');
+    const glossaryPrefix = isEnglish ? 'en/glossary/' : 'glossary/';
+    const isGlossary =
+      file.relPath.startsWith(glossaryPrefix) && !file.relPath.endsWith('README.md');
     const text = isGlossary
-      ? extractGlossaryDefinition(body) || searchableText(String(frontmatter.description ?? ''))
+      ? extractGlossaryDefinition(body, isEnglish ? 'en' : 'zh') ||
+        searchableText(String(frontmatter.description ?? ''))
       : searchableText(body).slice(0, CONTENT_TEXT_LIMIT);
 
     entries.push({

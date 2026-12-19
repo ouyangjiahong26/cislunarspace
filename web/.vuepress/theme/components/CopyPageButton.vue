@@ -33,14 +33,16 @@ import { usePage } from 'vuepress/client';
 import { stripFrontmatter } from '../utils/strip-frontmatter';
 import { shouldShowCopyButton } from '../utils/copy-page';
 import type { PageData } from '../utils/types';
+import { useSiteI18n } from '../i18n';
 
 const route = useRoute();
 const page = usePage();
 const isCopied = ref(false);
 let timer: ReturnType<typeof setTimeout> | null = null;
 
-const copyText = '复制页面';
-const copiedText = '已复制';
+const { t } = useSiteI18n();
+const copyText = computed(() => t('复制页面', 'Copy page'));
+const copiedText = computed(() => t('已复制', 'Copied'));
 
 const show = computed(() => {
   const fm = (page.value as PageData).frontmatter || {};

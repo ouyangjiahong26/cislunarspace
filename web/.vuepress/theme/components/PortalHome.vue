@@ -1,8 +1,18 @@
 <template>
   <div class="main-page">
     <div class="welcome-banner">
-      <h1 class="welcome-title">欢迎来到<span class="welcome-name">地月空间入门指南</span></h1>
-      <p class="welcome-sub">一个系统梳理地月空间核心概念、轨道力学与工程实践的中文知识库</p>
+      <h1 class="welcome-title">
+        {{ t('欢迎来到', 'Welcome to')
+        }}<span class="welcome-name">{{ t('地月空间入门指南', 'Cislunar Space Guide') }}</span>
+      </h1>
+      <p class="welcome-sub">
+        {{
+          t(
+            '一个系统梳理地月空间核心概念、轨道力学与工程实践的中文知识库',
+            'A knowledge base systematically covering cislunar space concepts, orbital mechanics, and engineering practice',
+          )
+        }}
+      </p>
       <p class="welcome-links">
         <template v-for="(section, index) in sections" :key="section.id">
           <span v-if="index > 0" class="welcome-sep" aria-hidden="true">·</span>
@@ -15,7 +25,7 @@
       <section v-for="band in bands" :key="band.id" class="portal-box">
         <h2 class="portal-bar">
           <a :href="band.path">{{ band.label }}</a>
-          <a class="portal-more" :href="band.path">更多</a>
+          <a class="portal-more" :href="band.path">{{ t('更多', 'More') }}</a>
         </h2>
         <div class="portal-body">
           <a v-if="band.image" class="portal-image" :href="band.path">
@@ -39,8 +49,8 @@
 
       <section class="portal-box">
         <h2 class="portal-bar">
-          <a href="/glossary/">术语词典</a>
-          <a class="portal-more" href="/glossary/">更多</a>
+          <a :href="path('/glossary/')">{{ t('术语词典', 'Glossary') }}</a>
+          <a class="portal-more" :href="path('/glossary/')">{{ t('更多', 'More') }}</a>
         </h2>
         <div class="portal-body">
           <ul class="portal-links is-compact">
@@ -52,21 +62,23 @@
       </section>
 
       <section class="portal-box">
-        <h2 class="portal-bar">工具箱</h2>
+        <h2 class="portal-bar">{{ t('工具箱', 'Toolbox') }}</h2>
         <div class="portal-body">
           <ul class="portal-links is-compact">
             <li v-for="entry in toolEntries" :key="entry.path">
               <a :href="entry.path">{{ entry.label }}</a>
             </li>
-            <li><a href="/ai-chat">AI 领域助手</a></li>
+            <li>
+              <a :href="path('/ai-chat')">{{ t('AI 领域助手', 'AI Assistant') }}</a>
+            </li>
           </ul>
         </div>
       </section>
 
       <section class="portal-box">
-        <h2 class="portal-bar">参与贡献</h2>
+        <h2 class="portal-bar">{{ t('参与贡献', 'Contribute') }}</h2>
         <div class="portal-body">
-          <p>
+          <p v-if="locale === 'zh'">
             本站以开源项目维护，代码与内容托管在
             <a href="https://github.com/ouyangjiahong26/cislunarspace">GitHub</a>，采用 Apache 2.0
             许可。贡献流程见
@@ -78,6 +90,19 @@
             >
             的要求添加标识。
           </p>
+          <p v-else>
+            This site is maintained as an open-source project. Code and content are hosted on
+            <a href="https://github.com/ouyangjiahong26/cislunarspace">GitHub</a> under the Apache
+            2.0 License. See
+            <a href="https://github.com/ouyangjiahong26/cislunarspace/blob/master/CONTRIBUTING.md"
+              >CONTRIBUTING.md</a
+            >
+            for the contribution workflow, and follow
+            <a href="https://github.com/ouyangjiahong26/cislunarspace/blob/master/AGENTS.md"
+              >AGENTS.md</a
+            >
+            when labeling AI-generated content.
+          </p>
         </div>
       </section>
     </div>
@@ -85,9 +110,12 @@
 </template>
 
 <script setup lang="ts">
+import { computed } from 'vue';
 import { GLOSSARY_ROOT_ID, taxonomy } from '../../taxonomy/index';
 import type { TaxonomyNode } from '../../taxonomy/types';
 import { SITE_SECTION_ORDER } from '../navigation/page-navigation';
+import { localizedLabel, localizePath, type SiteLocale } from '../../utils/locale';
+import { useSiteI18n } from '../i18n';
 
 interface PortalLink {
   label: string;
@@ -115,45 +143,74 @@ const SECTION_IMAGES: Record<string, string> = {
 
 const SUB_LIMIT = 4;
 
-function entryOf(node: TaxonomyNode): PortalEntry | null {
+const { locale, t, path } = useSiteI18n();
+
+function entryOf(node: TaxonomyNode, loc: SiteLocale): PortalEntry | null {
   if (!node.path) return null;
   const description = node.meta?.description;
   const children = taxonomy
     .children(node.id)
     .filter((child) => child.path && !(child.kind === 'index' && child.path === node.path))
-    .map((child) => ({ label: child.label, path: child.path as string }));
+    .map((child) => ({
+      label: localizedLabel(child, loc),
+      path: localizePath(child.path as string, loc),
+    }));
   return {
-    label: node.label,
-    path: node.path,
+    label: localizedLabel(node, loc),
+    path: localizePath(node.path, loc),
     description: typeof description === 'string' ? description : undefined,
     sub: children.slice(0, SUB_LIMIT),
     more: children.length > SUB_LIMIT,
   };
 }
 
-const sections = taxonomy
-  .byKind('section', null)
-  .filter((section) => section.path)
-  .sort((a, b) => SITE_SECTION_ORDER.indexOf(a.id) - SITE_SECTION_ORDER.indexOf(b.id));
+const sections = computed(() =>
+  taxonomy
+    .byKind('section', null)
+    .filter((section) => section.path)
+    .sort((a, b) => SITE_SECTION_ORDER.indexOf(a.id) - SITE_SECTION_ORDER.indexOf(b.id))
+    .map((section) => ({
+      id: section.id,
+      label: localizedLabel(section, locale.value),
+      path: localizePath(section.path as string, locale.value),
+    })),
+);
 
-const bands: PortalBand[] = sections.map((section) => ({
-  id: section.id,
-  label: section.label,
-  path: section.path as string,
-  image: SECTION_IMAGES[section.id],
-  entries: taxonomy.children(section.id).map(entryOf).filter(Boolean) as PortalEntry[],
-}));
+const bands = computed<PortalBand[]>(() =>
+  sections.value.map((section) => ({
+    id: section.id,
+    label: section.label,
+    path: section.path,
+    image: SECTION_IMAGES[section.id],
+    entries: taxonomy
+      .children(section.id)
+      .map((node) => entryOf(node, locale.value))
+      .filter(Boolean) as PortalEntry[],
+  })),
+);
 
-const glossaryCategories: PortalLink[] = taxonomy
-  .children(GLOSSARY_ROOT_ID)
-  .filter((node) => node.kind === 'glossary-category')
-  .map((node) => ({
-    label: node.label,
-    path: `/glossary/${String(node.meta?.slug ?? '')}/`,
-  }));
+const glossaryCategories = computed<PortalLink[]>(() =>
+  taxonomy
+    .children(GLOSSARY_ROOT_ID)
+    .filter((node) => node.kind === 'glossary-category')
+    .map((node) => ({
+      label: localizedLabel(node, locale.value),
+      path: localizePath(`/glossary/${String(node.meta?.slug ?? '')}/`, locale.value),
+    })),
+);
 
-const toolEntries: PortalLink[] = taxonomy
-  .children('resources-tools')
-  .map((node) => (node.path ? { label: node.label, path: node.path } : null))
-  .filter(Boolean) as PortalLink[];
+const toolEntries = computed<PortalLink[]>(
+  () =>
+    taxonomy
+      .children('resources-tools')
+      .map((node) =>
+        node.path
+          ? {
+              label: localizedLabel(node, locale.value),
+              path: localizePath(node.path, locale.value),
+            }
+          : null,
+      )
+      .filter(Boolean) as PortalLink[],
+);
 </script>

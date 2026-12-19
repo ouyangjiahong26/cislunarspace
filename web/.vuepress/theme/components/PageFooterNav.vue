@@ -7,12 +7,12 @@
   >
     <template v-if="mode === 'adjacent'">
       <a v-if="adjacent.previous" class="footer-nav-card" :href="adjacent.previous.path">
-        <span>上一篇</span>
+        <span>{{ t('上一篇', 'Previous') }}</span>
         <strong>{{ adjacent.previous.label }}</strong>
       </a>
       <span v-else></span>
       <a v-if="adjacent.next" class="footer-nav-card is-next" :href="adjacent.next.path">
-        <span>下一篇</span>
+        <span>{{ t('下一篇', 'Next') }}</span>
         <strong>{{ adjacent.next.label }}</strong>
       </a>
     </template>
@@ -35,9 +35,12 @@ import {
   classifyPageTemplate,
 } from '../navigation/page-navigation';
 import type { PageData } from '../utils/types';
+import { useSiteI18n } from '../i18n';
+import { stripLocalePrefix } from '../../utils/locale';
 
 const route = useRoute();
 const page = usePage();
+const { t } = useSiteI18n();
 
 const templateKind = computed(() =>
   classifyPageTemplate(route.path, (page.value as PageData).frontmatter ?? {}),
@@ -53,13 +56,14 @@ const mode = computed(() =>
 );
 const label = computed(() =>
   templateKind.value === 'glossary-entry'
-    ? '术语相关内容'
+    ? t('术语相关内容', 'Related glossary entries')
     : templateKind.value === 'tool-page'
-      ? '相关工具与页面'
-      : '相邻页面',
+      ? t('相关工具与页面', 'Related tools and pages')
+      : t('相邻页面', 'Adjacent pages'),
 );
 const visible = computed(() => {
-  if (route.path === '/' || route.path.startsWith('/ai-chat')) return false;
+  const pure = stripLocalePrefix(route.path);
+  if (pure === '/' || pure.startsWith('/ai-chat')) return false;
   if (mode.value === 'adjacent') return Boolean(adjacent.value.previous || adjacent.value.next);
   if (mode.value === 'related') return related.value.length > 0;
   return false;

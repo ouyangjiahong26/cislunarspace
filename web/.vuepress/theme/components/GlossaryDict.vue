@@ -2,13 +2,18 @@
   <div class="glossary-dict board-card">
     <div class="dict-toolbar board-toolbar">
       <label class="toolbar-item dict-search-item">
-        <span>搜索</span>
-        <input v-model="keyword" class="dict-search" type="search" placeholder="中英文术语" />
+        <span>{{ t('搜索', 'Search') }}</span>
+        <input
+          v-model="keyword"
+          class="dict-search"
+          type="search"
+          :placeholder="t('中英文术语', 'Search glossary')"
+        />
       </label>
-      <span class="toolbar-item dict-cat-label">分类</span>
-      <div class="seg dict-cats" role="group" aria-label="分类筛选">
+      <span class="toolbar-item dict-cat-label">{{ t('分类', 'Category') }}</span>
+      <div class="seg dict-cats" role="group" :aria-label="t('分类筛选', 'Filter by category')">
         <button type="button" :class="{ active: activeCat === null }" @click="activeCat = null">
-          全部（{{ totalCount }}）
+          {{ t('全部', 'All') }} ({{ totalCount }})
         </button>
         <button
           v-for="c in categories"
@@ -17,27 +22,36 @@
           :class="{ active: activeCat === c.slug }"
           @click="activeCat = c.slug"
         >
-          {{ c.label }}（{{ c.entries.length }}）
+          {{ c.label }} ({{ c.entries.length }})
         </button>
       </div>
     </div>
 
     <p v-if="error" class="dict-msg">{{ error }}</p>
-    <p v-else-if="!ready" class="dict-msg">加载中…</p>
+    <p v-else-if="!ready" class="dict-msg">{{ t('加载中…', 'Loading…') }}</p>
     <template v-else>
-      <p v-if="autoHide && !hasQuery" class="dict-msg">输入关键词或选择分类开始检索。</p>
+      <p v-if="autoHide && !hasQuery" class="dict-msg">
+        {{
+          t(
+            '输入关键词或选择分类开始检索。',
+            'Enter a keyword or choose a category to start searching.',
+          )
+        }}
+      </p>
       <section v-for="c in visibleCategories" :key="c.slug" class="dict-section">
         <h3 :id="c.slug" class="dict-section-title">
           {{ c.label }}
-          <span class="dict-count">共 {{ c.entries.length }} 条</span>
+          <span class="dict-count">{{
+            t(`共 ${c.entries.length} 条`, `${c.entries.length} entries`)
+          }}</span>
         </h3>
         <div v-if="filtered(c.entries).length" class="table-wrap">
           <table class="board-table dict-table">
             <thead>
               <tr>
-                <th scope="col">术语</th>
-                <th scope="col">英文名</th>
-                <th scope="col">释义</th>
+                <th scope="col">{{ t('术语', 'Term') }}</th>
+                <th v-if="locale === 'zh'" scope="col">{{ t('英文名', 'English name') }}</th>
+                <th scope="col">{{ t('释义', 'Definition') }}</th>
               </tr>
             </thead>
             <tbody>
@@ -46,21 +60,26 @@
                   <a v-if="e.url" class="dict-title" :href="e.url">{{ e.title }}</a>
                   <span v-else class="dict-title">{{ e.title }}</span>
                 </td>
-                <td class="dict-cell-other">{{ e.otherTitle || '' }}</td>
+                <td v-if="locale === 'zh'" class="dict-cell-other">{{ e.otherTitle || '' }}</td>
                 <td class="dict-cell-def">{{ e.definition }}</td>
               </tr>
             </tbody>
           </table>
         </div>
-        <p v-else class="dict-msg dict-msg-inline">本分类无匹配词条。</p>
+        <p v-else class="dict-msg dict-msg-inline">
+          {{ t('本分类无匹配词条。', 'No matching entries in this category.') }}
+        </p>
       </section>
-      <p v-if="matchCount === 0 && (!autoHide || hasQuery)" class="dict-msg">没有匹配的词条。</p>
+      <p v-if="matchCount === 0 && (!autoHide || hasQuery)" class="dict-msg">
+        {{ t('没有匹配的词条。', 'No matching entries.') }}
+      </p>
     </template>
   </div>
 </template>
 
 <script setup lang="ts">
-import { computed, onMounted, ref } from 'vue';
+import { computed, onMounted, ref, watch } from 'vue';
+import { useSiteI18n } from '../i18n';
 
 interface DictEntry {
   slug: string;
@@ -77,6 +96,7 @@ interface DictCategory {
   entries: DictEntry[];
 }
 
+const { locale, t } = useSiteI18n();
 const keyword = ref('');
 const activeCat = ref<string | null>(null);
 const categories = ref<DictCategory[]>([]);
@@ -113,16 +133,30 @@ const matchCount = computed(() =>
   visibleCategories.value.reduce((n, c) => n + filtered(c.entries).length, 0),
 );
 
-onMounted(async () => {
+async function loadDictionary(): Promise<void> {
+  ready.value = false;
+  error.value = '';
   try {
-    const res = await fetch('/glossary-dictionary.json', { cache: 'no-store' });
+    const url =
+      locale.value === 'en' ? '/glossary-dictionary-en.json' : '/glossary-dictionary.json';
+    const res = await fetch(url, { cache: 'no-store' });
     if (!res.ok) throw new Error(`HTTP ${res.status}`);
     const data = (await res.json()) as { categories: DictCategory[] };
     categories.value = data.categories;
     ready.value = true;
   } catch (err) {
-    error.value = `词典数据加载失败：${err instanceof Error ? err.message : err}`;
+    error.value = `${t('词典数据加载失败：', 'Failed to load glossary data: ')}${err instanceof Error ? err.message : err}`;
   }
+}
+
+onMounted(() => {
+  void loadDictionary();
+});
+
+watch(locale, () => {
+  activeCat.value = null;
+  keyword.value = '';
+  void loadDictionary();
 });
 </script>
 

@@ -1,15 +1,12 @@
 /**
  * Sidebar sections adapter: derives the VueSidebarItem tree per section
  * from the unified taxonomy module via the TaxonomyViewEngine.
- *
- * The engine owns traversal and path/label resolution. This adapter is a
- * declarative projector: a pure function that maps each ViewNode (+ its
- * already-built children) to a sidebar entry.
  */
 import { engine as defaultEngine, createViewEngine } from '..';
 import type { NodeId, TaxonomyModule } from '../types';
 import type { ViewNode } from '../view-engine';
 import type { VueSidebarItem } from '../../sidebar/types.ts';
+import { localizedLabel, localizePath, type SiteLocale } from '../../utils/locale';
 
 type SidebarEntry = string | VueSidebarItem;
 
@@ -18,50 +15,41 @@ function pickCollapsible(vn: ViewNode): boolean | undefined {
   return typeof value === 'boolean' ? value : undefined;
 }
 
-/**
- * Projector for `engine.buildTree`. Maps a ViewNode to a sidebar entry:
- *   - index nodes     become a plain string path (the parent's index URL)
- *   - group, no path  becomes a display-only header with children
- *   - group, with link becomes a collapsible group with link + children
- *   - page, with link becomes a plain string path
- *   - anything else   becomes null (omitted)
- *
- * The `children` argument is the recursively built subtree; for groups
- * this replaces the previous `hasSourceChildren` + manual recursion.
- */
-function sidebarProjector(vn: ViewNode, children: SidebarEntry[]): SidebarEntry | null {
-  if (vn.node.kind === 'index') {
-    return vn.path;
-  }
+function makeProjector(locale: SiteLocale) {
+  return function sidebarProjector(vn: ViewNode, children: SidebarEntry[]): SidebarEntry | null {
+    const text = localizedLabel(vn.node, locale);
+    const path = vn.path === null ? null : localizePath(vn.path, locale);
 
-  const collapsible = pickCollapsible(vn);
+    if (vn.node.kind === 'index') {
+      return path;
+    }
 
-  if (vn.node.kind === 'group') {
-    if (vn.path === null) {
+    const collapsible = pickCollapsible(vn);
+
+    if (vn.node.kind === 'group') {
+      if (path === null) {
+        return {
+          text,
+          collapsible: collapsible ?? true,
+          children,
+        };
+      }
       return {
-        text: vn.label,
+        text,
+        link: path,
         collapsible: collapsible ?? true,
         children,
       };
     }
-    return {
-      text: vn.label,
-      link: vn.path,
-      collapsible: collapsible ?? true,
-      children,
-    };
-  }
 
-  // Leaf page
-  return vn.path;
+    return path;
+  };
 }
 
-/**
- * Build the VueSidebarItem tree for one section (e.g. `cislunar-orbits`).
- */
 export function buildSectionSidebar(
   sectionId: NodeId,
   taxonomyModule?: TaxonomyModule,
+  locale: SiteLocale = 'zh',
 ): VueSidebarItem {
   const viewEngine = taxonomyModule ? createViewEngine(taxonomyModule) : defaultEngine;
   const query = viewEngine.fromRoot(sectionId);
@@ -69,32 +57,29 @@ export function buildSectionSidebar(
 
   if (!root || !root.path) {
     return {
-      text: root?.label ?? sectionId,
+      text: root ? localizedLabel(root.node, locale) : sectionId,
       collapsible: false,
       children: [],
     };
   }
 
   return {
-    text: root.label,
+    text: localizedLabel(root.node, locale),
     collapsible: false,
-    children: [root.path, ...query.buildTree(sidebarProjector)],
+    children: [localizePath(root.path, locale), ...query.buildTree(makeProjector(locale))],
   };
 }
 
-/**
- * Build a map of section-id to VueSidebarItem for every `kind: 'section'`
- * node in the taxonomy.
- */
 export function buildAllSectionSidebars(
   taxonomyModule?: TaxonomyModule,
+  locale: SiteLocale = 'zh',
 ): Record<string, VueSidebarItem> {
   const viewEngine = taxonomyModule ? createViewEngine(taxonomyModule) : defaultEngine;
   const result: Record<string, VueSidebarItem> = {};
   const sections = viewEngine.fromRoot(null).list();
   for (const vn of sections) {
     if (vn.node.kind !== 'section') continue;
-    result[vn.node.id] = buildSectionSidebar(vn.node.id, taxonomyModule);
+    result[vn.node.id] = buildSectionSidebar(vn.node.id, taxonomyModule, locale);
   }
   return result;
 }

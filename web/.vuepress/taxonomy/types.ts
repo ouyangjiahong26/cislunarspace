@@ -34,6 +34,8 @@ export interface TaxonomyNode {
   id: NodeId;
   kind: NodeKind;
   label: string;
+  /** 英文显示名；缺省时英文站点回退到中文 label。 */
+  labelEn?: string;
   /** Internal site path; null only for path-less kinds (group, navbar-root, …). */
   path: string | null;
   /** Sibling sort order. Lower = earlier. Stable within parent. */

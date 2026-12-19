@@ -7,6 +7,7 @@ import path from 'path';
 import { fileURLToPath } from 'url';
 import theme from './theme/index.js';
 import navbar from './navbar.ts';
+import { buildNavbar } from './taxonomy/adapters/navbar.ts';
 import ogMetaPlugin from './og-meta-plugin.ts';
 import { citePlugin, loadBibliography } from './cite-plugin.ts';
 import { katexPlugin } from './katex-plugin.ts';
@@ -32,6 +33,20 @@ export default defineUserConfig({
   lang: 'zh-CN',
   title: '地月空间入门指南',
   description: '系统掌握地月空间科学、技术与工程实践',
+
+  locales: {
+    '/': {
+      lang: 'zh-CN',
+      title: '地月空间入门指南',
+      description: '系统掌握地月空间科学、技术与工程实践',
+    },
+    '/en/': {
+      lang: 'en-US',
+      title: 'Cislunar Space Guide',
+      description:
+        'A systematic guide to cislunar space science, technology, and engineering practice',
+    },
+  },
 
   // Exclude internal .vuepress/, helper files, and node_modules from site pages
   pagePatterns: ['**/*.md', '!**/_*.md', '!.vuepress/**/*.md', '!node_modules/**'],
@@ -112,6 +127,25 @@ export default defineUserConfig({
     sidebarDepth: 0,
     lastUpdatedText: '最近更新',
     editLinkText: '完善页面',
+
+    locales: {
+      '/': {
+        navbar,
+        selectLanguageName: '简体中文',
+        selectLanguageText: '语言',
+        selectLanguageAriaLabel: '选择语言',
+        lastUpdatedText: '最近更新',
+        editLinkText: '完善页面',
+      },
+      '/en/': {
+        navbar: buildNavbar(undefined, 'en'),
+        selectLanguageName: 'English',
+        selectLanguageText: 'Language',
+        selectLanguageAriaLabel: 'Select language',
+        lastUpdatedText: 'Last updated',
+        editLinkText: 'Edit this page',
+      },
+    },
 
     repo: null,
     docsRepo: 'https://github.com/ouyangjiahong26/cislunarspace',
