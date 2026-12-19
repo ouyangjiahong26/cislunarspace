@@ -106,15 +106,15 @@ watch(
   >
     <div style="display: flex; flex-direction: column; gap: 12px">
       <div>
-        <div class="scope-line" style="margin-bottom: 4px">接口协议</div>
+        <div class="field-label">接口协议</div>
         <n-select v-model:value="provider" :options="PROVIDER_OPTIONS" />
       </div>
       <div>
-        <div class="scope-line" style="margin-bottom: 4px">Base URL</div>
+        <div class="field-label">Base URL</div>
         <n-input v-model:value="baseUrl" :placeholder="BASE_URL_PLACEHOLDER[provider]" />
       </div>
       <div>
-        <div class="scope-line" style="margin-bottom: 4px">
+        <div class="field-label">
           API Key
           <span v-if="masked" class="muted">（当前：{{ masked }}，留空表示不修改）</span>
         </div>
@@ -126,7 +126,7 @@ watch(
         />
       </div>
       <div>
-        <div class="scope-line" style="margin-bottom: 4px">模型 model</div>
+        <div class="field-label">模型 model</div>
         <n-input v-model:value="model" placeholder="如 gpt-4o-mini / deepseek-chat / claude-sonnet-4-5" />
       </div>
     </div>

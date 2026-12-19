@@ -6,7 +6,7 @@
  * 可把最新一条 AI 回复写回：替换选区 或 替换整个字段。
  */
 import { ref, computed, watch, nextTick } from 'vue';
-import { NModal, NButton, NInput, NSpin, NAlert, NTag } from 'naive-ui';
+import { NModal, NButton, NInput, NSpin, NAlert } from 'naive-ui';
 import { api } from '../api';
 
 const props = defineProps({
@@ -103,10 +103,12 @@ watch(
     @update:show="emit('update:show', $event)"
   >
     <template #header>
-      ✨ AI 润色 · {{ context.fieldLabel }}
-      <n-tag size="tiny" :bordered="false" style="margin-left: 6px">
-        {{ context.hasSelection ? '作用于选中文字' : '作用于整个字段' }}
-      </n-tag>
+      <span class="modal-title">
+        AI 润色 · {{ context.fieldLabel }}
+        <span class="badge muted">
+          {{ context.hasSelection ? '作用于选中文字' : '作用于整个字段' }}
+        </span>
+      </span>
     </template>
 
     <div class="ai-quote">{{ context.selectedText || '（空）' }}</div>
@@ -157,15 +159,16 @@ watch(
 .ai-quote {
   max-height: 120px;
   overflow: auto;
-  border-left: 3px solid #2563eb;
-  padding: 6px 12px;
   margin-bottom: 12px;
-  font-size: 13px;
-  opacity: 0.85;
+  padding: 8px 12px;
+  border-left: 3px solid var(--primary);
+  border-radius: 0 var(--radius-md) var(--radius-md) 0;
+  background: var(--muted);
+  color: var(--muted-foreground-strong);
+  font-size: 12px;
+  line-height: 1.6;
   white-space: pre-wrap;
   word-break: break-word;
-  background: rgba(128, 128, 128, 0.08);
-  border-radius: 0 6px 6px 0;
 }
 
 .ai-chat-list {
@@ -180,7 +183,8 @@ watch(
 .ai-bubble {
   max-width: 85%;
   padding: 8px 12px;
-  border-radius: 10px;
+  border: 1px solid transparent;
+  border-radius: var(--radius-lg);
   font-size: 13px;
   line-height: 1.6;
   white-space: pre-wrap;
@@ -189,14 +193,16 @@ watch(
 
 .ai-bubble.user {
   align-self: flex-end;
-  background: #2563eb;
-  color: #fff;
-  border-bottom-right-radius: 2px;
+  border-bottom-right-radius: var(--radius-sm);
+  background: var(--primary);
+  color: var(--primary-foreground);
 }
 
 .ai-bubble.assistant {
   align-self: flex-start;
-  background: rgba(128, 128, 128, 0.14);
-  border-bottom-left-radius: 2px;
+  border-color: var(--border);
+  border-bottom-left-radius: var(--radius-sm);
+  background: var(--muted);
+  color: var(--foreground);
 }
 </style>

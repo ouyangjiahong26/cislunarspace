@@ -4,6 +4,15 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>地月空间内容管理器</title>
+    <script>
+  (function () {
+    var stored = localStorage.getItem('admin-theme');
+    var dark = stored ? stored === 'dark' : window.matchMedia('(prefers-color-scheme: dark)').matches;
+    var root = document.documentElement;
+    root.classList.toggle('theme-dark', dark);
+    root.classList.toggle('theme-light', !dark);
+  })();
+</script>
   </head>
   <body>
     <div id="app"></div>

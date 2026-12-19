@@ -2,12 +2,10 @@
 import { ref, computed, onMounted, watch, h } from 'vue';
 import {
   NRadioGroup,
-  NRadioButton,
   NRadio,
   NInput,
   NSelect,
   NButton,
-  NTag,
   NImage,
   NDataTable,
   NModal,
@@ -23,7 +21,7 @@ const message = useMessage();
 
 const type = ref('glossary');
 const q = ref('');
-const cat = ref('');
+const cat = ref(null);
 const loading = ref(false);
 const items = ref([]);
 const error = ref('');
@@ -69,7 +67,7 @@ onMounted(reloadAll);
 
 function switchType(t) {
   type.value = t;
-  cat.value = '';
+  cat.value = null;
   checkedRowKeys.value = [];
   reloadAll();
 }
@@ -130,7 +128,7 @@ async function confirmDelete() {
     let text = `已删除 ${data.moved?.length ?? 0} 个文件`;
     if (data.readmesUpdated?.length) text += `，更新 README ${data.readmesUpdated.length} 个`;
     if (data.genSidebar && !data.genSidebar.ok) {
-      message.warning(`${text}；但 gen-sidebar 失败：${data.genSidebar.message}`);
+      message.warning(`${text}，但 gen-sidebar 失败：${data.genSidebar.message}`);
     } else {
       message.success(`${text}，回收站：${data.trashDir}`);
     }
@@ -193,7 +191,7 @@ async function confirmAssign() {
     if (skip) text += `，跳过 ${skip}`;
     if (r.errors?.length) text += `，失败 ${r.errors.length}`;
     if (r.genSidebar && !r.genSidebar.ok) {
-      message.warning(`${text}；但 gen-sidebar 失败：${r.genSidebar.message || ''}`);
+      message.warning(`${text}，但 gen-sidebar 失败：${r.genSidebar.message || ''}`);
     } else {
       message.success(text);
     }
@@ -251,9 +249,9 @@ async function submitCategory() {
       opts.deleteEntries = catDeleteEntries.value;
       const r = await api.deleteCategory(catType.value, catName.value, opts);
       let text = `已删除分类：${catName.value}（${catDeleteEntries.value ? '连带条目' : '保留条目'}）`;
-      if (r.removedTagFrom) text += `；移除标签 ${r.removedTagFrom.length} 篇`;
-      if (r.deletedArticles) text += `；删除 ${r.deletedArticles.length} 篇`;
-      if (r.moved) text += `；移动条目 ${r.moved.length} 条`;
+      if (r.removedTagFrom) text += `，移除标签 ${r.removedTagFrom.length} 篇`;
+      if (r.deletedArticles) text += `，删除 ${r.deletedArticles.length} 篇`;
+      if (r.moved) text += `，移动条目 ${r.moved.length} 条`;
       message.success(text);
       showCatModal.value = false;
     }
@@ -299,14 +297,15 @@ function openPreview(item) {
 }
 
 // ---------- 表格列 ----------
+const STATUS_META = {
+  yaml: { label: 'YAML 错误', cls: 'danger' },
+  draft: { label: '草稿', cls: 'warning' },
+  normal: { label: '正常', cls: 'success' },
+};
+
 function statusTag(item) {
-  if (item.yamlError) {
-    return h(NTag, { size: 'small', type: 'error', bordered: false }, () => 'YAML 错误');
-  }
-  if (item.draft) {
-    return h(NTag, { size: 'small', type: 'info', bordered: false }, () => '草稿');
-  }
-  return h(NTag, { size: 'small', bordered: false }, () => '正常');
+  const meta = STATUS_META[statusKey(item)];
+  return h('span', { class: `badge ${meta.cls}` }, meta.label);
 }
 
 function statusKey(item) {
@@ -322,18 +321,16 @@ function displayCats(item) {
 }
 
 const columns = computed(() => [
-  { type: 'selection' },
+  { type: 'selection', width: 36 },
   {
     title: '标题',
     key: 'title',
     sorter: (a, b) =>
       String(a.title || '').localeCompare(String(b.title || ''), 'zh-Hans-CN'),
     render(item) {
-      const title = item.title;
-      const path = item.relPath;
       return h('div', null, [
-        h('div', null, title),
-        h('div', { class: 'path-cell', style: 'margin-top: 2px' }, path),
+        h('div', { class: 'cell-title' }, item.title),
+        h('div', { class: 'path-cell' }, item.relPath),
       ]);
     },
   },
@@ -348,8 +345,8 @@ const columns = computed(() => [
       if (!cats.length) return h('span', { class: 'muted' }, '无');
       return h(
         'div',
-        { style: 'display: flex; gap: 4px; flex-wrap: wrap' },
-        cats.map((c) => h(NTag, { size: 'small', bordered: false }, () => c))
+        { class: 'cat-list' },
+        cats.map((c) => h('span', { class: 'badge muted' }, c))
       );
     },
   },
@@ -358,7 +355,10 @@ const columns = computed(() => [
     key: 'date',
     width: 120,
     sorter: (a, b) => String(a.date || '').localeCompare(String(b.date || '')),
-    render: (item) => item.date || '无',
+    render: (item) =>
+      item.date
+        ? h('span', { class: 'cell-meta' }, item.date)
+        : h('span', { class: 'muted' }, '无'),
   },
   {
     title: '状态',
@@ -379,13 +379,13 @@ const columns = computed(() => [
     align: 'center',
     render(item) {
       const src = imageSrc(item);
-      if (!src) return h('span', { class: 'muted' }, '—');
+      if (!src) return h('span', { class: 'muted' }, '无');
       return h(NImage, {
         src,
         width: 56,
         height: 36,
         objectFit: 'cover',
-        style: 'border-radius: 4px; display: inline-block',
+        style: 'border-radius: 6px; border: 1px solid var(--border); display: inline-block',
       });
     },
   },
@@ -399,13 +399,23 @@ const columns = computed(() => [
       return h('div', { class: 'row-actions' }, [
         h(
           NButton,
-          { size: 'small', type: 'primary', ghost: true, onClick: () => emit('edit', path) },
+          { size: 'small', quaternary: true, type: 'primary', onClick: () => emit('edit', path) },
           () => '编辑'
         ),
-        h(NButton, { size: 'small', onClick: () => openPreview(item) }, () => '预览'),
         h(
           NButton,
-          { size: 'small', type: 'error', ghost: true, onClick: () => openDelete(item) },
+          { size: 'small', quaternary: true, onClick: () => openPreview(item) },
+          () => '预览'
+        ),
+        h(
+          NButton,
+          {
+            size: 'small',
+            quaternary: true,
+            type: 'error',
+            class: 'row-del',
+            onClick: () => openDelete(item),
+          },
           () => '删除'
         ),
       ]);
@@ -416,75 +426,100 @@ const columns = computed(() => [
 
 <template>
   <div>
-    <div class="toolbar">
-      <n-radio-group :value="type" size="small" @update:value="switchType">
-        <n-radio-button v-for="t in TYPE_OPTIONS" :key="t.value" :value="t.value">
-          {{ t.label }}
-        </n-radio-button>
-      </n-radio-group>
-
-      <n-input
-        v-model:value="q"
-        clearable
-        placeholder="按标题 / 路径 / 分类过滤…"
-        style="max-width: 260px"
-        @keyup.enter="load"
-      />
-
-      <n-select
-        v-model:value="cat"
-        clearable
-        placeholder="全部分类"
-        :options="catOptions"
-        style="max-width: 220px"
-        @update:value="load"
-      />
-
-      <template v-if="checkedRowKeys.length">
-        <n-tag :bordered="false" type="primary">已选 {{ checkedRowKeys.length }} 条</n-tag>
-        <n-button size="small" type="error" ghost @click="openBatchDelete">批量删除</n-button>
-        <n-button size="small" text @click="checkedRowKeys = []">清除</n-button>
-      </template>
-
-      <div class="toolbar-spacer"></div>
-
-      <n-button v-if="type === 'glossary'" @click="openCatManager(type)">
-        分类管理
-      </n-button>
-
-      <n-tag :bordered="false">{{ items.length }} 条</n-tag>
+    <div class="page-head">
+      <div>
+        <h1>内容浏览</h1>
+        <p class="page-desc">浏览、搜索与整理站点内容，拖动术语条目可修改分类。</p>
+      </div>
+      <div class="page-actions">
+        <n-button v-if="type === 'glossary'" @click="openCatManager(type)">分类管理</n-button>
+      </div>
     </div>
 
     <n-alert v-if="error" type="error" style="margin-bottom: 12px">{{ error }}</n-alert>
 
-    <!-- 拖动时浮现的分类放置条 -->
-    <div v-if="dragging" class="drop-bar">
-      <span class="drop-bar-label">拖到目标分类（{{ dragKeys.length }} 条）：</span>
-      <span
-        v-for="c in categories"
-        :key="c.name"
-        class="drop-target"
-        :class="{ 'drop-target-hover': hoverCat === c.name }"
-        @dragover.prevent
-        @dragenter.prevent="hoverCat = c.name"
-        @dragleave="hoverCat = ''"
-        @drop.prevent="onDropCategory(c.name)"
-      >
-        {{ c.name }}（{{ c.count }}）
-      </span>
-    </div>
+    <div class="board-card">
+      <div class="board-toolbar">
+        <div class="seg" role="tablist" aria-label="内容类型">
+          <button
+            v-for="t in TYPE_OPTIONS"
+            :key="t.value"
+            type="button"
+            :class="{ active: type === t.value }"
+            @click="switchType(t.value)"
+          >
+            {{ t.label }}
+          </button>
+        </div>
 
-    <n-data-table
-      :columns="columns"
-      :data="items"
-      :loading="loading"
-      :row-key="(item) => item.relPath"
-      :checked-row-keys="checkedRowKeys"
-      :row-props="rowProps"
-      size="small"
-      :scroll-x="900"
-      @update:checked-row-keys="(keys) => (checkedRowKeys = keys)"
-    />
+        <div class="toolbar-item">
+          <n-input
+            v-model:value="q"
+            size="small"
+            clearable
+            placeholder="按标题、路径或分类过滤"
+            style="width: 220px"
+            @keyup.enter="load"
+          />
+        </div>
+
+        <div class="toolbar-item">
+          <n-select
+            v-model:value="cat"
+            size="small"
+            clearable
+            placeholder="全部分类"
+            :options="catOptions"
+            style="width: 180px"
+            @update:value="load"
+          />
+        </div>
+
+        <template v-if="checkedRowKeys.length">
+          <span class="badge info">已选 {{ checkedRowKeys.length }} 条</span>
+          <n-button size="small" type="error" ghost @click="openBatchDelete">批量删除</n-button>
+          <n-button size="small" text @click="checkedRowKeys = []">清除</n-button>
+        </template>
+
+        <span class="spacer"></span>
+        <span class="badge muted">共 {{ items.length }} 条</span>
+      </div>
+
+      <!-- 拖动时浮现的分类放置条 -->
+      <div v-if="dragging" class="drop-bar">
+        <span class="drop-bar-label">拖到目标分类（{{ dragKeys.length }} 条）：</span>
+        <span
+          v-for="c in categories"
+          :key="c.name"
+          class="drop-target"
+          :class="{ 'drop-target-hover': hoverCat === c.name }"
+          @dragover.prevent
+          @dragenter.prevent="hoverCat = c.name"
+          @dragleave="hoverCat = ''"
+          @drop.prevent="onDropCategory(c.name)"
+        >
+          {{ c.name }}（{{ c.count }}）
+        </span>
+      </div>
+
+      <n-data-table
+        :columns="columns"
+        :data="items"
+        :loading="loading"
+        :row-key="(item) => item.relPath"
+        :checked-row-keys="checkedRowKeys"
+        :row-props="rowProps"
+        size="small"
+        :scroll-x="900"
+        :bordered="false"
+        single-line
+        @update:checked-row-keys="(keys) => (checkedRowKeys = keys)"
+      >
+        <template #empty>
+          <div class="empty-state">没有符合条件的条目。</div>
+        </template>
+      </n-data-table>
+    </div>
 
     <!-- 整站效果预览弹窗 -->
     <SitePreviewModal v-model:show="showSitePreview" :path="previewPath" />
@@ -496,9 +531,9 @@ const columns = computed(() => [
       title="修改分类"
       style="max-width: 520px"
     >
-      <p style="margin-top: 0; font-size: 13px">
-        将 <strong>{{ dragKeys.length }}</strong> 个条目（含中英镜像）归入分类
-        <n-tag size="small" :bordered="false" style="margin: 0 2px">{{ assignTarget }}</n-tag>
+      <p class="modal-text">
+        将 <span class="modal-strong">{{ dragKeys.length }}</span> 个条目（含中英镜像）归入分类
+        <span class="badge muted" style="margin: 0 2px">{{ assignTarget }}</span>
       </p>
       <n-alert type="info">
         条目文件将移动到 <code>glossary/{{ assignTarget }}/</code>（中英镜像一起），
@@ -521,7 +556,7 @@ const columns = computed(() => [
       title="删除确认"
       style="max-width: 860px"
     >
-      <p class="scope-line" style="margin-top: 0; font-size: 13px">
+      <p class="modal-text">
         请核对删除范围。文件将被移动到回收站
         <code>admin/trash/&lt;时间戳&gt;/</code>，可在“回收站”页恢复。删除后会自动重跑
         <code>npm run gen-sidebar</code>。
@@ -539,7 +574,7 @@ const columns = computed(() => [
             <h4>将删除的文件（{{ preview.files.length }}）</h4>
             <ul class="scope-list">
               <li v-for="f in preview.files" :key="f.path">
-                <span v-if="f.type === 'figure'" style="color: #2563eb">图:</span>
+                <span v-if="f.type === 'figure'" class="file-tag">图片：</span>
                 {{ f.path }}
               </li>
             </ul>
@@ -595,14 +630,18 @@ const columns = computed(() => [
       :title="`分类管理 · Glossary 目录`"
       style="max-width: 640px"
     >
-      <n-radio-group v-model:value="catMode" size="small" style="margin-bottom: 16px">
-        <n-radio-button value="add">➕ 添加分类</n-radio-button>
-        <n-radio-button value="delete">🗑 删除分类</n-radio-button>
-      </n-radio-group>
+      <div class="seg" style="margin-bottom: 16px">
+        <button type="button" :class="{ active: catMode === 'add' }" @click="catMode = 'add'">
+          添加分类
+        </button>
+        <button type="button" :class="{ active: catMode === 'delete' }" @click="catMode = 'delete'">
+          删除分类
+        </button>
+      </div>
 
       <template v-if="catMode === 'add'">
         <div v-if="catType === 'glossary'" style="margin-bottom: 10px">
-          <div class="scope-line" style="margin-bottom: 6px">父分类（不选 = 顶级分类）</div>
+          <div class="field-label">父分类（不选即顶级分类）</div>
           <n-select
             v-model:value="catParent"
             clearable
@@ -611,13 +650,13 @@ const columns = computed(() => [
           />
         </div>
         <div style="margin-bottom: 10px">
-          <div class="scope-line" style="margin-bottom: 6px">
+          <div class="field-label">
             新分类名（英文 kebab-case，如 <code>deep-space</code>）
           </div>
           <n-input v-model:value="catName" placeholder="输入分类名…" />
         </div>
         <div v-if="catType === 'glossary'" style="margin-bottom: 10px">
-          <div class="scope-line" style="margin-bottom: 6px">中文名（显示在站点侧边栏）</div>
+          <div class="field-label">中文名（显示在站点侧边栏）</div>
           <n-input v-model:value="catLabelZh" placeholder="缺省用分类名" />
         </div>
         <n-alert type="info">
@@ -629,7 +668,7 @@ const columns = computed(() => [
 
       <template v-else>
         <div style="margin-bottom: 12px">
-          <div class="scope-line" style="margin-bottom: 6px">选择要删除的分类</div>
+          <div class="field-label">选择要删除的分类</div>
           <n-select
             v-model:value="catName"
             placeholder="选择分类…"
@@ -638,7 +677,7 @@ const columns = computed(() => [
         </div>
 
         <div style="margin-bottom: 12px">
-          <div class="scope-line" style="margin-bottom: 6px">删除方式</div>
+          <div class="field-label">删除方式</div>
           <n-radio-group v-model:value="catDeleteEntries">
             <div style="display: flex; flex-direction: column; gap: 8px">
               <n-radio :value="false">
@@ -654,7 +693,7 @@ const columns = computed(() => [
         </div>
 
         <div v-if="!catDeleteEntries" style="margin-bottom: 12px">
-          <div class="scope-line" style="margin-bottom: 6px">条目移往的目标分类</div>
+          <div class="field-label">条目移往的目标分类</div>
           <n-select
             v-model:value="catTarget"
             placeholder="选择目标分类…"
