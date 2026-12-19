@@ -4,7 +4,7 @@ description: 本词条合并讲解地月空间任务常用的几类两点边值�
 keywords: Gooding方法, Gooding方案, Lambert求解器, Householder方法, Powell混合算法, 双点迭代法, 割线法, 拟线性化, 阻尼二分修正, 两点边值问题, 初轨确定
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-08-09
+lastUpdated: 2026-12-19
 wechatShare:
   title: Gooding 方法与轨道 BVP 数值求解器
   desc: Gooding Lambert 算法、Gooding 三视线 IOD、Householder/Powell/双点根迭代、拟线性化与阻尼二分修正。
