@@ -178,6 +178,36 @@ describe('decodeStream', () => {
     expect(reader.cancel).toHaveBeenCalled();
   });
 
+  it('ignores a missing cancel return value during cleanup', async () => {
+    const reader = createMockReader(['data: {"choices":[{"delta":{"content":"hi"}}]}\n']);
+    reader.cancel = vi.fn(() => undefined);
+    const onChunk = vi.fn();
+    const onComplete = vi.fn();
+    const onError = vi.fn();
+
+    await decodeStream(reader, { onChunk, onComplete, onError });
+
+    expect(onChunk).toHaveBeenCalledTimes(1);
+    expect(onComplete).toHaveBeenCalledTimes(1);
+    expect(onError).not.toHaveBeenCalled();
+  });
+
+  it('ignores synchronous cancel errors during cleanup', async () => {
+    const reader = createMockReader(['data: {"choices":[{"delta":{"content":"hi"}}]}\n']);
+    reader.cancel = vi.fn(() => {
+      throw new Error('cancel failed');
+    });
+    const onChunk = vi.fn();
+    const onComplete = vi.fn();
+    const onError = vi.fn();
+
+    await decodeStream(reader, { onChunk, onComplete, onError });
+
+    expect(onChunk).toHaveBeenCalledTimes(1);
+    expect(onComplete).toHaveBeenCalledTimes(1);
+    expect(onError).not.toHaveBeenCalled();
+  });
+
   it('re-throws AbortError instead of calling onError', async () => {
     const abortError = new DOMException('aborted', 'AbortError');
     const reader = {
