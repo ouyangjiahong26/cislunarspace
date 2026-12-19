@@ -24,7 +24,7 @@ describe('createFetchTransport', () => {
     const transport = createFetchTransport();
 
     const settled = transport
-      .completeJson('/api/ai', {}, new AbortController().signal)
+      .completeJson('/api/ai', {}, new AbortController().signal, { timeoutMs: 30000 })
       .catch((error: Error) => error);
     await vi.advanceTimersByTimeAsync(30000);
     const error = await settled;
@@ -32,6 +32,19 @@ describe('createFetchTransport', () => {
     expect(error).toBeInstanceOf(Error);
     expect(error.name).not.toBe('AbortError');
     expect(error.message).toContain('请求超时');
+  });
+
+  it('does not add a timeout when options are omitted', async () => {
+    vi.useFakeTimers();
+    const fetchMock = vi.fn(abortOnSignal);
+    vi.stubGlobal('fetch', fetchMock);
+    const transport = createFetchTransport();
+
+    void transport.completeJson('/api/ai', {}, new AbortController().signal);
+    await vi.advanceTimersByTimeAsync(120000);
+
+    const signal = fetchMock.mock.calls[0][1]?.signal as AbortSignal;
+    expect(signal.aborted).toBe(false);
   });
 
   it('keeps a caller abort as AbortError', async () => {

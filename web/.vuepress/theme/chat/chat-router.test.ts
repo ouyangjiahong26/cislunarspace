@@ -90,6 +90,7 @@ describe('chat-router', () => {
         '/api/ai',
         expect.objectContaining({ reasoning_effort: 'low' }),
         expect.anything(),
+        expect.objectContaining({ timeoutMs: 30000 }),
       );
     });
 
@@ -110,6 +111,7 @@ describe('chat-router', () => {
         '/api/ai',
         expect.objectContaining({ reasoning_effort: 'none' }),
         expect.anything(),
+        expect.objectContaining({ timeoutMs: 30000 }),
       );
     });
 

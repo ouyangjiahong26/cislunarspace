@@ -56,6 +56,9 @@ export interface LLMRouterDeps {
   transport: ChatTransport;
 }
 
+/** 路由只负责选页，超过这个时间就回退到关键词匹配，避免整个问答卡在选页阶段。 */
+const ROUTER_TIMEOUT_MS = 30000;
+
 /** Pure-keyword router: no LLM call. Used as a default and as the
  *  fallback when the LLM router fails or returns no usable paths. */
 export function createKeywordRouter(): ChatRouter {
@@ -113,6 +116,7 @@ export function createLLMRouter(deps: LLMRouterDeps): ChatRouter {
             stream: false,
           },
           signal,
+          { timeoutMs: ROUTER_TIMEOUT_MS },
         )) as { choices?: Array<{ message?: { content?: string } }> };
         rawRouter = data?.choices?.[0]?.message?.content || '';
       } catch (err) {

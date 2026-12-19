@@ -228,6 +228,8 @@ describe('ChatSession', () => {
     expect(engine.buildAnswerPhase).toHaveBeenCalledWith(expect.objectContaining({ paths: [] }));
     expect(transport.completeJson).toHaveBeenCalled();
     expect(callbacks.onProcessStepComplete).toHaveBeenCalledWith('stepNav', '导览未成功');
+    expect(callbacks.onProcessStep).toHaveBeenCalledTimes(1);
+    expect(callbacks.onProcessStep).toHaveBeenCalledWith('stepAnswer');
     expect(callbacks.onComplete).toHaveBeenCalledWith('回退回答', '');
   });
 

@@ -10,28 +10,42 @@ import type { ChatAnswerEngine } from './chat-answer-engine';
 import type { ChatContextManager } from './chat-context-manager';
 import type { ChatRouter } from './chat-router';
 
+export interface ChatRequestOptions {
+  /** 等待响应头的最长时间，不设则不额外超时，只响应调用方取消。 */
+  timeoutMs?: number;
+}
+
 export interface ChatTransport {
   completeJson(
     endpoint: string,
     payload: Record<string, unknown>,
     signal: AbortSignal,
+    options?: ChatRequestOptions,
   ): Promise<unknown>;
   completeStream(
     endpoint: string,
     payload: Record<string, unknown>,
     signal: AbortSignal,
+    options?: ChatRequestOptions,
   ): Promise<ReadableStreamDefaultReader<Uint8Array> | null>;
 }
 
-const REQUEST_TIMEOUT_MS = 30000;
-
-/** 发送请求并在等待响应期间限时，超时转成普通错误交给调用方回退，用户主动取消仍抛 AbortError。 */
-async function fetchWithTimeout(
+/** 发送请求并在指定时限时，超时转成普通错误交给调用方回退，用户主动取消仍抛 AbortError。 */
+async function fetchRequest(
   endpoint: string,
   payload: Record<string, unknown>,
   signal: AbortSignal,
-  timeoutMs = REQUEST_TIMEOUT_MS,
+  timeoutMs?: number,
 ): Promise<Response> {
+  if (timeoutMs == null) {
+    return fetch(endpoint, {
+      method: 'POST',
+      headers: { 'Content-Type': 'application/json' },
+      body: JSON.stringify(payload),
+      signal,
+    });
+  }
+
   const controller = new AbortController();
   const abortFromCaller = () => controller.abort(signal.reason);
   if (signal.aborted) abortFromCaller();
@@ -64,13 +78,13 @@ async function fetchWithTimeout(
 /** Default fetch-backed transport. */
 export function createFetchTransport(): ChatTransport {
   return {
-    completeJson: async (endpoint, payload, signal) => {
-      const res = await fetchWithTimeout(endpoint, payload, signal);
+    completeJson: async (endpoint, payload, signal, options) => {
+      const res = await fetchRequest(endpoint, payload, signal, options?.timeoutMs);
       if (!res.ok) throw new Error(`HTTP ${res.status}`);
       return res.json();
     },
-    completeStream: async (endpoint, payload, signal) => {
-      const res = await fetchWithTimeout(endpoint, payload, signal);
+    completeStream: async (endpoint, payload, signal, options) => {
+      const res = await fetchRequest(endpoint, payload, signal, options?.timeoutMs);
       if (!res.ok) throw new Error(`HTTP ${res.status} ${res.statusText}`);
       return res.body?.getReader() ?? null;
     },

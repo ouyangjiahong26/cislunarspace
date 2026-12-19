@@ -166,7 +166,6 @@ async function runRoutingPhase(input: RoutingPhaseInput): Promise<string[] | nul
   } catch (err) {
     if (err instanceof Error && err.name === 'AbortError') throw err;
     callbacks.onProcessStepComplete('stepNav', '导览未成功');
-    callbacks.onProcessStep('stepAnswer');
     return mergeReadingContextPath([], readingContext, flatIndex);
   }
 }
