@@ -40,7 +40,7 @@ related:
 
 > 本文作者：天疆说
 >
-> 术语来源：Robust Angles-Only Tracking of Cislunar Noncooperative Maneuvering Targets with Observation Gaps (Luo、Yang、Li 和 Duan, 2026)
+> 术语来源：Robust Angles-Only Tracking of Cislunar Noncooperative Maneuvering Targets with Observation Gaps (Luo, Yang, Li, and Duan, 2026)
 >
 > 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
@@ -62,14 +62,14 @@ $$\boldsymbol{\nu}\cdot\hat{\boldsymbol{u}}=\hat{\rho}\left(\cos\delta\theta-1\r
 
 VRPV 在指向坐标系中给量测噪声协方差取分块形式。径向伪量测方差在测角精度对应的横向方差之外再加入人工径向噪声，使其明显放大，横向方差仍由测角精度决定：
 
-$$\boldsymbol{R}=\hat{\rho}^{2}
+$$\boldsymbol{R}=
 \begin{bmatrix}
 \sigma_r^{2} & 0 & 0\\
-0 & \sigma_\theta^{2} & 0\\
-0 & 0 & \sigma_\theta^{2}
+0 & \hat{\rho}^{2}\sigma_\theta^{2} & 0\\
+0 & 0 & \hat{\rho}^{2}\sigma_\theta^{2}
 \end{bmatrix},$$
 
-其中 $\sigma_r^{2}$ 包含放大后的径向伪量测方差，$\sigma_\theta^{2}$ 是两个横向方向的角噪声方差，矩阵写在指向坐标系中。人工径向噪声不是传感器误差模型，而是把斜距不可观测这一事实写进量测噪声的建模手段 \cite{luoRobustAnglesOnlyTracking2026}。
+其中 $\sigma_r^{2}$ 是带长度平方量纲的径向伪量测方差，包含人工径向噪声，处于放大状态，$\sigma_\theta^{2}$ 是角噪声方差，乘上预测距离平方后成为两个横向方向的等效位置噪声方差，矩阵写在指向坐标系中。人工径向噪声不是传感器误差模型，而是把斜距不可观测这一事实写进量测噪声的建模手段 \cite{luoRobustAnglesOnlyTracking2026}。
 
 ## 为什么需要人工径向噪声
 
@@ -77,7 +77,7 @@ $$\boldsymbol{R}=\hat{\rho}^{2}
 
 ## 在仅测角跟踪中的用法
 
-Luo、Yang、Li 与 Duan 2026 在地月圆型限制性三体问题下研究带观测间隙的天基仅测角跟踪，为地月非合作机动目标提出视线区分自适应指向矢量滤波器（LOS-discriminated adaptive pointing vector filter，LD-APV）\cite{luoRobustAnglesOnlyTracking2026}。该滤波器把 VRPV 残差变换到指向坐标系，分别评估径向与横向的渐消因子候选。横向检验排除放大的径向伪量测方差，因为在推导条件下最终标量因子通常由横向主导。最终标量渐消因子全局乘到协方差上，再以弱径向正则化限制视线方向上的卡尔曼增益，缓解测量重捕后过大的径向修正 \cite{luoRobustAnglesOnlyTracking2026}。仿真结果表明 LD-APV 比既有强跟踪滤波方法更稳健，在目标机动与长期观测间隙重合的共轨跟踪场景中差别尤其明显 \cite{luoRobustAnglesOnlyTracking2026}。
+Luo、Yang、Li、Duan 2026 在地月圆型限制性三体问题下研究带观测间隙的天基仅测角跟踪，为地月非合作机动目标提出视线区分自适应指向矢量滤波器（LOS-discriminated adaptive pointing vector filter，LD-APV）\cite{luoRobustAnglesOnlyTracking2026}。该滤波器把 VRPV 残差变换到指向坐标系，分别评估径向与横向的渐消因子候选。横向检验排除放大的径向伪量测方差，因为在推导条件下最终标量因子通常由横向主导。最终标量渐消因子全局乘到协方差上，再以弱径向正则化限制视线方向上的卡尔曼增益，缓解测量重捕后过大的径向修正 \cite{luoRobustAnglesOnlyTracking2026}。仿真结果表明 LD-APV 比既有强跟踪滤波方法更稳健，在目标机动与长期观测间隙重合的共轨跟踪场景中差别尤其明显 \cite{luoRobustAnglesOnlyTracking2026}。
 
 ## 与相邻概念的区别
 
