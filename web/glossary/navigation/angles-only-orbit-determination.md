@@ -4,7 +4,7 @@ description: 仅利用光学观测的视线方向（方位角与俯仰角，或�
 keywords: 纯角度定轨, Angles-Only Orbit Determination, 仅测角定轨, 初轨确定, 可接受域, 弱可观测性, 地月空间态势感知, angles-only tracking, angles-only orbit tracking
 author: 天疆说
 date: 2026-10-23
-lastUpdated: 2026-12-19
+lastUpdated: 2026-12-20
 wechatShare:
   title: 纯角度定轨（Angles-Only Orbit Determination）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -27,6 +27,7 @@ aliases:
   - angles-only initial orbit determination
   - angles-only tracking
   - angles-only orbit tracking
+  - angles-only measurement
   - 纯角度跟踪
   - 仅测角跟踪
   - 纯角度轨道确定
