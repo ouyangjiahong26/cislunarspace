@@ -4,7 +4,7 @@ description: Entries on three-body dynamics and libration points, covering the r
 keywords: glossary, dynamics, libration-point-orbits
 author: 天疆说
 date: 2026-12-20
-lastUpdated: 2026-12-20
+lastUpdated: 2026-12-21
 permalink: /en/glossary/dynamics/libration-point-orbits/
 wechatShare:
   title: "Cislunar Space Glossary: Libration Point and Three-Body Dynamics"
@@ -91,6 +91,7 @@ Entries on three-body dynamics and libration points, covering the restricted thr
 - [Rephasing](/en/glossary/dynamics/libration-point-orbits/rephasing/)
 - [Resonance Transition / Resonance Hopping](/en/glossary/dynamics/libration-point-orbits/resonance-transition/)
 - [Restricted Three-Body Problem](/en/glossary/dynamics/libration-point-orbits/r3bp/)
+- [Second Fundamental Model for Resonance](/en/glossary/dynamics/libration-point-orbits/second-fundamental-model-for-resonance/)
 - [Separatrix](/en/glossary/dynamics/libration-point-orbits/separatrix/)
 - [Solar Phase](/en/glossary/dynamics/libration-point-orbits/solar-phase/)
 - [Solar Sail Artificial Libration Point Orbit](/en/glossary/dynamics/libration-point-orbits/solar-sail-artificial-libration-point-orbit/)

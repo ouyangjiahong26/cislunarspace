@@ -4,7 +4,7 @@ description: The dynamical process in which a celestial body or spacecraft, with
 keywords: resonance transition, resonance hopping, Resonance Transition, Resonance Hopping, invariant manifold, phase-space channel, low-energy transfer, SMART-1, weak stability boundary, temporary capture, Oterma, Gehrels 3, cislunar space
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-07
+lastUpdated: 2026-12-21
 wechatShare:
   title: Resonance Transition / Resonance Hopping
   desc: 'From comet Oterma to the SMART-1 transfer: manifold-tube-driven resonance-ratio transitions and low-energy capture.'
@@ -24,6 +24,8 @@ related:
   - ref: dynamics/foundations/weak-capture
     relation: related
   - ref: dynamics/foundations/ballistic-escape
+    relation: related
+  - ref: dynamics/libration-point-orbits/second-fundamental-model-for-resonance
     relation: related
 ---
 
@@ -74,6 +76,8 @@ From the orbital-element viewpoint: each time the spacecraft passes through the 
 - [Differential Correction](/en/glossary/dynamics/numerical-methods/differential-correction/)
 
 - [Orbital Resonance](/en/glossary/dynamics/libration-point-orbits/orbital-resonance/)
+
+- [Second Fundamental Model for Resonance](/en/glossary/dynamics/libration-point-orbits/second-fundamental-model-for-resonance/)
 
 - [Weak Capture](/en/glossary/dynamics/foundations/weak-capture/)
 

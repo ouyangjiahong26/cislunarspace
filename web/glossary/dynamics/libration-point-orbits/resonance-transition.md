@@ -4,7 +4,7 @@ description: 天体或航天器在限制性三体问题的相空间通道中，�
 keywords: 共振跃迁, 共振跳转, Resonance Transition, Resonance Hopping, 不变流形, 相空间通道, 低能转移, SMART-1, 弱稳定边界, 临时捕获, Oterma, Gehrels 3, 地月空间
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-07
+lastUpdated: 2026-12-21
 wechatShare:
   title: 共振跃迁（Resonance Transition / Resonance Hopping）
   desc: 从 Oterma 彗星到 SMART-1 转移：流形管驱动下的共振比跃迁与低能捕获。
@@ -24,6 +24,8 @@ related:
   - ref: dynamics/foundations/weak-capture
     relation: related
   - ref: dynamics/foundations/ballistic-escape
+    relation: related
+  - ref: dynamics/libration-point-orbits/second-fundamental-model-for-resonance
     relation: related
 ---
 
@@ -74,6 +76,8 @@ related:
 - [微分改正法（Differential Correction）](/glossary/dynamics/numerical-methods/differential-correction/)
 
 - [轨道共振（Orbital Resonance）](/glossary/dynamics/libration-point-orbits/orbital-resonance/)
+
+- [第二基本共振模型（Second Fundamental Model for Resonance）](/glossary/dynamics/libration-point-orbits/second-fundamental-model-for-resonance/)
 
 - [弱捕获（Weak Capture）](/glossary/dynamics/foundations/weak-capture/)
 

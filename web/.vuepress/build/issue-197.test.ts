@@ -41,7 +41,7 @@ describe('issue #197: 首页术语词典分类词条数与动力学子类', () =
       byTop.set(top, (byTop.get(top) ?? 0) + 1);
     }
     for (const [slug, count] of byTop) expect(counts[slug]).toBe(count);
-    expect(counts.dynamics).toBe(399);
+    expect(counts.dynamics).toBe(400);
     expect(Object.values(counts).reduce((sum, count) => sum + count, 0)).toBe(scan.entries.length);
   });
 
@@ -56,7 +56,7 @@ describe('issue #197: 首页术语词典分类词条数与动力学子类', () =
       counts,
     );
     expect(links).toHaveLength(8);
-    expect(links.find((link) => link.path === '/glossary/dynamics/')?.count).toBe(399);
+    expect(links.find((link) => link.path === '/glossary/dynamics/')?.count).toBe(400);
     expect(links.find((link) => link.path === '/glossary/fundamentals/')?.count).toBe(94);
     for (const link of links) expect(link.count).toBe(counts[link.path.split('/')[2]!]);
   });
@@ -67,7 +67,7 @@ describe('issue #197: 首页术语词典分类词条数与动力学子类', () =
     const dynamicsEntries = scan.entries.filter((entry) =>
       entry.category.slug.startsWith('dynamics'),
     );
-    expect(dynamicsEntries).toHaveLength(399);
+    expect(dynamicsEntries).toHaveLength(400);
     expect(new Set(dynamicsEntries.map((entry) => entry.category.slug))).toEqual(
       new Set(SUBCATEGORIES),
     );
