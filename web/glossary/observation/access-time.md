@@ -24,10 +24,6 @@ permalink: /glossary/observation/access-time/
 
 # 接入时间（Access Time）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 地面站或月面设施与航天器之间保持通视（无遮挡的直线可视）的时间段。在星座覆盖分析中，接入时间百分比是衡量通信保障能力的核心指标。本文对Shackleton陨石坑月面站的分析表明，双航天器12天L1 Halo轨道方案可实现100%的月面接入覆盖 \cite{grebowMultibodyOrbitArchitectures2008}。

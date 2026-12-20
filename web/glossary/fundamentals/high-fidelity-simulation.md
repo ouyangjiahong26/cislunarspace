@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/high-fidelity-simulation/
 
 # 高置信度仿真（High-Fidelity Simulation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 采用完整力学模型（含地球非球形摄动、太阳光压、太阳系所有天体引力等）和精密星历进行轨道仿真的方法。本文用GMAT的高置信度力模型计算DRO族并与CR3BP结果对比，量化各种摄动对轨道尺寸、形状和周期的影响 \cite{parsayTransferDistantRetrograde2022}。

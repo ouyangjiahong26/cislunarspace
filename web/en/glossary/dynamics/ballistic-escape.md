@@ -24,7 +24,6 @@ aliases:
   - Ballistic Escape
   - Ballistic-style Escape
   - Free Ejection
-  - Free Ejection
 related:
   - ref: dynamics/ballistic-capture
     relation: related
@@ -39,10 +38,6 @@ related:
 ---
 
 # Ballistic Escape
-
-> Author of this article: 天疆说
->
-> Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## Definition
 
@@ -93,18 +88,18 @@ In the circular restricted three-body problem, the Jacobi constant is conserved,
 
 - [Ballistic Capture](/en/glossary/dynamics/ballistic-capture/)
 
-- [Resonance Transition](/glossary/dynamics/resonance-transition/)
+- [Resonance Transition](/en/glossary/dynamics/resonance-transition/)
 
-- [Orbital Resonance](/glossary/dynamics/orbital-resonance/)
+- [Orbital Resonance](/en/glossary/dynamics/orbital-resonance/)
 
-- [Weak Stability Boundary (WSB)](/glossary/dynamics/wsb/)
+- [Weak Stability Boundary (WSB)](/en/glossary/dynamics/wsb/)
 
-- [Low-Energy Transfer](/glossary/dynamics/low-energy-transfer/)
+- [Low-Energy Transfer](/en/glossary/dynamics/low-energy-transfer/)
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/glossary/dynamics/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/)
 
-- [Invariant Manifold](/glossary/dynamics/invariant-manifold/)
+- [Invariant Manifold](/en/glossary/dynamics/invariant-manifold/)
 
-- [Earth-Escape Spiral](/glossary/orbits/earth-escape-spiral/)
+- [Earth-Escape Spiral](/en/glossary/orbits/earth-escape-spiral/)
 
-- [Libration Point](/glossary/fundamentals/libration-point/)
+- [Libration Point](/en/glossary/fundamentals/libration-point/)

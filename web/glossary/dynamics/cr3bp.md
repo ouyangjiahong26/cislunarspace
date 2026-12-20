@@ -40,10 +40,6 @@ related:
 
 # 圆形限制性三体问题
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义与分层
 
 圆形限制性三体问题（Circular Restricted Three-Body Problem，CR3BP 或 CRTBP）是地月空间轨道动力学中应用最广泛的数学模型\cite{szebehelyTheoryOrbitRestricted1967}。它属于[限制性三体问题](/glossary/dynamics/r3bp/)（Restricted Three-Body Problem, R3BP）族，R3BP 是经典三体问题的一个特殊情形，作两条根本简化\cite{szebehelyTheoryOrbitRestricted1967,valladoFundamentalsAstrodynamicsApplications2022}：

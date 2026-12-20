@@ -24,10 +24,6 @@ permalink: /glossary/orbits/tadpole-orbit/
 
 # 蝌蚪轨道（Tadpole Orbit）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 限制性三体问题中，从 L4 或 L5 附近出发的粒子绕平衡点作小幅天平动。增大初始分离后，轨道向 L3 点方向拉长，因其零速度曲线的形状得名蝌蚪轨道（Murray & Dermott 1999，§3.9）\cite{murraySolarSystemDynamics1999}。幅角范围有限：临界蝌蚪轨道恰好到达 L3 方位（最近角距 23.5°，即最大角范围约 156.5°，止于 L3 而不包围它）。振幅再大即过渡为绕 L3、L4、L5 的[马蹄轨道](/glossary/orbits/horseshoe-orbit/)。三角点线性稳定（质量比条件见[平动点](/glossary/orbits/lagrangian-point/)），但具体轨道成员的稳定性各异。

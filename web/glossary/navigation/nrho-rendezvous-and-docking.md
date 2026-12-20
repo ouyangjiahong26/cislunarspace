@@ -41,10 +41,6 @@ related:
 
 # 近直线晕轨道交会对接（NRHO Rendezvous and Docking）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 从地球轨道或其他位置出发，与运行在近直线晕轨道上的地月空间站完成交会对接的全过程。与近地交会不同，目标轨道是三体系统中的周期轨道，具有非自然稳定性特征，需要专门的制导方案\cite{yongchunGuidanceStrategyRendezvous2024}。

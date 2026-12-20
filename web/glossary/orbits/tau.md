@@ -24,10 +24,6 @@ permalink: /glossary/orbits/tau/
 
 # 轨道相位（Orbit Phase）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 用0到1之间的参数描述航天器在一条周期轨道上的位置，0和1对应同一状态。给定雅可比常数和轨道族后，轨道相位与x轴穿越点的状态一一对应 \cite{parkerChainingPeriodicThreebody2010}。轨道相位是转移代价图的核心参数。

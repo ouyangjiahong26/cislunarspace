@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/amplitude-parameter/
 
 # 振幅参数与相位参数（Amplitude Parameter & Phase Parameter）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 远距离逆行轨道（DRO）在会合坐标系中由雅可比常数 $C_J$（或等价的能量水平）和两个参数确定：振幅参数给出轨道的大小，相位参数标定轨道上一点的位置。

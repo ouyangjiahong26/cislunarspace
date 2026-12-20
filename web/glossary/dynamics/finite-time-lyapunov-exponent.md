@@ -40,10 +40,6 @@ related:
 
 # 有限时间李雅普诺夫指数（Finite-Time Lyapunov Exponent）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 有限时间李雅普诺夫指数（finite-time Lyapunov exponent，FTLE）度量固定积分窗内相邻轨迹的最大分离率。对系统 $\dot{\mathbf{x}}=\mathbf{f}(\mathbf{x},t)$，从 $t_0$ 时刻状态 $\mathbf{x}$ 出发的流映射记为 $\varphi_{t_0}^{t_0+T}$，定义

@@ -22,10 +22,6 @@ twitter:
   image: /logo.png
 ---
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 # 地月空间战略
 
 地月空间战略研究大致沿安全、开发与治理三条脉络展开。

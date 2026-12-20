@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/power-limited-engine/
 
 # 功率受限发动机（Power-Limited Engine）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 推力功率有上限的推进系统，如电推进。功率一定时，推力与比冲成反比关系\cite{conwaySpacecraftTrajectoryOptimization2010}。

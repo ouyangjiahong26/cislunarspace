@@ -22,10 +22,6 @@ twitter:
   image: /logo.png
 ---
 
-> 本文作者：Mtrya
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 # 哈尔滨工业大学
 
 哈尔滨工业大学简称哈工大或 HIT，是工信部直属的双一流建设高校，航天特色鲜明。学校长期深度参与国家重大航天任务，工程落地能力较强。

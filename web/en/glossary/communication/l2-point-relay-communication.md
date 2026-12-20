@@ -27,10 +27,6 @@ related:
 
 # L2 Point Relay Communication
 
-> Author: 天疆说
->
-> Source: [Cislunar Space Beginner's Guide](https://cislunarspace.cn)
-
 ## Definition
 
 Using relay satellites in orbits near Earth-Moon L2 to achieve continuous communication between Earth and the lunar far side. L2 halo-orbit satellites are not occulted by the Moon and can maintain two-way communication with Earth and the lunar far side, making this a key communications architecture supporting far-side lunar landing missions.

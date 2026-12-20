@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/successive-convex-optimization/
 
 # 逐次凸优化（Successive Convex Optimization）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 通过迭代方式逐步更新参考轨迹，将非线性最优控制问题转化为系列凸优化问题求解的方法。在每轮迭代中，以当前最优轨迹作为参考轨迹进行线性化，构造凸优化子问题并求解，直至收敛\cite{yukikayamaLowthrustTrajectoryDesign2022}。

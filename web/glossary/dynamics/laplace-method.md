@@ -41,10 +41,6 @@ related:
 
 # 拉普拉斯方法（Laplace Method）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 拉普拉斯方法（Laplace Method）是只利用角度观测确定空间目标初始轨道的方法，与高斯法并列为经典初轨确定的两条技术路线。它对同一目标在一段观测弧内的视线方向作多项式拟合，求出视线方向的一阶与二阶时间导数，再把测站位置矢量、视线方向及其导数代入相对运动方程，消去速度后得到关于测站到目标距离的一元方程。该方程展开后是八次多项式，求出正实根并逐一代回，即得到候选的初始位置与速度 \cite{escobalMethodsOrbitDetermination1965,valladoFundamentalsAstrodynamicsApplications2022}。地月空间任务里，它通常作为精密定轨的初值来源。

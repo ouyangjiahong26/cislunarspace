@@ -50,10 +50,6 @@ related:
 
 # 纯角度定轨（Angles-Only Orbit Determination）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 纯角度定轨（Angles-Only Orbit Determination）指仅利用光学传感器测得的视线方向观测，不借助测距与测速数据，确定空间目标轨道参数的方法。光学观测直接给出目标相对测站的视线方向，可用方位角与俯仰角表示，也可用赤经与赤纬表示。单个观测时刻只约束视线方向的两个分量，斜距与斜距率不可直接测量，视线深度方向弱可观测，定轨解算因此依赖多站观测几何、轨道动力学约束与足够长的观测弧段 \cite{baduraMultihypothesisApproachAnglesonly2026}。在地月空间，目标距离远、观测机会稀少、多体动力学非线性强，纯角度定轨比近地轨道情形更困难。注意与自主定轨区分，后者描述航天器脱离地面测控的自主性，观测手段不限于角度。

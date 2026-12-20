@@ -24,10 +24,6 @@ permalink: /glossary/navigation/two-step-optimization-algorithm/
 
 # 两步优化算法（Two-Step Optimization Algorithm）
 
-> 本文作者：天疆说
->
-> 本文来源：[地月空间入门指南](https://cislunarspace.cn)
->
 > 术语来源：Xu et al., 2026, Tsinghua University Press
 
 ## 定义

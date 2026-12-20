@@ -43,10 +43,6 @@ related:
 
 # 李雅普诺夫模型预测控制（Lyapunov-Based Model Predictive Control）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 李雅普诺夫模型预测控制（Lyapunov-based model predictive control，LBMPC）是在模型预测控制的滚动优化中显式加入李雅普诺夫收缩约束的一类非线性控制方法。每个采样时刻求解一个有限时域最优控制问题，目标通常取控制能量或跟踪误差，约束包括系统动力学、终端条件、状态与控制约束，以及一条由辅助控制律给出的李雅普诺夫函数下降条件。收缩约束在当前采样状态处要求预测控制使李雅普诺夫函数的下降速率不低于辅助控制律，因此模型预测控制继承辅助控制律的稳定性\cite{mhaskarStabilizationNonlinearSystems2006}。

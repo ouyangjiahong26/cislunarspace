@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/projection-functional/
 
 # 投影泛函（Projection Functional）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 泛函连接理论中将约束条件投影到解空间的分量。通过它与切换函数的配合，在解析意义上将边界约束植入函数表达式，确保在约束点处精确满足边界条件\cite{campanaLowenergyEarthMoon2024}。

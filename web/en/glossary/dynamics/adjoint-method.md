@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/adjoint-method/
 
 # Adjoint Method
 
-> Author of this article: 天疆说
->
->Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 A method that constructs the dual system of the original system and uses the impulse response of the dual system to compute the optimal control input. It is applicable to time-varying linear systems and can transform multi-impulse maneuver design problems into a pseudoinverse solution\cite{bucchioniRendezvousCislunarSpace2021}.

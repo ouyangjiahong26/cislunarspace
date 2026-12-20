@@ -43,10 +43,6 @@ related:
 
 # 拟晕轨道（Quasi-Halo Orbit）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 拟晕轨道是共线平动点附近围绕晕轨道作天平动的准周期轨道，属于 Lissajous 型解 \cite{gomezQuasihaloOrbitsAssociated1998}。它像晕轨道一样保持排阻区，即轨道在旋转系中始终避开主天体附近的区域，因而继承晕轨道的遮挡规避性质。同时它是准周期运动，状态不严格重复，而是密布在围绕晕轨道的不变环面上 \cite{gomezQuasihaloOrbitsAssociated1998}。

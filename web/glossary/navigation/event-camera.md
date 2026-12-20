@@ -40,10 +40,6 @@ related:
 
 # 事件相机（Event Camera）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 事件相机（Event Camera）又称神经形态相机或动态视觉传感器，其像素各自异步工作，检测并记录亮度变化而不是按固定帧率输出整幅图像\cite{jawaidEventRGBFusion2026}。传感器的动态范围远高于常规 RGB 相机，文献中报告约 120 dB 对 50 dB 的量级差异，Lichtsteiner 等提出的第一代异步时间对比传感器即达到 120 dB 动态范围与微秒级延迟\cite{jawaidEventRGBFusion2026,lichtsteinerLatency2008}。

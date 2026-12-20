@@ -30,10 +30,6 @@ related:
 ---
 # 相对运动（Relative Motion）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 相对运动（relative motion）指一颗航天器（副星/deputy/interceptor）相对于另一颗参考航天器（主星/chief/target）的位置和速度随时间的演化。它是编队飞行、交会对接、近程操作共同的动力学基座：无论是在两体开普勒轨道上，还是在多体地月动力学环境中。

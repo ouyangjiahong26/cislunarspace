@@ -22,10 +22,6 @@ twitter:
   image: /logo.png
 ---
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 研究背景
 
 低能转移轨道是地月空间任务的关键使能技术之一。传统的 Hohmann 转移需要约 3.2 km/s 的较大速度增量，而利用三体动力学中的不变流形结构可以显著节省燃料\cite{ZhengYueDiYueSanTiXiTongDiNengZhuanYiGuiDaoSheJiYuKongZhi2019}。

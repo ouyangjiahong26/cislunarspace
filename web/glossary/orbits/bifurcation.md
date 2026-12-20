@@ -41,10 +41,6 @@ related:
 
 # 分岔（Bifurcation）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 分岔指动力系统的解结构随参数连续变化而发生质变的现象。在限制性三体问题周期轨道族的数值延拓中，当族参数越过某临界值时，单值矩阵的特征值穿越单位圆，原分支的稳定性发生改变并可能派生新分支，该临界点即分岔点。常见类型有鞍结分岔、跨临界分岔、音叉分岔与倍周期分岔 \cite{kuznetsovElementsAppliedBifurcation1998}。圆型限制性三体问题周期轨道族分岔的系统计算与分类构成了轨道设计的工具箱，次级族正是经分岔从母族产生的 \cite{campbellBifurcationsFamiliesPeriodic1999}。

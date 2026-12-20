@@ -36,10 +36,6 @@ related:
 
 # 太阳帆（Solar Sail）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 太阳帆是利用太阳光压在大面积反射帆面上产生的辐射压力进行推进的技术，推力小而持续且不消耗推进剂，适合长寿命与高能量需求任务 \cite{Gong2019}。在引力与光压共同作用下，航天器动力学偏离经典二体模型，形成以帆指向与光压因子为参数的非开普勒轨道族 \cite{Gong2019,qianDynamicsControlDisplaced2013}。

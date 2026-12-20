@@ -14,10 +14,6 @@ permalink: /glossary/dynamics/tph/
 
 # 目标相位（Target Phase, TPh）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 目标相位（Target Phase, TPh）是指在平动点准周期与周期轨道维持的目标相位法（Target Phase Approach, TPhA）中，于选定庞加莱截面（如 $x=0$ 或 $y=0$ 截面）上显式定义的表征航天器名义轨道运行周期的角相位参数。它作为轨道控制机动规划的终端几何与相位瞄准基准\cite{fuHighorderTargetPhase2024}。

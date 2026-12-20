@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/explicit-guidance-law/
 
 # 显式制导律（Explicit Guidance Law）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 根据航天器当前运动状态，按照泛函的显式表达式实时计算控制量的制导方法。与标称轨迹制导需要预先存储最优轨迹不同，显式制导在轨计算量小、实时性好，适合星载计算机执行。在动力下降段中，通过引入哈密尔顿函数和协态变量，可推导出加速度和推力方向角的解析表达式\cite{ZhaoHongQianJiYuDongTaiGuiHuaDeYueMianDingDianZhaoLuKuaiSuZhiDaoFangFa2021}。

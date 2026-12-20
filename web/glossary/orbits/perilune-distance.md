@@ -24,10 +24,6 @@ permalink: /glossary/orbits/perilune-distance/
 
 # 近星点距离（Perilune Distance）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 卫星轨道近星点处至月面的距离，是晕轨道选型的重要参数 \cite{trabacchinDesignOrbitalInfrastructure2025}。

@@ -29,10 +29,6 @@ related:
 
 # 地月空间卫星导航系统
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 部署在地月空间的导航基础设施，为月球探测提供时空基准。典型构型是在平动点（L1、L3、L4、L5）和远距离逆行轨道上布设导航卫星，通过星间链路实现自主定轨，摆脱对地基测控的依赖\cite{lvPreciseOrbitDetermination2025}。

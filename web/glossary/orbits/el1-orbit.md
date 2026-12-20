@@ -24,10 +24,6 @@ permalink: /glossary/orbits/el1-orbit/
 
 # EL1轨道（EL1 Orbit）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 日地系L1点附近的周期轨道。在四体问题框架下，EL1轨道与LL2轨道的不变流形相交，为构造弱稳定边界转移提供了动力学通道 \cite{XuMingDiYueDiNengZhuanYiDeFaShengTiaoJianJiGuiJiGouZao2010}。

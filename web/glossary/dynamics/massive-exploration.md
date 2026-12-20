@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/massive-exploration/
 
 # 大规模探索法（Massive Exploration）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种求解间接最优控制问题数值解的策略。通过在 shooter 函数未知变量的参数空间中大规模采样，结合二分搜索和连续性原理，高效搜索满足庞特里亚金极值原理所有条件的最优轨迹。相比延拓法，可发现多个局部最优解构成的轨迹族\cite{perez-palauFuelOptimizationLowthrust2018}。

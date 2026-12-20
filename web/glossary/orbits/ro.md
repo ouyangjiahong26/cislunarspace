@@ -24,10 +24,6 @@ permalink: /glossary/orbits/ro/
 
 # 共振轨道（Resonant Orbit）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨道周期与月球公转周期成整数比（如 2:1、3:1）的周期轨道。共振家族在日心动力学中常见，但在地月系统中应用有限。典型应用包括 IBEX 探测器利用 3:1 共振执行延展任务，以及 TESS 任务使用 2:1 共振轨道进行科学观测 \cite{vaqueroLeveragingResonantorbitManifolds2014,parker2014low}。

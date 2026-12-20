@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/system-translation/
 
 # 系统平移（System Translation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将一个三体系统中计算的周期轨道和转移轨迹，通过质量参数连续延拓直接迁移到另一个三体系统的方法，无需在新系统中重新生成轨道和流形\cite{vaqueroLeveragingResonantorbitManifolds2014}。

@@ -24,10 +24,6 @@ permalink: /en/glossary/communication/lunar-relay-communication-satellite-archit
 
 # Lunar Relay Communication Satellite Architecture
 
-> Author: 天疆说
->
-> Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 A communication network composed of multiple satellites operating in Earth-Moon libration-point orbits, intended to provide continuous communication coverage for the lunar south pole.

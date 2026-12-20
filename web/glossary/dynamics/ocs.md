@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/ocs/
 
 # 最优延续策略（Optimal Continuation Strategy, OCS）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种平动点轨道驻留机动算法。不依赖参考轨迹，而是通过微分修正和非线性优化，在后续1至2圈轨道周期的x-z截面穿越点上施加位置或速度约束，使航天器始终留在平动点轨道附近。ARTEMIS任务实测年度驻留DV约5至7 m/s\cite{foltaEarthMoonLibration2014}。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/kam-theory/
 
 # KAM理论与长期稳定性（KAM Theory and Long-Term Stability）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 KAM（Kolmogorov-Arnold-Moser）理论是近可积哈密顿系统中关于不变环面保持性的数学定理。其核心结论：当可积哈密顿系统受到足够小的非可积扰动时，满足非共振条件（Diophantine条件）的不变环面不会完全瓦解，而是在变形后依然存在\cite{kolmogorovPreservationConditionallyPeriodic2006}。这些幸存的不变环面嵌入在相空间中，将相邻的混沌区隔离开来，充当扩散的拓扑屏障\cite{meyerIntroductionHamiltonianDynamical2017,arnoldPROOFTHEOREMKOLMOGOROV1963}。CR3BP 的平动点邻域动力学是 KAM 理论的典型应用场景，中心-中心鞍点结构使相空间同时容纳稳定性迥异的动力学对象，KAM环面恰在稳定区内提供了无漂流运动存在的数学保证\cite{perozziSpaceManifoldDynamics2010}。

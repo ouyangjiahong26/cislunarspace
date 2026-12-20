@@ -40,10 +40,6 @@ related:
 
 # 弹道逃逸（Ballistic Escape）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 弹道逃逸（ballistic escape）指航天器不实施逃逸机动，仅依靠地球、月球与太阳的引力作用，从地月系统脱离并进入日心轨道的动力学过程。Topputo、Belbruno 与 Gidea 在日地月四体问题研究中把这种自由弹射称为 ballistic escape\cite{topputoResonantMotion2008}。这里的“弹道”沿用航天动力学的用法，指不施加推力的自由飞行，不表示二体开普勒轨道。

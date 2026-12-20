@@ -24,10 +24,6 @@ permalink: /glossary/orbits/mildly-unstable/
 
 # 弱不稳定（Mildly Unstable）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 稳定性指数的模略大于1的周期轨道特性。这类轨道虽不严格稳定，但发散速率极慢，其不变流形需要较长时间才能离开轨道附近。地月L2点的NRHO通常呈现弱不稳定性，这使得它们在实际任务中可以较长时间维持准周期运动，同时产生的不变流形可用于轨迹设计 \cite{singhLowthrustTransfersSouthern2021,spreenTrajectoryDesignTargeting2021}。

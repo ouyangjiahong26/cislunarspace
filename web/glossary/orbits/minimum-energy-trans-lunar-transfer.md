@@ -24,11 +24,7 @@ permalink: /glossary/orbits/minimum-energy-trans-lunar-transfer/
 
 # 最小能量地月转移（Minimum Energy Trans-lunar Transfer）
 
-> 本文作者：天疆说
->
 > 术语来源：Xu 等 - 2013 - On the construction of low-energy cislunar and trans-lunar transfers based on the libration points
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

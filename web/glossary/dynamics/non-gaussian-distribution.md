@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/non-gaussian-distribution/
 
 # 非高斯分布（Non-Gaussian Distribution）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 不确定Lambert问题在大飞行时间、大不确定性条件下呈现的概率分布特征，此时线性近似方法不再适用\cite{duanAdaptivePolynomialChaos2025}。

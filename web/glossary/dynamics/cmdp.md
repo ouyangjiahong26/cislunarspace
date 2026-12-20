@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/cmdp/
 
 # 约束马尔可夫决策过程（Constrained Markov Decision Process）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 带有约束条件的马尔可夫决策过程，通过拉格朗日松弛法转化为无约束MDP求解，用于在能量约束下优化调度策略使平均设备AoI最小\cite{yuanAgeCislunarCommunication2024}。

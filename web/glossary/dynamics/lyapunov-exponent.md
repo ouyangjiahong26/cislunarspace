@@ -48,10 +48,6 @@ related:
 
 # 李雅普诺夫指数（Lyapunov Exponent）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 李雅普诺夫指数（Lyapunov exponent，亦称李雅普诺夫特征指数，Lyapunov characteristic exponent，常缩写为 LCE）衡量动力系统中相邻轨迹分离或收敛的指数速率。两条起始相距无穷小的轨迹，其间距随时间的对数每单位时间的平均增长量就是沿该方向的李雅普诺夫指数。它是长时间平均意义下的量，与某一时刻的瞬时拉伸率不同。这一定义与它的存在性条件见 Guzzo 与 Lega 2023 \cite{guzzoTheoryApplicationsFast2023}。该指数的量纲是时间倒数，工程文献常按每天或每圈给出数值。

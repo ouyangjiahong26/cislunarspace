@@ -29,10 +29,6 @@ aliases:
 
 # 双圆限制性四体问题
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 双圆限制性四体问题（Bicircular Restricted Four-Body Problem, BCR4BP）是在 [CR3BP](/glossary/dynamics/cr3bp/) 框架上叠加第四天体的摄动效应而形成的近似四体模型。以地月-太阳系统为例：地球和月球绕其公共质心作圆运动（地月 CR3BP），太阳作为一个在更大尺度上作圆运动的点质量，额外施加时变引力。航天器质量可忽略，受三个天体引力作用。

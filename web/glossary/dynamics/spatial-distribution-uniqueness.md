@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/spatial-distribution-uniqueness/
 
 # 空间分布单值性（Spatial Distribution Uniqueness）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Halo轨道族在平动点附近特定空间中，给定初始条件仅存在唯一周期轨道的特性。这种单值性源于CRTBP引力场在共线平动点附近的强非对称性，使得Halo轨道天然携带绝对位置信息，能够弥补二体轨道星座SST定轨中绝对定向缺失的问题\cite{DuLanYuanXingXianZhiXingSanTiWenTiXiaHaloRaoYueGuiDaoDeXingJianCeJuDingGui2013}。

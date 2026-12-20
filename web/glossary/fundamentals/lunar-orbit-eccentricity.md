@@ -27,10 +27,6 @@ related:
 
 # 月球轨道偏心率（Lunar Orbit Eccentricity）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义与数值
 
 月球的公转轨道近似椭圆，当前偏心率约 $e \approx 0.0549$。由此产生约 42,200 km 的地月距离变化：近地点（perigee）约 363,300 km，远地点（apogee）约 405,500 km。偏心率本身非恒定：受太阳和行星摄动影响，$e$ 在约 0.0255 至 0.0775 的范围内呈现长周期变化 \cite{valladoFundamentalsAstrodynamicsApplications2022}。

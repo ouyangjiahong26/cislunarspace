@@ -24,10 +24,6 @@ permalink: /glossary/orbits/qpo/
 
 # 准周期轨道（Quasi-Periodic Orbit, QPO）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 具有多个不可约频率的周期轨道，在准周期模型中替代三角平动点作为航天器的名义轨道 \cite{gomezDynamicsMissionDesign2001Vol4}。

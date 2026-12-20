@@ -24,11 +24,7 @@ permalink: /glossary/navigation/virtual-trajectory/
 
 # 虚拟轨迹（Virtual Trajectory）
 
-> 本文作者：天疆说
->
 > 本文来源：Liu 等 - 2025 - Multiple solutions of initial orbit determination in cislunar space
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

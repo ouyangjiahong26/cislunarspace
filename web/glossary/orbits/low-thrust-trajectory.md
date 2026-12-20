@@ -29,10 +29,6 @@ related:
 
 # 低推力轨迹（Low-Thrust Trajectory）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 使用持续小推力发动机（如电推进）的航天器轨迹 \cite{rossDynamicalSystemsThreebody2022}。

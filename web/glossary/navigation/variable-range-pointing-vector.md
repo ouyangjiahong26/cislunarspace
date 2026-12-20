@@ -38,11 +38,7 @@ related:
 
 # 可变距离指向矢量（Variable Range Pointing Vector）
 
-> 本文作者：天疆说
->
 > 术语来源：Robust Angles-Only Tracking of Cislunar Noncooperative Maneuvering Targets with Observation Gaps (Luo, Yang, Li, and Duan, 2026)
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

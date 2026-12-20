@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/cnerm/
 
 # 圆型非线性相对运动方程
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 基于CR3BP假设的相对运动非线性方程组，忽略主天体的离心率效应。在远月点附近精度较好，误差在厘米级，可满足近程交会制导需求\cite{innocentiDynamicsControlAnalysis2022}。

@@ -28,11 +28,7 @@ aliases:
 
 # B平面参数（B-Plane Parameters）
 
-> 本文作者：天疆说
->
 > 本文来源：高玉东 等 - 2006 - 地月空间飞行轨道分层搜索设计
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

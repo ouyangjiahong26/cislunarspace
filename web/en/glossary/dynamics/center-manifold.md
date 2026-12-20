@@ -27,10 +27,6 @@ related:
 
 # Center Manifold & NHIM
 
-> Author of this article: 天疆说
->
-> Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 Near an equilibrium point of a dynamical system, the eigenvalues of the linearized matrix fall into three classes by real part: negative real part (stable), positive real part (unstable), and zero real part (center). The locally invariant manifold spanned by the center eigendirections is called the center manifold. The linearized spectrum of the CR3BP collinear libration points $L_1$, $L_2$, and $L_3$ has one pair of real eigenvalues $\pm d_1$ (hyperbolic direction) and two pairs of purely imaginary eigenvalues $\pm i\omega_1$, $\pm i\omega_2$ (center directions), so locally there exists a 4-dimensional center manifold together with a 1-dimensional stable manifold and a 1-dimensional unstable manifold, see the 1967 work of Szebehely and the 2001 work of Gómez et al.\cite{szebehelyTheoryOrbitRestricted1967,gomezDynamicsMissionDesign2001f}.
@@ -55,19 +51,19 @@ The two pairs of center frequencies in the center manifold approximate the chara
 
 ## Related Concepts
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/glossary/dynamics/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/)
 
-- [Libration Point](/glossary/fundamentals/libration-point/)
+- [Libration Point](/en/glossary/fundamentals/libration-point/)
 
-- [Invariant Manifold](/glossary/dynamics/invariant-manifold/)
+- [Invariant Manifold](/en/glossary/dynamics/invariant-manifold/)
 
-- [Invariant Torus](/glossary/fundamentals/invariant-torus/)
+- [Invariant Torus](/en/glossary/fundamentals/invariant-torus/)
 
-- [KAM Theorem](/glossary/dynamics/kam-theory/)
+- [KAM Theorem](/en/glossary/dynamics/kam-theory/)
 
-- [Halo Orbit](/glossary/orbits/halo-orbit/)
+- [Halo Orbit](/en/glossary/orbits/halo-orbit/)
 
-- [Modal Decomposition](/glossary/dynamics/modal-decomposition/)
+- [Modal Decomposition](/en/glossary/dynamics/modal-decomposition/)
 
-- [Lyapunov Orbit](/glossary/orbits/lyapunov-orbit/)
-- [Space Manifold Dynamics](/glossary/dynamics/space-manifold-dynamics/)
+- [Lyapunov Orbit](/en/glossary/orbits/lyapunov-orbit/)
+- [Space Manifold Dynamics](/en/glossary/dynamics/space-manifold-dynamics/)

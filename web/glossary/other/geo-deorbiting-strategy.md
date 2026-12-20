@@ -24,10 +24,6 @@ permalink: /glossary/other/geo-deorbiting-strategy/
 
 # GEO离轨策略（GEO Deorbiting Strategy）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用低能量地月转移轨道将地球同步轨道寿命末期卫星送入月球区域永久存置的方案。总轨迹包括三段：GEO到转移轨道的小推力段、自由飞行的低能量转移段、进入月球区域直至颈部关闭的小推力段。替代传统坟墓轨道，缓解GEO空间碎片问题\cite{liangClassificationCislunarTrajectories2016}。

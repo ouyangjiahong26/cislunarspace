@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/universal-variable-algorithm/
 
 # 通用变量算法（Universal Variable Algorithm）
 
-> 本文作者：天疆说
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用Lagrange系数和Stumpff函数构造代数解的半解析方法，用于求解标准Lambert问题\cite{criscolaApplicationTheoryFunctional2024}。

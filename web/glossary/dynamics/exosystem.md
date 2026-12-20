@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/exosystem/
 
 # 外系统（Exosystem）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 非线性调节理论中描述外部信号（参考轨迹和干扰）来源的自治动力学系统\cite{elobaidApproximateTransverseFeedback2022}。在地月L2点Halo轨道保持中，外系统由两个频率的正弦振荡器组成，分别对应面内和面外运动的自然频率，动态生成准Halo轨道参考轨迹和偏心率周期扰动\cite{digiamberardinoHaloOrbitsSpacecraft1996}。

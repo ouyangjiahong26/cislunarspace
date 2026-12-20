@@ -27,10 +27,6 @@ related:
 
 # 月球段星座（Lunar Segment Constellation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 月球全球导航与通信星座中覆盖月面的部分。该段部署在L1和L2稳定Halo轨道上，卫星经优化分布后使月面任意位置至少可见四颗星，[几何精度因子（GDOP）](/glossary/navigation/dilution-of-precision/)不超过25。论文设计的20星方案可对约98%月面用户提供连续定位服务 \cite{contiDesignHaloOrbit2025}。

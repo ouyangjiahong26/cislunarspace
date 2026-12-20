@@ -12,12 +12,6 @@ lastUpdated: 2026-10-01
 permalink: /en/cislunar-orbits/nrho/stability-maintenance/
 ---
 
-> Article author: 天疆说
->
-> Article edit source: [CislunarSpace](https://cislunarspace.cn)
->
-> Source: <https://cislunarspace.cn>
-
 # NRHO Stability and Stationkeeping
 
 ## Initial Condition Sensitivity and Divergence Timescale

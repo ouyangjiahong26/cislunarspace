@@ -22,10 +22,6 @@ twitter:
   image: /logo.png
 ---
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 # 韩国航空宇宙研究院
 
 韩国航空宇宙研究院，英文全称 Korea Aerospace Research Institute，简称 KARI，是韩国的国家航空航天研究机构，1989 年成立于大田，承担韩国运载火箭、应用卫星与深空探测工程的总体研制。在月球与地月空间方向，该机构以自主主导研制的首个月球轨道器 Danuri 打开探月局面，并由此规划后续月面着陆与载人探测路线，是韩国月球活动的组织核心。

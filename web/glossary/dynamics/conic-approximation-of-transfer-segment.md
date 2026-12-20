@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/conic-approximation-of-transfer-segment/
 
 # 圆锥曲线近似拼接段（Conic Approximation of Transfer Segment）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在三体模型中计算近地停泊轨道与不变流形之间的拼接段时，先用二体模型下的圆锥曲线进行近似，通过经典轨道要素直接推导所需速度增量，避免在三体模型下的迭代求解，之后再用三体模型修正的计算策略\cite{PanXunPingDongDianShuangMaiChongZhuanYiGuiDaoDeKuaiSuJiSuanFangFa2017}。

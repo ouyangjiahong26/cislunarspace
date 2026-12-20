@@ -24,10 +24,6 @@ permalink: /glossary/orbits/ssdc/
 
 # 单次打靶微分修正器（Single-shooting Differential Corrector）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 通过调整初始速度使轨迹在指定平面内垂直相交来生成周期轨道的打靶法，常用于在全星历模型中生成准周期DRO轨道 \cite{wangJointNavigationPerformance2019}。

@@ -7,10 +7,6 @@ keywords: 切比雪夫多项式, Chebyshev polynomial, 正交多项式, JPL星�
 
 # 切比雪夫多项式（Chebyshev Polynomial）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 第一类切比雪夫多项式 $T_n(x)$ 在 $x \in [-1, 1]$ 上由递推定义（Abramowitz and Stegun 1964, Ch. 22）：

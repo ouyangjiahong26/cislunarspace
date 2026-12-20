@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/collinear-singularity/
 
 # Collinear Singularity
 
-> Author: 天疆说
->
-> Site: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 An ill-conditioned phenomenon in Lambert's problem: when the initial and final position vectors are collinear, the velocity vector is indeterminate and the plane of motion cannot be determined\cite{schumacherUncertainLambertProblem2015}.
@@ -38,7 +34,7 @@ In orbit transfer design, Lambert's problem is the core mathematical tool for so
 
 ## Related Concepts
 
-- [Lambert Orbit Maneuver](/glossary/fundamentals/lamberts-problem/)
+- [Lambert Orbit Maneuver](/en/glossary/fundamentals/lamberts-problem/)
 - Orbital Transfer
 - Two-Impulse Rendezvous Maneuver
 - Co-Orbital Rendezvous

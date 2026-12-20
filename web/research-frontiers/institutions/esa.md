@@ -22,10 +22,6 @@ twitter:
   image: /logo.png
 ---
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 # ESA
 
 ESA 是欧洲多国联合的航天机构，以 Moon Village 构想凝聚欧洲月球活动的长期愿景，并推进 Moonlight 月球通信导航星座构想落地，深空测量与无线电科学能力是支撑上述蓝图的底座。

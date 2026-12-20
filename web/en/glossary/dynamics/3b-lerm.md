@@ -44,10 +44,6 @@ related:
 
 # Three-Body Linear Relative Equations of Motion (3B-LERM)
 
-> Author of this article: 天疆说
->
-> Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 The Three-Body Linear Relative Equations of Motion (3B-LERM) are a linear time-varying model describing the motion of a chaser spacecraft relative to a target spacecraft in the restricted three-body problem. Khoury and Howell establish a local vertical local horizontal (LVLH) coordinate frame with the target spacecraft as the origin, and make a first-order Taylor expansion of the gravitational acceleration in the three-body relative motion equations at the target position, obtaining linear differential equations satisfied by the relative position and relative velocity\cite{khouryOrbitalRendezvousSpacecraft2021}.
@@ -81,7 +77,7 @@ where $A_{\rho\rho}(\tau)=-(\dot{\Omega}_{L/I}+\Omega_{L/I}^2)+G(\tau)$ collects
 
 In the restricted three-body problem, the relative motion equations that retain all nonlinearities of the gravitational terms of both primaries are denoted 3B-NLERM. Khoury and Howell wrote 3B-ENLERM under the assumption of elliptic primary motion, and then made a first-order linearization of the gravitational acceleration at the target position to obtain 3B-LERM\cite{khouryOrbitalRendezvousSpacecraft2021}. Therefore, 3B-LERM is a local linear approximation, not the complete nonlinear relative dynamics, and cannot replace 3B-NLERM or 3B-ENLERM when the relative separation is large.
 
-The specific form of 3B-LERM depends on the motion model of the two primaries. Under the circular restricted three-body problem (CR3BP) assumption, the corresponding linearized form is the circular linearized equations of relative motion (CLERM). Under the elliptic restricted three-body problem (ER3BP) assumption, the corresponding form is the elliptic linearized equations of relative motion (ELERM). 3B-LERM is the unified term covering these two primary-body motion assumptions, and CLERM and ELERM are its two more specific models. Related entries in this repository introduce these concepts from the perspectives of synodic-frame variational equations and reference-orbit linearization; see [Relative Motion](/glossary/dynamics/relative-motion/), [Elliptic Linearized Equations of Relative Motion (ELERM)](/glossary/dynamics/elliptic-linearized-equations-of-relative-motion/), [Circular Restricted Three-Body Problem (CR3BP)](/glossary/dynamics/cr3bp/), and [Elliptic Restricted Three-Body Problem (ER3BP)](/glossary/dynamics/er3bp/).
+The specific form of 3B-LERM depends on the motion model of the two primaries. Under the circular restricted three-body problem (CR3BP) assumption, the corresponding linearized form is the circular linearized equations of relative motion (CLERM). Under the elliptic restricted three-body problem (ER3BP) assumption, the corresponding form is the elliptic linearized equations of relative motion (ELERM). 3B-LERM is the unified term covering these two primary-body motion assumptions, and CLERM and ELERM are its two more specific models. Related entries in this repository introduce these concepts from the perspectives of synodic-frame variational equations and reference-orbit linearization; see [Relative Motion](/en/glossary/dynamics/relative-motion/), [Elliptic Linearized Equations of Relative Motion (ELERM)](/en/glossary/dynamics/elliptic-linearized-equations-of-relative-motion/), [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/), and [Elliptic Restricted Three-Body Problem (ER3BP)](/en/glossary/dynamics/er3bp/).
 
 Compared with two-body relative motion models, 3B-LERM retains the gravitational terms and their gradients of both the Earth and the Moon, so it can describe third-body-dominated relative dynamics near libration-point orbits and near-rectilinear halo orbits. The two-body Hill-Clohessy-Wiltshire equations and two-body LERM neglect third-body gravity and cannot directly replace 3B-LERM in cislunar space\cite{khouryOrbitalRendezvousSpacecraft2021}. The [Circular Nonlinear Equations of Relative Motion (CNERM)](/en/glossary/dynamics/cnerm/) retains the complete nonlinear gravitational terms under CR3BP and can be used for accuracy comparison with 3B-LERM in short-range rendezvous.
 
@@ -93,13 +89,13 @@ The accuracy of 3B-LERM depends on the ratio of the relative separation to the d
 
 ## Related Concepts
 
-- [Relative Motion](/glossary/dynamics/relative-motion/)
-- [Elliptic Linearized Equations of Relative Motion (ELERM)](/glossary/dynamics/elliptic-linearized-equations-of-relative-motion/)
-- [Circular Restricted Three-Body Problem (CR3BP)](/glossary/dynamics/cr3bp/)
-- [Elliptic Restricted Three-Body Problem (ER3BP)](/glossary/dynamics/er3bp/)
+- [Relative Motion](/en/glossary/dynamics/relative-motion/)
+- [Elliptic Linearized Equations of Relative Motion (ELERM)](/en/glossary/dynamics/elliptic-linearized-equations-of-relative-motion/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/)
+- [Elliptic Restricted Three-Body Problem (ER3BP)](/en/glossary/dynamics/er3bp/)
 - [Circular Nonlinear Equations of Relative Motion (CNERM)](/en/glossary/dynamics/cnerm/)
-- [Spacecraft Local Orbital Coordinate Frames (RSW / LVLH / VNC / Hill / Euler-Hill Frame)](/glossary/dynamics/orbital-coordinate-frames/)
-- [State Transition Matrix](/glossary/fundamentals/stm/)
+- [Spacecraft Local Orbital Coordinate Frames (RSW / LVLH / VNC / Hill / Euler-Hill Frame)](/en/glossary/dynamics/orbital-coordinate-frames/)
+- [State Transition Matrix](/en/glossary/fundamentals/stm/)
 
 ## References
 

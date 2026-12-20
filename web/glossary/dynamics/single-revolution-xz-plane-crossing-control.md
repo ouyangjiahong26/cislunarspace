@@ -24,11 +24,7 @@ permalink: /glossary/dynamics/single-revolution-xz-plane-crossing-control/
 
 # 单圈xz平面穿越控制
 
-> 本文作者：天疆说
->
 > 本文来源：梁伟光 等, 2017, 深空探测学报, 4(2): 166-170
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

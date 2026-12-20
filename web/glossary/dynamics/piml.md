@@ -38,10 +38,6 @@ related:
 
 # 物理信息机器学习（Physics-Informed Machine Learning）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 物理信息机器学习（physics-informed machine learning，PIML）是把物理知识嵌入机器学习模型的训练与推断，使学习结果满足已知物理规律的一类方法总称。嵌入的物理知识可以是控制方程、守恒律、对称性、边界条件或问题特有的先验约束。与纯数据驱动学习相比，PIML 在观测数据稀疏、噪声强或需要外推的场合，用物理约束补充数据信息，得到不违反基本规律的学习器。更宽的伞词是科学机器学习（scientific machine learning），PIML 是其核心组成部分\cite{karniadakisPhysicsinformedMachineLearning2021}。

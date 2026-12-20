@@ -32,10 +32,6 @@ related:
 
 # 异宿轨道转移
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在动力系统理论中，异宿轨道（heteroclinic orbit）是连接两个不同不变集（平衡点或周期轨道）的轨道。若起点与终点为同一不变集，则称为同宿轨道（homoclinic orbit）。在 CR3BP 中，它们常表现为不同平动点周期轨道之间稳定流形与不稳定流形的几何交线\cite{koonGenesisTrajectoryHeteroclinic1999,gomezInvariantmanifoldsSpatial3body2001}。

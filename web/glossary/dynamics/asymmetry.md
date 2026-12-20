@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/asymmetry/
 
 # 非对称度（Asymmetry）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 引力非对称性的量化指标，定义为第三体摄动加速度大小与所有加速度大小之和的比值，取值范围0到1，值越大表示引力非对称性越强\cite{HuangYongDiYueKongJianTanCeQiXingJianCeJuZiZhuDingGui2023a}。

@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/characteristic-parameter/
 
 # Characteristic Parameter
 
-> Author: 天疆说
->
-> Website: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 Six parameters [q₁, p₁, I₂, θ₂, I₃, θ₃] describing the characteristics of collinear libration-point orbits, where q₁ and p₁ characterize hyperbolic invariant manifold motion, I₂ and θ₂ characterize center manifold motion in the XY plane, and I₃ and θ₃ characterize center manifold motion in the Z direction.

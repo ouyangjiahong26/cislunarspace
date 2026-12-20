@@ -22,10 +22,6 @@ twitter:
   image: /logo.png
 ---
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 # 引言
 
 地月空间环境 Cislunar Space Environment 特指地球与月球之间的三维空间区域，这一过渡带不仅连接着人类的家园与地外天体，更构成了未来深空探索的关键门户。作为地球磁层、太阳风、行星际介质与月球表面相互作用的复杂交汇区，地月空间呈现出独特的物理特性、动力学行为和辐射环境特征。

@@ -24,10 +24,6 @@ permalink: /glossary/orbits/butterfly-orbit/
 
 # 蝴蝶轨道（Butterfly Orbit）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 蝴蝶轨道是平动点轨道中的一类三维周期轨道族，又称 P2HO1 族：它从 L2 晕轨道族的 NRHO 区段经倍周期分岔产生 \cite{grebowMultibodyOrbitArchitectures2008,zimovan-spreenDynamicalStructuresNearby2022}。轨道投影呈 8 字形，两瓣分处月球的 L1 侧与 L2 侧，即环绕月球、跨过其两侧，而不是连接 L1 与 L2 两个平动点 \cite{zimovan-spreenDynamicalStructuresNearby2022}。名称即来自这一蝴蝶/8 字形态 \cite{grebowMultibodyOrbitArchitectures2008}。

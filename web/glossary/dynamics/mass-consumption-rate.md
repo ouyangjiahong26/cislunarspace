@@ -27,10 +27,6 @@ related:
 
 # 质量消耗率（Mass Consumption Rate）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 燃料最优控制模型中描述推进剂质量随时间消耗速率的常数参数 α，出现在质量变化方程 dm/dt = -α||T|| 中。α 由发动机比冲决定，直接联系推力幅值与燃料消耗速度\cite{You2022}。

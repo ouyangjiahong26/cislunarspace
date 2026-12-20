@@ -27,10 +27,6 @@ related:
 
 # 低推力轨道转移（Low-thrust Orbit Transfer）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用连续小推力发动机实现的轨道机动，与化学脉冲推力相比所需推进剂更少但飞行时间更长 \cite{pozziOptimalLowthrustOrbit2025}。

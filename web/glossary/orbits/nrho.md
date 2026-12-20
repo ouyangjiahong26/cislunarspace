@@ -53,10 +53,6 @@ related:
 
 # 近直线晕轨道（Near-Rectilinear Halo Orbit, NRHO）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 NRHO 是以稳定性界定的晕轨道族子集：晕轨道族中稳定或近稳定（有界线性和近线性稳定）的区段 \cite{spreenTrajectoryDesignTargeting2021,gaoLowthrustStationkeepingControl2023}。具体地，L2 NRHO 取晕轨道族上第一次与第三次稳定性变化之间的成员，对应近月点半径约 1832~17390 km。L1 NRHO 取第一次与第四次稳定性变化之间，近月点半径约 900~19000 km、周期 8~10 天 \cite{spreenTrajectoryDesignTargeting2021,JinShouCongJiYuNRHODeYueQiuQuanQiuDingWeiXiTongXingZuoYanJiu2025}。

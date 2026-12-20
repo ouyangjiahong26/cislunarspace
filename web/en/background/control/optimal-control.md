@@ -14,10 +14,6 @@ wechatShare:
 
 # Optimal Control Theory
 
-> Author of this article: 天疆说
->
-> Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 Optimal control theory (Optimal Control) is an important branch of modern control theory. It studies how to choose a control law for a given dynamical system so that a prescribed performance index reaches an extremum (minimum or maximum). In space missions, the performance index is usually fuel consumption, time, energy, and so on.

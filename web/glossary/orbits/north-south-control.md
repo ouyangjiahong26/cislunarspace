@@ -27,10 +27,6 @@ related:
 
 # 南北控制（North-South Control）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 卫星定点保持中的纬度方向控制策略。通过在轨道面法向施加小推力修正轨道倾角，从而控制航天器相对轨道面的法向漂移。文中三角平动点保持的法向推力取为4×10⁻⁹(i_Moon - i) \cite{LiuLinDiYueXiZhongTanCeQiDingDianZaiSanJiaoPingDongDianFuJinDeWeiZhiPiaoYiJiQiKongZhiWenTi2008}。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/minimum-euclidean-norm/
 
 # 最小欧氏范数（Minimum Euclidean Norm）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 微分校正中确定迭代步长的数学方法。当自由变量多于约束变量（欠约束系统）时，用伪逆矩阵求范数最小的修正量，使每步修正幅度最小，保证迭代收敛的稳定性\cite{LiXingMingDiYueZhouQiGuiDaoDuiDiYueL1YuL2FuJinHaloGuiDaoDeKeJianXingFenXi2024}。

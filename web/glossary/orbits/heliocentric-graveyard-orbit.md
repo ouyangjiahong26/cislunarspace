@@ -24,10 +24,6 @@ permalink: /glossary/orbits/heliocentric-graveyard-orbit/
 
 # 日心坟墓轨道（Heliocentric Graveyard Orbit）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 平动点任务末期的一种处置方式：将航天器机动进入远离地球的日心轨道，使其在数百年内不会返回地球附近，从而消除对地球卫星安全和地面人员的威胁 \cite{bolisComparativeAssessmentHeliocentric2026,DisposalStrategiesSpacecraft2014}。ESA的Herschel探测器于2013年5月以此方式完成末期处置，设计结果表明至少300年不会返回。

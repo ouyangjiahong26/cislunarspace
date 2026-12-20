@@ -12,12 +12,6 @@ lastUpdated: 2026-10-01
 permalink: /en/cislunar-orbits/transfer/launch-windows/
 ---
 
-> Article author: 天疆说
->
-> Article edit source: [CislunarSpace](https://cislunarspace.cn)
->
-> Source: <https://cislunarspace.cn>
-
 # Launch Window Analysis
 
 ## Launch Window Formation Mechanism

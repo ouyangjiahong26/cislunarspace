@@ -24,11 +24,7 @@ permalink: /glossary/navigation/normal-matrix/
 
 # 法矩阵（Normal Matrix）
 
-> 本文作者：天疆说
->
 > 术语来源：测绘学报, 2013, 42(2): 184-190
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

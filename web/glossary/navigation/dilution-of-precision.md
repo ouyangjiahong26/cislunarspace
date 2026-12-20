@@ -58,10 +58,6 @@ related:
 
 # 精度衰减因子（Dilution of Precision, DOP）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 精度衰减因子（Dilution of Precision, DOP）是卫星导航定位中衡量观测卫星空间几何构型对定位误差放大程度的无量纲因子。伪距观测在用户位置处线性化后写成

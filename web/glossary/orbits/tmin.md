@@ -24,10 +24,6 @@ permalink: /glossary/orbits/tmin/
 
 # 最小推力轨道（Minimum-Thrust Trajectory）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 给定角距离和边界条件下，使推力值最小化的轨道。用于验证解的存在性并修正地心和月心段的角距离分配 \cite{yoonMinimumfuelLowthrustTrajectories2023}。

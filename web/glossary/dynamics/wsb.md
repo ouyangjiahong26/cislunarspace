@@ -29,10 +29,6 @@ related:
 
 # 弱稳定性与弱稳定边界（Weak Stability Boundary, WSB）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 弱稳定边界（Weak Stability Boundary, WSB）是 Belbruno & Miller\cite{belbrunoSunperturbedEarthtomoonTransfers1993}提出的概念：在地-月-日四体引力环境下，每个中心天体周围存在一个模糊的过渡边界，航天器位于该边界附近时其稳定绕飞运动（cycling）会突然衰减，绕行几圈后脱离中心天体。WSB 位于引力扰动的平衡区：在此区域，中心天体的引力、其他天体的扰动（对月球而言是地球和太阳）以及航天器的运动方向三者相互作用，使轨迹变得高度敏感：微小的速度改变就能产生巨大的轨道差异。

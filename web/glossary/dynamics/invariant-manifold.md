@@ -33,10 +33,6 @@ related:
 
 # 不变流形
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在动力系统理论中，不变流形（invariant manifold）是在系统流作用下保持不变的集合：若某时刻状态位于该集合上，则过去与未来所有时刻的状态仍位于其上\cite{koonGenesisTrajectoryHeteroclinic1999}，另见 Gómez 等 2001\cite{gomezInvariantmanifoldsSpatial3body2001}。对圆型限制性三体问题（CR3BP），最常用的不变流形是平动点周期轨道（如 Halo、Lyapunov 轨道）的稳定流形 $W^s$ 与不稳定流形 $W^u$。

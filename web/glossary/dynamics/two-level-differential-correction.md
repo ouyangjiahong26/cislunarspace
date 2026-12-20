@@ -45,10 +45,6 @@ related:
 
 # 两级微分修正（Two-Level Differential Correction）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 两级微分修正是求解拟周期轨道、并把简化模型解过渡到星历等高保真模型的分层修正方法。它把长轨迹在拼接点处切分为若干子弧，先固定拼接点位置，修正各段初速度与到达时间，使相邻子弧位置连续，再调整拼接点位置与各段飞行时间，使拼接点两侧速度连续。两层交替迭代，直到轨迹在目标模型中闭合\cite{howell1987numerical,chenCalculatingQuasiperiodicDistant2024}。

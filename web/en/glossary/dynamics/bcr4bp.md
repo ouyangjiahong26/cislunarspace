@@ -29,13 +29,9 @@ aliases:
 
 # Bicircular Restricted Four-Body Problem
 
-> Author of this article: 天疆说
->
-> Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
-The Bicircular Restricted Four-Body Problem (BCR4BP) is an approximate four-body model formed by superimposing the perturbation of a fourth body onto the [CR3BP](/glossary/dynamics/cr3bp/) framework. Taking the Earth-Moon-Sun system as an example: the Earth and Moon move in circles about their common barycenter (the Earth-Moon CR3BP), while the Sun is treated as a point mass moving in a circle on a larger scale, exerting an additional time-varying gravitational attraction. The spacecraft mass is negligible and is acted on by the gravity of the three bodies.
+The Bicircular Restricted Four-Body Problem (BCR4BP) is an approximate four-body model formed by superimposing the perturbation of a fourth body onto the [CR3BP](/en/glossary/dynamics/cr3bp/) framework. Taking the Earth-Moon-Sun system as an example: the Earth and Moon move in circles about their common barycenter (the Earth-Moon CR3BP), while the Sun is treated as a point mass moving in a circle on a larger scale, exerting an additional time-varying gravitational attraction. The spacecraft mass is negligible and is acted on by the gravity of the three bodies.
 
 BCR4BP is approximate because its two circular-motion assumptions are not strictly self-consistent physically: if the Earth, Moon, and Sun strictly obeyed Newton's law of universal gravitation and the circular-orbit assumption, they could not simultaneously satisfy the equations of motion. Nevertheless, the model achieves satisfactory accuracy in orbit-design practice because it captures the time-varying perturbation that solar gravity exerts on Earth-Moon flight segments without the high computational cost of a full ephemeris integration.
 
@@ -90,14 +86,14 @@ BCR4BP fills an important gap between CR3BP and full-ephemeris models in cisluna
 
 ## Related Concepts
 
-- [CR3BP](/glossary/dynamics/cr3bp/)
+- [CR3BP](/en/glossary/dynamics/cr3bp/)
 
-- [ER3BP](/glossary/dynamics/er3bp/)
+- [ER3BP](/en/glossary/dynamics/er3bp/)
 
-- [Libration Point](/glossary/dynamics/libration-point/)
+- [Libration Point](/en/glossary/dynamics/libration-point/)
 
-- [Invariant Manifold](/glossary/dynamics/invariant-manifold/)
+- [Invariant Manifold](/en/glossary/dynamics/invariant-manifold/)
 
-- [Weak Stability Boundary](/glossary/dynamics/wsb/)
+- [Weak Stability Boundary](/en/glossary/dynamics/wsb/)
 
 - [Ballistic Capture](/en/glossary/dynamics/ballistic-capture/)

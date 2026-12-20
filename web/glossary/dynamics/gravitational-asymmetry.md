@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/gravitational-asymmetry/
 
 # 引力非对称性（Gravitational Asymmetry）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 探测器所处位置的第三体摄动加速度与所有加速度之和的比值。是决定星间测距能否实现自主定轨的关键因素\cite{HuangYongDiYueKongJianTanCeQiXingJianCeJuZiZhuDingGui2023a}。

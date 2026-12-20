@@ -14,10 +14,6 @@ permalink: /en/glossary/dynamics/an-iterative-method-that-maps-terminal-constrai
 
 # Differential Correction Algorithm
 
-> Author of this article: 天疆说
->
-> Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 The differential correction algorithm is a numerical iterative solution algorithm based on first-order Taylor expansion and the state transition matrix (STM) that linearly maps residuals of terminal target states or geometric constraints into corrections of the initial free variables (such as initial velocity, initial position, or epoch time).
@@ -34,7 +30,7 @@ The method has second-order local convergence and high computational efficiency,
 
 ## Related Concepts
 
-- [Differential Correction](/glossary/dynamics/differential-correction/)
-- [State Transition Matrix](/glossary/dynamics/state-jacobian-matrix/)
-- [Invariant Manifold](/glossary/dynamics/invariant-manifold/)
-- [Halo Orbit](/glossary/orbits/halo-orbit/)
+- [Differential Correction](/en/glossary/dynamics/differential-correction/)
+- [State Transition Matrix](/en/glossary/dynamics/state-jacobian-matrix/)
+- [Invariant Manifold](/en/glossary/dynamics/invariant-manifold/)
+- [Halo Orbit](/en/glossary/orbits/halo-orbit/)

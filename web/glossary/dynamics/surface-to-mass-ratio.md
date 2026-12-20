@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/surface-to-mass-ratio/
 
 # 面质比（Surface-to-Mass Ratio）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 碎片或航天器的截面积与其质量之比，单位通常为平方米每千克。面质比决定物体受非引力摄动（如太阳光压、大气阻力）影响的敏感程度。在解体模型中，碎片的面质比具有不确定性，是影响碎片云长期演化行为的关键参数之一。面质比越大，摄动影响越显著，轨道演化越快\cite{wangDebrisCloudEvolution2025}。

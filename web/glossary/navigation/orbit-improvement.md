@@ -45,10 +45,6 @@ related:
 
 # 轨道改进（Orbit Improvement）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨道改进（Orbit Improvement）是在初轨或先验轨道的基础上，联合一批跟踪观测与动力学模型，估计并迭代修正轨道参数，使观测残差在加权最小二乘意义下最小的定轨过程\cite{escobalMethodsOrbitDetermination1965,valladoFundamentalsAstrodynamicsApplications2022}。

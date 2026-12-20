@@ -33,10 +33,6 @@ related:
 
 # 序列凸规划（Sequential Convex Programming, SCP）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 序列凸规划（sequential convex programming, SCP，又称 successive convexification、SCvx）是 [直接法](/glossary/dynamics/direct-methods/) 中针对非凸最优控制问题的一类方法：在参考轨迹 $\mathbf{x}^{*}(t)$ 处对非线性动力学做一阶 Taylor 展开，配合信赖域约束、对非凸控制约束做无损凸化，把原问题转换为一系列二阶锥规划（SOCP）子问题。每次迭代用 SOCP 解更新参考轨迹，直到 $\|\mathbf{x}^{(n)}-\mathbf{x}^{(n-1)}\|$ 收敛，相关框架见 Acikmese 和 Ploen 2007 与 Szmuk 等 2017\cite{wangMinimumfuelLowthrustTransfers2018}。

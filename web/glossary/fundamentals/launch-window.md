@@ -41,10 +41,6 @@ related:
 
 # 发射窗口（Launch Window）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 发射窗口（launch window）是允许发射且满足任务约束的连续日期集合。约束来自两方面。一是相位几何，包括太阳相位角、近月借力段的几何、目标航天器相位角。二是工程约束，包括光照、测控可见性、能源。运载与转移方案允许的出发条件也归入这一类，它决定哪些日期在工程上可以发射。DRO 交会任务里，窗口就是可以发射的连续若干天，Murakami 与 Yamanaka 的原句是 “Here, the term 'launch window' is used to refer to these continuous days.” \cite{murakamiTrajectoryDesignRendezvous2015}。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/ps-section/
 
 # PS截面（PS Section）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 日-地+月会合坐标系下x=1-μs的Poincaré截面，用于拼接LL2 Lyapunov轨道与EL1（或EL2）Lyapunov轨道的不变流形，是构造弱稳定边界转移的关键工具\cite{XuMingDiYueDiNengZhuanYiDeFaShengTiaoJianJiGuiJiGouZao2010}。

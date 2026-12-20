@@ -24,10 +24,6 @@ permalink: /glossary/orbits/hybrid-multi-conic-method/
 
 # 混合多圆锥曲线方法（Hybrid Multi-Conic Method）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种分段拼接多段圆锥曲线来近似复杂多体轨道的快速轨道生成方法。论文将其与伪近月点参数结合，在地月转移轨道设计中通过分段拼接与迭代修正，在满足出发、飞越、再入等多重约束下快速生成高精度的自由返回转移轨道初始方案，计算效率远高于全数值打靶 \cite{ChangXiaoKuanJiYuShenJingWangLuoDeDiYueZhuanYiZhongTuXiuZhengMaiChongKuaiSuGuJiFangFa2026a}。

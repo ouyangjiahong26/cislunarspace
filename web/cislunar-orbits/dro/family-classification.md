@@ -12,12 +12,6 @@ lastUpdated: 2026-10-01
 permalink: /cislunar-orbits/dro/family-classification/
 ---
 
-> 本文作者：天疆说
->
-> 本文编辑来源：[CislunarSpace](https://cislunarspace.cn)
->
-> 来源：<https://cislunarspace.cn>
-
 # DRO 轨道族分类
 
 ## 围绕月球的单一逆行族

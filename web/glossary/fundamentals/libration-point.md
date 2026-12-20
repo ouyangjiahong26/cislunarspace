@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/libration-point/
 
 # 天平动点（Libration Point）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 限制性三体问题中，两个大天体引力与旋转坐标系离心力恰好平衡的五个点。L1、L2、L3 位于两天体连线上（共线型），L4、L5 构成等边三角形（三角型）。L1 点附近的流形管是低能地月转移的关键通道 \cite{oshimaGlobalSearchLowthrust2017}。

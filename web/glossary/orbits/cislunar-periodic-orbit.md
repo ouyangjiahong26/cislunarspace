@@ -24,10 +24,6 @@ permalink: /glossary/orbits/cislunar-periodic-orbit/
 
 # 地月周期轨道（Cislunar Periodic Orbit）
 
-> 本文作者：天疆说
->
-> 本文来源：[地月空间入门指南](https://cislunarspace.cn)
-
 ## 定义
 
 地月三体系统中的一类特殊共振轨道，位于地月质心旋转坐标系X-Y平面内，关于X-Z平面对称。该轨道绕多个平动点或天体做周期运动，可重复回访地月系统中的关键区域，适合用于空间观测 \cite{LiXingMingDiYueZhouQiGuiDaoDuiDiYueL1YuL2FuJinHaloGuiDaoDeKeJianXingFenXi2024}。

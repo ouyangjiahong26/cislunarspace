@@ -40,10 +40,6 @@ related:
 
 # 平面圆形限制性三体问题（PCR3BP）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 平面圆形限制性三体问题（Planar Circular Restricted Three-Body Problem，PCR3BP）是[圆形限制性三体问题](/glossary/dynamics/cr3bp/)的平面特例：两天体绕公共质心作圆运动，航天器质量可忽略，且始终在两天体的轨道面内运动。取会合坐标系的 $xOy$ 平面与轨道面重合，约束写为 $z = \dot z = 0$\cite{szebehelyTheoryOrbitRestricted1967}。

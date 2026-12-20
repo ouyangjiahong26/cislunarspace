@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/hamiltonian-normal-form/
 
 # 辛结构与哈密顿正规形
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 辛矩阵与辛变换
 
 在标准相空间 $\mathbb{R}^{2n}$，坐标 $\mathbf{z}=(\mathbf{q},\mathbf{p})$，定义块矩阵 $J=\begin{pmatrix}0&I\\-I&0\end{pmatrix}$。实方阵 $M$ 满足 $M^{\!\top}JM=J$ 则为辛矩阵，所有这样的矩阵构成辛群 $Sp(2n,\mathbb{R})$。辛矩阵行列式为 1，特征值在 $\lambda\mapsto\bar\lambda$、$\lambda\mapsto 1/\lambda$ 下对称\cite{meyerIntroductionHamiltonianDynamical2017}，见该书第 2.4 节。光滑变量替换 $\mathbf{z}=\mathbf{Z}(\boldsymbol{\zeta})$ 若其 Jacobi 处处辛，则为辛变换（正则变换）。它保持 Hamilton 方程的形式不变。

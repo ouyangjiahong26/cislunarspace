@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/maneuvering-flyby/
 
 # 机动飞掠（Maneuvering flyby）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 DRO编队中绕飞航天器通过频繁的脉冲轨道机动快速飞掠目标航天器的相对运动模式。机动脉冲使相对速度存在突变，对定轨收敛速度要求较高。

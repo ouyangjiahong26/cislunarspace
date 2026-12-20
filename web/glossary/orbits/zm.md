@@ -24,10 +24,6 @@ permalink: /glossary/orbits/zm/
 
 # z方向运动振幅（z-direction Motion Amplitude）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 三维DRO在垂直于地月轨道面（z轴）方向上运动位置分量的最大值 \cite{zhouDesignCircumlunarGlobal2024}。振幅越大，DRO对月球高纬度地区的可见仰角越大，星座对极区的覆盖能力越强。

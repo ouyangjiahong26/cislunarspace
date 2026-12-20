@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/vertical-lyapunov-orbit/
 
 # 垂直Lyapunov轨道族（Vertical Lyapunov Orbit）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 共线平动点线性化方程的竖直中心解产生的周期轨道族，其频率与面内、面外两个中心频率均相关\cite{alessiLeavingMoonMeans2009}。

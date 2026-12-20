@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/precession-nutation-matrix/
 
 # 岁差章动矩阵（Precession-Nutation Matrix）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 描述地球自转轴因岁差和章动导致的方向变化的旋转矩阵 M(t)，用于地心天球坐标系与地固坐标系之间的转换。在计算地球 J₂ 项摄动时，该矩阵是坐标转换的关键环节。在力模型简化中，由于地球 J₂ 项摄动较小，可忽略此矩阵以节省计算时间 \cite{DengHuiDiYueXiGongXianPingDongDianTanCeQiDeXingShangGuiDaoYuBaoWenTi2017}。

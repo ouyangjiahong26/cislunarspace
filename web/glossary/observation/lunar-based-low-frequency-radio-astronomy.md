@@ -35,10 +35,6 @@ related:
 
 # 月基低频射电天文观测（Lunar-Based Low-Frequency Radio Astronomy）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 月基低频射电天文观测是在月球表面或月球轨道部署低频射电接收设备，观测地球电离层截止频率以下的宇宙射电辐射的观测方式。地面射电天文受电离层阻挡，15 MHz 以下的射电波无法穿透电离层到达地面，这一段频谱只能从空间观测，月基是其中的一种平台\cite{macdowallSolarImagingRadio2005}。接收设备放在月球背面时，月球本体屏蔽地球方向的人工无线电干扰，为低频观测提供接近无干扰的环境\cite{LongJiangYiHao2026}。

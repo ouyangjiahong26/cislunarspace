@@ -24,10 +24,6 @@ permalink: /glossary/observation/gravitational-delay/
 
 # 引力时延（Gravitational Delay）
 
-> 本文作者：天疆说
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 信号在引力场中传播时因引力势差异而产生的时间延迟，是星间测距模型改正项之一 \cite{HuangYongDiYueKongJianTanCeQiXingJianCeJuZiZhuDingGui2023a}。

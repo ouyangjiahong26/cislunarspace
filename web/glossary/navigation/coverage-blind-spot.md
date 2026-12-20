@@ -24,10 +24,6 @@ permalink: /glossary/navigation/coverage-blind-spot/
 
 # 覆盖盲区（Coverage Blind Spot）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 导航星座无法为用户提供有效信号覆盖的空间区域。在地月空间中，GNSS信号从地球向月球方向传播时面临严重衰减，导致月球背面和地月转移轨道部分区域成为覆盖盲区。这是驱动地月空间独立导航星座建设的核心问题之一，平动点轨道卫星和共振轨道卫星是填补盲区的主要手段\cite{ChenXiaoDiYueKongJianDaoHangXingZuoSheJiJiaGouTeZhengZhiBiaoGouJianYuJiShuYanJin2025}。

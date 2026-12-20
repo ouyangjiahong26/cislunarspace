@@ -24,10 +24,6 @@ permalink: /glossary/orbits/lambert-patching-method/
 
 # Lambert 拼接法（Lambert patching method）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将 Lambert 转移段与主拉伸方向的逆向积分轨迹拼接，构成低能转移的混合策略。拼接点处施加脉冲完成两段轨迹的衔接，可通过调节两段时长的占比来平衡转移时间与燃料消耗 \cite{PengLeiJiYuSanTiWenTiDeDiYueKongJianZhongZhuanZhanGuiDaoSheJi2024}。

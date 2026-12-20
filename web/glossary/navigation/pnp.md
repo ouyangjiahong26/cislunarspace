@@ -38,10 +38,6 @@ related:
 
 # 透视 n 点位姿求解（Perspective-n-Point, PnP）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 透视 n 点（Perspective-n-Point, PnP）位姿求解是由 n 组 2D 图像点与已知 3D 物体点的对应关系求解相机位姿的问题：目标航天器表面预先选定若干 3D 位置点，视觉算法回归这些点在图像中的 2D 位置，建立 2D 与 3D 的对应关系后即可解出相机的旋转与平移。在航天应用中，求解对象通常是跟踪相机相对目标航天器的六自由度位姿\cite{jawaidEventRGBFusion2026}。

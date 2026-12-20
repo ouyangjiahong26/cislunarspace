@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/universal-variable-method/
 
 # 普适变量法（Universal Variable Method）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种求解Lambert问题的数值方法，通过引入普适变量（不区分椭圆、抛物线、双曲线轨道类型）建立统一的时间方程，用Newton迭代法求解。该方法避免了不同圆锥曲线需要不同公式的问题，适用范围广、计算稳定性好，常用于受摄动情况下的轨道转移计算\cite{ZhaoHongQianJiYuDongTaiGuiHuaDeYueMianDingDianZhaoLuKuaiSuZhiDaoFangFa2021}。

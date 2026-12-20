@@ -24,10 +24,6 @@ permalink: /glossary/observation/observation-constellation/
 
 # 观测星座（Observation Constellation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 针对特定观测目标设计的星座，如用于地球极区或月球南极观测的星座，利用靠近观测目标的轨道（如苜蓿叶形轨道、L2垂直Lyapunov轨道）实现持续覆盖 \cite{heReviewCislunarConstellation2026}。

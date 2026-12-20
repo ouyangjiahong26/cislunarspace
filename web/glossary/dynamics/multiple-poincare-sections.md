@@ -44,10 +44,6 @@ related:
 
 # 多重庞加莱截面（Multiple Poincaré Sections）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 多重庞加莱截面是一种求[圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)准周期轨道族的纯数值方法。它不把一条轨道一次积分满一个周期，而用若干张截面把二维不变环面切成多段，在每张截面上把环面的截痕表示成一维不变闭曲线，用截断傅里叶级数参数化。相邻截面之间的映射把一条闭曲线约束到下一条，全部截面的傅里叶系数放进同一个牛顿迭代联立求解，再由同伦延拓从单条轨道扩到整族\cite{kolemenMultiplePoincareSections2012}。

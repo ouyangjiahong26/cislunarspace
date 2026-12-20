@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/lm/
 
 # 拉格朗日松弛法（Lagrangian Relaxation Method）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 通过拉格朗日乘子将复杂约束融入目标函数，从而将原问题分解为易求解子问题的整数规划求解方法。

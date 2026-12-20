@@ -36,10 +36,6 @@ related:
 
 # 非支配排序遗传算法 III（NSGA-III）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 非支配排序遗传算法 III 是 Deb 与 Jain 于 2014 年提出的多目标进化算法，面向三个及以上目标的优化问题。它沿用 NSGA-II 的非支配排序框架，换掉维持多样性的拥挤度距离，改用一组在归一化目标空间里均匀分布的参考点 \cite{debEvolutionaryManyObjectiveOptimization2014}。每个解关联到一条参考线，选择时优先填充尚未被代表的参考点区域，种群的分布由参考点覆盖决定，不再依赖解在目标空间里的局部密度。

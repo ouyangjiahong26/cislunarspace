@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/solar-perturbation-lga/
 
 # 太阳摄动月球引力辅助
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在双圆限制性四体问题（BCR4BP）里，太阳引力是地月 CR3BP 上的周期性摄动。航天器相对地月系质心的机械能 $E$ 的导数为

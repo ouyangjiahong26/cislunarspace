@@ -25,5 +25,5 @@ Satellites in cislunar space mostly reside in large-scale non-Keplerian three-bo
 ## Related Concepts
 
 - [Inter-Satellite Link](/en/glossary/communication/relay-communication/)
-- [Access Time](/glossary/observation/access-time/)
+- [Access Time](/en/glossary/observation/access-time/)
 - [Hybrid Communication-Navigation Constellation](/en/glossary/communication/hybrid-communication-navigation-constellation/)

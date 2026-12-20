@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/third-order-richardson-expansion/
 
 # 三阶Richardson展开（Third-Order Richardson Expansion）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 对 Halo 轨道解析近似的三阶展开公式\cite{rossDynamicalSystemsThreebody2022}。

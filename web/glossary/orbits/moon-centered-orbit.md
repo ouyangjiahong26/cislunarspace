@@ -31,10 +31,6 @@ related:
 
 # 月心轨道（Moon-Centered Orbit）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义与分类位置
 
 月心轨道是环绕月球运行、可由绕月二体问题的初值猜测（顺行、逆行均可）延拓得到的周期轨道 \cite{heReviewCislunarConstellation2026}。在周期轨道分类中，月心轨道与平动点轨道、共振轨道并列 \cite{heReviewCislunarConstellation2026,foltaEarthMoonSystem2015}。

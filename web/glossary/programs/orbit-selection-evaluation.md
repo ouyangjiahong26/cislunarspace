@@ -27,10 +27,6 @@ related:
 
 # 轨道选择评估（Orbit Selection Evaluation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 从速度增量、飞行时间、测控通信、月面可达性、登月窗口、深空拓展等维度，对候选轨道进行定量综合比较，确定最适合特定任务需求的轨道方案。本文对NRHO、L2点Halo、DRO三种轨道逐一评估，得出各自适用领域 \cite{CengHaoMianXiangZaiRenYueQiuTanCeDeSanTiZhouQiGuiDaoYingYongFangAnFenXi2022}。

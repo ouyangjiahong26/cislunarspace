@@ -24,10 +24,6 @@ permalink: /glossary/observation/relay-observation/
 
 # 接力观测（Relay Observation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 多颗卫星通过交替工作实现对目标连续覆盖的观测方式。当地月平动点三星系统中某颗卫星因逆光条件无法工作时，另外两颗卫星中至少有一颗可接替观测。这种接力机制使三颗卫星在10年内实现全天时100%的GEO带覆盖率 \cite{ZhangJingPengDiYuePingDongDianGaoGuiGuanCeXiTongSheJiJiXiaoNengFenXi2025}。

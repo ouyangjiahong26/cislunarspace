@@ -27,10 +27,6 @@ related:
 
 # 月球高纬度区域（Lunar High-Latitude Region）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 月球纬度绝对值较大的区域（通常指极区附近），是传统近月圆轨道覆盖最薄弱、定位精度最差的地带。NRHO因其大z方向振幅，对该区域的覆盖能力优于Halo轨道和近月圆轨道\cite{JinShouCongJiYuNRHODeYueQiuQuanQiuDingWeiXiTongXingZuoYanJiu2025}。

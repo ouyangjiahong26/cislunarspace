@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/canonical-variables/
 
 # 正则坐标与正则变换
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 正则坐标（canonical coordinates）是哈密顿力学中满足泊松括号关系的一对坐标-动量变量 $(q, p)$，使运动方程具有正则（Hamilton）形式：

@@ -27,10 +27,6 @@ related:
 
 # 远距离交会（Far Rendezvous）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用不變流形的自然动力学，将追踪器从停泊轨道转移至目标轨道的交会阶段 \cite{lizy-destrezRendezvousStrategiesVicinity2019}。

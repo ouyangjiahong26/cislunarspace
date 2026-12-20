@@ -24,10 +24,6 @@ permalink: /glossary/navigation/extended-constellation/
 
 # 扩展星座（Extended Constellation）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在传统二体轨道星座基础上引入限制性三体问题平动点周期轨道飞行器组成的星座。不同力模型的轨道特性差异能够打破星座系统相关性，解决SST自主定轨中星座整体旋转导致的绝对定向不确定问题\cite{DuLanYuanXingXianZhiXingSanTiWenTiXiaHaloRaoYueGuiDaoDeXingJianCeJuDingGui2013}。

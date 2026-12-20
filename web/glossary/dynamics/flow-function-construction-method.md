@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/flow-function-construction-method/
 
 # 构造流函数法（Flow Function Construction Method）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用圆形限制性三体问题的对称性构造流函数，通过求解流函数与x轴交点来计算周期轨道的新方法，可在近似解析解失效时求取数值解\cite{LiYanJunLiYongLaGeLangRiDianDeShenKongTanCeJiShu2015}。

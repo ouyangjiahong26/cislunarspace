@@ -14,10 +14,6 @@ permalink: /glossary/navigation/halo-orbit-rendezvous/
 
 # Halo轨道交会（Halo Orbit Rendezvous）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Halo轨道交会（Halo Orbit Rendezvous）是指追踪航天器在限制性三体问题或星历摄动模型下，通过转移轨道机动、相对状态测量、远距离相位调谐与近距离自主逼近，最终与运行在地月共线拉格朗日点（L1/L2）Halo轨道上的目标航天器消除相对位置与相对速度偏差的飞行动力学与控制过程。

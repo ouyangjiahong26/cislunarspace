@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/beluga/
 
 # beluga（beluga）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 基于Python的最优控制与轨迹优化开源软件包，提供稀疏配点法求解两点边值问题。论文中用于合作代理的转移轨道优化，通过间接法求解以L2范数推力最小化和表观星等最小化为双重目标的最优控制问题\cite{klonowskiCislunarSpaceDomain2024}。

@@ -41,10 +41,6 @@ related:
 
 # 机会约束（Chance Constraint）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 机会约束（chance constraint）是随机优化与随机控制中约束不确定量的一类概率形式。含随机变量的约束不要求对每个实现都成立，而是要求其成立的概率不低于给定的置信水平。设决策变量为 $\boldsymbol{x}$，随机向量为 $\boldsymbol{\xi}$，约束函数为 $g$，风险参数 $\varepsilon\in(0,1)$ 表示允许的违反概率，则机会约束写作

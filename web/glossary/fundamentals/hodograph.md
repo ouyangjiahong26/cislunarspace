@@ -34,10 +34,6 @@ related:
 
 # 速端曲线（Hodograph）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 速端曲线（hodograph）是把运动在每一时刻的速度矢量平移到同一起点后，其端点在速度空间中随时间描出的曲线。名称取自希腊语 hodos（道路），哈密顿于 1846 年提出，作为研究动力学问题的另一条途径\cite{gonzalezVillanuevaCircularPathsElliptic1998}。

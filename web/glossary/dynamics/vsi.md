@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/vsi/
 
 # 变比冲发动机
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 比冲可随推力调节而变化的电推进发动机，通过改变喷嘴排气速度来优化燃料消耗\cite{ozimekLowthrustTransfersEarthmoon2010}。

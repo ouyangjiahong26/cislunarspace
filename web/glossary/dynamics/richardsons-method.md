@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/richardsons-method/
 
 # Richardson方法（Richardson's Method）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 由Richardson于1980年提出的平动点附近周期轨道的解析近似构造法。将运动方程在平动点处展开到三阶，用Lindstedt-Poincaré摄动法消除长期项，得到Halo轨道的三阶解析解（包含面内和面外分量）。该方法是Halo轨道数值计算的第一步，为后续微分修正提供初始猜测。

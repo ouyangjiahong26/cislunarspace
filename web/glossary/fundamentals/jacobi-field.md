@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/jacobi-field/
 
 # 雅可比场（Jacobi Field）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 沿参考极值曲线的变分方程（线性化哈密顿系统）的非平凡解。当雅可比场在某个时刻的状态分量为零时，该时刻称为垂直时刻。若在初始时刻和某正时刻均为垂直，则该正时刻为共轭时间。通过计算四组雅可比场的秩来数值判断共轭时间，是验证局部最优性的标准算法 \cite{caillauMinimumFuelControl2012}。

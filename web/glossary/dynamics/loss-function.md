@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/loss-function/
 
 # 损失函数（Loss Function）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 基于微分方程残差定义的优化目标函数，在TFC方法中通过迭代最小二乘法使其最小化以获得最优控制解\cite{johnstonFuelEfficientPoweredDescent2020}。

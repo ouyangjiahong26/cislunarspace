@@ -22,10 +22,6 @@ twitter:
   image: /logo.png
 ---
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 # ispace
 
 ispace 是总部位于日本东京的商业月球公司，业务覆盖月面递送、月面数据服务与月面资源利用。公司以 HAKUTO-R 系列任务连续推进商业月面着陆尝试，是较早进入商业月面着陆赛道的亚洲民营航天公司。

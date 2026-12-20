@@ -24,10 +24,6 @@ permalink: /glossary/observation/cislunar-libration-point-constellation/
 
 # 地月平动点星座（Cislunar Libration Point Constellation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 部署在地月L3、L4、L5三个三角平动点轨道上的卫星星座。三颗卫星在白道面上呈120°均匀分布，构成控守近地空间高轨区域的制高点。论文设计的星座中，L3点采用幅值小、稳定性好的Lyapunov轨道，L4和L5点采用拟周期轨道以实现长期低代价驻留 \cite{ZhangJingPengDiYuePingDongDianGaoGuiGuanCeXiTongSheJiJiXiaoNengFenXi2025}。

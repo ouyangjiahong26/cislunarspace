@@ -24,11 +24,7 @@ permalink: /glossary/orbits/energy-optimal-spiral/
 
 # 能量最优螺旋（Energy-Optimal Spiral）
 
-> 本文作者：天疆说
->
 > 术语来源：Cox 等 - 2021
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

@@ -27,10 +27,6 @@ related:
 
 # 有价值区域（Valuable Region）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 论文为Gateway空间站定义的一种保护区域概念。以CR3BP周期解为参考，在旋转坐标系中沿轨道构建一个伪环面包络，半径由近月点向远月点按二次律从1000 km增加到5000 km，用于评估碎片对 Gateway 的威胁程度 \cite{aAnalysisAccidentalSpacecraft2023}。

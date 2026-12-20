@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/parameter-vector/
 
 # 参数向量（Parameter Vector）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 直接打靶优化中待求解的参数集合。两脉冲转移的参数向量为[θf, ΔVf, tf]，其中θf为终止时刻的极角、ΔVf为终止脉冲速度增量、tf为转移时间。三脉冲转移则增加中间脉冲参数ΔV1和中间时刻t1。参数向量唯一确定一条转移轨道。

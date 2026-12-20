@@ -27,10 +27,6 @@ related:
 
 # Lunar Communications Relay
 
-> Author: 天疆说
->
-> Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 An architecture that uses libration-point orbit satellites to forward communication signals between lunar surface facilities and Earth. Farquhar first proposed this concept in 1967 to solve the problem that the lunar far side cannot communicate directly with Earth. This article extends the concept to the lunar south pole: an inter-satellite link is also established between the two satellites; when one satellite has line of sight to a lunar surface station but is blocked by the Moon from connecting directly to Earth, it can relay through the other satellite \cite{grebowMultibodyOrbitArchitectures2008}.
@@ -43,11 +39,11 @@ It is used to analyze the stability and transfer characteristics of periodic orb
 
 ## Related Concepts
 
-- [Manifold Propagation](/glossary/dynamics/invariant-manifold/)
-- [Low Lunar Orbit (LLO)](/glossary/orbits/llo/)
+- [Manifold Propagation](/en/glossary/dynamics/invariant-manifold/)
+- [Low Lunar Orbit (LLO)](/en/glossary/orbits/llo/)
 - Complex Periodic Orbit
 - Orbital Transfer Stage
-- [Moonlight Initiative](/glossary/programs/moonlight-initiative/)
+- [Moonlight Initiative](/en/glossary/programs/moonlight-initiative/)
 
 ## References
 

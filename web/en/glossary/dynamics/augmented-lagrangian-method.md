@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/augmented-lagrangian-method/
 
 # Augmented Lagrangian Method
 
-> Author of this article: 天疆说
->
->Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 A constraint handling method that adds both a Lagrange multiplier term and a quadratic penalty term to the objective function. In HDDP, the terminal constraint ψ=0 is appended to the original objective function in the form φ+λᵀψ+ψᵀΣψ through the multiplier λ and the penalty matrix Σ\cite{lantoineHybridDifferentialDynamic2012a,lantoineHybridDifferentialDynamic2012,azizHybridDifferentialDynamic2019}. The multiplier is updated at each iteration, guiding the trajectory toward feasibility. The penalty function provides additional penalty for constraint violation, enhancing convergence stability. Compared with pure penalty methods, the augmented Lagrangian method converges to the exact solution without requiring the penalty weight to tend to infinity.
@@ -38,7 +34,7 @@ In numerical simulation of orbital dynamics, this method is used to improve comp
 
 ## Related Concepts
 
-- [Hill Model](/glossary/dynamics/hill-region-and-hill-problem/)
-- [Formation Fixed Relative to Inertial Frame](/glossary/dynamics/spacecraft-formation-flying/)
-- [Perturbed Lambert Problem](/glossary/dynamics/perturbed-lambert-problem/)
+- [Hill Model](/en/glossary/dynamics/hill-region-and-hill-problem/)
+- [Formation Fixed Relative to Inertial Frame](/en/glossary/dynamics/spacecraft-formation-flying/)
+- [Perturbed Lambert Problem](/en/glossary/dynamics/perturbed-lambert-problem/)
 - Probe Targeting

@@ -41,10 +41,6 @@ related:
 
 # 镜像构型（Mirror Configuration）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 镜像构型是圆型限制性三体问题中关于对称平面的一种状态：位置落在对称平面内，速度垂直于该平面。以地月旋转坐标系的 x-z 平面为对称平面时，位置满足 y=0，速度的 x 与 z 分量为零，只剩 y 分量。位置在平面内、速度沿平面法向，两者自然垂直，所以位置与速度的点积为零是这一定义的推论，不是定义本身\cite{szebehelyTheoryOrbitRestricted1967}。

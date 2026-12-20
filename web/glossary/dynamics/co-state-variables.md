@@ -27,10 +27,6 @@ related:
 
 # 协态变量与共轭方程（Costate Variables and Adjoint Equations）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 协态变量（costate variables，又称伴随变量 adjoint variables、共轭变量 conjugate variables、与状态变量配对的拉格朗日乘子）是最优控制问题中为施加动力学约束而引入的对偶变量\cite{bettsPracticalMethodsOptimal2010,brysonAppliedOptimalControl1975,beolchiMultiplearcOptimizationLowthrust2024}。它们不对应任何可直接测量的物理量。几何意义是性能指标对状态的灵敏度，即 $\lambda_i(t)=\partial J^*/\partial x_i(t)$，见 Bryson 与 Ho 1975 和 Betts 2010。庞特里亚金极值原理（PMP）通过 Hamilton 函数把协态与状态耦合为正则方程，使最优控制问题转化为以 $(\mathbf{x},\boldsymbol{\lambda})$ 为变量的两点边值问题（TPBVP）。共轭方程、共轭动量、共轭变量、协态归一化、协态-控制变换等概念，都是这套对偶框架在不同问题结构下的具体化。

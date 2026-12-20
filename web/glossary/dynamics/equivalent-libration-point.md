@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/equivalent-libration-point/
 
 # 等效平动点（Equivalent Libration Point）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在考虑太阳引力摄动的空间双圆模型中，根据瞬时Hill边界几何定义的引力等效平衡点，其中LL1点是连接地球和月球引力场的临界点，LL2点是连接内部与禁区边界的临界点\cite{xuConstructionLowenergyCislunar2013}。

@@ -24,10 +24,6 @@ permalink: /glossary/communication/lunar-relay-communication-satellite-architect
 
 # 月球中继通信卫星架构
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 由多颗运行在地月平动点轨道上的卫星组成的通信网络，旨在为月球南极提供持续通信覆盖。

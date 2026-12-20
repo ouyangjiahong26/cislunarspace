@@ -48,10 +48,6 @@ related:
 
 # 间接打靶法（Indirect Shooting）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 间接打靶法（indirect shooting）是求解最优控制两点边值问题的一类数值方法。它先用庞特里亚金极值原理（Pontryagin's Maximum Principle, PMP）把最优控制问题化为状态-协态 [Hamilton 正则方程](/glossary/dynamics/co-state-variables/)与横截条件，再把未知的协态初值 $\boldsymbol{\lambda}(t_0)$ 作为打靶变量。终端时间自由时，把 $t_f$ 一并作为未知量。给定一组打靶变量，前向积分状态-协态方程，在终端计算边界条件与横截条件的残差，用牛顿法迭代修正打靶变量，使残差收敛到零\cite{bettsSurveyNumericalMethods1998,brysonAppliedOptimalControl1975}。

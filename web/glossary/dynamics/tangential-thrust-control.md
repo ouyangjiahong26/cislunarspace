@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/tangential-thrust-control/
 
 # 推力方向与控制（Thrust Direction & Control）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 推力方向与控制关注的是小推力发动机推力矢量的方向描述和最优选择问题。与化学推进的脉冲式瞬时变轨不同，连续推力系统每一时刻都需要决定推力指向何方，这个方向不仅影响即时的轨道变化率，更决定了整个积分路径的燃耗效率。

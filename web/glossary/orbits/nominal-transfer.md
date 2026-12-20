@@ -24,10 +24,6 @@ permalink: /glossary/orbits/nominal-transfer/
 
 # 标称转移（Nominal Transfer）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在CR3BP模型中计算的基准转移轨道 \cite{guzzettiRapidTrajectoryDesign2016}。

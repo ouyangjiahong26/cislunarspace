@@ -24,10 +24,6 @@ permalink: /glossary/navigation/iterative-guidance/
 
 # 迭代制导（Iterative Guidance）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在飞行过程中迭代求解最优控制问题的制导方法，通过不断更新协态变量估计来逼近最优解\cite{ZhangHongBoHangTianQiGuiDaoLiXueLiLunYuFangFa2015}。

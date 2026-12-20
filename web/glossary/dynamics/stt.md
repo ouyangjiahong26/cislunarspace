@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/stt/
 
 # 状态转移张量（State Transition Tensor）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 状态转移矩阵（STM）的二阶推广，描述轨道初始状态的微小变化如何通过动力学传播影响终端状态的非线性敏感度。STM是雅可比矩阵（一阶），STT则包含海森矩阵（二阶）信息，在HDDP反向扫描中用于构造二阶最优控制律。引入二阶信息可加速收敛，尤其在动力学高度非线性的多圈转移问题中\cite{oueLowthrustManyrevolutionTransfer2025}。

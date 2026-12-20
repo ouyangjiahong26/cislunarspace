@@ -42,10 +42,6 @@ related:
 
 # 多圈转移（Multi-Revolution Transfer）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 多圈转移（Multi-Revolution Transfer）指航天器从出发轨道到目标轨道的转移弧在中心天体周围或会合坐标系中绕行超过一圈的转移方式。转移弧跨越多圈，入轨点的相位与逐圈累积的能量、轨道面、近心点高度变化共同决定终端状态，因此圈数是独立于出发与到达条件的设计变量。

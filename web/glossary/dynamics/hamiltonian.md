@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/hamiltonian/
 
 # 哈密顿函数（Hamiltonian）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 哈密顿函数 $H(\mathbf{q},\mathbf{p},t)$ 是相空间上的标量函数，与正则方程 $\dot{\mathbf{q}}=\partial H/\partial\mathbf{p}$、$\dot{\mathbf{p}}=-\partial H/\partial\mathbf{q}$ 一起决定任何哈密顿系统的演化。保守力学中 $H$ 等于系统总能量。最优控制中 $H=L+\boldsymbol{\lambda}^{\!\top}\mathbf{f}$ 是庞特里亚金原理的核心。CR3BP 中 $H=-C/2$，$C$ 为雅可比常数。同一对象统一了分析力学、摄动理论与轨迹优化\cite{meyerIntroductionHamiltonianDynamical2017,szebehelyTheoryOrbitRestricted1967}。

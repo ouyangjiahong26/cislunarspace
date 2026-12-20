@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/flight-path-angle/
 
 # 航迹角γ（Flight-Path Angle）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 当地速度方向与当地水平面之间的夹角。航迹角决定了推力在径向和横向分量之间的分配，是小推力轨迹设计中的关键几何参数。切向推力假设下航迹角等于推力角\cite{vellutiniShapebasedDesignLowthrust2014}。

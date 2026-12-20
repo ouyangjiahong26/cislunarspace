@@ -14,10 +14,6 @@ permalink: /glossary/orbits/the-distance-from-the-moons-center-to-the-closest-po
 
 # 近月点月心距（Perilune Selenocentric Distance）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 近月点月心距（Perilune Selenocentric Distance, 通常记作 $r_{pm}$）指航天器沿地月转移轨道、环月轨道或平动点不变流形管滑行时，其轨迹上距离月球质心最近点（近月点）的径向空间距离，等于月球平均物理半径（约1737.4公里）加上近月点轨道高度。

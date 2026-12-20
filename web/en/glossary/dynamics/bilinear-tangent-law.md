@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/bilinear-tangent-law/
 
 # Bilinear Tangent Law
 
-> Author of this article: 天疆说
->
-> Article address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 A thrust attitude law for fuel-optimal landing in a uniform gravitational field. The tangent of the thrust angle is a rational function of time. Under specific boundary conditions it degenerates to a linear tangent law or a constant thrust attitude law\cite{trofimovTransfersNearrectilinearHalo2020a}.
@@ -38,7 +34,7 @@ In spacecraft control system design, this method can be used to design attitude 
 
 ## Related Concepts
 
-- [Geocentric Celestial Reference Frame](/glossary/fundamentals/inertial-reference-frames/)
+- [Geocentric Celestial Reference Frame](/en/glossary/fundamentals/inertial-reference-frames/)
 - Maneuver Reconstruction
-- [Inner Frequencies](/glossary/dynamics/inner-frequencies/)
+- [Inner Frequencies](/en/glossary/dynamics/inner-frequencies/)
 - Theory of Functional Connections

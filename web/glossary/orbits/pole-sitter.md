@@ -24,10 +24,6 @@ permalink: /glossary/orbits/pole-sitter/
 
 # 极点驻留卫星（Pole-Sitter）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 始终悬停在行星或月球极点上方、对极地保持持续观测的卫星概念。极点驻留概念出自移位轨道（displaced orbit）文献，需持续推力或光压维持（本条所据文献仅作背景提及，未展开）。Grebow 2008 给出的替代方案是利用平动点轨道的自然运动特性，用两颗卫星的组合覆盖实现等效的极地持续可见 \cite{grebowMultibodyOrbitArchitectures2008}。

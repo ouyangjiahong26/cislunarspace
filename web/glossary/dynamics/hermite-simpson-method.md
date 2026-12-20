@@ -7,10 +7,6 @@ keywords: 直接配点法, 直接转录, Hermite-Simpson, 最优控制, 非线�
 
 # 直接配点法（Hermite-Simpson / 直接转录）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 直接配点法（direct collocation）又称直接转录（direct transcription），将连续最优控制问题转化为有限维非线性规划（NLP）。时间域被分割为 $M$ 个区间，网格点 $t_0 < t_1 < \dots < t_M = t_f$。NLP 决策变量是每个网格点上的状态值 $\mathbf{y}_j$ 和控制值 $\mathbf{u}_j$（外加参数 $\mathbf{p}$ 和可选的时间 $t_0$、$t_f$）。在每个区间上，插值多项式逼近状态，一个缺陷约束（defect constraint）迫使其导数与动力学方程 $\mathbf{f}(\mathbf{y}, \mathbf{u}, \mathbf{p}, t)$ 在该区间内若干配点（collocation point）处匹配，从而将 ODE 系统替换为代数等式约束 $\boldsymbol{\zeta}_j = 0$\cite{bettsSurveyNumericalMethods1998}。

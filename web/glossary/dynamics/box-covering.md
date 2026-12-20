@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/box-covering/
 
 # 盒覆盖（Box Covering）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 基于GAIO软件实现的集合覆盖方法\cite{SetOrientedNumerical2002}。通过对庞加莱映射所在的高维空间进行网格细分，逐步构造越来越小的矩形盒子族来逼近目标集合。仅保留与目标集合相交的盒子，形成对不变流形与截面交点的离散近似。该方法能够系统地检测不同限制性三体问题流形之间的连接点，并以预设精度控制位形空间中的交点误差\cite{zanzotteraIntersectingInvariantManifolds2012}。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/dual-layer-iterative-algorithm/
 
 # 双层迭代算法（Dual-Layer Iterative Algorithm）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Sukhanov 和 Prado 提出的基于参考轨道同时修正初始和末端位置矢量的迭代算法\cite{sukhanovLambertProblemSolution2004}。通过内外两层循环分别处理轨道传播和约束满足，有效克服三体 Lambert 问题的初始值估计困难，收敛性良好。

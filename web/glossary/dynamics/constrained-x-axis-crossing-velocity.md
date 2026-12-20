@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/constrained-x-axis-crossing-velocity/
 
 # 约束X轴穿越速度（Constrained X-Axis Crossing Velocity）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 ARTEMIS任务采用的平动点轨道保持策略：在地月会合坐标系X轴附近施加控制，约束X轴穿越时刻X方向速度为零。该策略已在日地平动点任务中验证，可用微分修正或优化方法计算单个目标参数，但存在过度约束导致控制消耗增大的缺点\cite{foltaStationkeepingLissajousTrajectories2010}。

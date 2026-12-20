@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/augmented-state-vector/
 
 # 增广状态向量（Augmented State Vector）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将状态、协态和性能指标合并为一个向量 z = [x^T, lambda^T, J]^T，使最优控制问题的动力学变为单一方程组。对该增广系统建立变分方程，即可用 STM 和 STT 同时描述状态、协态和能量代价对初始扰动的灵敏度\cite{jacksonkulikStateTransitionTensors2023}。可进一步将偏心率等物理参数作为零时间导数的状态变量加入增广向量。

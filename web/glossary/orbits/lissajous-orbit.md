@@ -29,10 +29,6 @@ related:
 
 # 李萨如轨道（Lissajous Orbit）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 李萨如轨道是共线平动点附近中心流形上的准周期轨道：一个面内（xy 平面）振动与一个不同频率的面外（z 方向）振动叠加而成，面内振幅 Ax 与面外振幅 Az 是两个自由参数 \cite{canaliasComputingNaturalTransfers2008,renk2010exploration}。由于两频率一般不可通约，轨道不闭合但始终保持在平动点附近的有界区域内，投影呈李萨如图形。动力学上，李萨如轨道是围绕垂直（vertical）周期轨道的二维环面 \cite{foltaEarthMoonLibration2014}。名称来自法国物理学家 Jules Antoine Lissajous 研究的李萨如图形。

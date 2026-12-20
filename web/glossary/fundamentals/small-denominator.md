@@ -14,10 +14,6 @@ permalink: /glossary/fundamentals/small-denominator/
 
 # 小分母（Small Denominator）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 小分母（Small Denominator）是指在天体力学摄动展开级数与哈密顿系统正则变换中，因基本频率的整数线性组合逼近零而导致分母趋近于零的数学代数项\cite{farquharQuasiperiodicOrbitsTranslunar1973,richardsonAnalyticConstructionPeriodic1980a}。

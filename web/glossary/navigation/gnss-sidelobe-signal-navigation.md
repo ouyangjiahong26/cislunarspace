@@ -19,10 +19,6 @@ related:
 
 # GNSS旁瓣信号导航（GNSS Sidelobe Signal Navigation）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 GNSS旁瓣信号导航（GNSS Sidelobe Signal Navigation）是指运行在地球静止轨道（Geostationary Orbit, GEO）以上、月球轨道乃至地月平动点空间区域的高轨航天器，利用星载超高灵敏度导航接收机，越过地球遮挡边缘捕获并跟踪地球中高轨导航卫星群（如 GPS、北斗、Galileo 等）发射天线波束主瓣外侧旁瓣（Sidelobe）微弱射频辐射信号，从而解算自身绝对三维位置、速度及星载时钟偏差的深空自主导航技术。

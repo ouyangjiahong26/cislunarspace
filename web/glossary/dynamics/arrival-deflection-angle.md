@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/arrival-deflection-angle/
 
 # 到达偏转角（Arrival Deflection Angle）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 到达DRO时的脉冲速度矢量相对于DRO当地速度矢量的夹角。逆时针为正，顺时针为负\cite{wangMechanismAnalysisDRO2025}。

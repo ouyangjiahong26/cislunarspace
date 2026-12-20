@@ -12,12 +12,6 @@ lastUpdated: 2026-10-01
 permalink: /en/cislunar-orbits/nrho/l1-nrho/
 ---
 
-> Article author: 天疆说
->
-> Article edit source: [CislunarSpace](https://cislunarspace.cn)
->
-> Source: <https://cislunarspace.cn>
-
 # L1 Near-Rectilinear Halo Orbit
 
 ## Location and Geometry

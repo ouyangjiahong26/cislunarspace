@@ -27,10 +27,6 @@ related:
 
 # 稀疏最优控制轨迹优化软件
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Lockheed Martin公司开发的三自由度开放轨迹设计与优化工具，基于商业优化引擎SOCS构建，用于高保真全历表模型下的DRO转移轨道优化设计\cite{welchMissionConsiderationsTransfers2015a}。

@@ -27,10 +27,6 @@ related:
 
 # 发射时间（Departure Time）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 航天器从出发轨道（如LEO）施加出发脉冲的时刻。发射时间是影响转移轨道解的存在性和入轨脉冲大小的关键参数，在伪弧长延拓中常被固定或作为延拓参数 \cite{ZhangChenJiYuShuZhiYanTuoDeRiYueZongHeJieLiDRORuGuiCeLue2024}。

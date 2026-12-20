@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/perturbed-gravity-assist-model/
 
 # 摄动引力辅助模型（perturbed gravity assist model）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 基于伪状态理论建立的引力辅助近似模型。通过伪球将三体问题分解为可解析计算的圆锥曲线弧段，避免直接数值积分，同时通过引入摄动修正（如月球非球形摄动）提高近月轨迹精度。相比传统兰伯特拼接法，在计算效率和精度之间取得更好的平衡\cite{DingBaiHuiZaiRenYueQiuTanCeRenWuZhuanYiGuiDaoJiYueMianZhaoLuQuPingGuFenXi2023}。

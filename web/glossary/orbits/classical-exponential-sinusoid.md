@@ -24,10 +24,6 @@ permalink: /glossary/orbits/classical-exponential-sinusoid/
 
 # 经典指数正弦曲线（Classical Exponential Sinusoid）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 指数正弦曲线形状函数的原始形式：r = k0 exp[k1 sin(k2 θ + φ)]。由 Petropoulos 和 Longuski 提出，适用于二体框架下的低推力轨迹设计。在圆型限制性三体问题中，当转移距离较近（如近地轨道高度以下）时，该形式尚可接受。但在双天体引力相当的区域（如地球静止轨道高度以上），其精度不足 \cite{vellutiniShapebasedDesignLowthrust2014}。

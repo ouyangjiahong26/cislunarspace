@@ -14,10 +14,6 @@ wechatShare:
 
 # Arc-length Continuation
 
-> Author of this article: 天疆说
->
-> Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 Arc-length continuation (Arc-length Continuation) is a numerical method for tracing solution curves along parameter branches. Its core idea is: instead of treating the parameter as a free variable and solving directly, introduce the arc length in parameter space as a constraint, so that each iteration step along the solution curve advances in the arc-length direction, thereby bypassing singular points (such as limit points) and achieving global tracing of the solution curve.
@@ -47,9 +43,9 @@ Arc-length continuation extends the shooting method from solving a single orbit 
 ## Related Concepts
 
 - [Shooting Method](/en/background/math/shooting-method/)
-- [Distant Retrograde Orbit (DRO)](/glossary/orbits/distant-retrograde-orbit-dro/)
-- [Near-Rectilinear Halo Orbit (NRHO)](/glossary/orbits/nrho/)
-- [Circular Restricted Three-Body Problem (CR3BP)](/glossary/dynamics/cr3bp/)
+- [Distant Retrograde Orbit (DRO)](/en/glossary/orbits/distant-retrograde-orbit-dro/)
+- [Near-Rectilinear Halo Orbit (NRHO)](/en/glossary/orbits/nrho/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/)
 
 ## References
 

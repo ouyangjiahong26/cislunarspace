@@ -24,10 +24,6 @@ permalink: /resources-tools/glossary-api/
 
 # 词典数据接口与 MCP 接入
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 站内术语词典是一份公开数据文件，可以直接用 HTTP 取，也可以接进 AI 客户端当检索工具用。这一页说明数据长什么样、怎么取、怎么接。
 
 ## 数据文件

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/parabolic-region/
 
 # 抛物区域（Parabolic Region）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 初始协态轨迹中S≤1的区域，对应小于约四分之一圈的低推力转移，可近似为零重力条件解析求解。

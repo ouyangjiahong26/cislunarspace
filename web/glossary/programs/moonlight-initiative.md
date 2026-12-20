@@ -42,10 +42,6 @@ related:
 
 # 月球照明计划（Moonlight Initiative）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 月球照明计划（Moonlight Initiative）是 ESA 为建立月球通信与导航服务（Lunar Communication and Navigation Service, LCNS）系统及相关基础设施提出的计划，目标是支持未来的政府与商业月球探测任务，并随月球活动增长培育月球经济\cite{WangShuaiGuoWaiDiYueKongJianTongXinYuDaoHangFuWuXiTongFaZhanYanJiu2024a}。计划在月球周围部署一组通信与导航卫星，为月面设施与环月航天器提供数据中继以及定位、导航与授时（Positioning, Navigation and Timing, PNT）服务。与单次任务自带的测控链路不同，这类系统作为独立运行的基础设施服务多个航天器，可减少用户航天器的通信与导航终端，降低探月任务的成本与门槛\cite{WangShuaiGuoWaiDiYueKongJianTongXinYuDaoHangFuWuXiTongFaZhanYanJiu2024a}。

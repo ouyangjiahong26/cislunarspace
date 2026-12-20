@@ -14,10 +14,6 @@ wechatShare:
 
 # 辛积分器
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 辛积分器（Symplectic Integrator）是一类特殊的数值积分方法，其核心特性是保持哈密顿系统相空间的几何结构，即辛形式（Symplectic Form）。对于天体力学中的保守系统（哈密顿系统），辛积分器能够在长期积分中保持能量等守恒量不发生系统性漂移。

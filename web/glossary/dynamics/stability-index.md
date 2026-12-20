@@ -49,10 +49,6 @@ related:
 
 # 稳定性指数（Stability Index）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 把周期轨道的状态转移矩阵沿一个完整周期积分，得到单值矩阵 $M = \Phi(t_0 + T, t_0)$，它的特征值即 Floquet 乘子 $\lambda_i$，见 [单值矩阵与Floquet稳定性分析](/glossary/dynamics/monodromy-matrix/)。辛结构使这些乘子成对出现：两个恒为 1，分别对应沿轨方向的相位平移与雅可比积分给出的能量方向，其余乘子成互反实对或共轭复对。稳定性指数的作用是把每一对非平凡乘子压成一个实数，用一维的量刻画周期轨道邻域的线性稳定性。

@@ -17,10 +17,6 @@ related:
 
 # 参考轨道（Reference Orbit）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 参考轨道（Reference Orbit）是指在地月空间导航通信星座论证、自主定轨滤波、相对导引与自主维持控制中，作为系统标称运动基准、泰勒展开中心以及几何构型对齐基准的理论周期或拟周期轨道。

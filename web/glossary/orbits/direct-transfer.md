@@ -29,10 +29,6 @@ related:
 
 # 直接转移（Direct Transfer）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 从近地停泊轨道出发，仅执行两次机动（出发变轨和DRO倾入）即可到达远距逆行轨道的转移方式。操作简单，飞行时间可控（5至9天），但速度增量代价通常高于动力月球飞越。对180度附近倾入角效率最高 \cite{welchMissionConsiderationsTransfers2015a}。

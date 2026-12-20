@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/cylindrical-isomorphic-mapping/
 
 # 圆柱同构映射（Cylindrical Isomorphic Mapping）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将 Birkhoff 方程的状态 (x, y, γ) 映射到圆柱坐标 (X, Y, Z) 的几何变换，定义为 X = x - xL1，Y = ρcosγ，Z = ρsinγ（ρ = y - ymin）\cite{giancottiLunarCaptureTrajectories2012}。在该映射下，平动点周期轨道的稳定与不稳定不变流形呈现为从周期轨道向外延伸的管状结构，使流形的几何特征和交截关系一目了然，从而揭示三体问题的混沌动力学拓扑。

@@ -27,10 +27,6 @@ related:
 
 # 轨道优化中的约束（Trajectory Constraints）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨道优化中的约束（trajectory constraints）是航天器轨道优化问题里，除动力学方程本身之外、轨迹必须满足的所有附加限制。它们把抽象的工程要求翻译成数学条件：航天器何时必须到达何处、沿途必须避开什么、哪些状态或控制量的边界不可逾越。一条同时满足动力学与全部约束的轨迹称为*可行解*。优化算法的任务是在可行解集合中最小化性能指标\cite{bettsSurveyNumericalMethods1998,conwaySpacecraftTrajectoryOptimization2010}。

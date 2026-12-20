@@ -24,11 +24,7 @@ permalink: /glossary/navigation/navigation-update-interval/
 
 # 导航更新间隔（Navigation Update Interval）
 
-> 本文作者：天疆说
->
 > 本文来源：Zhang and Wang 2022 Continuous-thrust station-keeping of cis-lunar orbits using optimal sliding mode control with practical constraints
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

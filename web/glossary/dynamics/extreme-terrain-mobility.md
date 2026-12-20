@@ -24,11 +24,7 @@ permalink: /glossary/dynamics/extreme-terrain-mobility/
 
 # 极端地形机动（Extreme Terrain Mobility）
 
-> 本文作者：天疆说
->
 > 术语来源：Starek 等 2016 年，Spacecraft autonomy challenges for next-generation space missions
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

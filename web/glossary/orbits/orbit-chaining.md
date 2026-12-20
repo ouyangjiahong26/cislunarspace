@@ -24,10 +24,6 @@ permalink: /glossary/orbits/orbit-chaining/
 
 # 轨道链式法（Orbit Chaining）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用晕轨道族内中间轨道连接形成初始猜测的技术。轨道族中雅可比常数连续变化，通过在出发点与目标轨道之间插入中间晕轨道，可构造能量光滑过渡的初始猜测 \cite{yukikayamaLowthrustTrajectoryDesign2022}。

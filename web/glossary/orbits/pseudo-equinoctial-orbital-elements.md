@@ -24,10 +24,6 @@ permalink: /glossary/orbits/pseudo-equinoctial-orbital-elements/
 
 # 伪春分点轨道根数（Pseudo-Equinoctial Orbital Elements）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一组用于轨道设计的拟轨道元素。基于春分点轨道根数的变体，在小推力三维轨道转移设计中提供解析表达框架，避免经典轨道根数在小偏心率或小倾角时的奇异性问题 \cite{ZhouJingPingDongDianZhouQiGuiDaoJianXiaoTuiLiZhuanYiDeGaussWeiPuFa2020}。

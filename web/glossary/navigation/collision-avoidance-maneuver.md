@@ -51,10 +51,6 @@ related:
 
 # 碰撞规避机动（Collision Avoidance Maneuver, CAM）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 碰撞规避机动（Collision Avoidance Maneuver, CAM）是航天器为把与另一空间物体的碰撞概率降到任务设定的门限以下，在给定预警时间内执行的轨道机动。它针对已编目或被跟踪目标的短期交会，在交会预报给出风险之后决策与执行，与在轨道设计阶段通过轨迹选择降低碰撞风险的做法不同\cite{liReviewSpaceobjectCollision2022,bucchioniFullySafeRendezvous2022}。

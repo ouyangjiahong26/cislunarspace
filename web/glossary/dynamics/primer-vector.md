@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/primer-vector/
 
 # 先驱向量（Primer Vector）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 先驱向量（primer vector）是 Lawden 于 1963 年在其奠基著作《Optimal Trajectories for Space Navigation》中引入的术语，定义为速度协态变量的负值：

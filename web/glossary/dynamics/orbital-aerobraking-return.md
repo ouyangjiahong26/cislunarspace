@@ -14,10 +14,6 @@ permalink: /glossary/dynamics/orbital-aerobraking-return/
 
 # 轨道气动减速返回（Orbital Aerobraking Return）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨道气动减速返回（Orbital Aerobraking Return）是指航天器从地月空间轨道（如远距离逆行轨道 DRO、平动点 Halo/NRHO 轨道或地月转移轨道）返回地球低轨（LEO）或地表再入过程中，利用地球稠密大气层产生的气动阻力消耗巨大轨道动能、大幅降低轨道半长轴和偏心率的轨道机动技术\cite{vinhHypersonicPlanetaryEntry1980}。

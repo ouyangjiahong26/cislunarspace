@@ -17,10 +17,6 @@ related:
 
 # 三角平动点周期轨道族
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 三角平动点周期轨道族（Periodic Orbit Family at Triangular Libration Point）是指在限制性三体问题模型中，围绕三角拉格朗日平衡点 $L_4$ 或 $L_5$ 拓扑分岔生成的一维连续周期轨道集合\cite{gomezDynamicsMissionDesign2001f}。在地月系统中，主要包含由中心流形微小扰动线性化本征频率演化而来的短周期轨道族（Short-Period Family）与长周期轨道族（Long-Period Family）。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/bilinear-tangent-law/
 
 # 双线正切律（Bilinear Tangent Law）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 均匀重力场中燃料最优着陆的推力姿态规律。推力角的正切是时间的有理分式函数。在特定边界条件下退化为线性正切律或恒定推力姿态律\cite{trofimovTransfersNearrectilinearHalo2020a}。

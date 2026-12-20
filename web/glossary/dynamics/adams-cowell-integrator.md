@@ -7,10 +7,6 @@ keywords: 多步积分器, Adams-Bashforth, Adams-Moulton, Gauss-Jackson, Störm
 
 # 多步积分器
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 多步积分器利用当前时刻的状态加上此前若干步已算出的函数值历史（回值，back values），将解从 $t_n$ 推进到 $t_{n+1}$\cite{shampineComputerSolutionOrdinary1975,mauryCowellTypeNumerical1969}。这与仅用 $t_n$ 时刻状态的单步法（如 Runge-Kutta）不同。多步法通常以预测-校正（predictor-corrector）对的形式工作：预测公式给出初估 $y_{n+1}^p$，校正公式利用预测态的函数值对解做精化，推导见 8.5–8.6 节\cite{valladoFundamentalsAstrodynamicsApplications2022,herrickAstrodynamicsVol21972}。

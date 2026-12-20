@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/natural-surrounding-fly/
 
 # 自然绕飞（Natural surrounding fly）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 DRO编队中绕飞航天器不进行轨道机动，仅依靠自然动力学环绕目标航天器飞行的相对运动模式。相对距离和速度呈周期性变化，周期与DRO绕月周期相同。

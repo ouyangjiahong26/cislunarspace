@@ -24,10 +24,6 @@ permalink: /glossary/orbits/rescue-orbit/
 
 # 救援轨道（Rescue Orbit）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用平动点轨道（Halo或Lissajous轨道）的稳定不变流形，从月面发射点到达该轨道的低能转移路径。出发速度近似月球逃逸速度（约2.4 km/s），直接转移约需10天。月面上的可用出发区随流形相位分布不均，绕月圈数增加后覆盖面积扩大：允许至少3次绕月即可从月面任意点出发 \cite{alessiLowenergyTransfersEarth2011}。

@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/dynamic-reference-catalog/
 
 # 动态参考目录（Dynamic Reference Catalog）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种交互式地月系统轨道设计工具。与静态数据库不同，它按需实时计算周期轨道族的特征参数（尺寸、周期、雅可比常数、稳定性指数、转移成本、飞行时间、维持成本等），允许用户筛选、比较和导出候选轨道，为初步任务设计提供快速决策框架\cite{foltaEarthMoonSystem2015}。

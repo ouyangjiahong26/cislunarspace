@@ -24,10 +24,6 @@ permalink: /glossary/navigation/primary-celestial-body/
 
 # 主天体（Primary Celestial Body）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 天文导航中用作观测参考的最近大天体。近地轨道导航的主天体默认为地球，而平动点附近的探测器因独特的空间位置，可在两个大天体（太阳和地球）中选择。论文发现主天体的选择对导航精度影响显著：L2点距地球约150万公里，距太阳约1.5亿公里，以地球为主天体时星光角距张角远大于太阳，导航精度高一个量级。结论是应选择距探测器较近的大天体作为主天体\cite{zhaoAutonomousCelestialNavigation2013}。

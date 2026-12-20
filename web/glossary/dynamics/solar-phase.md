@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/solar-phase/
 
 # 太阳相位（Solar Phase）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 地月连线与黄白交线的夹角，记为β。太阳相位决定了等效平动点的位置和Hamiltonian函数值，并影响运输管壁的变形和穿越轨道的分布。在空间双圆模型中是描述系统时间周期性的关键参数\cite{XuMingDiYueDiNengZhuanYiDeFaShengTiaoJianJiGuiJiGouZao2010}。

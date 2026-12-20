@@ -17,10 +17,6 @@ related:
 
 # 接近段（Approach Phase）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 接近段（Approach Phase）指航天器执行月球软着陆、环月捕获或月球借力飞行时，从地心主导的地月转移轨道滑行至月球引力作用球范围，直至进入环月轨道或开始动力下降着陆准备所经历的关键飞行弧段 \cite{DingBaiHuiZaiRenYueQiuTanCeRenWuZhuanYiGuiDaoJiYueMianZhaoLuQuPingGuFenXi2023}。

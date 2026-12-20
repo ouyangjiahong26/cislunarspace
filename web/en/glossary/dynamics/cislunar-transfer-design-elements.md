@@ -29,13 +29,9 @@ related:
 
 # Cislunar Transfer Design Elements
 
-> Author: 天疆说
->
-> Website: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
-Cislunar transfer design elements refer to the sum of engineering concepts that must be considered when planning a spacecraft's transfer from one orbit to another in cislunar space, including classification systems, cost metrics, maneuver methods, auxiliary gravity-assist strategies, and phase adjustment methods. These elements constitute the toolbox for cislunar transfer mission design. Unlike [low-energy transfer](/glossary/dynamics/low-energy-transfer/), which focuses on the natural dynamics of invariant manifolds, the design elements cover the engineering implementation of various transfer modes from impulsive chemical propulsion to flyby gravity assists.
+Cislunar transfer design elements refer to the sum of engineering concepts that must be considered when planning a spacecraft's transfer from one orbit to another in cislunar space, including classification systems, cost metrics, maneuver methods, auxiliary gravity-assist strategies, and phase adjustment methods. These elements constitute the toolbox for cislunar transfer mission design. Unlike [low-energy transfer](/en/glossary/dynamics/low-energy-transfer/), which focuses on the natural dynamics of invariant manifolds, the design elements cover the engineering implementation of various transfer modes from impulsive chemical propulsion to flyby gravity assists.
 
 ## Classification System of Cislunar Transfers
 
@@ -121,29 +117,29 @@ Energy-dissipation L1 transfer: a strategy for sending an end-of-life GEO satell
 
 - [Ballistic Capture](/en/glossary/dynamics/ballistic-capture/)
 
-- [Low-Energy Transfer](/glossary/dynamics/low-energy-transfer/)
+- [Low-Energy Transfer](/en/glossary/dynamics/low-energy-transfer/)
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/glossary/dynamics/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/)
 
-- [Invariant Manifold](/glossary/dynamics/invariant-manifold/)
+- [Invariant Manifold](/en/glossary/dynamics/invariant-manifold/)
 
-- [Lambert's Problem](/glossary/fundamentals/lamberts-problem/)
+- [Lambert's Problem](/en/glossary/fundamentals/lamberts-problem/)
 
-- [Earth-Moon Transfer Orbit](/glossary/orbits/earth-moon-transfer-orbit/)
+- [Earth-Moon Transfer Orbit](/en/glossary/orbits/earth-moon-transfer-orbit/)
 
-- [Two-Point Boundary Value Problem (TPBVP)](/glossary/dynamics/tpbvp/)
+- [Two-Point Boundary Value Problem (TPBVP)](/en/glossary/dynamics/tpbvp/)
 
-- [Poincaré Section](/glossary/dynamics/poincare-section/)
+- [Poincaré Section](/en/glossary/dynamics/poincare-section/)
 
-- [Jacobi Integral](/glossary/dynamics/jacobi-integral/)
+- [Jacobi Integral](/en/glossary/dynamics/jacobi-integral/)
 
-- [Weak Stability Boundary (WSB)](/glossary/dynamics/wsb/)
+- [Weak Stability Boundary (WSB)](/en/glossary/dynamics/wsb/)
 
-- [Distant Retrograde Orbit (DRO)](/glossary/orbits/distant-retrograde-orbit-dro/)
+- [Distant Retrograde Orbit (DRO)](/en/glossary/orbits/distant-retrograde-orbit-dro/)
 
-- [Cislunar Space](/glossary/fundamentals/cislunar-space/)
+- [Cislunar Space](/en/glossary/fundamentals/cislunar-space/)
 
-- [Halo Orbit](/glossary/orbits/halo-orbit/)
+- [Halo Orbit](/en/glossary/orbits/halo-orbit/)
 
 ## References
 

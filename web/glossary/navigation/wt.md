@@ -14,10 +14,6 @@ permalink: /glossary/navigation/wt/
 
 # 等待时间（Wait Time）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 等待时间（Wait Time, WT）指追踪航天器到达特定的中间停泊轨道或同宿/异宿转移交会窗口前，在初始基准轨道上保持滑行以消除追踪星与目标星之间的相位角偏差、匹配最佳入轨几何所经历的时间跨度。

@@ -31,10 +31,6 @@ related:
 
 # 动力学统计定轨
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将非线性观测方程在参考状态处线性化，通过迭代求解待估状态量改正值的定轨方法。以完备的动力学模型（N体摄动、非球形引力、太阳辐射压等）为基础，是地月空间精密定轨的标准算法 \cite{ChenYanLingDiYueKongJianBianMuXiTongGuanCeTiZhiYanJiu2025}。

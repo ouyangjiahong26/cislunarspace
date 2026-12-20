@@ -36,10 +36,6 @@ related:
 
 # 地月离轨处置（Cislunar Disposal）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 地月离轨处置指地月空间任务末期，将航天器或任务废弃物从工作轨道安全移出并导向预定终点的过程。其典型场景是 Gateway 所在地月 L2 近直线晕轨道上的物流舱处置：补给任务结束后需要安全离轨，候选方案之一是处置进入日心空间 \cite{boudad2018disposal}。Gateway 这类有人照料的月轨设施会有航天器周期性到达与离开，离轨物体包括需要安全处置的物流舱、飞向不同目的地的立方星以及轨迹未知的碎片物体 \cite{davisDisposalDeploymentDebris2019}。

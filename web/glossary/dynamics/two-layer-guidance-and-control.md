@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/two-layer-guidance-and-control/
 
 # 双层制导控制（Two-Layer Guidance and Control）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 由非线性最优控制器生成基准轨道、线性控制器补偿偏差的两层制导控制架构\cite{bucchioniRendezvousCislunarHalo2023}

@@ -27,10 +27,6 @@ related:
 
 # 日月地三体历表模型（Ephemeris-Based N-Body Model）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 以月球为中心天体，将地球、太阳、木星等作为摄动天体纳入动力学方程，并采用 NAIF 的 [SPICE 星历工具包（Spacecraft Planet Instrument C-matrix Events）](/glossary/other/spice/)和 DE438 星历文件提供天体瞬时位置的高保真轨道动力学模型。相比 CR3BP 的解析简化，历表模型能真实反映多体引力和太阳辐射压等摄动效应。

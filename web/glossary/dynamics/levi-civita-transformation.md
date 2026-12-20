@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/levi-civita-transformation/
 
 # 列维-齐维塔变换（Levi-Civita Transformation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 平面两体问题和圆型限制性三体问题碰撞奇点的正则化变换。通过二次变换将碰撞处的速度奇异消除，是局部正则化方法\cite{cellettiStabilityChaosCelestial2010}。

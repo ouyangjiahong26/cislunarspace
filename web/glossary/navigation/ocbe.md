@@ -27,10 +27,6 @@ related:
 
 # 最优控制估计器（Optimal Control Based Estimator, OCBE）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 通过动态链接测量更新与最优控制估计来处理未建模动力学和机动检测的滤波器，能够在单一线性滤波器内重建未建模事件\cite{greavesAutonomousOpticalonlySpacecrafttospacecraft2023}。

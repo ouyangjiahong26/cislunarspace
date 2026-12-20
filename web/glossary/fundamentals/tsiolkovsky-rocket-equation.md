@@ -42,10 +42,6 @@ related:
 
 # 齐奥尔科夫斯基火箭方程（Tsiolkovsky Rocket Equation）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 齐奥尔科夫斯基火箭方程（Tsiolkovsky rocket equation）给出航天器在无外力作用下、以恒定排气速度喷射推进剂时，速度增量与初末质量比的关系：

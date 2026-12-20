@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/near-resonance-theorem/
 
 # 共振定理（Near Resonance Theorem）
 
-> 本文作者：天疆说
->
-> 本文来源：[地月空间入门指南](https://cislunarspace.cn)
-
 ## 定义
 
 将刘维尔定理和哈特曼定理推广到近共振情况的理论，证明了中心流形的存在及其与稳定、不稳定流形的相互作用\cite{marchalThreebodyProblem1990}。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/cell-estimation-technique/
 
 # 单元估计法（Cell Estimation Technique）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种避免逐条数值积分流形的高效搜索方法\cite{howellRepresentationsInvariantManifolds2005}。预先对一族 Halo 轨道的流形管进行离散化，用解析近似关系将位置和速度信息存储在相空间单元中。搜索转移轨道时，只需判断进入哪个单元，即可快速估计所需机动量，将计算量从逐条积分降低为查表。

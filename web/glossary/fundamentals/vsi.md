@@ -27,10 +27,6 @@ related:
 
 # 变比冲发动机（Variable-specific-impulse engine）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 亦称功率受限发动机。推力和排气速度均可调的电推进发动机，功率源（如太阳能电池板）与发动机分离，功率有上限。最优推力加速度向量恰好等于引燃矢量：Γ(t) = p(t)，这一性质将运动方程与引燃矢量方程耦合为关于位置的四阶微分方程 \cite{prussingPrimerVectorTheory2010}。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/symbolic-manipulator/
 
 # 符号处理器（Symbolic Manipulator）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 用于解析推导哈密顿函数标准型系数和坐标变换的计算机代数系统\cite{gomezDynamicsMissionDesign2001f}。

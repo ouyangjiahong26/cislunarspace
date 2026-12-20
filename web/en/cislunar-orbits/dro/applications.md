@@ -12,12 +12,6 @@ lastUpdated: 2026-10-15
 permalink: /en/cislunar-orbits/dro/applications/
 ---
 
-> Author of this article: 天疆说
->
-> Editing source of this article: [CislunarSpace](https://cislunarspace.cn)
->
-> Source: <https://cislunarspace.cn>
-
 # DRO Engineering Applications
 
 ## Contingency Return Orbit

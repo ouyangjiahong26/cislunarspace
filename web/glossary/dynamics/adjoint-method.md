@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/adjoint-method/
 
 # 伴随法（Adjoint Method）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 通过构建原系统的对偶系统，利用对偶系统脉冲响应计算最优控制输入的方法。适用于时变线性系统，可将多脉冲机动设计问题转化为伪逆求解\cite{bucchioniRendezvousCislunarSpace2021}。

@@ -27,10 +27,6 @@ related:
 
 # 会合周期（Synodic Period）与会合频率
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 会合周期（synodic period）$S$ 是两个运动天体相对于第三点（通常是主天体）回到相同相对几何构型所需的时间。设两者的恒星周期（以惯性参考方向为准）分别为 $T_1$、$T_2$，则

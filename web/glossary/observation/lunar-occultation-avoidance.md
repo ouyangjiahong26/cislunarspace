@@ -24,10 +24,6 @@ permalink: /glossary/observation/lunar-occultation-avoidance/
 
 # 月掩规避（Lunar Occultation Avoidance）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 设计平动点轨道时，避免航天器被月球遮挡而与地球失去通信可视性的约束条件。在地月系L2点附近选取halo或Lissajous轨道时，需确保全弧段不发生月球对地通信链路的遮挡，这直接影响轨道幅值和构型的选择 \cite{GaoShanDiYueLaGeLangRiL2DianZhongJiXingGuiDaoFenXiYuSheJi2017}。

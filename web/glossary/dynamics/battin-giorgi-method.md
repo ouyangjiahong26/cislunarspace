@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/battin-giorgi-method/
 
 # Battin-Giorgi 方法（Battin-Giorgi Method）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Battin-Giorgi 方法是第三体引力摄动加速度的一种数值稳定计算格式。给定中心天体 $m_1$（地球）、摄动天体 $m_j$（月球或太阳）与航天器 $\vec r$，最直接的第三体摄动加速度写为

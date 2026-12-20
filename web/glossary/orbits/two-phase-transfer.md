@@ -27,10 +27,6 @@ related:
 
 # 两段式转移（Two-Phase Transfer）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将地月低推力转移任务分为两个阶段的设计策略 \cite{vellutiniShapebasedDesignLowthrust2014}。第一阶段从近地轨道抬升至地球静止轨道高度，该区域第三体效应较弱，用经典形状函数即可。第二阶段从地球静止轨道转移至 L1 点，该区域双天体引力相当，需用修正形状函数。两段在连接点处满足位置和航迹角连续性约束。

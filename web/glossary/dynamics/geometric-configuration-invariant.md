@@ -47,10 +47,6 @@ related:
 
 # 几何构型不变量（Geometric Configuration Invariant）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 几何构型不变量（geometric configuration invariant）是平动点周期轨道附近相对运动在 Floquet 坐标变换下的一组六维坐标。主星沿标称周期轨道运动，副星相对主星的线性化相对运动满足周期系数方程

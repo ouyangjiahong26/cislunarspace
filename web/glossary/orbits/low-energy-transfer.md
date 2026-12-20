@@ -31,10 +31,6 @@ related:
 
 # 低能转移（Low-Energy Transfer）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义与判据
 
 低能转移是与 Hohmann 转移相比能量消耗较低、转移时间更长的地月转移轨道统称 \cite{XuMingDiYueDiNengZhuanYiDeFaShengTiaoJianJiGuiJiGouZao2010,ZhengYueJiYuDaFuZhiLyapunovGuiDaoWenDingLiuXingDeDiYueZhuanYiFangFa2023}。文献中并存三种低能判据，引用时应指明：

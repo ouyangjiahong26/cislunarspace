@@ -45,10 +45,6 @@ related:
 
 # 弹道月球转移（Ballistic Lunar Transfer）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 弹道月球转移（Ballistic Lunar Transfer, BLT）是一类利用太阳摄动和月球借力、以低能方式到达月球附近目标轨道的转移方案。它属于低能转移，主转移弧段长时间不施加推力，飞行时间为数月量级，出发端可以是近地停泊轨道 \cite{parkerLowenergyBallisticLunar2007,scheuerleConstructionBallisticLunar2021a}。从 Gateway 等地月平动点轨道出发的 BLT 也已研究 \cite{elankumaranLeveragingBallisticLunar2025}。到达端通常为弹道捕获，与直接转移相比，BLT 用更长的飞行时间换取更低的近月捕获速度增量 \cite{parrishBallisticLunarTransfers2020,parrishSurveyBallisticLunar2020}。

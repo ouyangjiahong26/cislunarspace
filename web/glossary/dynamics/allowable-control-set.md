@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/allowable-control-set/
 
 # 允许控制集（Allowable Control Set）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在多阶段最优控制问题中，满足各阶段约束条件的全部可行控制决策的有限集合。每个阶段预先构建允许控制集，再通过动态规划等全局优化方法从中选取最优组合。集合大小由求解精度需求决定，精度越高集合越大，计算量也越大\cite{ZhaoHongQianJiYuDongTaiGuiHuaDeYueMianDingDianZhaoLuKuaiSuZhiDaoFangFa2021}。

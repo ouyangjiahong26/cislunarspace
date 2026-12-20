@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/collision-belt/
 
 # Collision Belt
 
-> Author: 天疆说
->
-> Site: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 The set of initial conditions in phase space whose trajectories collide with the Moon, distributed by Jacobi constant and position coordinates.
@@ -38,4 +34,4 @@ This term has important application value in cislunar space missions. In orbit d
 
 ## Related Concepts
 
-- [Unstable Manifold](/glossary/dynamics/invariant-manifold/)
+- [Unstable Manifold](/en/glossary/dynamics/invariant-manifold/)

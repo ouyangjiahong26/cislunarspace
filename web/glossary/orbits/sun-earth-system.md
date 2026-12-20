@@ -39,10 +39,6 @@ related:
 
 # 日地系统（Sun-Earth System）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 日地系统指以太阳与地球为两个主天体的圆型限制性三体问题模型，是地月系统之外与深空任务关系最密切的三体系统。日地平动点 L1 与 L2 位于地球两侧约 150 万千米处，通信与测控条件良好，多颗太阳观测与天体物理卫星运行于其邻近的晕轨道与 Lissajous 轨道上。L3 位于太阳背面，因长期背地对通信极为不利而至今未被利用 \cite{tantardiniSpacecraftTrajectoriesL32010}。

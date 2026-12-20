@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/osmc/
 
 # 滑模控制与最优滑模控制（Sliding Mode Control and OSMC）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 滑模控制（Sliding Mode Control, SMC）是一类变结构控制方法：在状态空间中设计一个低维流形，即滑模面 $s(\boldsymbol{x},t)=0$，控制律在不同区域取不同结构，强制系统状态在有限时间内到达滑模面并沿之滑动。一旦进入滑动段，闭环行为由滑模面方程决定，对满足匹配条件（matching condition）的模型不确定性与外扰具有不变性，见 Utkin 1977 与 Slotine 和 Li 1991\cite{capelloSlidingmodeControlStrategies2017,utkinVariableStructureSystems1977,slotineAppliedNonlinearControl1991}。

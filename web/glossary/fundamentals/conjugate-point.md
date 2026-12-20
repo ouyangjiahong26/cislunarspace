@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/conjugate-point/
 
 # 共轭点、极值曲线与二阶最优性条件
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 庞特里亚金极值原理给出一阶必要条件。候选极值曲线是否真正为局部最优，需由以共轭点为核心的二阶条件判定。沿参考极值曲线，*Jacobi 场* $\mathbf{z}(t)$ 满足变分方程

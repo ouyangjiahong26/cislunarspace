@@ -22,10 +22,6 @@ twitter:
   image: /logo.png
 ---
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 # Blue Origin
 
 Blue Origin 由 Jeff Bezos 创立，以逐步可复用的运载与发动机技术见长。在地月空间方向，公司以 Blue Moon 着陆器家族同时布局月面货运与载人运输，并以 New Glenn 重型运载承担大型任务构型的出发段发射能力建设。

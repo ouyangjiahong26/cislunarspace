@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/amplitude-condition/
 
 # 振幅条件与有效相位（Amplitude Condition & Effective Phase）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 什么是振幅条件？
 
 CR3BP 平动点线性化运动可分解为 xy 面内和 z 面外两个近似独立的简谐振动。面内振动频率为 $\omega$，面外为 $\nu$，二者一般不可公度，此即 Lissajous 轨道的线性近似\cite{richardsonAnalyticConstructionPeriodic1980a}。

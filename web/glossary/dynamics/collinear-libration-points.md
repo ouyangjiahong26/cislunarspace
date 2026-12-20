@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/collinear-libration-points/
 
 # 共线平动点（Collinear Libration Points）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 位于两个主天体连线上的三个平动点，分别记为L₁、L₂、L₃。L₁在两天体之间，L₂在较小天体外侧，L₃在较大天体外侧。这些点是不稳定的鞍点\cite{szebehelyTheoryOrbitRestricted1967}。

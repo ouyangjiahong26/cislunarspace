@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/transportation-tube-wall/
 
 # 运输管壁（Transportation Tube Wall）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 由Halo或Lyapunov轨道不变流形在相空间中构成的二维管壁结构。它将穿越轨道包裹在管内，非穿越轨道在管外。在空间双圆模型下，运输管壁发生变形甚至断裂，导致衍生穿越轨道数量锐减\cite{XuMingDiYueDiNengZhuanYiDeFaShengTiaoJianJiGuiJiGouZao2010}。

@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/asymmetry/
 
 # Asymmetry
 
-> Author of this article: 天疆说
->
->Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 A quantitative metric for gravitational asymmetry, defined as the ratio of the magnitude of the third-body perturbation acceleration to the sum of the magnitudes of all accelerations, ranging from 0 to 1; larger values indicate stronger gravitational asymmetry\cite{HuangYongDiYueKongJianTanCeQiXingJianCeJuZiZhuDingGui2023a}.
@@ -38,6 +34,6 @@ This concept has important application value in cislunar mission design, involvi
 
 ## Related Concepts
 
-- [Jacobi Integral](/glossary/dynamics/jacobi-integral/)
-- [Coriolis Theorem](/glossary/dynamics/coriolis-theorem/)
+- [Jacobi Integral](/en/glossary/dynamics/jacobi-integral/)
+- [Coriolis Theorem](/en/glossary/dynamics/coriolis-theorem/)
 - Velocity Function

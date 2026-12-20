@@ -24,10 +24,6 @@ permalink: /glossary/navigation/transfer-cost-heat-map/
 
 # 转移成本热图（Transfer Cost Heat Map）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 以雅可比常数为坐标轴，展示两轨道间估计速度增量的可视化工具\cite{waldeckerOnorbitServicingNetworks2025}。

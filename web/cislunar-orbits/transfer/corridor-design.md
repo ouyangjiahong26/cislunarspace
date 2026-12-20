@@ -12,12 +12,6 @@ lastUpdated: 2026-10-01
 permalink: /cislunar-orbits/transfer/corridor-design/
 ---
 
-> 本文作者：天疆说
->
-> 本文编辑来源：[CislunarSpace](https://cislunarspace.cn)
->
-> 来源：<https://cislunarspace.cn>
-
 # 转移走廊设计
 
 ## 转移走廊概念

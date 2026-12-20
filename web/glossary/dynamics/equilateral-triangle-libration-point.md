@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/equilateral-triangle-libration-point/
 
 # 等边三角形平动点（Equilateral Triangle Libration Point）
 
-> 本文作者：天疆说
->
-> 本文来源：[地月空间入门指南](https://cislunarspace.cn)
-
 ## 定义
 
 与地球、月球构成等边三角形关系的平动点，即L4和L5点，位于月球轨道上与地月连线成60度夹角的位置，是稳定的平衡点\cite{LiYanJunLiYongLaGeLangRiDianDeShenKongTanCeJiShu2015}。

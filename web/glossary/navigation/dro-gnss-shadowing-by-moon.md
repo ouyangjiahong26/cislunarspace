@@ -24,10 +24,6 @@ permalink: /glossary/navigation/dro-gnss-shadowing-by-moon/
 
 # 远距逆行轨道阴影遮挡（DRO GNSS Shadowing by Moon）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 远距逆行轨道运行过程中，月球遮挡地球方向 GNSS 信号源的现象。轨道周期越短的 DRO，被遮挡时间占轨道周期的比例越大，导致 GNSS 信号中断时段增加，定轨误差方差显著增大。是制约纯 GNSS 在该类轨道上定轨性能的关键因素\cite{qiAnalysisAutonomousOrbit2023}。

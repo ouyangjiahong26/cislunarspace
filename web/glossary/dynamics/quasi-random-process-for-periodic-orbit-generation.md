@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/quasi-random-process-for-periodic-orbit-generation
 
 # 周期轨道生成拟随机法
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种通过在旋转坐标系x轴上选取任意初始位置、调节y方向速度直到轨迹闭合的周期轨道发现方法。

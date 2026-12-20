@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/elliptic-linearized-equations-of-relative-motion/
 
 # 椭圆线性化相对运动方程（ELERM）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在椭圆限制性三体问题框架下线性化得到的相对运动方程，时变系数依赖于目标航天器运动。

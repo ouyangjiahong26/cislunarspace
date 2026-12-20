@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/zonal-harmonic/
 
 # 带谐项（Zonal Harmonic）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 地球引力位函数中与经度无关、仅与纬度有关的调和函数项，如J2、J3、J4\cite{ZhangRenWeiWeiXingGuiDaoZiTaiDongLiXueYuKongZhi1998}。

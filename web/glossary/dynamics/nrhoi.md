@@ -29,10 +29,6 @@ related:
 
 # NRHO入轨
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在近直线晕轨道（NRHO）的近月点施加速度增量，将航天器从椭圆月球轨道注入NRHO的关键机动\cite{kikuchiPeriluneRendezvousMethod2022,kikuchiExtendedPeriluneRendezvous2024,kikuchiComparisonTransferTrajectory2024}。NRHOI的大小取决于注入时机：在[IDT](/glossary/orbits/indirect-transfer/)中约240 m/s（因速度方向偏差大），在PRM中降至约55 m/s，在EPRM Type 2中可低至3 m/s。NRHOI过大时（低于50 m/s阈值），NRHO的稳定性会被破坏，导致轨道漂移或撞击月球。

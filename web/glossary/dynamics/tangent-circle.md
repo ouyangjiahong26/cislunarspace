@@ -14,10 +14,6 @@ permalink: /glossary/dynamics/tangent-circle/
 
 # 接触圆（Tangent Circle）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 接触圆（Tangent Circle）是指在限制性三体问题或弱稳定性边界动力学系统的庞加莱截面（Poincare Section）上，由中心天体周围的稳定不变流形管（Stable Invariant Manifold Tube）与不稳定不变流形管（Unstable Invariant Manifold Tube）在相空间中相交、相切或边界切割所形成的环状同胚拓扑曲线。

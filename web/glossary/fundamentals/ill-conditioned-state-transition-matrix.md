@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/ill-conditioned-state-transition-matrix/
 
 # 状态转移矩阵病态（Ill-Conditioned State Transition Matrix）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 三体 Lambert 问题求解中，状态转移矩阵的逆阵条件数过大导致数值迭代发散的现象。当长期积分或参考轨道接近不稳定结构时，状态转移矩阵的逆运算会放大误差，使 Newton-Raphson 迭代发散。本文提出的改进方法是用遗传算法预搜索参考轨道，缩短参考轨道与目标轨道的距离，再用同伦方法平滑过渡 \cite{SunYuJiYuSanTiLambertSuanFaDePingDongDianJiaoHuiGuiDaoSheJi2017}。

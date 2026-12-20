@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/gravitational-light-deflection/
 
 # 引力光线偏折（Gravitational Light Deflection）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 广义相对论效应之一。电磁信号经过大质量天体附近时，引力场使信号传播路径发生弯曲，导致实际传输距离大于直线距离。在地月空间单程测距建模中，需考虑太阳、地球、月球等天体引起的引力偏折修正\cite{CaoJianFengDiYueKongJianDanChengCeLiangGuanCeJianMoYuSuanFaShiXian2025a}。

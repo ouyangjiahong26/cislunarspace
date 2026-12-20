@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/ks-transformation/
 
 # 库斯塔恩海莫-斯蒂费尔变换（Kustaanheimo-Stiefel Transformation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 空间三体问题碰撞奇点的正则化变换，将四维空间中的点映射到三维空间，同时保持哈密顿结构。是列维-齐维塔变换在空间问题的推广\cite{cellettiStabilityChaosCelestial2010}。

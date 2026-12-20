@@ -39,11 +39,7 @@ related:
 
 # 长短期记忆网络（Long Short-Term Memory）
 
-> 本文作者：天疆说
->
 > 术语来源：Long Short-Term Memory (Hochreiter 和 Schmidhuber, 1997)，Learning to Forget: Continual Prediction with LSTM (Gers、Schmidhuber 和 Cummins, 2000)，Libration Point Orbit Family Classification Using Long Short-Term Memory Neural Network (Zhou 等, 2026)
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

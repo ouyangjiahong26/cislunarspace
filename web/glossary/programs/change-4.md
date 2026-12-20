@@ -24,10 +24,6 @@ permalink: /glossary/programs/change-4/
 
 # 嫦娥四号（Chang'e 4）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 中国探月工程任务，携带鹊桥中继卫星运行于地月L2点晕轨道，为月球背面提供通信中继服务 \cite{trabacchinDesignOrbitalInfrastructure2025}。

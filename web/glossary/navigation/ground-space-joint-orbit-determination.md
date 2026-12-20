@@ -47,10 +47,6 @@ related:
 
 # 星地联合定轨（Ground-Space Joint Orbit Determination）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 星地联合定轨（Ground-Space Joint Orbit Determination）是同时使用地面测站观测与天基观测解算航天器轨道的定轨方式。地面测站给出测距、测速或测角数据，天基观测包括星间链路、星载 GNSS、天基测控。两类数据进入同一估计过程，联合估计轨道状态与观测模型参数，属于多源观测融合的定轨方法\cite{YangLeiKongJianMuBiaoBianMuDingGuiLiLunYuJiShuJinZhan2023}。地月空间的星地链路与星间链路测量都按单程测量建模，需要处理钟差消去与相对论改正\cite{CaoJianFengDiYueKongJianDanChengCeLiangGuanCeJianMoYuSuanFaShiXian2025a}。

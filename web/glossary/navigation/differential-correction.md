@@ -14,10 +14,6 @@ permalink: /glossary/navigation/differential-correction/
 
 # 微分校正（Differential Correction）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 微分校正（Differential Correction）是一种基于一阶变分方程与多重打靶法（Multiple Shooting Method）的高维非线性边界值问题求解技术。在复杂航天轨道设计中，特指将理想化低保真动力学模型（如圆型限制性三体问题 CR3BP 或二体拼接模型）中设计得到的名义轨道与转移轨迹，转化为满足连续性与实际边界约束、能够在高精度行星历表全力摄动模型（Full Force Ephemeris Model）下稳定收敛运行的真实工程轨道。

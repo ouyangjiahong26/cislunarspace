@@ -27,10 +27,6 @@ related:
 
 # 地月空间星座（Cislunar Space Constellation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 部署在地月空间多种轨道上的卫星组网系统，为月球探测活动提供通信和导航服务。论文设计的最终构型为2颗南半球NRHO+2颗北半球NRHO+8颗ELFO+10颗DRO共22颗卫星，可实现全月面100%四重连续覆盖\cite{zhangCislunarSpaceConstellation2025}。

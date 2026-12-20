@@ -24,10 +24,6 @@ permalink: /glossary/other/monte-carlo-shooting-simulation/
 
 # 蒙特卡洛打靶仿真（Monte Carlo Shooting Simulation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 考虑模型参数与初始状态量随机分布的批量统计仿真方法。通过大量随机抽样的单次仿真，统计着陆过程中推进剂消耗、导航精度、落点散布等全过程指标的概率分布，评估系统鲁棒性\cite{ChenShangShangZaiRenYueMianZhaoLuGNCJiShuJiYanZheng2026}。

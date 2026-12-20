@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/moving-point-strategy/
 
 # 动点策略（Moving Point Strategy）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在Halo轨道转移优化中，通过沿出发和到达轨道移动转移端点（即调整轨道参数tau_M和tau_N），将点对点最优解推广为轨道间最优解的方法。也称终点同伦。沿轨道滑动端点可降低所需推力，但会增加飞行时间。

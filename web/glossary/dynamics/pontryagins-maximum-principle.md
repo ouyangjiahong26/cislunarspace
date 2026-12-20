@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/pontryagins-maximum-principle/
 
 # 庞特里亚金极值原理（Pontryagin's Maximum Principle）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 庞特里亚金极值原理（PMP）由 Pontryagin 等 1962 提出，给出最优控制必须满足的一组必要条件。它取代经典变分法，能够处理带不等式约束（如有界推力）的控制集。给定系统 $\dot{\mathbf{x}}=\mathbf{f}(\mathbf{x},\mathbf{u},t)$ 和增广性能指标，PMP 引入协态 $\boldsymbol{\lambda}$ 与 *Hamilton 函数* $H=L+\boldsymbol{\lambda}^{\!\top}\mathbf{f}$，断言最优控制在每一时刻使 $H$ 在容许控制集上取极大（俄语学派原始约定）或极小（工程界，常用于燃料/时间问题），两者仅差 $H$ 与 $\lambda_0$ 的整体符号，最优轨迹相同，见 Pontryagin 等 1962、Bryson 与 Ho 1975 和 Betts 2010\cite{pontryaginMathematicalTheoryOptimal2018,brysonAppliedOptimalControl1975,bettsPracticalMethodsOptimal2010}。

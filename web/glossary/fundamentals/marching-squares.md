@@ -39,10 +39,6 @@ related:
 
 # 等值线提取（Marching Squares）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 等值线提取（marching squares）是一种在二维标量网格上按给定阈值提取等值线的数值几何算法。输入是规则网格上采样的标量场 $f(x,y)$ 与阈值 $c$，输出是满足 $f(x,y)=c$ 的等值线线段集合。线段在相邻单元之间按边拼接，可形成折线或闭合环。

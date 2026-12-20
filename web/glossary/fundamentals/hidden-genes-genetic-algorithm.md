@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/hidden-genes-genetic-algorithm/
 
 # 隐藏基因遗传算法（Hidden-Genes Genetic Algorithm）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Visonneau 等人开发的多目标优化算法，用于地月态势感知系统架构设计 \cite{visonneau2023optimizing,SunCongDiYueKongJianTaiShiGanZhiJiShuYanJiuXianZhuangYuFaZhan2025a}。通过在染色体中引入隐藏基因机制，允许轨道族多样性（如 Halo、L1/L2 轨道）和相位协同，生成帕累托最优解，极限视星等降幅超 50% \cite{visonneau2023optimizing}。

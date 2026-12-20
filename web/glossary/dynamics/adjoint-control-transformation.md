@@ -27,10 +27,6 @@ related:
 
 # 对偶控制变换（Adjoint-Control Transformation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种简化最优控制问题求解的变量变换技术。通过将对偶变量（协态）与控制量结合，导出更易于数值求解的形式\cite{jawaharlalayyanathanMappedAdjointControl2022}。该变换可减少 shooter 函数的自由度，降低计算复杂度。

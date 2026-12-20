@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/collinear-lagrange-point/
 
 # 共线拉格朗日点（Collinear Lagrange Point）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 限制性三体问题中三个与两个天体共线的平动点。在这三个点处，有效势的Hessian矩阵不定，对应鞍点型平衡：沿连线方向为排斥，垂直连线方向为吸引。共线点的雅可比常数恰好使Hill区域在该点处出现颈，从而允许轨道从一个天体穿越到另一个。Conley首次系统分析了共线点附近的轨道拓扑结构\cite{conleyLowEnergyTransit1968}。

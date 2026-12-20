@@ -24,10 +24,6 @@ permalink: /glossary/navigation/lpo-constellation/
 
 # 地月平动点轨道星座（LPO Constellation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 以地月平动点轨道（LPO）为基础卫星轨道，通过优化配置多颗卫星实现地月空间通信与导航服务的星座系统。相比传统卫星轨道，平动点轨道提供更多样化的轨道选项和更灵活的空间布局\cite{tengAutonomousOrbitDetermination2025}。

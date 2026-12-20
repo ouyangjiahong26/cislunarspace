@@ -24,10 +24,6 @@ permalink: /glossary/orbits/heterogeneous-orbits/
 
 # 异构轨道（Heterogeneous Orbits）
 
-> 本文作者：天疆说
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 由不同类型的轨道（如圆轨道和Halo轨道）组成的卫星轨道配置，各轨道卫星互补覆盖，弥补单一轨道的覆盖空白 \cite{yuanAgeCislunarCommunication2024}。

@@ -36,10 +36,6 @@ related:
 
 # 空间态势感知（Space Domain Awareness, SDA）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 空间态势感知（Space Domain Awareness，SDA）是对空间环境中的目标与事件形成可用认知的能力集合，覆盖探测、跟踪、编目、表征、意图评估，产出用于任务规划、碰撞规避、安全决策的环境描述\cite{holzingerChallengesPotentialSpace2018,knisterEvaluationFrameworkCislunar2020}。它回答三个问题，空间里有什么，目标在哪里，目标可能做什么，并把这些信息组织成可以直接支撑决策的形式。

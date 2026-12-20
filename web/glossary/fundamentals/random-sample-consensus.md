@@ -36,10 +36,6 @@ related:
 
 # 随机抽样一致（RANSAC）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 随机抽样一致（Random Sample Consensus, RANSAC）是 Fischler 与 Bolles 提出的稳健模型估计算法：在含粗差的观测集中反复随机抽取能确定模型参数的最小子集，用全体观测检验每个候选模型的一致性，把误差落在门限内的观测记为内点、其余记为外点，取内点数最多的模型，并用其内点集重新求解最终参数\cite{fischlerRandomSampleConsensus1981}。

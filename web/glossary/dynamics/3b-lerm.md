@@ -44,10 +44,6 @@ related:
 
 # 三体线性相对运动方程（Three-Body Linear Relative Equations of Motion）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 三体线性相对运动方程（Three-Body Linear Relative Equations of Motion，3B-LERM）是在限制性三体问题中描述追踪航天器相对目标航天器运动的线性时变模型。Khoury 与 Howell 以目标航天器为原点建立局部垂直局部水平坐标系（LVLH），把三体相对运动方程中的引力加速度在目标位置作一阶泰勒展开，得到相对位置和相对速度满足的线性微分方程\cite{khouryOrbitalRendezvousSpacecraft2021}。

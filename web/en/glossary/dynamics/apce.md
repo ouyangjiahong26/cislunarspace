@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/apce/
 
 # Adaptive Polynomial Chaos Expansion
 
-> Author of this article: 天疆说
->
->Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 An adaptive polynomial chaos expansion surrogate model that overcomes the curse of dimensionality through adaptive coefficient regression methods such as least angle regression, and is used to efficiently solve uncertain multi-revolution Lambert problems\cite{duanAdaptivePolynomialChaos2025}.
@@ -41,4 +37,4 @@ Adaptive polynomial chaos expansion plays an important role in orbital mechanics
 - Libration Point Orbit
 - State Transition Matrix
 - Six-Degree-of-Freedom
-- [Gauss Pseudospectral Method](/glossary/dynamics/pseudospectral-method/)
+- [Gauss Pseudospectral Method](/en/glossary/dynamics/pseudospectral-method/)

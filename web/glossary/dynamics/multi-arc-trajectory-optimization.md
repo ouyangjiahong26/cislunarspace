@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/multi-arc-trajectory-optimization/
 
 # 多段轨迹优化（Multi-arc Trajectory Optimization）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 航天器转移轨道由多段弧组成、各弧可采用不同坐标表示、最优控制问题需在弧间界面施加匹配条件的轨迹设计方法\cite{pozziOptimalLowthrustOrbit2025}。

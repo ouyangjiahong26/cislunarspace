@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/lambert-guidance-routine/
 
 # Lambert 制导例程（Lambert Guidance Routine）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Lambert 制导例程（Lambert Guidance Routine，LGR。亦简称 Lambert 制导）是一种把 [Lambert 问题](/glossary/fundamentals/lamberts-problem/) 的求解嵌入主动段（boost phase）实时闭环制导的算法。每个制导周期执行以下三步\cite{burnsLambertGuidanceRoutine2004}：

@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/adjoint-control-transformation/
 
 # Adjoint-Control Transformation
 
-> Author of this article: 天疆说
->
->Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 A variable transformation technique that simplifies the solution of optimal control problems. By combining adjoint variables (co-states) with the control quantity, a form that is easier to solve numerically is derived\cite{jawaharlalayyanathanMappedAdjointControl2022}. This transformation can reduce the degrees of freedom of the shooter function and lower computational complexity.
@@ -39,5 +35,5 @@ It provides a theoretical basis for precise spacecraft control and ensures the r
 ## Related Concepts
 
 - Darwin-Radau Relation
-- [Lyapunov Orbit](/glossary/orbits/lyapunov-orbit/)
+- [Lyapunov Orbit](/en/glossary/orbits/lyapunov-orbit/)
 - State Transition Matrix

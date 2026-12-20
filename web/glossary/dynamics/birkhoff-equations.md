@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/birkhoff-equations/
 
 # Birkhoff方程（Birkhoff Equations）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 圆型限制性三体问题的等价运动方程组，将状态变量从 (x, y, vx, vy) 约化为 (x, y, γ)，其中 γ 是速度矢量与 x 轴的夹角。通过雅可比积分将速度大小表示为位置的函数，方程组不含显式速度分量，从而将等能面上的四维相空间降至三维，便于几何可视化\cite{pontaniPolyhedralRepresentationInvariant2016,giancottiLunarCaptureTrajectories2012}。

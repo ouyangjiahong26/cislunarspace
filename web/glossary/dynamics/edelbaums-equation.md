@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/edelbaums-equation/
 
 # Edelbaum公式（Edelbaum's Equation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 由Edelbaum于1961年提出的解析公式，用于估算小推力飞行器在两个倾斜圆轨道之间转移所需的速度增量\cite{edelbaumPropulsionRequirementsControllable1961}。核心表达式为DV² = V1² + V2² - 2V1V2·cos(pi·Di/2)，将轨道面变化和速度变化统一到一个简洁公式中，广泛用于低推力任务的快速初步分析\cite{kluever1997nuclear}。

@@ -27,10 +27,6 @@ related:
 
 # 线性二次型最优控制与 Riccati 方程（LQR and Riccati Equation）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 线性二次型调节器（Linear Quadratic Regulator, LQR）是如下问题的闭式最优解：对于线性时变系统 $\dot{\boldsymbol{x}} = \boldsymbol{A}(t)\boldsymbol{x} + \boldsymbol{B}(t)\boldsymbol{u}$，寻找状态反馈控制律 $\boldsymbol{u}^* = -\boldsymbol{K}(t)\boldsymbol{x}$，使二次型性能指标

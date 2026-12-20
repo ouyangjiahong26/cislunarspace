@@ -24,10 +24,6 @@ permalink: /glossary/navigation/engine-limitation/
 
 # 发动机约束（Engine Limitation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 推力器物理性能对控制指令的限制，包括最小推力（推力器点火阈值）和最大推力（推力器输出上限）。当指令推力低于最小推力时，实际控制输入为零。当指令推力超过最大推力时，实际控制输入被截断为最大值。在地月空间轨道保持中，典型取值为最小推力加速度10的负七次方米每二次方秒、最大推力加速度5乘以10的负四次方米每二次方秒\cite{zhangContinuousthrustStationkeepingCislunar2022}。

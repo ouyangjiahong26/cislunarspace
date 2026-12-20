@@ -27,10 +27,6 @@ related:
 
 # 重力梯度矩阵（Gravity Gradient Matrix）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 重力梯度矩阵 $\mathbf{G}(\mathbf{r})$ 是引力加速度 $\mathbf{g}(\mathbf{r})$ 对位置矢量 $\mathbf{r}$ 的雅可比矩阵：

@@ -39,10 +39,6 @@ related:
 
 # 简化动力学法定轨（Reduced-Dynamic Orbit Determination）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 简化动力学法定轨（Reduced-Dynamic Orbit Determination）是在确定性运动方程的基础上，把未模型化的加速度表示为逐历元的随机参数，与轨道状态一起估计的定轨方法。随机参数取零均值，先验协方差由过程噪声水平给定。观测量既约束轨道状态，也约束这些随机参数，解算结果因此同时受动力学模型与观测数据的约束，介于完全依赖力模型的动力学法定轨与完全不用动力学的运动学法定轨之间\cite{yunckFirstAssessmentGPS1994}。

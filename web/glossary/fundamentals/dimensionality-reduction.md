@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/dimensionality-reduction/
 
 # 降维（Dimensionality Reduction）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在空间CR3BP双脉冲转移设计中，通过固定初始速度大小并变化速度方向角，在截面上搜索距月球最近的投影点，从而将三个未知参数（初始速度、速度方向角、飞行时间）的耦合求解问题简化为两个参数的估计问题\cite{ZhangKeYuanXingXianZhiXingSanTiWenTiZhongShuangMaiChongDiYueZhuanYiGuiDaoSheJiYanJiu2015}。

@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/gravity-field-model/
 
 # 引力场模型（Gravity Field Model）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 引力场模型（gravity field model）是用一组数值化参数近似描述天体引力位的可计算模型，最常用形式是球谐函数展开的有限阶截断：

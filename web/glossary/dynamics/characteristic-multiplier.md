@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/characteristic-multiplier/
 
 # 特征乘子（Characteristic Multiplier）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Poincaré 映射的特征值，表征周期轨道对微小扰动的响应特性。特征乘子模长为 1 对应中心模态（中性稳定），模长大于 1 对应不稳定模态。共线平动点附近的 Halo 轨道具有实特征乘子 lambda_5 > 1 和 lambda_6 = 1/lambda_5 < 1，反映鞍型不稳定结构\cite{gomezDynamicsMissionDesign2001f}。论文中 lambda_5 称为 Floquet 乘子，其与轨道幅值的关系直接影响维持策略的燃料消耗\cite{XuMingHaloGuiDaoWeiChiDeXianXingZhouQiKongZhiCeLue2008}。

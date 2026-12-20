@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/misg/
 
 # 多脉冲级联制导（Multi-Impulsive Staging Guidance, MISG）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 借鉴运载器级联质量优化思想，以各脉冲速度增量指数乘积为目标函数，通过递推求解最优推力方向的数值脉冲规划算法\cite{cuevasdelvalleRelativeDynamicsModern2022}。

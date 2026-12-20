@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/v-tof-pareto-front/
 
 # ΔV-TOF帕累托前沿（ΔV-TOF Pareto Front）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在速度增量与飞行时间构成的二维空间中，由不可被同时改善两个目标的非支配解构成的曲线。低能转移的帕累托前沿揭示了推进剂消耗与飞行时间之间的基本权衡：飞行时间越长，越能利用天体引力梯度，所需ΔV越低。前沿上的典型解标定了该转移类型的性能边界\cite{pengLowenergyTransfersLunar2024}。

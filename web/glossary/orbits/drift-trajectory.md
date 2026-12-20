@@ -24,10 +24,6 @@ permalink: /glossary/orbits/drift-trajectory/
 
 # 漂移轨迹（Drift Trajectory）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用Cauchy-Green张量中接近1的奇异值对应的方向构造的轨道，使飞行器在目标晕轨道附近保持受控漂移而不发散 \cite{liuRendezvousDockingOperations2025}。

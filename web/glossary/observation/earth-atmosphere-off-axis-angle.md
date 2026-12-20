@@ -24,10 +24,6 @@ permalink: /glossary/observation/earth-atmosphere-off-axis-angle/
 
 # 地气光离轴角（Earth-Atmosphere Off-Axis Angle）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 相机视轴与卫星中心到地心切线之间的夹角。当地气光离轴角大于相机设计值时，成像不受地气光杂散光影响。双临边观测模式正是通过增大离轴角来消除地气光。文中计算得出，在地月平动点最远观测距离处，离轴角最小需求为3.5° \cite{ZhangJingPengDiYuePingDongDianGaoGuiGuanCeXiTongSheJiJiXiaoNengFenXi2025}。

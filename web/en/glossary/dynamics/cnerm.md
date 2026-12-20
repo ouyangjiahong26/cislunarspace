@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/cnerm/
 
 # Circular Non-linear Equations of Relative Motion
 
-> Author: 天疆说
->
-> Website: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 A set of nonlinear equations of relative motion based on the CR3BP assumption, neglecting the eccentricity effect of the primary bodies. It has good accuracy near apolune, with errors at the centimeter level, and can meet the requirements of short-range rendezvous guidance \cite{innocentiDynamicsControlAnalysis2022}.
@@ -41,4 +37,4 @@ The circular non-linear equations of relative motion play an important role in o
 - Libration Point Orbit
 - State Transition Matrix
 - Six-Degree-of-Freedom
-- [Gauss Pseudospectral Method](/glossary/dynamics/pseudospectral-method/)
+- [Gauss Pseudospectral Method](/en/glossary/dynamics/pseudospectral-method/)

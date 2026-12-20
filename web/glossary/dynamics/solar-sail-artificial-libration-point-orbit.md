@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/solar-sail-artificial-libration-point-orbit/
 
 # 太阳帆人工平动点轨道
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用太阳光压产生的持续推力，在非共线平动点位置或原平动点附近构造的准平衡轨道。太阳帆提供的光压力可以抵消部分引力不平衡，使航天器在传统平动点不存在的位置也能实现准周期运动。朱敏研究了其动力学特性和自抗扰保持控制\cite{panCislunarNavigationConstellation2017}。

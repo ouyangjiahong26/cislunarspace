@@ -29,10 +29,6 @@ related:
 
 # 地月空间域感知（Cislunar Domain Awareness）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 对地月空间内物体进行探测、跟踪、编目和意图评估的能力。地基观测受距离限制（地月空间物体距地表约为GEO的十倍）和观测几何约束，对远距离、缓慢运动的地月空间目标覆盖不足，因此需要天基传感器在地月轨道和拉格朗日点轨道上提供补充观测 \cite{fowlerObservabilityMetricsSpacebased2023}。与近地空间域感知相比，地月空间域感知面临更大的距离尺度、更复杂的三体动力学和更有限的观测几何 \cite{fowlerObservabilityMetricsSpacebased2023}。

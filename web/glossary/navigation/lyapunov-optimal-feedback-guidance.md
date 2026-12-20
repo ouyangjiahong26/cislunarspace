@@ -24,10 +24,6 @@ permalink: /glossary/navigation/lyapunov-optimal-feedback-guidance/
 
 # Lyapunov最优反馈制导（Lyapunov Optimal Feedback Guidance）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种小推力制导方法，以轨道根数（半长轴、偏心率）的误差构建Lyapunov函数，沿最大梯度方向求解控制律，使轨道逐步趋近目标值。该方法已用于近直线晕轨道到低月轨道的小推力转移特性分析\cite{shimaneCharacterizingLowthrustTransfers2024}。

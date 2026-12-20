@@ -24,10 +24,6 @@ permalink: /glossary/orbits/rp/
 
 # 近月点半径（Perilune Radius）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 晕轨道或DRO距月球表面的最小距离，是晕轨道族的重要特征参数 \cite{zimovanCharacteristicsDesignStrategies2017}。

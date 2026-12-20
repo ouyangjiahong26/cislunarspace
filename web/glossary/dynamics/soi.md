@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/soi/
 
 # 影响球（Sphere of Influence, SOI）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 以某天体为中心的球形空间区域，在该区域内该天体的引力占主导地位，航天器的运动主要由其控制。地月系统中，月球影响球半径约6.6万公里，是连接地心轨道和月心轨道的关键分界面。在影响球内侧，航天器运动以月球引力为主。外侧则以地球引力为主。经典拼接圆锥法以影响球边界作为动力学模型的切换面\cite{JingWuXingTuoYuanSanTiWenTiXiaYueQiuL2DiNengTaoYiGuiDaoSheJi2014,vepaSpaceVehicleManeuvering2024}。

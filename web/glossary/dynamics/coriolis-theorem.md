@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/coriolis-theorem/
 
 # 科氏定理（Coriolis Theorem / Transport Theorem）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 科氏定理（Coriolis theorem，又称输运定理 transport theorem）描述同一矢量在惯性系 $\mathcal I$ 与相对惯性系以角速度 $\vec\omega$ 旋转的参考系 $\mathcal R$ 中时间导数的关系。对任意矢量 $\vec q$，

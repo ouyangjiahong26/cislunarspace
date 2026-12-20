@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/stream-function-method/
 
 # 流函数法（Stream Function Method）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 通过调整雅可比常数连续追踪周期轨道族的数值方法。以雅可比常数为连续参数，对一族周期轨道逐点计算，得到不同轨道参数（如共振比）对应的远距离逆行轨道。

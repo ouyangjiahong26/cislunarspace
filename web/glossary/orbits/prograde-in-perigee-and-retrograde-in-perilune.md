@@ -24,10 +24,6 @@ permalink: /glossary/orbits/prograde-in-perigee-and-retrograde-in-perilune/
 
 # 地心顺行月心逆行
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 地月转移轨道按运行方向的分类之一，指航天器在地心段沿地球自转方向运动（顺行），到达月球附近后沿与月球公转相反方向运动（逆行）。载人月球探测任务的自由返回轨道通常采用此类轨道 \cite{PengKunSanTiMoXingXiaErWeiPingMianDiYueZhuanYiGuiDaoSheJiYuTeXingFenXi2018}。

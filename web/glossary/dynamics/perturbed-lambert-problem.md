@@ -41,10 +41,6 @@ related:
 
 # 摄动 Lambert 问题（Perturbed Lambert Problem）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 摄动 Lambert 问题（Perturbed Lambert Problem）是 [Lambert 问题](/glossary/fundamentals/lamberts-problem/) 在工程力模型下的形式。力模型以中心引力为主项，叠加第三体引力、非球形引力等摄动项。给定两端点的位置 $\vec r_1$、$\vec r_2$ 与飞行时间 $\Delta t$，求连接两端的轨道与两端速度，属于两点边值问题 \cite{BaoYinHeXiDiYueKongJianDROHangBanHuaWangFanZhuanYiDuoMaiChongGuiJiYouHua2025}。

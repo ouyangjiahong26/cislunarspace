@@ -14,11 +14,7 @@ permalink: /glossary/observation/grgm660prim/
 
 # GRAIL重力场模型（GRAIL Gravity Field Model）
 
-> 本文作者：天疆说
->
 > 术语来源：High-degree gravity models from GRAIL primary and extended mission data (Lemoine et al., 2014) 与 The JPL lunar gravity field to spherical harmonic degree 660 from the GRAIL Primary Mission (Konopliv et al., 2013)
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

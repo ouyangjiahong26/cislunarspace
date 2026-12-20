@@ -40,10 +40,6 @@ related:
 
 # GMOS 算法（GMOS Algorithm）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 GMOS 算法是计算拟周期不变环面族的一类数值方法，适用于自治系统与时间周期受迫的非自治系统，名字取自四位开发者 Gómez、Mondelo、Olikara 与 Scheeres 的姓氏首字母。方法由 Gómez 与 Mondelo 在 2001 年提出\cite{gomezDynamicsCollinearEquilibrium2001}，其后由 Olikara 与 Scheeres 系统增强，并推广到配点等更多表述\cite{olikaraComputationQuasiperiodicTori2017}。算法把环面求解降维为庞加莱截面上的不变曲线求解：用有限个节点参数化表示不变曲线，以节点状态与旋转数为未知量构造打靶型修正方程，解出不变曲线后由截面映射迭代重构整个环面，再用预测校正沿单参数延拓出整族环面\cite{mccarthyConstructionHeteroclinicConnections2023}。

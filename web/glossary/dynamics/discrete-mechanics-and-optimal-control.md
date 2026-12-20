@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/discrete-mechanics-and-optimal-control/
 
 # 离散力学与最优控制
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 离散力学与最优控制（discrete mechanics and optimal control, DMOC）是 [直接法](/glossary/dynamics/direct-methods/) 中结构保持型的一支，由 Junge、Marsden、Ober-Blöbaum 提出，见 Junge 等 2005 与 Ober-Blöbaum 等\cite{ober-blobaumDiscreteMechanicsOptimal2011}。它的关键区别在于：不离散 ODE，而是离散变分原理。把系统的 Lagrangian $L(\mathbf{q},\dot{\mathbf{q}})$ 离散为离散 Lagrangian $L_d(\mathbf{q}_k,\mathbf{q}_{k+1},h)$，对离散作用量变分得到 forced 离散 Euler-Lagrange 方程。以此作为 NLP 约束，加上控制代价作为目标函数，求解有限维约束优化问题\cite{mooreDiscreteMechanicsOptimal2011}。

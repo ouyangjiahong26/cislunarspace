@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/gaio/
 
 # GAIO（Global Analysis of Invariant Objects）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 用于分析动力系统全局结构的集合导向数值软件包。采用自适应网格细分的树形数据结构，支持不变集的覆盖逼近、流形计算和全局转移搜索。本文利用其中的盒覆盖功能，在庞加莱截面上系统地检测不同限制性三体问题中不变流形的交点，为地月转移轨道提供初始猜测\cite{zanzotteraLowenergyEarthtohaloTransfers2011,zanzotteraIntersectingInvariantManifolds2012}。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/feedback-linearization/
 
 # 反馈线性化（Feedback Linearization）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 通过非线性状态反馈和坐标变换，将非线性系统精确转化为线性系统的设计方法。变换后的系统可用线性控制理论设计控制器。在轨道保持中用于将平动点附近的非线性航天器动力学线性化，但对未建模扰动和数字实现的鲁棒性较差\cite{elobaidApproximateTransverseFeedback2022}。

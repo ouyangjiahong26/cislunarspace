@@ -44,10 +44,6 @@ related:
 
 # 间接转移（Indirect Transfer）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 间接转移（Indirect Transfer，IDT）是地球到近直线晕轨道（NRHO）的一类转移方案。航天器经地月转移注入（TLI）进入地月转移轨道，在月球近旁执行动力月球借力飞行（PLSB），再在转移末段施加 NRHO 入轨机动（NRHOI）进入目标 NRHO，全程约 5.8 天，含 TLI 的总速度增量约 593 m/s \cite{kikuchiComparisonTransferTrajectory2024,matsumotoEfficientSearchScheme2022}。同一论文的摘要给约 7 天与大于 400 m/s 的概述值，转移方案对比给 5.8 天与含 TLI 的 593 m/s。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/sampling-based-reachable-set-approximation-algorit
 
 # 采样基可达集近似算法
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 通过从六维单位球采样末端协态，利用最小时间轨迹与可达集边界的对偶性快速近似可达集的算法\cite{bowerfindRapidApproximationLowthrust2024}。

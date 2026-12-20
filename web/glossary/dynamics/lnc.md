@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/lnc/
 
 # Lawden必要条件（Lawden's Necessary Conditions）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 燃料最优脉冲转移的一阶必要条件，包括先驱向量连续、模不超过1、在脉冲点与速度增量方向一致、内点脉冲处先驱向量导数与先驱向量正交\cite{grossiOptimalThreeimpulseEarth2024}。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/center-subspace/
 
 # 中心子空间（Center Subspace）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在共线平动点线性化分析中，由对应特征值模等于1的特征向量张成的子空间\cite{foltaEarthMoonLibration2014}。周期轨道和准周期轨道均存在于中心子空间内\cite{guzzettiRapidTrajectoryDesign2016,spreenTrajectoryDesignTargeting2021}。与鞍点子空间的稳定和不稳定方向不同，中心子空间内的运动既不发散也不收敛，而是维持准周期振荡。

@@ -27,10 +27,6 @@ related:
 
 # 伪谱法（Pseudospectral Method）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 伪谱法（pseudospectral method，又称谱配点法 spectral collocation）是 [直接法](/glossary/dynamics/direct-methods/) 中的一类：把整个时间区间映射到 $[-1,1]$，用单一高阶全局 Lagrange 多项式插值状态 $\mathbf{x}(\tau)$ 与控制 $\mathbf{u}(\tau)$，在正交节点处强制满足动力学。配点取 Legendre 多项式的根（或根 + 端点），节点数 $N$ 通常取 20~100 每相，可以远少于 [直接配点法](/glossary/dynamics/direct-collocation/) 的总节点数。对所有光滑函数都有谱（指数）收敛性，见 Canuto 等 1988 与 Fornberg 1998\cite{canutoSpectralMethodsFluid1988,fornbergPracticalGuidePseudospectral1996}。

@@ -39,10 +39,6 @@ related:
 
 # 近距离逼近（Close-Range Rendezvous）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 交会对接的第二个阶段，追踪航天器与目标距离从100公里接近到1公里，采用相对位置控制，可使用脉冲或连续推力\cite{colagrossiGuidanceNavigationControl2021}。

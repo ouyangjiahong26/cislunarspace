@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/primaries/
 
 # 主天体（Primaries）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 限制性三体问题中两个做圆轨道运动的大质量天体。较大者记为m₁，较小者记为m₂，第三天体质量m₃远小于两者\cite{szebehelyTheoryOrbitRestricted1967}。

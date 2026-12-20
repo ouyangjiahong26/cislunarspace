@@ -36,10 +36,6 @@ related:
 
 # 弱捕获（Weak Capture）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 弱捕获（weak capture）指航天器相对次主天体的开普勒能量只在有限时间内保持非正的暂时弹道捕获。航天器进入次主天体引力范围时相对速度很小，开普勒能量由正转负，绕行若干圈后能量重新转正并逃逸。捕获发生在捕获与逃逸的过渡区，轨道对初始条件高度敏感，运动不稳定并呈混沌特征\cite{belbrunoCaptureDynamicsChaotic2004,topputoResonantMotion2008}。地月系统中弱捕获通常持续数天到数周，太阳-木星系统中的同类捕获可持续数月到数年。

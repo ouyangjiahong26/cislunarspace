@@ -24,10 +24,6 @@ permalink: /glossary/navigation/northern-and-southern-nrho-families/
 
 # NRHO南北族轨道（Northern and Southern NRHO Families）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 近直线晕轨道按轨道平面法向分量分为北族和南族。两者关于地月会合坐标系xy平面对称，组合使用可分别覆盖月球南北半球的高纬度区域，是构建月球全球导航星座的关键轨道资源\cite{JinShouCongJiYuNRHODeYueQiuQuanQiuDingWeiXiTongXingZuoYanJiu2025}。

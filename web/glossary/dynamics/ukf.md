@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/ukf/
 
 # 无迹卡尔曼滤波器（Unscented Kalman Filter）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 通过统计采样（西格玛点）近似概率分布来估计非线性系统状态的卡尔曼滤波器变体。不需要系统雅可比矩阵，直接通过非线性方程传播采样点\cite{zuehlkeRendezvousProximityOperations2023}。

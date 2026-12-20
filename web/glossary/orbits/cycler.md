@@ -29,10 +29,6 @@ aliases:
 
 # 循环轨道（Cycler Orbit）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 循环轨道是周期性往返于地球和月球之间、在两者附近绕飞而不停留的轨道。其本质是地月限制性三体问题下往返地月间的一类周期轨道 \cite{PengKunLiYongDiYueJianKongJianZhanDeZaiRenDengYueFeiXingMoShiFenXi2018}。面向任务需求，工程上可采用共振型循环轨道，即轨道周期与地月系统周期成固定比例、近地点与近月点高度较低（注意共振是工程选择，不是本质属性）。同一概念在中文文献的另一译名是地月周期重访轨道 \cite{YangLeiJiYuDiYueZhouQiChongFangGuiDaoKongJianZhanDeZaiRenYueQiuTanCeFangAnSheXiang2013}。

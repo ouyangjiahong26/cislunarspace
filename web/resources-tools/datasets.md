@@ -24,10 +24,6 @@ permalink: /resources-tools/datasets/
 
 # 数据集下载
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## JPL星历
 
 ### DE系列星历简介

@@ -43,10 +43,6 @@ related:
 
 # 椭圆月球冻结轨道（Elliptical Lunar Frozen Orbit, ELFO）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 ELFO 是绕月球运行的一类高偏心、高倾角椭圆轨道，近月点较低，远月点显著抬高。它的平均偏心率、平均倾角与平均近月点幅角在摄动下长期近乎不变，轨道形状与拱线方向因此得以保持 \cite{elyStableConstellationsFrozen2005,nieLunarFrozenOrbits2018}。

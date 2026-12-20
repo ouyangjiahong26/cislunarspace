@@ -12,12 +12,6 @@ lastUpdated: 2026-10-01
 permalink: /en/cislunar-orbits/dro/design-method/
 ---
 
-> Author of this article: 天疆说
->
-> Editing source of this article: [CislunarSpace](https://cislunarspace.cn)
->
-> Source: <https://cislunarspace.cn>
-
 # DRO Design Methods
 
 ## Initial Condition Search

@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/arrival-deflection-angle/
 
 # Arrival Deflection Angle
 
-> Author of this article: 天疆说
->
->Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 The angle between the impulsive velocity vector at arrival at the DRO and the local velocity vector of the DRO. Positive for counterclockwise, negative for clockwise\cite{wangMechanismAnalysisDRO2025}.
@@ -41,4 +37,4 @@ In orbit design and optimization, this concept is used to analyze the motion cha
 - Lunar Fly-by Method
 - Reachability Set
 - Maximum-Energy Escape Trajectory
-- [Laplace Method](/glossary/dynamics/laplace-method/)
+- [Laplace Method](/en/glossary/dynamics/laplace-method/)

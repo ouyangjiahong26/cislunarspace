@@ -24,10 +24,6 @@ permalink: /glossary/navigation/barycentric-rotating-frame/
 
 # 质心旋转坐标系（Barycentric Rotating Frame）
 
-> 本文作者：天疆说
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 以日地系统质心为原点、随日地连线旋转的参考系。x轴始终由太阳指向地球，z轴沿黄道面法线，y轴由右手定则确定。在此坐标系中，Halo轨道探测器的位置量级约为10^6 km，比质心惯性系低两个量级，导航滤波精度显著优于惯性系。论文建议平动点轨道导航应选择质心旋转系，这与轨道设计的坐标系选择一致\cite{ZhaoShuGeRiDiXiTongL2DianHaloGuiDaoZiZhuTianWenDaoHangJiJingDuFenXi2013}。

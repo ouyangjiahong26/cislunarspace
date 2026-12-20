@@ -50,10 +50,6 @@ related:
 
 # 轨道保持点（Station-Keeping Point）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨道保持点指周期轨道上按周期执行轨道保持控制的固定点。对 DRO 这类周期轨道，保持控制在该点周期性执行，以维持航天器沿标称轨道运行 \cite{huangRobustIntelligentGuidance2026}。在共振 DRO 上，保持点取为航天器每个周期的同一状态，并且必须是对该轨道收敛的点，即计入导航与控制引起的位置误差与速度误差后，扰动轨迹经过一个共振周期仍回到标称轨道 \cite{huangRobustIntelligentGuidance2026}。换个说法，鲁棒保持点是演化一个周期后漂移最小的位置。

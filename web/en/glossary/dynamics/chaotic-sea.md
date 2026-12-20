@@ -24,11 +24,7 @@ permalink: /en/glossary/dynamics/chaotic-sea/
 
 # Chaotic Sea
 
-> Author: 天疆说
->
 > Term source: Ren et al. - 2011 - On the mechanisms of natural transport in the solar system
->
-> Article URL: [https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## Definition
 
@@ -41,6 +37,6 @@ The chaotic sea reflects an essential characteristic of cislunar dynamics. On lo
 ## Related Concepts
 
 - Multiple Segment Trajectory Design
-- [Zero-Velocity Surface](/glossary/dynamics/zero-velocity-surface/)
-- [Null Vector](/glossary/dynamics/null-vector/)
-- [Circular Restricted Three-Body Problem](/glossary/dynamics/cr3bp/)
+- [Zero-Velocity Surface](/en/glossary/dynamics/zero-velocity-surface/)
+- [Null Vector](/en/glossary/dynamics/null-vector/)
+- [Circular Restricted Three-Body Problem](/en/glossary/dynamics/cr3bp/)

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/indirect-phasing/
 
 # 间接调相（Indirect Phasing）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用平动点周期轨道（如Lyapunov轨道）及其不变流形构建过渡轨道来实现相位调节的调相方法。航天器先转移至平动点轨道，利用周期差或流形转移积累相位差，再返回原轨道。

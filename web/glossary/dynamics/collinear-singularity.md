@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/collinear-singularity/
 
 # 共线奇异性（Collinear Singularity）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 当初始与最终位置向量共线时，Lambert问题中速度向量不确定、运动平面无法确定的病态现象\cite{schumacherUncertainLambertProblem2015}。

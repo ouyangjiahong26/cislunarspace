@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/spherical-harmonics/
 
 # 球谐函数（Spherical Harmonics）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在球坐标系中展开非球形天体引力势的正交函数基。引力势被表示为阶次递增的球谐级数，各阶次对应不同尺度的引力异常。截断阶次越高，模型精度越高，计算量也越大。本文使用 GRAIL 任务数据，截断至 8 阶 8 次。

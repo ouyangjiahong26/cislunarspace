@@ -241,6 +241,65 @@ describe('resolveLinks', () => {
     expect(results[0]!.status).toBe('ok');
     expect(results[0]!.resolved).toBe('glossary/orbits/dro.md');
   });
+
+  it('resolves /en routes and English page links', () => {
+    const enFiles: MarkdownFile[] = [
+      {
+        absPath: '/web/en/glossary/dynamics/source.md',
+        relPath: 'en/glossary/dynamics/source.md',
+        content:
+          '---\npermalink: /en/glossary/dynamics/source/\n---\n[abs](/en/glossary/dynamics/target/)\n[rel](./target/)\n',
+      },
+      {
+        absPath: '/web/en/glossary/dynamics/target.md',
+        relPath: 'en/glossary/dynamics/target.md',
+        content: '---\ntitle: Target\n---\nBody\n',
+      },
+    ];
+    const results = resolveLinks(enFiles);
+    expect(results.map((r) => r.status)).toEqual(['ok', 'ok']);
+  });
+
+  it('allows English pages to fall back to Chinese pages', () => {
+    const fallbackFiles: MarkdownFile[] = [
+      {
+        absPath: '/web/en/page.md',
+        relPath: 'en/page.md',
+        content: '---\npermalink: /en/page/\n---\n[zh](/glossary/dynamics/target/)\n',
+      },
+      {
+        absPath: '/web/glossary/dynamics/target.md',
+        relPath: 'glossary/dynamics/target.md',
+        content: '---\npermalink: /glossary/dynamics/target/\n---\nBody\n',
+      },
+    ];
+    const results = resolveLinks(fallbackFiles);
+    expect(results[0]!.status).toBe('ok');
+    expect(results[0]!.resolved).toBe('glossary/dynamics/target.md');
+  });
+
+  it('flags Chinese links in English pages when the English target exists', () => {
+    const staleFiles: MarkdownFile[] = [
+      {
+        absPath: '/web/en/page.md',
+        relPath: 'en/page.md',
+        content: '---\npermalink: /en/page/\n---\n[zh](/glossary/dynamics/target/)\n',
+      },
+      {
+        absPath: '/web/glossary/dynamics/target.md',
+        relPath: 'glossary/dynamics/target.md',
+        content: '---\npermalink: /glossary/dynamics/target/\n---\nBody\n',
+      },
+      {
+        absPath: '/web/en/glossary/dynamics/target.md',
+        relPath: 'en/glossary/dynamics/target.md',
+        content: '---\npermalink: /en/glossary/dynamics/target/\n---\nBody\n',
+      },
+    ];
+    const results = resolveLinks(staleFiles);
+    expect(results[0]!.status).toBe('broken');
+    expect(results[0]!.error).toBe('english-route-exists');
+  });
 });
 
 // ── Image extraction (issue #86) ─────────────────────────────────────────────

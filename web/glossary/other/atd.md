@@ -14,10 +14,6 @@ permalink: /glossary/other/atd/
 
 # 自适应轨迹设计（Adaptive Trajectory Design, ATD）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 自适应轨迹设计（Adaptive Trajectory Design, ATD）是由美国普渡大学动力系统与航天动力学团队开发的一套面向非线性多体引力场的高性能交互式轨迹设计与流形分析软件平台。该工具集成了圆形限制性三体问题周期轨道数据库、不变流形生成算法、两层多重打靶微分修正器以及向高保真多体星历模型的自适应连续过渡算法。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/phasing-flyby/
 
 # 相位引力辅助（Phasing Flyby）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用天体引力进行多次飞越以调整轨道相位的策略。在高雅可比常数（低能量）的地月转移中，相位引力辅助是连接地球和月球的主要手段之一。飞越对象可以是地球或月球，通过多次近旁通过逐步改变轨道形状。

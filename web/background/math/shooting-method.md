@@ -14,10 +14,6 @@ wechatShare:
 
 # 打靶法
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 打靶法（Shooting Method）是一种将两点边值问题（Two-Point Boundary Value Problem, TPBVP）转化为初值问题进行迭代求解的数值方法。其核心思想是：通过猜测初始状态，积分至终点约束条件，计算偏差后修正初始猜测，反复迭代直至收敛。

@@ -12,12 +12,6 @@ lastUpdated: 2026-10-01
 permalink: /en/cislunar-orbits/nrho/gateway-cases/
 ---
 
-> Article author: 天疆说
->
-> Article edit source: [CislunarSpace](https://cislunarspace.cn)
->
-> Source: <https://cislunarspace.cn>
-
 # Gateway Engineering Case
 
 ## Overview of the Lunar Gateway

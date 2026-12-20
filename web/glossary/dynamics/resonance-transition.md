@@ -29,10 +29,6 @@ related:
 
 # 共振跃迁（Resonance Transition / Resonance Hopping）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 共振跃迁（resonance transition），又称共振跳转（resonance hopping），指天体或航天器在多体引力环境中，从一个平均运动共振比 $(p_1:q_1)$ 转移到另一个共振比 $(p_2:q_2)$ 的动力学过程。该过程的本质不是轨道要素的连续渐变，而是通过穿越共线平动点 $L_1$、$L_2$ 附近的颈部区域，借助不稳定周期轨道的稳定/不稳定流形管在相空间中从一个共振岛跳跃到相邻共振岛，这一图像亦见于 Koon 等 2001 的论述\cite{perozziSpaceManifoldDynamics2010}。

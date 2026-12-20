@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/r-section-method/
 
 # θ-r截面法（θ-r Section Method）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种以角度和距离作为坐标的庞加莱截面构建方法。θ为速度方向与截面法向的夹角，r为交点距离地球的距离。该方法用坐标（r, θ）代替传统的（x, ẋ）或（y, ẏ），能够更直观地反映流形与目标轨道截面之间的几何关系，便于在庞加莱截面上寻找拼接点。在三维空间中扩展为（r̄, θ, β, γ）四个坐标\cite{QiaoChenYuanDiYueL1DianDiNengZhuanYiGuiDaoSheJiYuYouHua2024}。

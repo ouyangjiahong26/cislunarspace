@@ -14,10 +14,6 @@ permalink: /glossary/orbits/orbit-chain/
 
 # 轨道链（Orbit Chain）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨道链（Orbit Chain）是指在多体动力学相空间中，利用不稳定周期轨道（如 Lyapunov 轨道、Halo 轨道、垂直周期轨道等）的稳定与不稳定不变流形，在公共庞加莱截面上寻找几何相交或微小速度跳变点，将多条异构周期轨道首尾相接、级联构造出的一套全局连续多段转移路径拓扑序列 \cite{parkerChainingPeriodicThreebody2010}。

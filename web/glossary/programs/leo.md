@@ -24,10 +24,6 @@ permalink: /glossary/programs/leo/
 
 # 近地轨道服务站（Low Earth Orbit Service Station）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 建在近地轨道上的在轨燃料补给与飞行器周转设施，是航班化地月往返运输的起点和终点。本文设定LEO服务站运行在倾角35°、高度350 km的圆轨道上，受地球中心引力和J2摄动影响，停泊时长3天。运输飞行器在此补充燃料后飞往DRO服务站，返回后在此回收复用 \cite{BaoYinHeXiDiYueKongJianDROHangBanHuaWangFanZhuanYiDuoMaiChongGuiJiYouHua2025}。

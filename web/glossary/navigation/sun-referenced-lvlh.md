@@ -37,10 +37,6 @@ related:
 
 # 太阳参考 LVLH 系（Sun-Referenced LVLH Frame）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 太阳参考 LVLH 系（Sun-Referenced LVLH）是交会对接互操作标准（IRSIS）定义的相对运动坐标系：原点取目标航天器质心，Z 轴指向太阳中心（即沿目标器日心矢径的反方向），Y 轴垂直于目标器的瞬时轨道面、沿瞬时角动量矢量的负方向，X 轴补足右手正交系\cite{internationalRendezvousSystemInteroperability2019}。

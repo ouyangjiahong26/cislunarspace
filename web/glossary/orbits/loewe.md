@@ -24,10 +24,6 @@ permalink: /glossary/orbits/loewe/
 
 # 无食轨道策略（LOEWE）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Lissajous Orbit Ever Without Eclipse的缩写，利用单次脉冲改变有效相位以规避日月食的策略 \cite{belloInvariantManifoldsLagrangian2010}。

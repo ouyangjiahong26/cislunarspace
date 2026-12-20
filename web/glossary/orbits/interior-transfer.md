@@ -24,10 +24,6 @@ permalink: /glossary/orbits/interior-transfer/
 
 # 内部转移（Interior Transfer）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 从近地轨道出发，经地月L1点Lyapunov轨道的渐近轨道进入月球远距离逆行轨道的转移方式 \cite{minghuTransferLongTerm2014,topputoOptimalTwoimpulseEarth2013a,kakoiAccessMarsEarth2014}。转移路径处于地月系统内部，速度快但可用的发射窗口较窄。

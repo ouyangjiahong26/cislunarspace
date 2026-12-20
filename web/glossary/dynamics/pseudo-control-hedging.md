@@ -38,10 +38,6 @@ related:
 
 # 伪控制补偿（Pseudo-Control Hedging）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 伪控制补偿（Pseudo-Control Hedging，PCH）是模型参考自适应控制中的一种执行器受限补偿方法。它把控制器要求的伪控制与执行器实际能达到的伪控制之差作为对冲信号，回注参考模型，使参考模型的响应按执行器的实际能力演化。这样跟踪误差不再含执行器饱和造成的差额，自适应单元只学习真实的模型不确定性，不会把饱和差额当成逆误差去补偿\cite{johnsonPseudoControlHedging2000,johnsonLimitedAuthorityAdaptive2003}。

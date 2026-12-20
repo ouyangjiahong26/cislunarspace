@@ -35,10 +35,6 @@ related:
 
 # 自动中止走廊（Automatic Abort Corridor, AAC）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 自动中止走廊（Automatic Abort Corridor, AAC）是交会对接互操作标准（IRSIS）定义的中止走廊之一：追踪航天器以自动模式飞行时，自主监测这条预定义走廊，一旦感知越界即自动执行中止\cite{internationalRendezvousSystemInteroperability2019}。走廊的初始上限取 $\pm 7.5^\circ$，在基线中带待确认（TBC）标记，后续按蒙特卡洛分析加 3 倍方差轨迹散布细化，取值是带安全裕度的分析空间边界，兼顾目标器安全与任务成功\cite{internationalRendezvousSystemInteroperability2019}。

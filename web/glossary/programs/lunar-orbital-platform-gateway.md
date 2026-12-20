@@ -24,10 +24,6 @@ permalink: /glossary/programs/lunar-orbital-platform-gateway/
 
 # 月球门户空间站（Lunar Orbital Platform-Gateway）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 NASA联合多国航天机构在地月L2点近直线晕轨道上规划建设的空间站，采用9:2共振轨道，周期约7天，距月球最远约7万公里。是阿尔忒弥斯计划的核心组成部分，承担地月中转站和月球探测前哨站功能 \cite{bucchioniFullySafeRendezvous2022}。

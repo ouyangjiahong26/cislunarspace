@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/phase-deviation/
 
 # 相位偏差（Phase Deviation）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义与成因
 
 相位偏差（phase deviation）指航天器在周期轨道（平动点轨道、NRHO 等）上沿轨道飞行方向相对基准轨迹的位置偏移，即沿轨道运动方向超前或滞后\cite{shimaneOptimizationbasedPhaseconstrainedXaxis2025}。与状态分量偏差（位置和速度偏离）不同，相位偏差是沿标称轨道的切向累积，它不影响轨道几何形状的维持但影响航天器出现在轨道上哪个位置。

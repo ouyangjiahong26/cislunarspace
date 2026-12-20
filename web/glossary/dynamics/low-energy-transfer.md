@@ -29,10 +29,6 @@ related:
 
 # 低能转移（Low-Energy Transfer）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 低能转移（low-energy transfer）是指利用多体引力环境（特别是限制性三体/四体问题的不变流形自然动力学结构）实现的轨道转移，其燃料消耗远低于经典的圆锥曲线拼接法给出的结果\cite{koonDynamicalSystemsThreebody1999,parker2014low,koonDynamicalSystemsThreeBody2000}。

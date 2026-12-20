@@ -45,10 +45,6 @@ related:
 
 # 空间目标威胁评估（Space Threat Assessment）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 空间目标威胁评估（space threat assessment）是以空间目标的状态、机动能力与可达域为输入，结合保护对象的位置、价值与防御资源，输出该目标威胁等级或威胁概率的评估过程 \cite{hanThreatAssessmentNoncooperative2026,patelRapidAutomaticReachability2023}。它回答的问题不是目标在哪里，而是目标在多长时间内、以多大代价、能够对保护对象造成多大损害，以及防御方能否维持所需的安全裕度。评估结果是排序与决策的依据，可驱动规避机动、观测资源调度与外交交涉。

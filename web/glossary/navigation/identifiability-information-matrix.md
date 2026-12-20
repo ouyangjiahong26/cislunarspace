@@ -24,10 +24,6 @@ permalink: /glossary/navigation/identifiability-information-matrix/
 
 # 可辨识信息矩阵（Identifiability Information Matrix）
 
-> 本文作者：天疆说
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在导航状态估计中，由观测函数对初值的雅可比矩阵构建的矩阵。其定义为所有采样时刻雅可比矩阵转置与自身的累加和。若该矩阵满秩，则历元状态局部可辨识。其奇异值分解可揭示各状态分量的可辨识顺序，条件数则反映整体可辨识能力的高低\cite{QianYingJingDiYuePingDongDianNiZhouQiGuiDaoTanCeQiZiZhuDaoHangFangFaYanJiu2013}。

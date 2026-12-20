@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/v-infinity-matching/
 
 # v无穷匹配（V-infinity Matching）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将月球借力前后的双曲线剩余速度（v无穷）进行匹配的策略，以连接LEO至LGA和LGA至DRO两段轨道。该策略在不改变借力后v无穷大小的前提下调整近地点参数，可将转移轨道收敛率提高约15倍\cite{ZhangChenJiYuYueQiuJieLiDeDiNengDRORuGuiCeLue2022}。

@@ -27,10 +27,6 @@ related:
 
 # 间接法（Indirect Methods）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 间接法（indirect method）是轨迹优化的一类方法：先用 [庞特里亚金极值原理](/glossary/dynamics/pontryagins-maximum-principle/) 把最优控制问题化为一组含必要条件的方程，状态-协态 Hamilton 正则方程加横截条件，得到 两点边值问题（TPBVP），再用打靶、配点或其它数值方法求解该 BVP\cite{bettsSurveyNumericalMethods1998,conwaySpacecraftTrajectoryOptimization2010}，另见 Bryson 与 Ho 1975\cite{brysonAppliedOptimalControl1975}。

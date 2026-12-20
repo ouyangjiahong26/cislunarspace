@@ -31,10 +31,6 @@ related:
 
 # 导航星座（Navigation Constellation）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 由多颗导航卫星按特定轨道构型组成的系统，为用户航天器提供定位、导航和授时服务。与近地GNSS星座不同，地月空间导航星座部署在平动点轨道和远距离逆行轨道等特殊轨道上，可在无地面支持条件下长期自主运行\cite{liuNovelAutonomousNavigation2024}。

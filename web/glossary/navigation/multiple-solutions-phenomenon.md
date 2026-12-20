@@ -27,10 +27,6 @@ related:
 
 # 多解现象（Multiple Solutions Phenomenon）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在地月空间初轨确定中，基于三次光学观测和圆型限制性三体问题动力学，初始轨道确定问题最多可获得四个解，而非二体问题中的三个\cite{liuMultipleSolutionsInitial2025}。

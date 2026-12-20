@@ -33,10 +33,6 @@ related:
 
 # 联合自主定轨
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 多颗卫星仅依靠星间测量数据，不依赖地面测控网，联合解算各自轨道的导航定位方法。区别于单星自主定轨，联合自主定轨通过卫星间的测量耦合，利用非对称引力场中导航星轨道方位的唯一性，消除绝对位置的秩亏问题，实现多星同时定轨\cite{LiuLeiLiYonghaloDaoHangXingDeDiYueKongJianLianHeZiZhuGuiDaoQueDing2023}。

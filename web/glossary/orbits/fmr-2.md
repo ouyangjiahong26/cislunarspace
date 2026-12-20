@@ -24,10 +24,6 @@ permalink: /glossary/orbits/fmr-2/
 
 # 月球前侧逆行飞越
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在月心旋转坐标系第二象限内，航天器初始近月点位于此区域并绕月做逆行运动的DRO捕获方式 \cite{wangMechanismAnalysisDRO2025,wangMechanismCharacteristicsAnalysis2025}。

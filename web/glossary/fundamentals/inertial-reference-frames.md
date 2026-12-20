@@ -27,10 +27,6 @@ related:
 
 # 惯性参考系
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 惯性参考系（inertial reference frame）指原点取在某一天体质心、坐标轴方向相对遥远恒星近似固定不旋转的参考系，是写出牛顿第二定律（进而写出运动方程）的合法框架。严格说宇宙不存在无加速度的理想惯性系，天体力学用的是准惯性系（pseudo-inertial frame）：对绕地卫星，地心赤道系已足够。对行星际飞行器，日心系是常用背景（Vallado 2022）\cite{valladoFundamentalsAstrodynamicsApplications2022}。与惯性系相对的是固联于天体表面、随天体自转的固联系，以及随两主天体连线旋转的会合系（见[会合坐标系](/glossary/fundamentals/synodic-frame/)）。工程上所谓惯性坐标系其实是一族约定：原点（地心/月心/日心/质心）与主方向（春分点/赤道面/轨道面）各不相同，读文献前必须先确认是哪一种。

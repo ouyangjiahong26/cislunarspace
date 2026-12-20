@@ -12,12 +12,6 @@ lastUpdated: 2026-10-01
 permalink: /en/cislunar-orbits/transfer/ballistic-capture/
 ---
 
-> Article author: 天疆说
->
-> Article edit source: [CislunarSpace](https://cislunarspace.cn)
->
-> Source: <https://cislunarspace.cn>
-
 # Ballistic Capture
 
 ## Principle
@@ -68,5 +62,5 @@ Japan's lunar probe Hiten was the first to demonstrate WSB ballistic capture tra
 
 The dynamical basis of ballistic capture involves the restricted three-body problem CR3BP and weak stability boundary theory, the latter appearing mathematically as a fractal boundary formed by a family of Cantor sets under infinitely many revolutions \cite{belbrunoCantorSetStructure2024}; the algorithmically weakly stable boundary-associated set within the lunar sphere of influence has also been systematically dynamically characterized \cite{sousasilvaApplicabilityDynamicalCharacterization2012}. See:
 
-- [Restricted Three-Body Problem](/glossary/dynamics/cr3bp/)
-- [Weak Stability Boundary](/glossary/)
+- [Restricted Three-Body Problem](/en/glossary/dynamics/cr3bp/)
+- [Weak Stability Boundary](/en/glossary/)

@@ -24,10 +24,6 @@ permalink: /glossary/communication/far-side-communication/
 
 # 月球背面通信（Far Side Communication）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 通过地月L2晕轨道中继卫星实现月球背面与地球之间的直接通信。

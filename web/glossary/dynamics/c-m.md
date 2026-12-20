@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/c-m/
 
 # C-M管（Conley-McGehee Tube, C-M Tube）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Conley和McGehee提出的周期轨道稳定和不稳定不变流形形成的二维超曲面，将转移轨道分为穿的和非穿的两类\cite{xuConstructionLowenergyCislunar2013}。

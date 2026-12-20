@@ -24,11 +24,7 @@ permalink: /glossary/dynamics/characteristic-curve/
 
 # 特征曲线（Characteristic Curve）
 
-> 本文作者：天疆说
->
 > 术语来源：Du et al., 2023, Two trajectory configurations for the low-thrust transfer between northern and southern halo orbits
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

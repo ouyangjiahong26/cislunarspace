@@ -40,10 +40,6 @@ related:
 
 # CAPSTONE 任务（CAPSTONE Mission）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 CAPSTONE 全称 Cislunar Autonomous Positioning System Technology Operations and Navigation Experiment，是 NASA 与 Advanced Space 公司合作研制的技术验证任务，用作月球附近近直线晕轨道运行的探路者 \cite{agasid2025cislunar}。任务目标轨道即 Artemis 计划中 Gateway 小型有人照料月轨空间站的预定轨道：近月点半径约 3200 km、远月点半径约 70000 km \cite{agasid2025cislunar}。任务通过在轨运行验证仿真与运行规划，并检验 Gateway 电源与推进元件导航和站位保持需求的性能，为后续工程积累在轨经验 \cite{agasid2025cislunar}。

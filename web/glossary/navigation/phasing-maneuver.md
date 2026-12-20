@@ -27,10 +27,6 @@ related:
 
 # 调相机动（Phasing Maneuver）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 地月空间交会任务中，在地月转移段结束与近距操作段开始之间执行的轨道机动。目标飞行器运行在NRHO等周期轨道上，追踪器到达月球附近时可能与其存在相位差。调相机动的作用就是消除这个相位差，使追踪器能进入目标飞行器的邻近区域。论文提出两种实现路径：利用Halo轨道自然动力学的二脉冲方案，和利用不变流形的三脉冲低能方案\cite{fossaTwoThreeImpulses2022,bucchioniPhasingManeuverAnalysis2021}。

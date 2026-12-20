@@ -24,10 +24,6 @@ permalink: /glossary/orbits/long-way-and-short-way-solutions/
 
 # 长程解与短程解（Long-Way and Short-Way Solutions）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Lambert 问题在无奇异情况下存在的两个可行解。短程解的转移地心张角小于 180 度，轨道在连接两点的大圆弧短弧一侧。长程解的转移地心张角大于 180 度，轨道绕行另一侧。两者速度方向几乎相反 \cite{shenOptimalTwoimpulseRendezvous2003}。在地月转移任务中，短程解对应直接转移，通常为首选。长程解在探测器从近地轨道自主进入地月转移轨道时可作为备选方案 \cite{BenLiYanYiZhongDiYueZhuanYiGuiDaoZhongTuXiuZhengDeZhiDaoSuanFa2020}。

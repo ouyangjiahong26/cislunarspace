@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/gauss-planetary-equations/
 
 # Gauss行星方程（Gauss Planetary Equations）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 以径向、切向和法向三个摄动力分量表达的经典轨道要素时间导数方程组。相比拉格朗日型摄动方程（以力的势函数表达），Gauss方程能直接处理非保守力（如推力、大气阻力），在轨道机动和低推力轨迹设计中广泛使用\cite{yangEarthmoonTrajectoryOptimization2007}。

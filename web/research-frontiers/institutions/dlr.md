@@ -22,10 +22,6 @@ twitter:
   image: /logo.png
 ---
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 # DLR
 
 DLR，全称 Deutsches Zentrum für Luft- und Raumfahrt，是德国的国家航空航天研究中心，总部位于科隆，研究设施分布在德国多座城市，作为亥姆霍兹联合会的成员机构，同时承担德国政府委托的航天项目实施与相关领域的基础研究。其研究方向覆盖航空、航天、能源与交通，在航天领域以深空任务操作、空间机器人与机构技术见长，这些能力构成德国参与月球与地月空间活动的主要支点。

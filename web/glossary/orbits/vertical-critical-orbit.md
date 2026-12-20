@@ -43,10 +43,6 @@ related:
 
 # 垂直临界轨道（Vertical Critical Orbit）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 垂直临界轨道是平面周期轨道族上垂直稳定性走到边界的成员。平面轨道本身没有面外分量，它的面外扰动在未扰轨道附近满足一个周期系数的线性方程，面外单值矩阵的迹的一半给出垂直稳定性参数 $a_v$。$|a_v|<1$ 时面外扰动振荡，轨道垂直稳定。$|a_v|=1$ 是垂直稳定与垂直不稳定的分界，该成员称垂直临界轨道。$|a_v|>1$ 时面外扰动按指数增长，轨道垂直不稳定。三维周期族在这类临界成员处从平面族分岔，因此垂直临界轨道既是稳定性分类的边界，也是族谱延拓的分支节点 \cite{henonVerticalStabilityPeriodic1973,campbellBifurcationsFamiliesPeriodic1999}。

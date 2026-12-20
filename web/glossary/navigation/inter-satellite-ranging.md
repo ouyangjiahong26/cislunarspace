@@ -29,10 +29,6 @@ related:
 
 # 星间测距（Inter-Satellite Ranging）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 航天器之间通过双向无线电信号交换直接测量距离的技术，已在GNSS星间链路中得到充分应用，测量精度高且易于实现。论文指出，由于引力的对称性，仅通过星间测距不能完成地月空间卫星的自主定轨，航天器在引力非对称性强的区域（如DRO轨道、平动点附近）运行是保证轨道唯一性的前提。通过地月空间航天器间的双向对发星间测距数据，结合相对论效应修正，在1毫米测距误差条件下，平动点位置定轨精度优于地基测距方法\cite{CongDianWeiDiYueKongJianHangTianQiZiZhuDaoHangJiShuJiYanJiuJinZhan2025}。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/eigenmotion-method/
 
 # 特征运动方法（Eigenmotion Method）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 基于平动点轨道附近线性化动力系统的特征结构（特征值和特征向量）设计轨道保持策略。通过识别不稳定、稳定和中心模态，选择性地消除不稳定分量，从而以最小燃料消耗维持航天器在目标轨道附近\cite{elangoLocalEigenmotionControl2022}。

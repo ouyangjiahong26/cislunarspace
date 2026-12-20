@@ -27,10 +27,6 @@ related:
 
 # 远距离逆行轨道服务站（Distant Retrograde Orbit Service Station）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 建在月球远距离逆行轨道（DRO）上的在轨燃料补给设施，接收从近地轨道（LEO）服务站飞来的运输飞行器并为其补充燃料。本文设定DRO服务站运行在轨道周期为月球公转周期1/2的DRO轨道上，停泊时长2天。在航班化地月运输体系中，DRO服务站是地月物资补给链的关键节点，支撑月球基地建设和深空任务 \cite{BaoYinHeXiDiYueKongJianDROHangBanHuaWangFanZhuanYiDuoMaiChongGuiJiYouHua2025}。

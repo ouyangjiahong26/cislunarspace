@@ -37,10 +37,6 @@ related:
 
 # 限制性三体问题（Restricted Three-Body Problem）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 限制性三体问题（Restricted Three-Body Problem，R3BP）是经典三体问题在第三体质量趋于零时的特殊情形。两个主天体在彼此引力作用下按二体问题运动，第三体受两个主天体的引力作用，但其质量小到不能对主天体的运动产生可观测影响，因此主天体的轨道可以预先给定，第三体的运动化为在给定引力场中的被动运动\cite{szebehelyTheoryOrbitRestricted1967,koonDynamicalSystemsThreebody1999}。经典文献常把这一模型称为 restricted problem of three bodies，Szebehely 1967 的专著即以 The Restricted Problem of Three Bodies 为题。

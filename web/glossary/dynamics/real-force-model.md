@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/real-force-model/
 
 # 真实力模型（Real Force Model）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 考虑月球轨道偏心率和太阳引力摄动的真实地月系统力学模型，相比圆型限制性三体问题更接近实际飞行环境\cite{liuApplicationTwoSpecial2014}。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/mixed-method-hybrid-method/
 
 # 混合法（Mixed Method / Hybrid Method）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨道优化方法的一类。利用间接法推导得到的最优控制律，但不包含其他最优性条件，通过参数优化方法进行求解。兼顾了间接法的控制律精度和直接法的求解便利性\cite{PanXunJiYuTongLunFangFaDeDiYueXiL2DianXiaoTuiLiZhuanYiGuiDaoYouHua2019}。

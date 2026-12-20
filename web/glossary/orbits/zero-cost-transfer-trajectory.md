@@ -24,10 +24,6 @@ permalink: /glossary/orbits/zero-cost-transfer-trajectory/
 
 # 零消耗转移轨道（Zero-Cost Transfer Trajectory）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 不变流形的最小月心距恰好等于目标环月轨道月心距时，入轨点处无需施加速度增量即可从环月轨道直接进入平动点Halo轨道的转移轨道 \cite{PengKunJiYuBuBianLiuXingDeDiYueL2DianHaloGuiDaoZhuanYiGuiDaoSheJi2016}。整圈Halo轨道上一般最多有2个相位点存在零消耗转移轨道，它们是两脉冲转移轨道的极限情况（脉冲为零）。实际任务中，大部分相位点需要小速度增量的受摄流形才能满足近月点约束。

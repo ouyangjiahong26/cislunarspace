@@ -14,10 +14,6 @@ permalink: /glossary/orbits/minimum-energy-cislunar-transfer/
 
 # 最小能量地月转移（Minimum-Energy Cislunar Transfer）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 最小能量地月转移（Minimum-Energy Cislunar Transfer）是指在限制性三体问题或四体引力场模型中，利用拉格朗日平动点（L1/L2）的零速度面通道开口及不变流形管分支，以全局最小推进剂消耗（最小速度增量 $\Delta v$）实现航天器从地球低轨（LEO）或高偏心率停泊轨道向月球捕获轨道过渡的低能转移轨道设计方法 \cite{xuConstructionLowenergyCislunar2013}。

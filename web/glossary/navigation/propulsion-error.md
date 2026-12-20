@@ -24,10 +24,6 @@ permalink: /glossary/navigation/propulsion-error/
 
 # 推进误差（Propulsion Error）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 实际推力输出相对于指令推力的偏差。产生原因包括推力器制造公差、喷管磨损、推进剂供应波动等。在轨道保持蒙特卡洛仿真中，推进误差通常按正态分布建模，幅值取指令推力的百分之二。推进误差与导航误差、发动机约束共同构成轨道保持的实际约束，对近直线晕轨道的保持成功率影响显著\cite{zhangContinuousthrustStationkeepingCislunar2022}。

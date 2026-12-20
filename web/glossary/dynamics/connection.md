@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/connection/
 
 # 轨道连接（Connection）
 
-> 本文作者：天疆说
->
-> 本文来源：[地月空间入门指南](https://cislunarspace.cn)
-
 ## 定义
 
 两条轨道之间的自然转移通道，通过不变流形实现，通常为零Δv自由转移。

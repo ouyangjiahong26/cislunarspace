@@ -24,10 +24,6 @@ permalink: /glossary/orbits/resonant-orbit-family/
 
 # 共振轨道族（Resonant Orbit Family）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 共振轨道是轨道周期与某参考周期成简单整数比的轨道 \cite{vaqueroLeveragingResonantorbitManifolds2014}。地月语境下特指航天器轨道与月球轨道的共振。地月三体问题中的共振轨道本质上是与月球共振、并被月球显著扰动的绕地球二体轨道 \cite{parker2014low}。共振轨道一般不依附特定平动点 \cite{vaqueroLeveragingResonantorbitManifolds2014}。

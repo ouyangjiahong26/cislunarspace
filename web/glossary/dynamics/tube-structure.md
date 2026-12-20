@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/tube-structure/
 
 # 管状结构（Tube Structure）
 
-> 本文作者：天疆说
->
-> 本文来源：[地月空间入门指南](https://cislunarspace.cn)
-
 ## 定义
 
 小幅值平动点周期轨道的不变流形在相空间中形成的管道形拓扑结构。探测器可在流管内部的穿越轨道上自由通行，实现不同空间区域间的转移。大幅值Lyapunov轨道的稳定流形不再具有管状结构，而是展开为单条分支\cite{ZhengYueJiYuDaFuZhiLyapunovGuiDaoWenDingLiuXingDeDiYueZhuanYiFangFa2023}。

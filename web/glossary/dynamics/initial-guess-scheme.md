@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/initial-guess-scheme/
 
 # 初始猜测方案（Initial guess scheme）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 为Lambert求解器提供初始猜测的方案，本文利用转移角与通用变量的关系，在大圈数下仍保持准确性\cite{mcelreathUniversalApproachSolving2025}。

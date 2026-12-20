@@ -24,11 +24,7 @@ permalink: /glossary/dynamics/direction-cosine/
 
 # 方向余弦（Direction Cosine）
 
-> 本文作者：天疆说
->
 > 本文来源：Kluever and Pierson, 1997, Optimal Earth-Moon Trajectories Using Nuclear Electric Propulsion
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

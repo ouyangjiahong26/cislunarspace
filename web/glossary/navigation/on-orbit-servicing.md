@@ -37,10 +37,6 @@ related:
 
 # 在轨服务（On-Orbit Servicing, OOS）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在轨服务（On-Orbit Servicing, OOS）指把服务航天器放置并维持在目标物体附近或附着状态，以实施检查、捕获或部署、对接与分离、维修、维护、加注、离轨清除等活动的空间操作。Sandia 国家实验室的报告给出量化语境：目标附近指约 1 km 以内距离与 0.1 m/s 以内相对速度的伴随状态，附着指与服务对象的物理连接\cite{drewienAlwaysNeverSafety2020}。

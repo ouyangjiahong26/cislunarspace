@@ -27,10 +27,6 @@ related:
 
 # 中心流形与法向双曲不变流形（Center Manifold & NHIM）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在动力系统平衡点附近，线性化矩阵的特征值按实部可分为三类：负实部（稳定）、正实部（不稳定）、零实部（中心）。由中心特征方向张成的局部不变流形称为中心流形（center manifold）。CR3BP 共线平动点 $L_1$、$L_2$、$L_3$ 的线性化谱具有一对实特征值 $\pm d_1$（双曲方向）和两对纯虚特征值 $\pm i\omega_1$、$\pm i\omega_2$（中心方向），因此局部存在一个 4 维中心流形与一个 1 维稳定、1 维不稳定流形，见 Szebehely 1967 年与 Gómez 等 2001 年的工作\cite{szebehelyTheoryOrbitRestricted1967,gomezDynamicsMissionDesign2001f}。

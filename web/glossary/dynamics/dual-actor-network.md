@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/dual-actor-network/
 
 # 双角色网络（Dual-Actor Network）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种双网络结构，分别为地心惯性坐标系和月心惯性坐标系的Lyapunov控制器输出权重和效能阈值，解决从地球同步转移轨道到月球极轨道的全程正向转移问题\cite{holtReinforcedLyapunovControllers2024}。

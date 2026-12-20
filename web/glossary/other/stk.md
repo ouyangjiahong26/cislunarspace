@@ -17,10 +17,6 @@ related:
 
 # 系统工具包（Systems Tool Kit, STK）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 系统工具包（Systems Tool Kit，原称卫星工具包 Satellite Tool Kit, STK）是由美国安西斯旗下AGI公司（Analytical Graphics, Inc.）开发的高保真航天与多域联合作战任务建模、轨道动力学仿真与空间态势感知商业软件平台。

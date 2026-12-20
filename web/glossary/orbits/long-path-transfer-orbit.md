@@ -24,10 +24,6 @@ permalink: /glossary/orbits/long-path-transfer-orbit/
 
 # 长路径转移轨道（Long-Path Transfer Orbit）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Lambert问题中两类解之一。沿该轨道从起点到终点所经过的角度超过180度，因此两个焦点分别位于弦的两侧。同一半长轴下，长路径轨道的飞行时间比短路径轨道长，且速度增量消耗通常更大。多圈转移中，长路径和短路径解分别构成t_f-a图的上分支和下分支（θ≤180度时）\cite{shenOptimalTwoimpulseRendezvous2003}。

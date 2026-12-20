@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/halo-orbit-computation/
 
 # Halo轨道计算（Halo Orbit Computation）
 
-> 本文作者：天疆说
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 计算 Halo 轨道的方法，包括 Lindstedt-Poincaré 解析展开和三阶 Richardson 展开\cite{rossDynamicalSystemsThreebody2022}。

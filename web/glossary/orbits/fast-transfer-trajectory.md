@@ -24,10 +24,6 @@ permalink: /glossary/orbits/fast-transfer-trajectory/
 
 # 快速转移轨迹（Fast Transfer Trajectory）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用LL1点Lyapunov轨道不变流形实现向远距离逆行轨道（DRO）快速进入的转移轨道。探测器经两次加速进入Hohmann转移段，再进入大椭圆轨道（Lyapunov轨道稳定流形），最后经第三次加速进入DRO。转移时间短但燃料消耗较大 \cite{XuMingDiYueDiNengZhuanYiDeFaShengTiaoJianJiGuiJiGouZao2010}。

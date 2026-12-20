@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/co-state-variables/
 
 # Costate Variables and Adjoint Equations
 
-> Author: 天疆说
->
-> Site: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 Costate variables (also called adjoint variables, conjugate variables, or Lagrange multipliers paired with the state variables) are dual variables introduced to enforce dynamic constraints in optimal control problems\cite{bettsPracticalMethodsOptimal2010,brysonAppliedOptimalControl1975,beolchiMultiplearcOptimizationLowthrust2024}. They do not correspond to any directly measurable physical quantity. Their geometric meaning is the sensitivity of the performance index to the state, i.e. $\lambda_i(t)=\partial J^*/\partial x_i(t)$, see Bryson and Ho 1975 and Betts 2010. Pontryagin's maximum principle (PMP) couples the costate and the state into canonical equations through the Hamiltonian, turning the optimal control problem into a two-point boundary value problem (TPBVP) with $(\mathbf{x},\boldsymbol{\lambda})$ as variables. Adjoint equations, conjugate momenta, conjugate variables, costate normalization, and the costate-control transformation are all concrete realizations of this dual framework under different problem structures.
@@ -48,7 +44,7 @@ Taking a continuous-thrust spacecraft as an example, the state is $\mathbf{x}=(\
 $$H=L+\boldsymbol{\lambda}_r^{\!\top}\mathbf{v}+\boldsymbol{\lambda}_v^{\!\top}(\mathbf{g}(\mathbf{r})+T\hat{\mathbf{T}}/m)-\lambda_m T/(I_{sp}g_0).$$
 
 - Position costate $\boldsymbol{\lambda}_r$: $\dot{\boldsymbol{\lambda}}_r=-\partial H/\partial\mathbf{r}$, driven by the gravity gradient.
-- Velocity costate $\boldsymbol{\lambda}_v$: when $H$ does not explicitly depend on $\mathbf{v}$, $\dot{\boldsymbol{\lambda}}_v=-\boldsymbol{\lambda}_r$. The optimal thrust direction is $-\boldsymbol{\lambda}_v/\|\boldsymbol{\lambda}_v\|$, so $-\boldsymbol{\lambda}_v$ is the [primer vector](/glossary/dynamics/primer-vector/), see Lawden 1963 and Conway 2010 Chapter 2\cite{lawdenOptimalTrajectoriesSpace1963}.
+- Velocity costate $\boldsymbol{\lambda}_v$: when $H$ does not explicitly depend on $\mathbf{v}$, $\dot{\boldsymbol{\lambda}}_v=-\boldsymbol{\lambda}_r$. The optimal thrust direction is $-\boldsymbol{\lambda}_v/\|\boldsymbol{\lambda}_v\|$, so $-\boldsymbol{\lambda}_v$ is the [primer vector](/en/glossary/dynamics/primer-vector/), see Lawden 1963 and Conway 2010 Chapter 2\cite{lawdenOptimalTrajectoriesSpace1963}.
 - Mass costate $\lambda_m$: $\dot{\lambda}_m=\|\boldsymbol{\lambda}_v\|T/m^2\geq 0$, monotonically increasing. The sign of the switching function $\rho=1-\lambda_m I_{sp}g_0/m-\|\boldsymbol{\lambda}_v\|$ determines whether $T$ takes its upper bound or zero, yielding the bang-bang / bang-off-bang control law (see [Bang-bang control](/en/glossary/dynamics/bang-bang-control/)).
 
 ## Costate Normalization
@@ -61,7 +57,7 @@ The initial costate guess in indirect methods has no physical meaning, and its i
 
 ## Initial Costate Sensitivity
 
-The core difficulty of indirect methods is that $\boldsymbol{\lambda}(t_0)$ is numerically extremely unstable, and a tiny perturbation causes the trajectory to diverge at $t_f$. The optimal initial costate locus characterizes the family of curves of $\boldsymbol{\lambda}(t_0)$ as problem parameters (thrust acceleration, target radius) vary, showing different characteristics in parabolic, elliptic, spiral, and other motion regimes. In practice, a [homotopy method](/glossary/dynamics/homotopy-method/) is usually used, starting from the easily solvable energy-optimal problem and gradually transitioning to the fuel-optimal problem\cite{kluever1997nuclear}.
+The core difficulty of indirect methods is that $\boldsymbol{\lambda}(t_0)$ is numerically extremely unstable, and a tiny perturbation causes the trajectory to diverge at $t_f$. The optimal initial costate locus characterizes the family of curves of $\boldsymbol{\lambda}(t_0)$ as problem parameters (thrust acceleration, target radius) vary, showing different characteristics in parabolic, elliptic, spiral, and other motion regimes. In practice, a [homotopy method](/en/glossary/dynamics/homotopy-method/) is usually used, starting from the easily solvable energy-optimal problem and gradually transitioning to the fuel-optimal problem\cite{kluever1997nuclear}.
 
 ## Key Application Points
 
@@ -71,10 +67,10 @@ The core difficulty of indirect methods is that $\boldsymbol{\lambda}(t_0)$ is n
 
 ## Related Concepts
 
-- [Pontryagin's Maximum Principle (PMP)](/glossary/dynamics/pontryagins-maximum-principle/)
-- [Hamiltonian](/glossary/dynamics/hamiltonian/)
-- [Two-Point Boundary Value Problem (TPBVP)](/glossary/dynamics/tpbvp/)
-- [Primer Vector](/glossary/dynamics/primer-vector/)
+- [Pontryagin's Maximum Principle (PMP)](/en/glossary/dynamics/pontryagins-maximum-principle/)
+- [Hamiltonian](/en/glossary/dynamics/hamiltonian/)
+- [Two-Point Boundary Value Problem (TPBVP)](/en/glossary/dynamics/tpbvp/)
+- [Primer Vector](/en/glossary/dynamics/primer-vector/)
 - [Bang-bang Control](/en/glossary/dynamics/bang-bang-control/)
-- [Homotopy Method](/glossary/dynamics/homotopy-method/)
-- [Indirect Methods](/glossary/dynamics/indirect-methods/)
+- [Homotopy Method](/en/glossary/dynamics/homotopy-method/)
+- [Indirect Methods](/en/glossary/dynamics/indirect-methods/)

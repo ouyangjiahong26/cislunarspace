@@ -28,10 +28,6 @@ permalink: /glossary/other/gioia-methodology/
 
 # Gioia 方法论（Gioia Methodology）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Gioia 方法论是 Gioia、Corley 与 Hamilton 提出的质性研究归纳编码方法，用于在归纳式研究中提升质性严谨性\cite{gioiaSeekingQualitativeRigor2013}。它把定性资料的分析组织成自下而上的三层结构：一阶概念是对客观资料的概括，二阶主题是从研究者视角对一阶概念的再度提炼，聚合维度是对具有相似特征的二阶主题加以整合的成果\cite{gioiaSeekingQualitativeRigor2013}。

@@ -24,10 +24,6 @@ permalink: /glossary/observation/lunar-surface-coverage-assessment/
 
 # 月面覆盖评估（Lunar Surface Coverage Assessment）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 评估从给定轨道出发，飞行器能到达的月面区域范围。NRHO、Halo、DRO三种轨道均可实现全月面可达，但DRO往返转移时间更长且速度增量更大，NRHO在月球极区观测和短时间任务中优势明显 \cite{CengHaoMianXiangZaiRenYueQiuTanCeDeSanTiZhouQiGuiDaoYingYongFangAnFenXi2022}。

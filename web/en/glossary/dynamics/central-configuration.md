@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/central-configuration/
 
 # Central Configuration
 
-> Author: 天疆说
->
-> Website: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 A configuration in which the accelerations of all three bodies point toward the center of mass and are proportional to their position vectors. Includes two types: the equilateral triangular Lagrange configuration and the collinear Euler configuration \cite{marchalThreebodyProblem1990,meyerIntroductionHamiltonianDynamical2017}.

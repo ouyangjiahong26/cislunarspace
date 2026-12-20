@@ -29,10 +29,6 @@ related:
 
 # 批最小二乘微分修正
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用加权最小二乘法将位置观测与轨道初轨相结合，通过迭代求解轨道状态估值的微分修正方法\cite{schumacherUncertainLambertProblem2015}。

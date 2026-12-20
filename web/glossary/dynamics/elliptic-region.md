@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/elliptic-region/
 
 # 椭圆区域（Elliptic Region）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 初始协态轨迹中1<S<12的区域，对应一至数圈的转移，协态点沿椭圆弧线分布。

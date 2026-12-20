@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/center-subspace/
 
 # Center Subspace
 
-> Author of this article: 天疆说
->
->Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 In the linearized analysis of collinear libration points, the subspace spanned by the eigenvectors whose eigenvalues have modulus equal to 1\cite{foltaEarthMoonLibration2014}. Both periodic orbits and quasi-periodic orbits exist within the center subspace\cite{guzzettiRapidTrajectoryDesign2016,spreenTrajectoryDesignTargeting2021}. Unlike the stable and unstable directions of the saddle-point subspace, motion within the center subspace neither diverges nor converges, but maintains quasi-periodic oscillation.
@@ -38,7 +34,7 @@ In orbit design and transfer orbit optimization, this method is used to determin
 
 ## Related Concepts
 
-- [Hill Model](/glossary/dynamics/hill-region-and-hill-problem/)
-- [Formation Fixed Relative to Inertial Frame](/glossary/dynamics/spacecraft-formation-flying/)
-- [Perturbed Lambert Problem](/glossary/dynamics/perturbed-lambert-problem/)
+- [Hill Model](/en/glossary/dynamics/hill-region-and-hill-problem/)
+- [Formation Fixed Relative to Inertial Frame](/en/glossary/dynamics/spacecraft-formation-flying/)
+- [Perturbed Lambert Problem](/en/glossary/dynamics/perturbed-lambert-problem/)
 - Probe Targeting

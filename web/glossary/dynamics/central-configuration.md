@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/central-configuration/
 
 # 中心构型（Central Configuration）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 三天体加速度均指向质心且与矢径成正比时的构型。包括等边三角形拉格朗日构型和共线欧拉构型两种\cite{marchalThreebodyProblem1990,meyerIntroductionHamiltonianDynamical2017}。

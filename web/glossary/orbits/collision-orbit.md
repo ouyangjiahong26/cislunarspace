@@ -24,10 +24,6 @@ permalink: /glossary/orbits/collision-orbit/
 
 # 碰撞轨道（Collision Orbit）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 终止于或起源于某天体表面的轨道。在限制性三体问题中，碰撞轨道的计算是分析月面着陆轨迹的基础。通过正向或反向积分，可系统枚举从月面出发或到达月面的所有弹道轨迹，并按来源分类为地球转移、月球本体或长期轨道游荡 \cite{andersonSurveyBallisticTransfers2012}。

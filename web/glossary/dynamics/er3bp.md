@@ -27,10 +27,6 @@ related:
 
 # 椭圆限制性三体问题
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 椭圆限制性三体问题（Elliptic Restricted Three-Body Problem, ER3BP 或 ERTBP）是 [CR3BP](/glossary/dynamics/cr3bp/) 向椭圆轨道的自然推广。两个主天体不再作匀速圆运动，而是绕公共质心沿开普勒椭圆轨道运动（偏心率 $e \in [0,1)$），其余限制性假设不变。

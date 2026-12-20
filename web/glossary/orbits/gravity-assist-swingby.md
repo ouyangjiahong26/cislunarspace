@@ -14,10 +14,6 @@ permalink: /glossary/orbits/gravity-assist-swingby/
 
 # 借力转移（Gravity Assist / Swingby）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 借力转移（Gravity Assist，又称引力助推或重力飞越 Swingby）指航天器无动力飞越中心引力场中的次级天体（如月球或地球）时，在次级天体局部双曲线过近点轨道上发生速度方向偏转，从而在母天体主惯性坐标系中获得速度大小增减或轨道倾角大幅改变的轨道机动方法 \cite{perozziSpaceManifoldDynamics2010}。

@@ -41,10 +41,6 @@ related:
 
 # 月转移入射（Trans-Lunar Injection, TLI）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 月转移入射指航天器在近地停泊轨道上施加的速度增量机动，它使轨道远地点延伸到月球附近，把航天器送入地月转移轨道，是地月转移的起始脉冲 \cite{PengQiBoZaiRenDengYueDiYueZhuanYiGuiDaoFangAnZongShu2016}。入射点位置、入射速度大小与方向共同确定转移轨道的能量与飞行时间，并约束到达月球时的近月距与轨道面几何，是载人登月与月球探测任务轨道方案设计的关键环节 \cite{PengQiBoZaiRenDengYueDiYueZhuanYiGuiDaoFangAnZongShu2016}。

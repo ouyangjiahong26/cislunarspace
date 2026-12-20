@@ -24,10 +24,6 @@ permalink: /glossary/orbits/smart-like-transfer/
 
 # SMART-1类转移（SMART-like Transfer）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 以欧空局SMART-1任务为代表的一类低能量地月转移轨道。航天器的雅可比能量略低于L₁值，颈部区域刚好开启，通过在月球附近多次共振跳转逐次改变近共振状态，最终进入月球引力范围 \cite{liangClassificationCislunarTrajectories2016}。属于地月转移（区别于地月外转移）。

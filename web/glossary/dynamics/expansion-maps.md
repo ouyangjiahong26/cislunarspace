@@ -45,10 +45,6 @@ related:
 
 # 展开映射（Expansion Maps）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 展开映射（Expansion Maps）是在二维准周期环面上设计被动编队的图谱工具。它把同一环面上两颗航天器之间的相对距离随环面角坐标的变化画在一张或一对图上，用箭头标出使距离取极值的角位移方向，用颜色标出按角位移大小缩放后的距离量级 \cite{henryExpansionMapsDesigning2021,henrySpacecraftTrajectoryDesign2024}。名称里的 map 指这种图谱式映射，不是把状态从一个空间映到另一个空间的动力学映射。设计者据此直接挑选编队相位与角位移，不必对每一对初值逐一积分筛选。

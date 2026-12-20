@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/indirect-gravitational-perturbation/
 
 # 间接引力（Indirect Gravitational Perturbation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 第三天体对中心天体的引力导致参考系非惯性而产生的等效力。在地月会合坐标系中，太阳对地球的引力使得该旋转参考系的角速度发生改变，由此引入的科里奥利力和离心力变化构成太阳的间接引力摄动项。

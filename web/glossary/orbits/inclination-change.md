@@ -24,10 +24,6 @@ permalink: /glossary/orbits/inclination-change/
 
 # 倾角变化（Inclination Change）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨道面与参考平面夹角的改变。在地月空间中，垂直稳定流形的倾角在多次月球借力过程中可被显著放大，是利用垂直不稳定性设计NRHO到DRO转移的关键物理机制 \cite{oshimaUseVerticalInstability2019}。

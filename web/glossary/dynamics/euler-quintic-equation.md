@@ -24,11 +24,7 @@ permalink: /glossary/dynamics/euler-quintic-equation/
 
 # 欧拉五次方程（Euler Quintic Equation）
 
-> 本文作者：天疆说
->
 > 术语来源：Gómez et al. 2001, Ch.2
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

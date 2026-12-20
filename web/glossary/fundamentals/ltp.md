@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/ltp/
 
 # 线性周期系统（Linear Time-Periodic System）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 系数矩阵随时间周期性变化的线性系统，满足 A(t+T)=A(t)、B(t+T)=B(t)。它是时变系统中最简单也最重要的一类，航空航天中许多时变系统可近似为线性周期系统（如椭圆轨道上的动力学、自旋刚体的姿态运动）。Halo轨道跟踪的误差动力学，经一阶线性化后恰好具有此结构：动力学方程沿名义轨道求偏导得到的状态矩阵 A(t) 是周期函数 \cite{XuMingHaloGuiDaoWeiChiDeXianXingZhouQiKongZhiCeLue2008}。

@@ -17,11 +17,7 @@ related:
 
 # 映射伴随控制变换
 
-> 本文作者：天疆说
->
 > 术语来源：Mapped adjoint control transformation method for low-thrust trajectory design (Ayyanathan和Taheri, 2022)
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

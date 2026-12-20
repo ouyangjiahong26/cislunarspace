@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/allowed-region/
 
 # 允许区域（Allowed Region）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 雅可比常数约束下，航天器凭借足够动能可达的空间区域\cite{szebehelyTheoryOrbitRestricted1967}。

@@ -17,10 +17,6 @@ related:
 
 # 轨道维持代价（Orbit Maintenance Cost）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨道维持代价（Orbit Maintenance Cost）是指航天器在特定标称轨道（如近直线晕轨道 NRHO、Halo 轨道、远距离逆行轨道 DRO 及低环月轨道 LLO）上执行长期驻留飞行任务时，通过闭环轨道控制消除外界摄动与初始入轨偏差、确保航天器不脱离名义轨道走廊所需的年均速度增量（$\Delta v$）及推进剂质量占比。

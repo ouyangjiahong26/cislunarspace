@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/cpso/
 
 # 复合粒子群算法（Compound Particle Swarm Optimization）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种改进的粒子群优化算法，前期强调局部最优粒子的作用以提高全局搜索能力，后期强调全局最优粒子的作用以提高收敛性和精度。该算法用于求解三脉冲和四脉冲低能转移轨道的优化问题\cite{QiaoChenYuanDiYueL1DianDiNengZhuanYiGuiDaoSheJiYuYouHua2024}。

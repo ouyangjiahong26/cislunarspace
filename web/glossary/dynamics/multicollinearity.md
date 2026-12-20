@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/multicollinearity/
 
 # 复共线性（Multicollinearity）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 扩展系数矩阵H的列向量之间存在近似线性相关关系。在SST定轨中，两颗同类型轨道卫星的升交点赤经偏导数列几乎相反，状态转移关系又近似相同，导致法矩阵病态。不同力模型的轨道混合可以减弱这种共线性\cite{DuLanYuanXingXianZhiXingSanTiWenTiXiaHaloRaoYueGuiDaoDeXingJianCeJuDingGui2013}。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/opt-mi/
 
 # 最优多脉冲机动（Optimal Multi-Impulse, Opt-MI）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 以总冲量l¹范数为燃料消耗指标，通过线性规划同时优化N次脉冲的施加时刻和幅值的策略。

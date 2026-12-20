@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/slack-variable/
 
 # 松弛变量（Slack Variable）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在非线性规划中引入的辅助变量，用于将不等式约束转化为等式约束。在多步打靶中，引入松弛变量将飞行时间的正性约束T>0转化为等式T-β²=0 \cite{ZhangChenJiYuYueQiuJieLiDeDiNengDRORuGuiCeLue2022}。

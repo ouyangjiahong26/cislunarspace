@@ -43,10 +43,6 @@ related:
 
 # 模态分解（Modal Decomposition）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 模态分解（modal decomposition）是把参考轨道附近的线性化相对运动按 Floquet 谱分解为一组独立模态的方法。周期参考轨道上，它由单值矩阵的特征分解给出。拟周期参考轨道上，它在准周期上把动力学近似为周期系统后按同一套特征分解推广。每个模态有独立的增长、衰减或振荡行为，任意相对运动可表示为一组模态的线性组合\cite{yangCloseRelativeMotion2023,burnettModalDecompositionSpacecraft2021}。模态分解给出相对运动的自然基底，编队构型设计、交会停泊轨道选择、模态控制都从这套基底出发。

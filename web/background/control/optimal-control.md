@@ -14,10 +14,6 @@ wechatShare:
 
 # 最优控制理论
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 最优控制理论（Optimal Control）是现代控制理论的重要分支，研究如何对给定动态系统选择控制律，使得预定的性能指标达到极值（最小或最大）。在航天任务中，性能指标通常为燃料消耗、时间、能量等。

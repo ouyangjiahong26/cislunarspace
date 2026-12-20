@@ -27,10 +27,6 @@ related:
 
 # 超地球同步转移轨道（Super-Geostationary Transfer Orbit, sGTO）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 远地点远超地球同步高度（通常在地球同步轨道半径数倍以上）的大椭圆转移轨道。在地月空间任务中，sGTO常作为低推力转移的出发轨道，其远地点接近或超出地球引力主导区边界，便于利用不变流形实现低能耗的地月转移 \cite{singhLowthrustTransfersSouthern2021}。

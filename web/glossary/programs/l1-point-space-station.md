@@ -24,10 +24,6 @@ permalink: /glossary/programs/l1-point-space-station/
 
 # L1点空间站（L1 Point Space Station）
 
-> 本文作者：天疆说
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 运行在地月L1平动点附近的载人空间设施。L1点处于地月连线之间，在旋转系中相对月球位置固定，随时具备登月窗口。地面深空站和中继卫星可保持不间断测控通信。到LLO速度增量需求小（约875 m/s），但LEO到L1转移速度增量较大（约4 046 m/s） \cite{PengKunLiYongDiYueJianKongJianZhanDeZaiRenDengYueFeiXingMoShiFenXi2018}。

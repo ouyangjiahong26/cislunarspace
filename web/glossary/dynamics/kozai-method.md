@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/kozai-method/
 
 # 克比方法（Kozai Method）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 求解平均共轨道共振问题的摄动方法，常用于分析天体轨道的长周期演化\cite{marchalThreebodyProblem1990}。

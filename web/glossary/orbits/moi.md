@@ -24,10 +24,6 @@ permalink: /glossary/orbits/moi/
 
 # 稳定流形插入（Stable Manifold Insertion, MOI）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 航天器最后一次机动在Halo轨道的稳定流形上执行、之后沿流形自然演化进入Halo轨道的入轨方式。目标是从Halo轨道反向积分稳定流形得到的一个面，参数空间比Halo轨道插入大，优化难度更高，但潜在地更省燃料，因为流形本身提供零成本的接近路径 \cite{serbanHaloOrbitMission2002}。

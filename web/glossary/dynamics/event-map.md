@@ -24,11 +24,7 @@ permalink: /glossary/dynamics/event-map/
 
 # 事件图（Event Map）
 
-> 本文作者：天疆说
->
 > 术语来源：Van Der Weg and Vasile, 2016, Sun-Earth L1 and L2 to Moon Transfers Exploiting Natural Dynamics
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

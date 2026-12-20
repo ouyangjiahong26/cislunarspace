@@ -39,10 +39,6 @@ related:
 
 # Deep Space Network
 
-> Author: 天疆说
->
-> Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 The Deep Space Network (DSN) is a tracking, telemetry, and command communications network composed of ground deep-space stations distributed at different longitudes, providing tracking measurement and navigation support for probes beyond the Moon and cislunar targets. A single deep-space station can observe only when the target passes over it; the network stitches observations from multiple stations into continuous arcs and determines spacecraft orbits from radio measurements \cite{devraDeepSpaceNetwork2025}.
@@ -78,7 +74,7 @@ In terminology, "Deep Space Network" refers to the ground tracking and control n
 ## Related Concepts
 
 - [Space-based Tracking Station](/en/glossary/communication/space-based-tracking-station/)
-- [Doppler Velocity Measurement](/glossary/navigation/doppler-velocity-measurement/)
-- [deep space navigation constellation](/glossary/navigation/deep-space-navigation-constellation/)
-- [Joint Autonomous Orbit Determination](/glossary/navigation/laod/)
-- [Very Long Baseline Interferometry](/glossary/navigation/vlbi/)
+- [Doppler Velocity Measurement](/en/glossary/navigation/doppler-velocity-measurement/)
+- [deep space navigation constellation](/en/glossary/navigation/deep-space-navigation-constellation/)
+- [Joint Autonomous Orbit Determination](/en/glossary/navigation/laod/)
+- [Very Long Baseline Interferometry](/en/glossary/navigation/vlbi/)

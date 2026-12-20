@@ -24,11 +24,7 @@ permalink: /glossary/dynamics/null-vector/
 
 # 零向量（Null Vector）
 
-> 本文作者：天疆说
->
 > 术语来源：Spreen 2021
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

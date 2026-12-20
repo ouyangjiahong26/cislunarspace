@@ -27,10 +27,6 @@ related:
 
 # Atmospheric Drag Perturbation
 
-> Author of this article: 天疆说
->
-> Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 Atmospheric drag perturbation (atmospheric drag for short) is a non-conservative perturbation force caused by momentum exchange between a spacecraft and the rarefied atmosphere, directed opposite to the spacecraft's velocity relative to the atmosphere. It is a typical non-conservative perturbation (system energy is not conserved) and is modeled directly in the form of a perturbation force; the perturbation acceleration is written as follows, following the form in Section 8.6.2\cite{valladoFundamentalsAstrodynamicsApplications2022}:
@@ -107,15 +103,15 @@ The engineering purpose of DFAC is not attitude control, but using micro-thrust 
 
 ## Related Concepts
 
-- [Orbital Perturbations](/glossary/fundamentals/orbital-perturbations/)
+- [Orbital Perturbations](/en/glossary/fundamentals/orbital-perturbations/)
 
-- [Nonspherical Gravity Perturbation](/glossary/dynamics/non-spherical-gravity-perturbation/)
+- [Nonspherical Gravity Perturbation](/en/glossary/dynamics/non-spherical-gravity-perturbation/)
 
-- [Solar Radiation Pressure (SRP)](/glossary/dynamics/srp/)
+- [Solar Radiation Pressure (SRP)](/en/glossary/dynamics/srp/)
 
 - [Adams-Cowell Integrator](/en/glossary/dynamics/adams-cowell-integrator/)
 
-- [Low Mars Orbit (LMO)](/glossary/orbits/lmo/)
+- [Low Mars Orbit (LMO)](/en/glossary/orbits/lmo/)
 
 ## References
 

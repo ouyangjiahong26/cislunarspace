@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/richardson-third-order-analytical-approximatio
 
 # Richardson 三阶近似解析解
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Richardson 在 1980 年提出的 Halo 轨道三阶近似解析解。将共线平动点附近的非线性运动方程作三阶展开，得到 Halo 轨道的解析表达式，可快速获得 Halo 轨道的初始估计。再结合微分修正法，即可得到高精度数值解。这是计算 Halo 轨道的标准方法 \cite{SunYuJiYuSanTiLambertSuanFaDePingDongDianJiaoHuiGuiDaoSheJi2017}。

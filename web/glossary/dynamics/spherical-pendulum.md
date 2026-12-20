@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/spherical-pendulum/
 
 # 球面摆（Spherical Pendulum）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 质点约束在球面上运动的可积哈密顿系统例子\cite{meyerIntroductionHamiltonianDynamical2017}。

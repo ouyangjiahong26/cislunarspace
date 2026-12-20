@@ -27,10 +27,6 @@ related:
 
 # 月心段（Selenocentric Segment）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 地月转移轨道中从EML1平动点出发、最终到达月球轨道的月心动力学飞行段 \cite{yoonMinimumfuelLowthrustTrajectories2023}。

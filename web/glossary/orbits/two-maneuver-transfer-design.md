@@ -24,10 +24,6 @@ permalink: /glossary/orbits/two-maneuver-transfer-design/
 
 # 两次机动转移设计（Two-maneuver transfer design）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种LEO至平动点轨道的低能转移策略，仅用两次脉冲机动：第一次使飞行器脱离LEO，第二次插入目标Lissajous轨道或其稳定不变流形 \cite{alessiTwomanoeuvresTransfersLEOs2010a}。总速度增量由LEO高度、目标轨道几何、流形插入点及插入角决定。

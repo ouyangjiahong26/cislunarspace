@@ -29,10 +29,6 @@ related:
 
 # 弱稳定边界转移轨道
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 弱稳定边界的定义
 
 - 启发式定义（Belbruno & Miller 1993）：绕中心天体的稳定运动在足够远处崩溃：存在临界距离 r\*，r<r\* 时质点循环绕行，r>r\* 时被其他天体摄动拉走。r\* 随方向、速度与相位角变化，其集合即弱稳定边界（WSB）。WSB 可看作影响球概念的精确化：既是逃逸可发生的位置，也是捕获可发生的位置 \cite{belbrunoSunperturbedEarthtomoonTransfers1993}。

@@ -29,10 +29,6 @@ related:
 
 # 月球全球导航卫星系统（Lunar Global Navigation Satellite System）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 为月球表面及近月空间用户提供全域定位、导航与授时服务的卫星星座系统。设计思路承袭地球GNSS星座架构，通过在月球轨道部署导航卫星实现全月面覆盖。典型方案融合远距离逆行轨道、L1和L2点Halo轨道卫星，兼顾月球极区与赤道覆盖，且轨道稳定、维持成本较低\cite{ChenXiaoDiYueKongJianDaoHangXingZuoSheJiJiaGouTeZhengZhiBiaoGouJianYuJiShuYanJin2025}。

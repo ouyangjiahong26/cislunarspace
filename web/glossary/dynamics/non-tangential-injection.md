@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/non-tangential-injection/
 
 # 非切向注入（Non-tangential Injection）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 内部转移中的一种注入方式，脉冲方向与位置矢量不垂直，飞行器先飞掠月球再环绕地月系统后被DRO捕获。优点是能充分借助天体引力实现低能转移，燃料消耗可接近外部转移水平，但飞行时间更长\cite{minghuTransferLongTerm2014}。

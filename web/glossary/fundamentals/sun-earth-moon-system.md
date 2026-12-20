@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/sun-earth-moon-system/
 
 # 日地月系统（Sun-Earth-Moon System）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 包含太阳、地球和月球引力的完整力学模型。与地月CRTBP相比，日地月系统引入太阳作为第四体摄动源，产生大量仅靠地月引力无法实现的新转移轨迹。这些轨迹利用日地平动点动力学或太阳引力辅助，可在较低速度增量下完成地月转移 \cite{andersonSurveyBallisticTransfers2012}。

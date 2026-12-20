@@ -29,10 +29,6 @@ related:
 
 # 微分修正与打靶法
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 微分修正（differential correction）是轨道力学中求解边值问题（BVP）的核心迭代算法。它把动力学方程在某条参考轨迹附近做一阶 Taylor 展开，用[状态转移矩阵](/glossary/fundamentals/stm/)（State Transition Matrix, STM）$\boldsymbol{\Phi}(t,t_0)=\partial\mathbf{x}(t)/\partial\mathbf{x}_0$ 作为线性化算子，把如何调整初始自由变量才能消除末端约束残差这件事化作一个线性代数问题，再用 [Newton-Raphson 迭代](/glossary/dynamics/newton-raphson-method/)反复线性化、求解，直至残差范数 $\|\mathbf{F}\|$ 进入容差\cite{muralidharanStretchingDirectionsCislunar2021,valladoFundamentalsAstrodynamicsApplications2022}。

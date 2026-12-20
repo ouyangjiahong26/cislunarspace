@@ -27,10 +27,6 @@ related:
 
 # 直接法
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 直接法是轨迹优化的一大类数值方法：将无限维的最优控制问题中的状态 $\mathbf{x}(t)$ 与控制 $\mathbf{u}(t)$ 同时在离散网格上参数化，把动力学方程 $\dot{\mathbf{x}}=\mathbf{f}(\mathbf{x},\mathbf{u},t)$ 替换为一组代数约束，连同边界条件、路径约束和性能指标一起，构成有限维的非线性规划（NLP）问题，再用 SQP、内点法等通用 NLP 算法求解\cite{bettsSurveyNumericalMethods1998,conwaySpacecraftTrajectoryOptimization2010,hagerRitzTrefftzMethod1975,bettsPracticalMethodsOptimal2010,wachterImplementationInteriorpointFilter2005,bensonGaussPseudospectralTranscription2005}。

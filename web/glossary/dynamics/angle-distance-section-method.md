@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/angle-distance-section-method/
 
 # 角度-距离截面法（Angle-Distance Section Method）
 
-> 本文作者：天疆说
->
-> 本文来源：[地月空间入门指南](https://cislunarspace.cn)
-
 ## 定义
 
 以角度量和距离量作为庞加莱截面坐标的方法，截面坐标不随截面倾角变化而失效，比传统坐标表示更具几何特征。

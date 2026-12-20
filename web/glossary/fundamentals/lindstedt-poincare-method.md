@@ -29,10 +29,6 @@ related:
 
 # Lindstedt-Poincaré 方法（Lindstedt-Poincaré Method）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Lindstedt-Poincaré 方法是一种构造弱非线性振动系统一致有效周期（或准周期）解的摄动方法。区别于普通摄动法的关键之处在于：把坐标和频率同时展开为小参数 $\varepsilon$ 的幂级数。频率中引入的额外自由度用于逐阶抵消会随时间无限增长的长期项（secular terms），使截断级数对任意长时间都保持一致有效（Poincaré 1892；Nayfeh 1973）。

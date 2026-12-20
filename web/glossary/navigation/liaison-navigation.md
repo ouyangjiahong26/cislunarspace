@@ -29,10 +29,6 @@ related:
 
 # 联络导航（Liaison Navigation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 由Hill和Born提出的平动点轨道卫星自主导航方法，通过卫星间的星间测距数据在无需地面支持的情况下自主确定轨道。2005年提出后被广泛应用于Halo轨道卫星的自主导航研究。该方法的核心是利用平动点附近非旋转对称的力场环境克服传统卫星导航中的秩亏问题\cite{liuNovelAutonomousNavigation2024}。

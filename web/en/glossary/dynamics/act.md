@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/act/
 
 # Adjoint Control Transformation (ACT)
 
-> Author of this article: 天疆说
->
->Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 A transformation method that maps sensitive condition variables to physically realizable parameters, used to reduce the difficulty of initial guesses when solving two-point boundary value problems with indirect methods\cite{ozimekLowthrustTransfersEarthmoon2010}.
@@ -41,7 +37,7 @@ The adjoint control transformation plays an important role in orbital mechanics 
 - Libration Point Orbit
 - State Transition Matrix
 - Six-Degree-of-Freedom
-- [Gauss Pseudospectral Method](/glossary/dynamics/pseudospectral-method/)
+- [Gauss Pseudospectral Method](/en/glossary/dynamics/pseudospectral-method/)
 
 ## References
 

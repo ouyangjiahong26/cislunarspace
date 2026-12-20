@@ -14,10 +14,6 @@ permalink: /glossary/dynamics/an-iterative-method-that-maps-terminal-constraint-
 
 # 微分修正算法（Differential Correction Algorithm）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 微分修正算法（Differential Correction Algorithm）是一种基于一阶泰勒展开与状态转移矩阵（State Transition Matrix, STM），将终端目标状态或几何约束的残差线性映射为初始自由变量（如初始速度、初始位置或历元时间）修正量的数值迭代求解算法。

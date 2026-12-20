@@ -24,10 +24,6 @@ permalink: /glossary/observation/kordylewski-cloud/
 
 # 科迪莱夫斯基云（Kordylewski Cloud）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 聚集于地月系统三角平动点（L4、L5）附近的尘埃云团，由波兰天文学家科迪莱夫斯基于 1961 年报告发现。这些云团受引力平衡作用形成低密度结构，属于地月空间自然碎片环境的重要组成部分 \cite{SunCongDiYueKongJianTaiShiGanZhiJiShuYanJiuXianZhuangYuFaZhan2025a}。

@@ -33,10 +33,6 @@ related:
 
 # 轨道摄动（Orbital Perturbations）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨道摄动（orbital perturbations）是指航天器实际轨道相对于理想 Kepler 二体运动的偏离。二体运动假设中心天体为均匀球体、无其他作用力，这是分析基准，但真实航天器还受到非球形引力场（中心天体偏离球对称）、第三体引力、大气阻力、太阳辐射压等附加力的作用，这些力构成的摄动加速度 $\mathbf{a}_p$ 叠加在二体加速度上：
