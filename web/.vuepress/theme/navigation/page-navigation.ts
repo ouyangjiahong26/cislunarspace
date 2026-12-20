@@ -460,6 +460,17 @@ export const SITE_SECTION_ORDER = [
   'resources-tools',
 ];
 
+function orderedSections(taxonomy: TaxonomyModule): TaxonomyNode[] {
+  const rank = (id: string) => {
+    const index = SITE_SECTION_ORDER.indexOf(id);
+    return index === -1 ? SITE_SECTION_ORDER.length : index;
+  };
+  return taxonomy
+    .byKind('section', null)
+    .filter((section) => section.path !== null)
+    .sort((a, b) => rank(a.id) - rank(b.id) || a.order - b.order);
+}
+
 export function buildSiteNavigation(
   path: string,
   taxonomy: TaxonomyModule = defaultTaxonomy,
@@ -468,28 +479,48 @@ export function buildSiteNavigation(
   const locale = localeFromPath(path);
   const route = normalizeRoute(stripLocalePrefix(path));
   const activeSection = findSectionNode(route, taxonomy);
-  const rank = (id: string) => {
-    const index = SITE_SECTION_ORDER.indexOf(id);
-    return index === -1 ? SITE_SECTION_ORDER.length : index;
-  };
-  return taxonomy
-    .byKind('section', null)
-    .filter((section) => section.path)
-    .sort((a, b) => rank(a.id) - rank(b.id) || a.order - b.order)
-    .map((section) => ({
-      id: section.id,
-      label: localizedLabel(section, locale),
-      path: localizePath(normalizeRoute(section.path as string), locale, routeExists),
-      current: samePath(section.path, route),
-      active: activeSection?.id === section.id,
-      items: childrenNavigation(section, route, taxonomy, 0, locale, routeExists),
-    }));
+  return orderedSections(taxonomy).map((section) => ({
+    id: section.id,
+    label: localizedLabel(section, locale),
+    path: localizePath(normalizeRoute(section.path as string), locale, routeExists),
+    current: samePath(section.path, route),
+    active: activeSection?.id === section.id,
+    items: childrenNavigation(section, route, taxonomy, 0, locale, routeExists),
+  }));
 }
 
-export interface PortalGlossaryLink {
+export interface PortalLink {
   label: string;
   path: string;
+}
+
+export interface PortalGlossaryLink extends PortalLink {
   count?: number;
+}
+
+/** 首页栏目卡片一级入口上限。 */
+export const PORTAL_ENTRY_LIMIT = 4;
+
+/** 入口第二层子项展示上限。 */
+export const PORTAL_SUB_LIMIT = 4;
+
+export interface PortalCardEntry {
+  label: string;
+  path: string;
+  sub: PortalLink[];
+  subTotal: number;
+  hasMoreSub: boolean;
+}
+
+export interface PortalCard {
+  id: string;
+  label: string;
+  path: string;
+  description?: string;
+  entryCount: number;
+  pageCount: number;
+  entries: PortalCardEntry[];
+  hasMoreEntries: boolean;
 }
 
 const GLOSSARY_COUNT_ROW = /^\|\s*\[[^\]]*\]\(\/glossary\/([^)]+?)\/?\)\s*\|\s*(\d+)\s*\|/;
@@ -524,4 +555,67 @@ export function buildPortalGlossaryLinks(
       };
     })
     .filter((link) => routeExists(link.path));
+}
+
+function localizedDescription(node: TaxonomyNode, locale: SiteLocale): string | undefined {
+  const zh = node.meta?.description;
+  const en = node.meta?.descriptionEn;
+  const value = locale === 'en' ? (en ?? zh) : zh;
+  return typeof value === 'string' && value.length > 0 ? value : undefined;
+}
+
+function countSubtreePages(node: TaxonomyNode, taxonomy: TaxonomyModule): number {
+  const paths = new Set<string>();
+  const visit = (current: TaxonomyNode) => {
+    if (current.path) paths.add(current.path);
+    for (const child of taxonomy.children(current.id)) visit(child);
+  };
+  visit(node);
+  return paths.size;
+}
+
+function contentChildren(node: TaxonomyNode, taxonomy: TaxonomyModule): TaxonomyNode[] {
+  return taxonomy
+    .children(node.id)
+    .filter(
+      (child) => child.path !== null && !(child.kind === 'index' && child.path === node.path),
+    );
+}
+
+/** 首页知识栏目卡片：导语、页面规模、入口截断与第二层总数提示。 */
+export function buildPortalCards(
+  taxonomy: TaxonomyModule = defaultTaxonomy,
+  locale: SiteLocale = 'zh',
+  routeExists?: RouteExists,
+): PortalCard[] {
+  return orderedSections(taxonomy)
+    .filter((section) => isPortalCardSection(section.id))
+    .map((section) => {
+      const children = contentChildren(section, taxonomy);
+      const entries = children.slice(0, PORTAL_ENTRY_LIMIT).map((node) => {
+        const subNodes = contentChildren(node, taxonomy);
+        const sub = subNodes.slice(0, PORTAL_SUB_LIMIT).map((child) => ({
+          label: localizedLabel(child, locale),
+          path: localizePath(child.path as string, locale, routeExists),
+        }));
+        return {
+          label: localizedLabel(node, locale),
+          path: localizePath(node.path as string, locale, routeExists),
+          sub,
+          subTotal: subNodes.length,
+          hasMoreSub: subNodes.length > PORTAL_SUB_LIMIT,
+        };
+      });
+      const description = localizedDescription(section, locale);
+      return {
+        id: section.id,
+        label: localizedLabel(section, locale),
+        path: localizePath(section.path as string, locale, routeExists),
+        ...(description ? { description } : {}),
+        entryCount: children.length,
+        pageCount: countSubtreePages(section, taxonomy),
+        entries,
+        hasMoreEntries: children.length > PORTAL_ENTRY_LIMIT,
+      };
+    });
 }

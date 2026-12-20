@@ -91,6 +91,11 @@ export const glossaryRoot: TaxonomyNode = {
   path: '/glossary/',
   order: 20000,
   parentId: null,
+  meta: {
+    description: '地月空间术语词典，按主题分类解释核心概念与工程术语。',
+    descriptionEn:
+      'Cislunar space glossary explaining core concepts and engineering terms by topic.',
+  },
 };
 
 const glossaryCategoryNodes: TaxonomyNode[] = [

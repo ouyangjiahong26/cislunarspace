@@ -9,6 +9,9 @@ export interface SidebarEntry {
   slug?: string;
   label: string;
   labelEn?: string;
+  /** 条目用途说明，供首页卡片与检索展示。 */
+  description?: string;
+  descriptionEn?: string;
   children?: SidebarEntry[];
   collapsible?: boolean;
   /**
@@ -27,6 +30,9 @@ export interface SidebarSection {
   slug: string;
   label: string;
   labelEn?: string;
+  /** 栏目导语，供首页卡片与检索展示。 */
+  description?: string;
+  descriptionEn?: string;
   children: SidebarEntry[];
 }
 
@@ -36,6 +42,9 @@ export const sidebarSections: SidebarSection[] = [
     slug: 'what-is-cislunarspace',
     label: '什么是地月空间',
     labelEn: 'What Is Cislunar Space',
+    description: '地月空间的科学定义、物理环境特征、战略应用价值。',
+    descriptionEn:
+      'The scientific definition, physical environment features, and strategic application value of cislunar space.',
     children: [
       { slug: 'scope-definition', label: '空间范围与定义', labelEn: 'Scope and Definition' },
       { slug: 'environment', label: '地月空间环境', labelEn: 'Cislunar Environment' },
@@ -57,11 +66,18 @@ export const sidebarSections: SidebarSection[] = [
     slug: 'cislunar-orbits',
     label: '地月空间轨道',
     labelEn: 'Cislunar Orbits',
+    description:
+      '地月空间轨道动力学概览，涵盖圆型限制性三体问题、平动点轨道族、近直线晕轨道、远距离逆行轨道、转移走廊。',
+    descriptionEn:
+      'An overview of cislunar orbital dynamics, covering the circular restricted three-body problem, libration point orbit families, near-rectilinear halo orbits, distant retrograde orbits, and transfer corridors.',
     children: [
       {
         slug: 'nrho',
         label: 'NRHO 近直线晕轨道',
         labelEn: 'NRHO: Near-Rectilinear Halo Orbit',
+        description: '近直线晕轨道动力学机理、稳定性特性、轨道族演化、工程应用。',
+        descriptionEn:
+          'Dynamical mechanisms, stability characteristics, orbit family evolution, and engineering applications of near-rectilinear halo orbits.',
         collapsible: true,
         children: [
           { slug: '', label: 'NRHO 概述', labelEn: 'NRHO Overview' },
@@ -89,6 +105,9 @@ export const sidebarSections: SidebarSection[] = [
         slug: 'dro',
         label: 'DRO 远距离逆行轨道',
         labelEn: 'DRO: Distant Retrograde Orbit',
+        description: '远距离逆行轨道（DRO）动力学机理、稳定性分析、轨道族演化、工程应用场景。',
+        descriptionEn:
+          'Dynamical mechanisms, stability analysis, orbit family evolution, and engineering application scenarios of distant retrograde orbits (DROs).',
         collapsible: true,
         children: [
           { slug: '', label: 'DRO 概述', labelEn: 'DRO Overview' },
@@ -106,6 +125,10 @@ export const sidebarSections: SidebarSection[] = [
         slug: 'transfer',
         label: '地月转移轨道',
         labelEn: 'Earth-Moon Transfer Orbits',
+        description:
+          '地月转移轨道的分类体系、能量预算、不变流形、弱稳定边界转移机制，另含目标轨道交会对接。',
+        descriptionEn:
+          'The classification system, energy budget, invariant manifolds, and weak stability boundary transfer mechanisms of cislunar transfer orbits, as well as rendezvous and docking with target orbits.',
         collapsible: true,
         children: [
           { slug: '', label: '转移轨道概述', labelEn: 'Transfer Orbit Overview' },
@@ -131,17 +154,27 @@ export const sidebarSections: SidebarSection[] = [
     slug: 'research-frontiers',
     label: '研究前沿',
     labelEn: 'Research Frontiers',
+    description: '地月空间前沿研究方向、核心科研机构、学术期刊会议、重大工程项目索引。',
+    descriptionEn:
+      'Index of cislunar space research directions, core research institutions, academic journals and conferences, and major engineering projects.',
     children: [
       {
         slug: 'directions',
         label: '研究方向',
         labelEn: 'Research Directions',
+        description:
+          '地月空间轨道设计与优化、广域空间态势感知、分布式编队飞行、空间安全治理等前沿热点方向导引。',
+        descriptionEn:
+          'Guide to frontier hotspot directions including cislunar orbit design and optimization, wide-area space situational awareness, distributed formation flying, and space security governance.',
         collapsible: true,
         children: [
           {
             slug: 'orbit-design',
             label: '轨道设计与优化',
             labelEn: 'Orbit Design and Optimization',
+            description: '地月空间各类轨道的设计方法、优化算法、应用研究。',
+            descriptionEn:
+              'Design methods, optimization algorithms, and application research for various cislunar orbits.',
             collapsible: true,
             children: [
               {
@@ -174,6 +207,9 @@ export const sidebarSections: SidebarSection[] = [
             slug: 'security-governance',
             label: '太空安全与空间治理',
             labelEn: 'Space Security and Governance',
+            description: '地月空间安全挑战、国际法规、全球治理框架。',
+            descriptionEn:
+              'Cislunar security challenges, international law, and global governance frameworks.',
             collapsible: true,
             children: [
               {
@@ -185,6 +221,9 @@ export const sidebarSections: SidebarSection[] = [
                 slug: 'orbital-game',
                 label: '地月空间轨道博弈',
                 labelEn: 'Cislunar Orbital Games',
+                description: '地月空间轨道博弈的问题定义、研究内容、代表文献。',
+                descriptionEn:
+                  'Problem definition, research content, and representative literature of cislunar orbital games.',
                 collapsible: true,
                 children: [
                   {
@@ -210,6 +249,10 @@ export const sidebarSections: SidebarSection[] = [
         slug: 'institutions',
         label: '核心研究机构',
         labelEn: 'Leading Research Institutions',
+        description:
+          '盘点国内外地月空间研究的主要机构、重点实验室、研究团队及其研究方向，为合作交流提供参考。',
+        descriptionEn:
+          'Overview of major cislunar research institutions, key laboratories, research teams, and their research directions in China and abroad as a reference for cooperation and exchange.',
         collapsible: true,
         children: [
           {
@@ -270,11 +313,17 @@ export const sidebarSections: SidebarSection[] = [
     slug: 'background',
     label: '背景知识',
     labelEn: 'Background Knowledge',
+    description: '地月空间研究所需的数学工具、天体力学基础、控制与优化理论体系概览。',
+    descriptionEn:
+      'Overview of the mathematical tools, celestial mechanics foundations, and control and optimization theory systems required for cislunar space research.',
     children: [
       {
         slug: 'math',
         label: '数学基础',
         labelEn: 'Mathematical Foundations',
+        description: '地月空间轨道动力学、轨迹优化所需的数值计算方法、数学工具。',
+        descriptionEn:
+          'Numerical computation methods and mathematical tools required for cislunar space orbital dynamics and trajectory optimization.',
         collapsible: true,
         children: [
           { slug: '', label: '数学基础概述', labelEn: 'Mathematical Foundations Overview' },
@@ -299,6 +348,9 @@ export const sidebarSections: SidebarSection[] = [
         slug: 'mechanics',
         label: '天体力学',
         labelEn: 'Celestial Mechanics',
+        description: '地月空间天体力学、限制性三体动力学模型、真实空间环境摄动分析。',
+        descriptionEn:
+          'Cislunar space celestial mechanics, restricted three-body dynamical models and perturbation analysis of the real space environment.',
         collapsible: true,
         children: [
           { slug: '', label: '天体力学概述', labelEn: 'Celestial Mechanics Overview' },
@@ -309,6 +361,9 @@ export const sidebarSections: SidebarSection[] = [
         slug: 'control',
         label: '控制与优化',
         labelEn: 'Control and Optimization',
+        description: '地月空间轨道机动、轨迹优化、状态估计、自主轨道维持控制理论。',
+        descriptionEn:
+          'Control theory for cislunar space orbit maneuvers, trajectory optimization, state estimation and autonomous orbit maintenance.',
         collapsible: true,
         children: [
           { slug: '', label: '控制与优化概述', labelEn: 'Control and Optimization Overview' },
@@ -323,6 +378,9 @@ export const sidebarSections: SidebarSection[] = [
     slug: 'resources-tools',
     label: '数据与工具',
     labelEn: 'Data and Tools',
+    description: '仿真软件、核心算法库、数据资源、计算平台索引。',
+    descriptionEn:
+      'Index of simulation software, core algorithm libraries, data resources, and computing platforms.',
     children: [
       { slug: 'datasets', label: '空间数据集', labelEn: 'Space Datasets' },
       { slug: 'e2m2e', label: 'E2M2E 地月空间工具集', labelEn: 'E2M2E Cislunar Toolkit' },
