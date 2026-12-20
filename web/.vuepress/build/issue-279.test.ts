@@ -18,7 +18,7 @@ const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
 const webDir = path.join(__dirname, '..', '..');
 const tmpDir = fs.mkdtempSync(path.join(os.tmpdir(), 'glossary-279-'));
-const ENTRY = 'glossary/dynamics/rephasing.md';
+const ENTRY = 'glossary/dynamics/libration-point-orbits/rephasing.md';
 
 afterAll(() => {
   fs.rmSync(tmpDir, { recursive: true, force: true });
@@ -50,9 +50,10 @@ function buildDictionary(): DictCategory[] {
 }
 
 function entryOf(categories: DictCategory[]): DictEntry {
-  const dynamics = categories.find((category) => category.slug === 'dynamics');
-  const entry = dynamics?.entries.find((item) => item.slug === 'rephasing');
-  if (entry === undefined) throw new Error('词典里没有 dynamics/rephasing');
+  const entry = categories
+    .flatMap((category) => category.entries)
+    .find((item) => item.slug === 'rephasing');
+  if (entry === undefined) throw new Error('词典里没有 dynamics/libration-point-orbits/rephasing');
   return entry;
 }
 
@@ -98,7 +99,7 @@ describe('issue #279: rephasing 词条可检索', () => {
     const entry = entryOf(categories);
     expect(entry.title).toBe('相位重调');
     expect(entry.otherTitle).toBe('Rephasing');
-    expect(entry.url).toBe('/glossary/dynamics/rephasing/');
+    expect(entry.url).toBe('/glossary/dynamics/libration-point-orbits/rephasing/');
     expect(entry.aliases).toContain('Rephasing Maneuver');
     expect(entry.keywords?.map((kw) => kw.toLowerCase())).toContain('rephasing');
     expect(entry.keywords).toContain('相对平均经度');
@@ -123,21 +124,29 @@ describe('issue #279: rephasing 词条可检索', () => {
     const content = fs.readFileSync(path.join(webDir, ENTRY), 'utf-8');
     const { frontmatter } = parseFrontmatterAndBody(content);
     expect(String(frontmatter.title).trim().length).toBeLessThanOrEqual(66);
-    expect(frontmatter.permalink).toBe('/glossary/dynamics/rephasing/');
+    expect(frontmatter.permalink).toBe('/glossary/dynamics/libration-point-orbits/rephasing/');
   });
 
   it('分类索引页收录该词条', () => {
-    const index = fs.readFileSync(path.join(webDir, 'glossary', 'dynamics', 'README.md'), 'utf-8');
-    expect(index).toContain('/glossary/dynamics/rephasing/');
+    const index = fs.readFileSync(
+      path.join(webDir, 'glossary', 'dynamics', 'libration-point-orbits', 'README.md'),
+      'utf-8',
+    );
+    expect(index).toContain('/glossary/dynamics/libration-point-orbits/rephasing/');
   });
 
   it('首页的分类条目数与合计与实际词条数一致', () => {
     const rows = homepageRows();
+    const topCounts = new Map<string, number>();
     for (const category of categories) {
-      expect(rows.get(category.slug)).toBe(category.entries.length);
+      const top = category.slug.split('/')[0]!;
+      topCounts.set(top, (topCounts.get(top) ?? 0) + category.entries.length);
+    }
+    for (const [slug, count] of topCounts) {
+      expect(rows.get(slug)).toBe(count);
     }
     const total = categories.reduce((sum, category) => sum + category.entries.length, 0);
     const readme = fs.readFileSync(path.join(webDir, 'glossary', 'README.md'), 'utf-8');
-    expect(readme).toContain(`以上 ${categories.length} 个分类共 ${total} 条词条`);
+    expect(readme).toContain(`以上 ${topCounts.size} 个分类共 ${total} 条词条`);
   });
 });

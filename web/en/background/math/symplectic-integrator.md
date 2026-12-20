@@ -79,7 +79,7 @@ Typical implementation: Spring integrator (physical interpretation of Störmer-V
 
 ## Related Concepts
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/glossary/dynamics/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/glossary/dynamics/libration-point-orbits/cr3bp/)
 - Ephemeris Model
 - [Shooting Method](/en/background/math/shooting-method/)
 

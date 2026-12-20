@@ -24,9 +24,9 @@ aliases:
   - hodograph
   - velocity hodograph
 related:
-  - ref: dynamics/shape-based-method
+  - ref: dynamics/optimal-control/shape-based-method
     relation: related
-  - ref: dynamics/phase-space
+  - ref: dynamics/libration-point-orbits/phase-space
     relation: broader
   - ref: fundamentals/osculating-orbital-elements
     relation: related
@@ -91,7 +91,7 @@ $$
 
 速度 Hodograph 形状法把速端曲线当作设计坐标：不先猜轨道的几何形状，而是直接为速度矢量的分量构造满足边界条件的形状函数。Gondelach 与 Noomen 的做法是把各速度分量写成一组可解析积分的基函数之和，按时间与极角两种自变量各给出一套方案。对基函数积分得到位置，出发与交会要求的边界条件可以不经迭代直接满足，剩余自由参数用来搜索最小速度增量的解\cite{gondelachHodographicShapingMethodLowThrust2015}。
 
-这一族方法的谱系（与指数正弦、逆多项式的关系、可行性条件、在全局搜索中的定位）见[形状基方法与速度 Hodograph](/glossary/dynamics/shape-based-method/)词条，本词条只补齐该词条缺少的对象本身。
+这一族方法的谱系（与指数正弦、逆多项式的关系、可行性条件、在全局搜索中的定位）见[形状基方法与速度 Hodograph](/glossary/dynamics/optimal-control/shape-based-method/)词条，本词条只补齐该词条缺少的对象本身。
 
 ## 与相邻概念的区别
 
@@ -101,6 +101,6 @@ $$
 
 ## 相关概念
 
-- [形状基方法与速度 Hodograph](/glossary/dynamics/shape-based-method/)
-- [相空间与相空间通道（Phase Space & Phase Space Conduit）](/glossary/dynamics/phase-space/)
+- [形状基方法与速度 Hodograph](/glossary/dynamics/optimal-control/shape-based-method/)
+- [相空间与相空间通道（Phase Space & Phase Space Conduit）](/glossary/dynamics/libration-point-orbits/phase-space/)
 - [吻切轨道根数（Osculating Orbital Elements）](/glossary/fundamentals/osculating-orbital-elements/)

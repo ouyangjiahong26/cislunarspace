@@ -37,7 +37,7 @@ related:
     relation: related
   - ref: orbits/orbit-maintenance-cost
     relation: related
-  - ref: dynamics/non-spherical-gravity-perturbation
+  - ref: dynamics/perturbation-models/non-spherical-gravity-perturbation
     relation: related
   - ref: navigation/lunar-global-positioning-satellite-constellation
     relation: related
@@ -91,7 +91,7 @@ related:
 - [远距离逆行轨道（Distant Retrograde Orbit, DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
 - [椭圆月球冻结轨道（Elliptical Lunar Frozen Orbit, ELFO）](/glossary/orbits/elfo/)
 - [轨道维持代价（Orbit Maintenance Cost）](/glossary/orbits/orbit-maintenance-cost/)
-- [非球形引力摄动（Non-Spherical Gravity Perturbation）](/glossary/dynamics/non-spherical-gravity-perturbation/)
+- [非球形引力摄动（Non-Spherical Gravity Perturbation）](/glossary/dynamics/perturbation-models/non-spherical-gravity-perturbation/)
 - [月球全球定位卫星星座](/glossary/navigation/lunar-global-positioning-satellite-constellation/)
 - [近直线晕轨道交会对接（NRHO Rendezvous and Docking）](/glossary/navigation/nrho-rendezvous-and-docking/)
 - [低火星轨道（Low Mars Orbit, LMO）](/glossary/orbits/lmo/)

@@ -43,6 +43,6 @@ related:
 
 - [非支配排序遗传算法 II（NSGA-II）](/glossary/fundamentals/nsga-ii/)
 - 离子推进（Ion Propulsion）
-- [蒂塞朗-庞加莱图（Tisserand-Poincaré Graph）](/glossary/dynamics/poincare-section/)
+- [蒂塞朗-庞加莱图（Tisserand-Poincaré Graph）](/glossary/dynamics/libration-point-orbits/poincare-section/)
 - 中途修正（Mid-course Correction）
 - [齐奥尔科夫斯基火箭方程（Tsiolkovsky Rocket Equation）](/glossary/fundamentals/tsiolkovsky-rocket-equation/)：排气速度变化时按积分形式推广

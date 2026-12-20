@@ -29,7 +29,7 @@ permalink: /glossary/fundamentals/hansen-coefficients/
 related:
   - ref: fundamentals/orbital-perturbations
     relation: related
-  - ref: dynamics/averaging-method
+  - ref: dynamics/foundations/averaging-method
     relation: related
   - ref: fundamentals/small-denominator
     relation: related
@@ -98,6 +98,6 @@ Hansen 摄动法是 Battin 书中与 Cowell 法、Encke 法并列的摄动数值
 ## 相关概念
 
 - [轨道摄动（Orbital Perturbations）](/glossary/fundamentals/orbital-perturbations/)
-- [平均化方法（Averaging Method）](/glossary/dynamics/averaging-method/)
+- [平均化方法（Averaging Method）](/glossary/dynamics/foundations/averaging-method/)
 - [小分母（Small Denominator）](/glossary/fundamentals/small-denominator/)
 - [吻切轨道根数（Osculating Orbital Elements）](/glossary/fundamentals/osculating-orbital-elements/)

@@ -38,7 +38,7 @@ permalink: /glossary/fundamentals/multi-body-dynamical-environment/
 
 ## 相关概念
 
-- [微分修正法（Differential Correction Method）](/glossary/dynamics/differential-correction/)
+- [微分修正法（Differential Correction Method）](/glossary/dynamics/numerical-methods/differential-correction/)
 - 拉瓦尔喷管（Laval Nozzle）
 - [拉格朗日点（Lagrange Point）](/glossary/fundamentals/libration-point/)
 - 轨道根数（Orbital Elements）

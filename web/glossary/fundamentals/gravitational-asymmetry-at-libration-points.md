@@ -42,6 +42,6 @@ permalink: /glossary/fundamentals/gravitational-asymmetry-at-libration-points/
 ## 相关概念
 
 - [简化动力学法定轨（Reduced-Dynamic Orbit Determination）](/glossary/navigation/reduced-dynamic-orbit-determination/)
-- [流形传播（Manifold Propagation）](/glossary/dynamics/invariant-manifold/)
+- [流形传播（Manifold Propagation）](/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 - [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
 - 地平线光学导航（Horizon-Based Optical Navigation）

@@ -26,7 +26,7 @@ aliases:
   - 同宿连接
   - Homoclinic Connection
 related:
-  - ref: dynamics/heteroclinic-orbit-transfer
+  - ref: dynamics/libration-point-orbits/heteroclinic-orbit-transfer
     relation: related
   - ref: orbits/distant-retrograde-orbit-dro
     relation: related
@@ -42,7 +42,7 @@ related:
 
 ## 定义
 
-同宿轨道是一条从给定周期轨道出发、经过绕转之后又回到同一条周期轨道的连接轨道。在动力系统语言中，它由该周期轨道不稳定流形上的渐近出发段与稳定流形上的渐近返回段拼接而成，两条流形在相空间中相交即产生同宿连接 \cite{mcgeheeSorrceHomoclinicOrbits1969,gideaGeometryHomoclinicConnections2007}。与之相对，连接两条不同周期轨道的轨道称为异宿轨道，见[异宿轨道转移](/glossary/dynamics/heteroclinic-orbit-transfer/)。
+同宿轨道是一条从给定周期轨道出发、经过绕转之后又回到同一条周期轨道的连接轨道。在动力系统语言中，它由该周期轨道不稳定流形上的渐近出发段与稳定流形上的渐近返回段拼接而成，两条流形在相空间中相交即产生同宿连接 \cite{mcgeheeSorrceHomoclinicOrbits1969,gideaGeometryHomoclinicConnections2007}。与之相对，连接两条不同周期轨道的轨道称为异宿轨道，见[异宿轨道转移](/glossary/dynamics/libration-point-orbits/heteroclinic-orbit-transfer/)。
 
 ## 谱系与研究脉络
 
@@ -54,6 +54,6 @@ McGehee 在 1969 年的学位论文中研究了限制性三体问题的同宿轨
 
 ## 相关概念
 
-- [异宿轨道转移（Heteroclinic Orbit Transfer）](/glossary/dynamics/heteroclinic-orbit-transfer/)
+- [异宿轨道转移（Heteroclinic Orbit Transfer）](/glossary/dynamics/libration-point-orbits/heteroclinic-orbit-transfer/)
 - [远距离逆行轨道（Distant Retrograde Orbit, DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
 - [Lyapunov 轨道（Lyapunov Orbit）](/glossary/orbits/lyapunov-orbit/)

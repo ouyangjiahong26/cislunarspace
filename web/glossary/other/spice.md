@@ -16,7 +16,7 @@ aliases:
   - SpiceyPy
   - Spacecraft Planet Instrument C-matrix Events
 related:
-  - ref: dynamics/ephemeris-based-n-body-model
+  - ref: dynamics/libration-point-orbits/ephemeris-based-n-body-model
     relation: related
   - ref: other/stk
     relation: related
@@ -65,13 +65,13 @@ SPICE 处理的问题是任务几何。给定时刻，它计算航天器、天�
 
 与任务级仿真平台的区别。[系统工具包（Systems Tool Kit, STK）](/glossary/other/stk/)与[通用任务分析工具（General Mission Analysis Tool, GMAT）](/glossary/other/gmat/)是任务级平台，提供轨道传播、优化、覆盖分析、任务流程编排。SPICE 位于更底层，只提供几何与星历数据以及读取这些数据的计算函数，不含传播器与优化器。
 
-与历表模型的关系。[日月地三体历表模型（Ephemeris-Based N-Body Model）](/glossary/dynamics/ephemeris-based-n-body-model/)是动力学模型，说明如何把历表数据写进运动方程并积分。SPICE 是读取与使用历表的工具，历表本身是数据，两者一个在模型层，一个在数据接口层。
+与历表模型的关系。[日月地三体历表模型（Ephemeris-Based N-Body Model）](/glossary/dynamics/libration-point-orbits/ephemeris-based-n-body-model/)是动力学模型，说明如何把历表数据写进运动方程并积分。SPICE 是读取与使用历表的工具，历表本身是数据，两者一个在模型层，一个在数据接口层。
 
 与 SpiceyPy 的关系。SpiceyPy 不是独立的数据源，它封装同一套内核读取与几何计算接口，查询结果与工具包其他语言版本一致。
 
 ## 相关概念
 
-- [日月地三体历表模型（Ephemeris-Based N-Body Model）](/glossary/dynamics/ephemeris-based-n-body-model/)
+- [日月地三体历表模型（Ephemeris-Based N-Body Model）](/glossary/dynamics/libration-point-orbits/ephemeris-based-n-body-model/)
 - [系统工具包（Systems Tool Kit, STK）](/glossary/other/stk/)
 - [通用任务分析工具（General Mission Analysis Tool, GMAT）](/glossary/other/gmat/)
 

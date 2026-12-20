@@ -106,7 +106,7 @@ CR3BP 的力场关于 xy 平面对称，而单条晕轨道关于 xy 平面并不
 - [远距离逆行轨道（Distant Retrograde Orbit, DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
 - [流形连接（Manifold Connection）](/glossary/orbits/manifold-connection/)
 - [弱稳定边界转移轨道（Weak Stability Boundary Transfer Trajectory）](/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
-- [镜像构型（Mirror Configuration）](/glossary/dynamics/mirror-configuration/)
+- [镜像构型（Mirror Configuration）](/glossary/dynamics/foundations/mirror-configuration/)
 - [垂直临界轨道（Vertical Critical Orbit）](/glossary/orbits/vertical-critical-orbit/)
 
 ## 参考文献

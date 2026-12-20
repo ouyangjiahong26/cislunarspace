@@ -73,15 +73,15 @@ Runge-Kutta 法在推力、有阻力的大偏心率轨道上首选：变步长�
 
 ## 相关概念
 
-- [多步积分器（Adams-Cowell, Gauss-Jackson）](/glossary/dynamics/adams-cowell-integrator/)
+- [多步积分器（Adams-Cowell, Gauss-Jackson）](/glossary/dynamics/numerical-methods/adams-cowell-integrator/)
 
-- [直接配点法与最优控制数值方法](/glossary/dynamics/hermite-simpson-method/)
+- [直接配点法与最优控制数值方法](/glossary/dynamics/optimal-control/hermite-simpson-method/)
 
 - [状态转移矩阵（STM）](/glossary/fundamentals/stm/)
 
-- [微分改正法](/glossary/dynamics/differential-correction/)
+- [微分改正法](/glossary/dynamics/numerical-methods/differential-correction/)
 
-- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
+- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 ## 参考文献
 

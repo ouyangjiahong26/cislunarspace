@@ -93,9 +93,9 @@ $$
 
 1. 用二体 Lambert 解作初值。
 2. 在完整力模型下数值积分到末端，得到位置偏差 $\delta\vec r_2$。
-3. 用 [微分改正](/glossary/dynamics/differential-correction/) 或 [同伦法](/glossary/dynamics/homotopy-method/) 迭代修正 $\vec v_1$，直到末端位置满足精度。
+3. 用 [微分改正](/glossary/dynamics/numerical-methods/differential-correction/) 或 [同伦法](/glossary/dynamics/numerical-methods/homotopy-method/) 迭代修正 $\vec v_1$，直到末端位置满足精度。
 
-这一流程又称受摄 Lambert 弧段（perturbed Lambert arc）。在地月转移的中途修正、多弧段拼接、双脉冲 cislunar 转移的中间弧计算中是基本工具。理论上的等价问题是更一般的 [两点边值问题](/glossary/dynamics/tpbvp/) 与 Cowell 数值积分（见 [Cowell 摄动法](/glossary/fundamentals/orbital-perturbations/)）。Criscola 等 (2024) 用函数连接理论给出受摄 Lambert 的直接解法，可绕过迭代 \cite{criscolaApplicationTheoryFunctional2024}。模型层级、收敛性与工程用法的完整讨论见 [摄动 Lambert 问题（Perturbed Lambert Problem）](/glossary/dynamics/perturbed-lambert-problem/)。
+这一流程又称受摄 Lambert 弧段（perturbed Lambert arc）。在地月转移的中途修正、多弧段拼接、双脉冲 cislunar 转移的中间弧计算中是基本工具。理论上的等价问题是更一般的 [两点边值问题](/glossary/dynamics/numerical-methods/tpbvp/) 与 Cowell 数值积分（见 [Cowell 摄动法](/glossary/fundamentals/orbital-perturbations/)）。Criscola 等 (2024) 用函数连接理论给出受摄 Lambert 的直接解法，可绕过迭代 \cite{criscolaApplicationTheoryFunctional2024}。模型层级、收敛性与工程用法的完整讨论见 [摄动 Lambert 问题（Perturbed Lambert Problem）](/glossary/dynamics/perturbation-models/perturbed-lambert-problem/)。
 
 ## 不确定 Lambert 问题与线性变分形式
 
@@ -117,25 +117,25 @@ $$
 
 - 初始轨道确定：由两个时刻的位置（如雷达三站定位、双位置矢量）反推轨道。
 
-- 中途修正：以摄动 Lambert 解为参考，确定中途脉冲矢量（见 [多脉冲机动](/glossary/dynamics/two-impulse-rendezvous/)、[双脉冲轨道转移](/glossary/dynamics/cislunar-transfer-design-elements/)）。
+- 中途修正：以摄动 Lambert 解为参考，确定中途脉冲矢量（见 [多脉冲机动](/glossary/dynamics/relative-guidance-control/two-impulse-rendezvous/)、[双脉冲轨道转移](/glossary/dynamics/foundations/cislunar-transfer-design-elements/)）。
 
-- Lambert 制导：把 Lambert 解嵌入实时闭环制导，见 [Lambert 制导例程](/glossary/dynamics/lambert-guidance-routine/)。
+- Lambert 制导：把 Lambert 解嵌入实时闭环制导，见 [Lambert 制导例程](/glossary/dynamics/relative-guidance-control/lambert-guidance-routine/)。
 
 ## 相关概念
 
-- [Lambert 制导例程（Lambert Guidance Routine）](/glossary/dynamics/lambert-guidance-routine/)
+- [Lambert 制导例程（Lambert Guidance Routine）](/glossary/dynamics/relative-guidance-control/lambert-guidance-routine/)
 
-- [三体 Lambert 问题（Three-Body Lambert Problem）](/glossary/dynamics/three-body-lambert-problem/)
+- [三体 Lambert 问题（Three-Body Lambert Problem）](/glossary/dynamics/libration-point-orbits/three-body-lambert-problem/)
 
-- [摄动 Lambert 问题（Perturbed Lambert Problem）](/glossary/dynamics/perturbed-lambert-problem/)
+- [摄动 Lambert 问题（Perturbed Lambert Problem）](/glossary/dynamics/perturbation-models/perturbed-lambert-problem/)
 
-- [两点边值问题（Two-Point Boundary Value Problem）](/glossary/dynamics/tpbvp/)
+- [两点边值问题（Two-Point Boundary Value Problem）](/glossary/dynamics/numerical-methods/tpbvp/)
 
-- [微分改正（Differential Correction）](/glossary/dynamics/differential-correction/)
+- [微分改正（Differential Correction）](/glossary/dynamics/numerical-methods/differential-correction/)
 
-- [同伦方法（Homotopy Method）](/glossary/dynamics/homotopy-method/)
+- [同伦方法（Homotopy Method）](/glossary/dynamics/numerical-methods/homotopy-method/)
 
-- [通用变量法（Universal Variable Method）](/glossary/dynamics/universal-variable-method/)
+- [通用变量法（Universal Variable Method）](/glossary/dynamics/foundations/universal-variable-method/)
 
 - [Cowell 摄动法（Cowell's Perturbation Method）](/glossary/fundamentals/orbital-perturbations/)
 

@@ -31,11 +31,11 @@ aliases:
 related:
   - ref: fundamentals/orbital-perturbations
     relation: related
-  - ref: dynamics/orbital-element-drift
+  - ref: dynamics/foundations/orbital-element-drift
     relation: related
   - ref: fundamentals/osculating-orbital-elements
     relation: related
-  - ref: dynamics/cr3bp
+  - ref: dynamics/libration-point-orbits/cr3bp
     relation: related
   - ref: fundamentals/lunar-orbit-eccentricity
     relation: related
@@ -96,7 +96,7 @@ $$\Delta\varpi=T-2\pi,$$
 ## 相关概念
 
 - [轨道摄动（Orbital Perturbations）](/glossary/fundamentals/orbital-perturbations/)
-- [轨道根数漂移（Orbital Element Drift）](/glossary/dynamics/orbital-element-drift/)
+- [轨道根数漂移（Orbital Element Drift）](/glossary/dynamics/foundations/orbital-element-drift/)
 - [吻切轨道根数（Osculating Orbital Elements）](/glossary/fundamentals/osculating-orbital-elements/)
-- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
+- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 - [月球轨道偏心率（Lunar Orbit Eccentricity）](/glossary/fundamentals/lunar-orbit-eccentricity/)

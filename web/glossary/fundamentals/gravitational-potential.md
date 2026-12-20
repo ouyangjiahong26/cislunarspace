@@ -91,11 +91,11 @@ $$U = V + T$$
 
 - [重力梯度矩阵（Gravity Gradient Matrix）](/glossary/fundamentals/gravity-gradient-matrix/)
 
-- [J2 摄动](/glossary/dynamics/non-spherical-gravity-perturbation/)
+- [J2 摄动](/glossary/dynamics/perturbation-models/non-spherical-gravity-perturbation/)
 
-- [第三体引力摄动](/glossary/dynamics/third-body-perturbation/)
+- [第三体引力摄动](/glossary/dynamics/libration-point-orbits/third-body-perturbation/)
 
-- [CR3BP](/glossary/dynamics/cr3bp/)
+- [CR3BP](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 - [平动点（Libration Point）](/glossary/fundamentals/libration-point/)
 

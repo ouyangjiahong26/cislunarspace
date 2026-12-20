@@ -45,7 +45,7 @@ related:
     relation: related
   - ref: orbits/tcm
     relation: related
-  - ref: dynamics/cislunar-transfer-design-elements
+  - ref: dynamics/foundations/cislunar-transfer-design-elements
     relation: related
 ---
 
@@ -106,4 +106,4 @@ NASA 的商业月球载荷服务与 Artemis 计划同样以 TLI 进入 LTO，再
 - [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)
 - [自由返回轨道（Free-Return Trajectory）](/glossary/orbits/free-return-trajectory/)
 - [轨迹修正机动（Trajectory Correction Maneuver）](/glossary/orbits/tcm/)
-- [地月转移轨道设计要素（Cislunar Transfer Design Elements）](/glossary/dynamics/cislunar-transfer-design-elements/)
+- [地月转移轨道设计要素（Cislunar Transfer Design Elements）](/glossary/dynamics/foundations/cislunar-transfer-design-elements/)

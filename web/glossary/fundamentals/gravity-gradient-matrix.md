@@ -21,7 +21,7 @@ twitter:
   image: /logo.png
 permalink: /glossary/fundamentals/gravity-gradient-matrix/
 related:
-  - ref: dynamics/coupled-attitude-orbit-dynamics
+  - ref: dynamics/relative-guidance-control/coupled-attitude-orbit-dynamics
     relation: related
 ---
 
@@ -95,11 +95,11 @@ $$\text{tr}(\mathbf{G}) = G_{xx} + G_{yy} + G_{zz} = 0$$
 
 - [状态转移矩阵（State Transition Matrix）](/glossary/fundamentals/stm/)
 
-- [初值向量（Primer Vector）](/glossary/dynamics/primer-vector/)
+- [初值向量（Primer Vector）](/glossary/dynamics/foundations/primer-vector/)
 
-- [J2 摄动](/glossary/dynamics/non-spherical-gravity-perturbation/)
+- [J2 摄动](/glossary/dynamics/perturbation-models/non-spherical-gravity-perturbation/)
 
-- [姿轨耦合动力学（Coupled Attitude-Orbit Dynamics）](/glossary/dynamics/coupled-attitude-orbit-dynamics/)
+- [姿轨耦合动力学（Coupled Attitude-Orbit Dynamics）](/glossary/dynamics/relative-guidance-control/coupled-attitude-orbit-dynamics/)
 
 ## 参考文献
 

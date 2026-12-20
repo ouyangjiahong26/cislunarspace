@@ -50,7 +50,7 @@ describe('issue #142: 术语表可按 collocation point 检索', () => {
     const entry = entries.find((item) => item.slug === 'collocation');
     expect(entry).toBeDefined();
     expect(entry?.title).toBe('配点法');
-    expect(entry?.url).toBe('/glossary/dynamics/collocation/');
+    expect(entry?.url).toBe('/glossary/dynamics/optimal-control/collocation/');
     expect(entry?.aliases).toContain('collocation point');
     expect(entry?.aliases).toContain('collocation points');
     expect(entry?.keywords).toContain('Collocation Point');

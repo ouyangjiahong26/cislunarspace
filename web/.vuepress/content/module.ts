@@ -138,20 +138,21 @@ export function createContentModule(deps: ContentDeps): ContentModule {
   }
 
   /**
-   * 清理 glossary 索引：删除词条所在分类索引页（glossary/<cat>/README.md）
-   * 中的索引行，并同步首页分类板块表的条目数与总计。
+   * 清理 glossary 索引：删除词条所在分类索引页（glossary/<cat>/README.md 或
+   * glossary/<cat>/<sub>/README.md）中的索引行，并同步首页分类板块表的条目数与总计。
    */
   function cleanupReadmes(deletedFiles: string[]): DeleteReport['readmeLinesRemoved'] {
     const results: DeleteReport['readmeLinesRemoved'] = [];
-    const byCat = new Map<string, string[]>();
+    const byPage = new Map<string, { cat: string; tokens: string[] }>();
     for (const f of deletedFiles) {
       const parts = f.split('/');
       if (!f.startsWith('glossary/') || parts.length < 3) continue;
+      const pageRel = `glossary/${parts.slice(1, -1).join('/')}/README.md`;
       const token = `/glossary/${parts.slice(1).join('/').replace(/\.md$/, '')}/`;
-      if (!byCat.has(parts[1])) byCat.set(parts[1], []);
-      byCat.get(parts[1])!.push(token);
+      if (!byPage.has(pageRel)) byPage.set(pageRel, { cat: parts[1]!, tokens: [] });
+      byPage.get(pageRel)!.tokens.push(token);
     }
-    if (byCat.size === 0) return results;
+    if (byPage.size === 0) return results;
 
     const today = new Date().toISOString().slice(0, 10);
     const bumpDate = (text: string) =>
@@ -159,8 +160,7 @@ export function createContentModule(deps: ContentDeps): ContentModule {
 
     let totalRemoved = 0;
     const removedByCat = new Map<string, number>();
-    for (const [cat, tokens] of byCat) {
-      const pageRel = `glossary/${cat}/README.md`;
+    for (const [pageRel, { cat, tokens }] of byPage) {
       const pageAbs = path.join(deps.webRoot, pageRel);
       if (!fs.existsSync(pageAbs)) continue;
       const lines = fs.readFileSync(pageAbs, 'utf-8').split('\n');
@@ -169,7 +169,7 @@ export function createContentModule(deps: ContentDeps): ContentModule {
       if (removed === 0) continue;
       fs.writeFileSync(pageAbs, bumpDate(kept.join('\n')), 'utf-8');
       results.push({ file: pageRel, count: removed });
-      removedByCat.set(cat, removed);
+      removedByCat.set(cat, (removedByCat.get(cat) ?? 0) + removed);
       totalRemoved += removed;
     }
 

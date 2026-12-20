@@ -21,7 +21,7 @@ twitter:
   image: /logo.png
 permalink: /glossary/orbits/formation-flight/
 related:
-  - ref: dynamics/geometric-configuration-invariant
+  - ref: dynamics/foundations/geometric-configuration-invariant
     relation: related
 ---
 
@@ -82,5 +82,5 @@ Catlin & McLaughlin 2007 在 CR3BP 下推导地月 L4 附近的相对运动，�
 - [远距离逆行轨道（Distant Retrograde Orbit, DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
 - [星座（Multi-Body Constellation）](/glossary/orbits/multi-body-constellation/)
 - [晕轨道（Halo Orbit）](/glossary/orbits/halo-orbit/)
-- [展开映射（Expansion Maps）](/glossary/dynamics/expansion-maps/)
-- [几何构型不变量（Geometric Configuration Invariant）](/glossary/dynamics/geometric-configuration-invariant/)
+- [展开映射（Expansion Maps）](/glossary/dynamics/foundations/expansion-maps/)
+- [几何构型不变量（Geometric Configuration Invariant）](/glossary/dynamics/foundations/geometric-configuration-invariant/)

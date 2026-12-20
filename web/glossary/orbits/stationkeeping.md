@@ -36,7 +36,7 @@ related:
     relation: related
   - ref: orbits/distant-retrograde-orbit-dro
     relation: related
-  - ref: dynamics/lbmpc
+  - ref: dynamics/libration-point-orbits/lbmpc
     relation: related
 ---
 
@@ -64,4 +64,4 @@ related:
 - [近直线晕轨道（NRHO）](/glossary/orbits/nrho/)
 - [李萨如轨道（Lissajous Orbit）](/glossary/orbits/lissajous-orbit/)
 - [远距离逆行轨道（Distant Retrograde Orbit, DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
-- [李雅普诺夫模型预测控制（Lyapunov-Based Model Predictive Control）](/glossary/dynamics/lbmpc/)
+- [李雅普诺夫模型预测控制（Lyapunov-Based Model Predictive Control）](/glossary/dynamics/libration-point-orbits/lbmpc/)

@@ -40,5 +40,5 @@ permalink: /glossary/fundamentals/position-angle/
 
 - 本地垂线本地水平坐标系（Local Vertical Local Horizon）
 - 功率谱密度（Power Spectral Density）
-- [控制参数化（Control Parametrization）](/glossary/dynamics/control-parametrization/)
+- [控制参数化（Control Parametrization）](/glossary/dynamics/foundations/control-parametrization/)
 - 轨道面共面约束（Coplanar Orbital Plane Constraint）

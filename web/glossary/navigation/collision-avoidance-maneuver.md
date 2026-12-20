@@ -39,13 +39,13 @@ related:
     relation: related
   - ref: observation/space-threat-assessment
     relation: related
-  - ref: dynamics/penalty-coefficient
+  - ref: dynamics/foundations/penalty-coefficient
     relation: related
-  - ref: dynamics/scp
+  - ref: dynamics/optimal-control/scp
     relation: related
   - ref: navigation/proximity-operations
     relation: related
-  - ref: dynamics/chance-constraint
+  - ref: dynamics/optimal-control/chance-constraint
     relation: related
 ---
 
@@ -81,9 +81,9 @@ $$P_c=\int_{\lVert\delta\boldsymbol{r}\rVert\le R}p(\delta\boldsymbol{r})\,\math
 
 以燃料最省为目标的脉冲规避是一个带终端脱靶量约束的最优控制问题。Bombardelli 与 Hernando-Ayuso 给出近地轨道最优脉冲规避的求解方法\cite{bombardelliOptimalImpulsiveCollision2015}。Armellin 把短期交会下的规避建模为多脉冲序列，用一系列凸优化问题求解，不预设推力弧段结构与推力方向，单个问题的求解时间不足 1 s，适合自主计算\cite{armellinCollisionAvoidanceManeuver2021}。多脉冲形式同时覆盖纯脉冲情形与有限推力弧段的近似。
 
-低推力规避把推力幅值与方向作为连续控制量。De Vittori 等研究低推力规避的优化方法\cite{devittoriLowthrustCollisionAvoidance2022}，Salemme 等给出连续推力规避的优化框架\cite{salemmeContinuousthrustCollisionAvoidance2020}，Ströbel 与 Stoll 对短时低推力规避给出解析评估\cite{strobelAnalyticalAssessmentShortduration2024}。在同时考虑燃料与碰撞概率的指标中，罚系数用来平衡两项权重，系数越大越偏好安全，代价是更多燃料，见[罚系数（Penalty Coefficient）](/glossary/dynamics/penalty-coefficient/)。Reiter 与 Spencer 把任务性能要求作为约束，讨论快速规避的可行解\cite{reiterSolutionsRapidCollisionavoidance2018}。
+低推力规避把推力幅值与方向作为连续控制量。De Vittori 等研究低推力规避的优化方法\cite{devittoriLowthrustCollisionAvoidance2022}，Salemme 等给出连续推力规避的优化框架\cite{salemmeContinuousthrustCollisionAvoidance2020}，Ströbel 与 Stoll 对短时低推力规避给出解析评估\cite{strobelAnalyticalAssessmentShortduration2024}。在同时考虑燃料与碰撞概率的指标中，罚系数用来平衡两项权重，系数越大越偏好安全，代价是更多燃料，见[罚系数（Penalty Coefficient）](/glossary/dynamics/foundations/penalty-coefficient/)。Reiter 与 Spencer 把任务性能要求作为约束，讨论快速规避的可行解\cite{reiterSolutionsRapidCollisionavoidance2018}。
 
-优化模型的共同难点是碰撞概率对状态非凸且非线性，直接放进路径约束会让问题难以求解。工程做法是把概率约束转成脱靶距离或禁入域约束，用序列凸化迭代逼近，见[序列凸规划（Successive Convex Programming）](/glossary/dynamics/scp/)。
+优化模型的共同难点是碰撞概率对状态非凸且非线性，直接放进路径约束会让问题难以求解。工程做法是把概率约束转成脱靶距离或禁入域约束，用序列凸化迭代逼近，见[序列凸规划（Successive Convex Programming）](/glossary/dynamics/optimal-control/scp/)。
 
 ## 地月空间中的特点
 
@@ -113,7 +113,7 @@ $$P_c=\int_{\lVert\delta\boldsymbol{r}\rVert\le R}p(\delta\boldsymbol{r})\,\math
 - [相对轨迹跟踪（Relative Trajectory Following）](/glossary/navigation/relative-trajectory-following/)
 - [轨道交会（Orbital Rendezvous）](/glossary/navigation/orbital-rendezvous/)
 - [空间目标威胁评估（Space Threat Assessment）](/glossary/observation/space-threat-assessment/)
-- [罚系数（Penalty Coefficient）](/glossary/dynamics/penalty-coefficient/)
-- [序列凸规划（Successive Convex Programming）](/glossary/dynamics/scp/)
+- [罚系数（Penalty Coefficient）](/glossary/dynamics/foundations/penalty-coefficient/)
+- [序列凸规划（Successive Convex Programming）](/glossary/dynamics/optimal-control/scp/)
 - [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
-- [机会约束（Chance Constraint）](/glossary/dynamics/chance-constraint/)
+- [机会约束（Chance Constraint）](/glossary/dynamics/optimal-control/chance-constraint/)

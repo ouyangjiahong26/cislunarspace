@@ -38,7 +38,7 @@ permalink: /glossary/fundamentals/synodic-frame/
 
 旋转的代价是运动方程中多出科氏力项与离心力项。换回的好处是：两个主天体在此系中固定在 x 轴上不动，方程不再显含时间而成为自治系统，这是雅可比常数得以作为守恒量存在的几何根源，五个平动点也成为定常平衡点。平动点位置、零速度曲面、周期与拟周期轨道族、不变流形、庞加莱截面等 CR3BP 的一切动力学结构，都在会合系中表达和可视化。
 
-以地月系为例：原点在地月质心（距地心约 4671 km、朝月球方向），x 轴由地球 $P_1$（较大主天体）指向月球 $P_2$，z 轴沿月球公转角动量方向。按 CR3BP 惯例无量纲化（距离单位 = 主天体间距、质量单位 = 两主天体质量之和、时间单位使 $n=1$）后，$P_1$ 位于 $(-\mu,0,0)$、$P_2$ 位于 $(1-\mu,0,0)$，其中质量参数 $\mu = m_2/(m_1+m_2)$。地月系 $\mu \approx 0.01215$。完整运动方程见 [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)。
+以地月系为例：原点在地月质心（距地心约 4671 km、朝月球方向），x 轴由地球 $P_1$（较大主天体）指向月球 $P_2$，z 轴沿月球公转角动量方向。按 CR3BP 惯例无量纲化（距离单位 = 主天体间距、质量单位 = 两主天体质量之和、时间单位使 $n=1$）后，$P_1$ 位于 $(-\mu,0,0)$、$P_2$ 位于 $(1-\mu,0,0)$，其中质量参数 $\mu = m_2/(m_1+m_2)$。地月系 $\mu \approx 0.01215$。完整运动方程见 [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)。
 
 ## 轴向约定：两种并存
 
@@ -65,8 +65,8 @@ x 轴方向在不同文献里并不统一，读图、读方程前应先确认该
 
 ## 相关概念
 
-- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
-- [雅可比常数（Jacobi Constant）](/glossary/dynamics/jacobi-integral/)
+- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
+- [雅可比常数（Jacobi Constant）](/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 - [平动点（Libration Point）](/glossary/fundamentals/libration-point/)
 
 ## 参考文献

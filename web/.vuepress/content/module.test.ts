@@ -132,6 +132,13 @@ describe('content / list', () => {
         .sort(),
     ).toEqual(['cislunar-orbits/README.md', 'cislunar-orbits/nrho/page.md']);
   });
+
+  it('glossary：列出子分类目录下的词条', () => {
+    write('glossary/dynamics/foundations/ad.md', '---\ntitle: 子分类词条\n---\n\n正文。\n');
+    expect(content.list('glossary').map((e) => e.relPath)).toContain(
+      'glossary/dynamics/foundations/ad.md',
+    );
+  });
 });
 
 describe('content / read', () => {
@@ -239,5 +246,63 @@ describe('content / delete', () => {
     ]);
     expect(report.skipped).toEqual(['glossary/README.md', 'glossary/fundamentals/none.md']);
     expect(report.deletedFiles).toEqual(['glossary/fundamentals/bvp.md']);
+  });
+
+  it('删除子分类词条时清理子分类索引并更新顶层分类计数', () => {
+    const SUB_ZH = 'glossary/dynamics/foundations/ad.md';
+    write(SUB_ZH, '---\ntitle: 子分类词条\n---\n\n子分类正文。\n');
+    write(
+      'glossary/dynamics/foundations/README.md',
+      [
+        '---',
+        'title: 动力学基础',
+        'lastUpdated: 2026-01-01',
+        '---',
+        '',
+        '# 动力学基础',
+        '',
+        '- [子分类词条（AD）](/glossary/dynamics/foundations/ad/)',
+        '',
+      ].join('\n'),
+    );
+    write(
+      'glossary/dynamics/README.md',
+      [
+        '---',
+        'title: 动力学与数学基础',
+        '---',
+        '',
+        '# 动力学与数学基础',
+        '',
+        '- [动力学基础](/glossary/dynamics/foundations/)',
+        '',
+      ].join('\n'),
+    );
+    write(
+      'glossary/README.md',
+      fs
+        .readFileSync(path.join(webRoot, 'glossary/README.md'), 'utf-8')
+        .replace(
+          '| [天文观测技术](/glossary/observation/) | 1 | 观测 |',
+          '| [动力学与数学基础](/glossary/dynamics/) | 1 | 动力学 |\n| [天文观测技术](/glossary/observation/) | 1 | 观测 |',
+        )
+        .replace('以上 2 个分类共 3 条词条。', '以上 3 个分类共 4 条词条。'),
+    );
+
+    const report = content.delete(SUB_ZH);
+    expect(report.deletedFiles).toEqual([SUB_ZH]);
+    expect(report.readmeLinesRemoved).toEqual([
+      { file: 'glossary/dynamics/foundations/README.md', count: 1 },
+    ]);
+    const subPage = fs.readFileSync(
+      path.join(webRoot, 'glossary/dynamics/foundations/README.md'),
+      'utf-8',
+    );
+    expect(subPage).not.toContain('(/glossary/dynamics/foundations/ad/)');
+    const home = fs.readFileSync(path.join(webRoot, 'glossary/README.md'), 'utf-8');
+    expect(home).toContain('| [动力学与数学基础](/glossary/dynamics/) | 0 |');
+    expect(home).toContain('以上 3 个分类共 3 条词条。');
+    const parentPage = fs.readFileSync(path.join(webRoot, 'glossary/dynamics/README.md'), 'utf-8');
+    expect(parentPage).toContain('(/glossary/dynamics/foundations/)');
   });
 });

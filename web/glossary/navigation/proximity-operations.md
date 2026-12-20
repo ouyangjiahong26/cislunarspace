@@ -53,7 +53,7 @@ related:
     relation: related
   - ref: orbits/thrust-magnitude-continuation
     relation: related
-  - ref: dynamics/spacecraft-formation-flying
+  - ref: dynamics/relative-guidance-control/spacecraft-formation-flying
     relation: related
   - ref: navigation/on-orbit-servicing
     relation: related
@@ -121,7 +121,7 @@ related:
 
 与[轨道保持](/glossary/orbits/stationkeeping/)。轨道保持维持航天器在名义轨道上，不针对具体目标。接近操作以目标为基准控制相对状态，目的不是维持轨道而是完成作业。
 
-与[航天器编队飞行（Spacecraft Formation Flying）](/glossary/dynamics/spacecraft-formation-flying/)。编队保持维持多星之间的相对几何，通常不涉及抵近与接触。接近操作包含抵近与接触前的作业，安全约束更强。
+与[航天器编队飞行（Spacecraft Formation Flying）](/glossary/dynamics/relative-guidance-control/spacecraft-formation-flying/)。编队保持维持多星之间的相对几何，通常不涉及抵近与接触。接近操作包含抵近与接触前的作业，安全约束更强。
 
 ## 相关概念
 
@@ -137,6 +137,6 @@ related:
 - [低推力轨迹（Low-Thrust Trajectory）](/glossary/orbits/low-thrust-trajectory/)
 - [定点保持（Position-Keeping）](/glossary/orbits/position-keeping/)
 - [推力幅值延拓法（Thrust-Magnitude Continuation）](/glossary/orbits/thrust-magnitude-continuation/)
-- [航天器编队飞行（Spacecraft Formation Flying）](/glossary/dynamics/spacecraft-formation-flying/)
+- [航天器编队飞行（Spacecraft Formation Flying）](/glossary/dynamics/relative-guidance-control/spacecraft-formation-flying/)
 - [在轨服务（On-Orbit Servicing, OOS）](/glossary/navigation/on-orbit-servicing/)
-- [平均相对轨道要素（Mean Relative Orbital Elements）](/glossary/dynamics/mean-relative-orbital-elements/)
+- [平均相对轨道要素（Mean Relative Orbital Elements）](/glossary/dynamics/relative-guidance-control/mean-relative-orbital-elements/)

@@ -36,7 +36,7 @@ related:
     relation: related
   - ref: orbits/plsb
     relation: related
-  - ref: dynamics/nrhoi
+  - ref: dynamics/relative-guidance-control/nrhoi
     relation: related
   - ref: orbits/tcm
     relation: related
@@ -92,7 +92,7 @@ JAXA 的论文把这一方案写作 In-Direct Transfer，缩写 IDT。本文按�
 - [直接转移](/glossary/orbits/direct-transfer/)
 - [扩展近月交会法](/glossary/orbits/eprm/)
 - [动力月球借力飞行](/glossary/orbits/plsb/)
-- [NRHO入轨](/glossary/dynamics/nrhoi/)
+- [NRHO入轨](/glossary/dynamics/relative-guidance-control/nrhoi/)
 - [近直线晕轨道](/glossary/orbits/nrho/)
 - [弱稳定边界转移轨道](/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
 - [轨迹修正机动](/glossary/orbits/tcm/)

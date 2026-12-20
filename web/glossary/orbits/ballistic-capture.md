@@ -21,7 +21,7 @@ twitter:
   image: /logo.png
 permalink: /glossary/orbits/ballistic-capture/
 related:
-  - ref: dynamics/weak-capture
+  - ref: dynamics/foundations/weak-capture
     relation: related
   - ref: orbits/ballistic-lunar-transfer
     relation: related
@@ -79,5 +79,5 @@ related:
 - [低能转移（Low-Energy Transfer）](/glossary/orbits/low-energy-transfer/)
 - [弱稳定边界转移轨道（Weak Stability Boundary Transfer Trajectory）](/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
 - [Lyapunov 轨道（Lyapunov Orbit）](/glossary/orbits/lyapunov-orbit/)
-- [弱捕获（Weak Capture）](/glossary/dynamics/weak-capture/)
+- [弱捕获（Weak Capture）](/glossary/dynamics/foundations/weak-capture/)
 - [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)

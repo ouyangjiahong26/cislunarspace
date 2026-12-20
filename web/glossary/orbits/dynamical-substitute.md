@@ -75,7 +75,7 @@ Qiao 等把动力学替代轨道的计算推广到星历模型。他们用哈密
 
 ## 相关概念
 
-- [共线平动点（Collinear Libration Points）](/glossary/dynamics/collinear-libration-points/)
+- [共线平动点（Collinear Libration Points）](/glossary/dynamics/libration-point-orbits/collinear-libration-points/)
 - [平动点（Libration Point / Lagrangian Point）](/glossary/orbits/lagrangian-point/)
 - [不变环面与准周期轨道（Invariant Torus & Quasi-Periodic Tori）](/glossary/fundamentals/invariant-torus/)
 - [数值历表（Numerical Ephemeris）](/glossary/fundamentals/numerical-ephemeris/)

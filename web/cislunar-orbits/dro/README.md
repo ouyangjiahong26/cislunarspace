@@ -57,4 +57,4 @@ twitter:
 ## 深入专题
 
 - 设计参数与轨道族：阅读 [DRO 设计参数](/cislunar-orbits/dro/design-method/)，掌握平面周期轨道的初值选取与延拓流程。
-- 转移与调相控制：阅读 [DRO 经 Lyapunov 轨道过渡调相](/glossary/dynamics/dld/)，了解多星编队与低消耗相位重构方法。
+- 转移与调相控制：阅读 [DRO 经 Lyapunov 轨道过渡调相](/glossary/dynamics/libration-point-orbits/dld/)，了解多星编队与低消耗相位重构方法。

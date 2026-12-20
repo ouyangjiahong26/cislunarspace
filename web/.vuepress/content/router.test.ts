@@ -17,6 +17,14 @@ describe('createContentRouter / resolve', () => {
     });
   });
 
+  it('识别 glossary 子分类词条，不识别子分类索引页', () => {
+    expect(router.resolve('glossary/dynamics/foundations/ad.md')).toEqual({
+      relPath: 'glossary/dynamics/foundations/ad.md',
+      family: 'glossary',
+    });
+    expect(router.resolve('glossary/dynamics/foundations/README.md')).toBeNull();
+  });
+
   it('识别 kb-section 页面（含 README 与深层页面）', () => {
     expect(router.resolve('cislunar-orbits/README.md')).toEqual({
       relPath: 'cislunar-orbits/README.md',

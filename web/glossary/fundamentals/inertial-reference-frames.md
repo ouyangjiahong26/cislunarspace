@@ -93,7 +93,7 @@ GCRF（Geocentric Celestial Reference Frame）是地球当前的国际标准惯�
 
 - [会合坐标系（Synodic Frame / Rotating Frame）](/glossary/fundamentals/synodic-frame/)
 
-- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
+- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 - [白道面相关：月球轨道交线（Line of Nodes of the Lunar Orbit）](/glossary/fundamentals/line-of-nodes-of-the-lunar-orbit/)
 
