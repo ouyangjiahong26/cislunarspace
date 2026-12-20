@@ -4,12 +4,15 @@ description: 基于无迹变换确定性采样捕捉状态均值与协方差非�
 keywords: 无迹卡尔曼滤波, UKF, 滤波算法, 自主导航, 非线性估计
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-12-20
 wechatShare:
   title: 无迹卡尔曼滤波（Unscented Kalman Filter, UKF）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
   image: /logo.png
 permalink: /glossary/fundamentals/ukf/
+related:
+  - ref: navigation/strong-tracking-filter
+    relation: related
 ---
 
 # 无迹卡尔曼滤波（Unscented Kalman Filter, UKF）
@@ -40,6 +43,7 @@ UKF 算法在此类强非线性环境中的力学与工程优势体现在：
 - [误差演化（Uncertainty Propagation）](/glossary/fundamentals/uncertainty-propagation/)
 - [无迹变换（Unscented Transform）](/glossary/navigation/ut/)
 - [双向对发星间测距（Bidirectional Inter-Satellite Ranging）](/glossary/navigation/bidirectional-inter-satellite-ranging/)
+- [强跟踪滤波（Strong Tracking Filter）](/glossary/navigation/strong-tracking-filter/)
 
 ## 参考文献
 
