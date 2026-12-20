@@ -1460,14 +1460,16 @@ a.stat:hover {
 
 [vp-content] .portal-entry {
   display: flex;
+  flex-wrap: wrap;
   align-items: baseline;
   justify-content: space-between;
-  gap: 8px;
+  gap: 0 8px;
   line-height: 1.6;
 }
 
 .portal-entry > a {
-  white-space: nowrap;
+  min-width: 0;
+  overflow-wrap: anywhere;
 }
 
 [vp-content] .portal-links.is-compact {

@@ -98,5 +98,10 @@ describe('issue #195: 首页栏目卡片信息结构', () => {
     expect(box).toContain('flex-direction: column');
     const body = ruleBlock(css, '.portal-body');
     expect(body).toContain('flex: 1');
+    const entry = ruleBlock(css, '[vp-content] .portal-entry');
+    expect(entry).toContain('flex-wrap: wrap');
+    const entryLink = ruleBlock(css, '.portal-entry > a');
+    expect(entryLink).toContain('min-width: 0');
+    expect(entryLink).not.toContain('white-space: nowrap');
   });
 });
