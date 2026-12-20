@@ -35,7 +35,7 @@ related:
     relation: related
   - ref: orbits/approach-phase
     relation: related
-  - ref: dynamics/scp
+  - ref: dynamics/optimal-control/scp
     relation: related
   - ref: navigation/rendezvous-interoperability-standard
     relation: related
@@ -89,7 +89,7 @@ $$x(t)\notin\bigcup_{\tau\in[0,t_{\mathrm{s}}]}\mathcal{B}_t(\tau)$$
 - [近直线晕轨道交会对接（NRHO Rendezvous and Docking）](/glossary/navigation/nrho-rendezvous-and-docking/)
 - [近距离逼近（Close-Range Rendezvous）](/glossary/navigation/close-range-rendezvous/)
 - [接近段（Approach Phase）](/glossary/orbits/approach-phase/)
-- [序列凸规划（Successive Convex Programming）](/glossary/dynamics/scp/)
+- [序列凸规划（Successive Convex Programming）](/glossary/dynamics/optimal-control/scp/)
 - [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
 - [碰撞规避机动（Collision Avoidance Maneuver, CAM）](/glossary/navigation/collision-avoidance-maneuver/)
 - [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)

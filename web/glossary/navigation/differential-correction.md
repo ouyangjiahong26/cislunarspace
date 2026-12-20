@@ -34,10 +34,10 @@ permalink: /glossary/navigation/differential-correction/
 
 ## 相关概念
 
-- [微分修正算法（Differential Correction Algorithm）](/glossary/dynamics/an-iterative-method-that-maps-terminal-constraint-residuals-back-to-initial-velocity-corrections-via/)
-- [全摄动模型（Full Force Model）](/glossary/dynamics/full-force-model/)
-- [星历多体模型（Ephemeris-Based N-Body Model）](/glossary/dynamics/ephemeris-based-n-body-model/)
-- [状态雅可比矩阵（State Jacobian Matrix）](/glossary/dynamics/state-jacobian-matrix/)
+- [微分修正算法（Differential Correction Algorithm）](/glossary/dynamics/optimal-control/an-iterative-method-that-maps-terminal-constraint-residuals-back-to-initial-velocity-corrections-via/)
+- [全摄动模型（Full Force Model）](/glossary/dynamics/perturbation-models/full-force-model/)
+- [星历多体模型（Ephemeris-Based N-Body Model）](/glossary/dynamics/libration-point-orbits/ephemeris-based-n-body-model/)
+- [状态雅可比矩阵（State Jacobian Matrix）](/glossary/dynamics/libration-point-orbits/state-jacobian-matrix/)
 
 ## 参考文献
 

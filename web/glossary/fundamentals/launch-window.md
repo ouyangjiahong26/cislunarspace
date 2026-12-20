@@ -29,7 +29,7 @@ aliases:
 related:
   - ref: programs/lunar-landing-window
     relation: related
-  - ref: dynamics/offset
+  - ref: dynamics/foundations/offset
     relation: related
   - ref: navigation/phasing-maneuver
     relation: related
@@ -69,7 +69,7 @@ DRO 附近引力场太浅，近地轨道那套调相办法不成立。Murakami �
 
 ### 长期 DRO
 
-长期 DRO 的窗口落在太阳初始相位角的可行集上。工程上用扰动 DRO 相对理想 DRO 的偏离量，即 [偏移量（Offset）](/glossary/dynamics/offset/)，在给定寿命内反推窗口边界 \cite{minghuTransferLongTerm2014}。
+长期 DRO 的窗口落在太阳初始相位角的可行集上。工程上用扰动 DRO 相对理想 DRO 的偏离量，即 [偏移量（Offset）](/glossary/dynamics/foundations/offset/)，在给定寿命内反推窗口边界 \cite{minghuTransferLongTerm2014}。
 
 ### DRO 交会
 
@@ -92,7 +92,7 @@ DRO 交会的窗口是可连续发射的日期集合。交会点在 DRO 上的�
 ## 相关概念
 
 - [登月窗口（Lunar Landing Window）](/glossary/programs/lunar-landing-window/)
-- [偏移量（Offset）](/glossary/dynamics/offset/)
+- [偏移量（Offset）](/glossary/dynamics/foundations/offset/)
 - [调相机动（Phasing Maneuver）](/glossary/navigation/phasing-maneuver/)
 - [远距离逆行轨道（Distant Retrograde Orbit, DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
 - [会合周期（Synodic Period）](/glossary/fundamentals/synodic-period/)

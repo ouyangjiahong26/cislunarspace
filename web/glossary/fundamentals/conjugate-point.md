@@ -69,10 +69,10 @@ $$\frac{\partial^2 H}{\partial \mathbf{u}^2}\succeq 0$$
 
 ## 相关概念
 
-- [庞特里亚金极值原理（PMP）](/glossary/dynamics/pontryagins-maximum-principle/)
-- [协态变量与共轭方程（Costate Variables）](/glossary/dynamics/co-state-variables/)
-- [哈密顿函数（Hamiltonian）](/glossary/dynamics/hamiltonian/)
-- [引燃矢量（Primer Vector）](/glossary/dynamics/primer-vector/)
+- [庞特里亚金极值原理（PMP）](/glossary/dynamics/optimal-control/pontryagins-maximum-principle/)
+- [协态变量与共轭方程（Costate Variables）](/glossary/dynamics/optimal-control/co-state-variables/)
+- [哈密顿函数（Hamiltonian）](/glossary/dynamics/foundations/hamiltonian/)
+- [引燃矢量（Primer Vector）](/glossary/dynamics/foundations/primer-vector/)
 
 ## 参考文献
 

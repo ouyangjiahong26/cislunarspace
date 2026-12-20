@@ -68,6 +68,6 @@ CR3BP 的惯例（Szebehely 1967, §1.5）\cite{szebehelyTheoryOrbitRestricted19
 
 - [会合坐标系（Synodic Frame）](/glossary/fundamentals/synodic-frame/)
 
-- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
+- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [雅可比常数（Jacobi Constant）](/glossary/dynamics/jacobi-integral/)
+- [雅可比常数（Jacobi Constant）](/glossary/dynamics/libration-point-orbits/jacobi-integral/)

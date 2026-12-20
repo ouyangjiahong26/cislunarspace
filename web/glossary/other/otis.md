@@ -25,13 +25,13 @@ aliases:
   - Optimal Trajectories by Implicit Simulation
   - 隐式仿真轨迹优化软件
 related:
-  - ref: dynamics/direct-collocation
+  - ref: dynamics/optimal-control/direct-collocation
     relation: broader
-  - ref: dynamics/hermite-simpson-method
+  - ref: dynamics/optimal-control/hermite-simpson-method
     relation: broader
-  - ref: dynamics/direct-methods
+  - ref: dynamics/optimal-control/direct-methods
     relation: broader
-  - ref: dynamics/tosocs
+  - ref: dynamics/optimal-control/tosocs
     relation: related
 ---
 
@@ -58,7 +58,7 @@ related:
 
 OTIS 面向通用任务描述，动力学、约束与目标由用户给定，同一套转录与求解流程用于飞机、导弹与航天器轨迹\cite{vlasesOptimalTrajectoriesImplicit1990}。在直接法的发展中，它的意义在于证明配点加非线性规划可以在工程规模的问题上稳定收敛。此后出现的 SOCS 与 GPOPS-II 等工具沿用直接转录路线，分别在稀疏序列二次规划与 hp 自适应伪谱法上扩展求解能力\cite{bettsSurveyNumericalMethods1998,pattersonGPOPSIIMATLABSoftware2014}。
 
-地月空间轨迹设计中的低推力转移、晕轨道维持与多段借力序列，都属于直接转录的适用范围。这类问题的动力学在圆型限制性三体问题或高精度星历模型下光滑，配点法可以用较少节点得到高精度解，见[直接配点法](/glossary/dynamics/direct-collocation/)与[Hermite-Simpson 方法](/glossary/dynamics/hermite-simpson-method/)。使用 OTIS 这类通用程序时，动力学模型、单位制与阶段划分由用户负责，求解器收敛不校核建模是否正确。
+地月空间轨迹设计中的低推力转移、晕轨道维持与多段借力序列，都属于直接转录的适用范围。这类问题的动力学在圆型限制性三体问题或高精度星历模型下光滑，配点法可以用较少节点得到高精度解，见[直接配点法](/glossary/dynamics/optimal-control/direct-collocation/)与[Hermite-Simpson 方法](/glossary/dynamics/optimal-control/hermite-simpson-method/)。使用 OTIS 这类通用程序时，动力学模型、单位制与阶段划分由用户负责，求解器收敛不校核建模是否正确。
 
 ## 局限
 
@@ -66,8 +66,8 @@ OTIS 面向通用任务描述，动力学、约束与目标由用户给定，同
 
 ## 相关概念
 
-- [直接配点法（Direct Collocation）](/glossary/dynamics/direct-collocation/)
-- [Hermite-Simpson 方法](/glossary/dynamics/hermite-simpson-method/)
-- [直接法](/glossary/dynamics/direct-methods/)
-- [伪谱法](/glossary/dynamics/pseudospectral-method/)
-- [稀疏最优控制轨迹优化软件](/glossary/dynamics/tosocs/)
+- [直接配点法（Direct Collocation）](/glossary/dynamics/optimal-control/direct-collocation/)
+- [Hermite-Simpson 方法](/glossary/dynamics/optimal-control/hermite-simpson-method/)
+- [直接法](/glossary/dynamics/optimal-control/direct-methods/)
+- [伪谱法](/glossary/dynamics/optimal-control/pseudospectral-method/)
+- [稀疏最优控制轨迹优化软件](/glossary/dynamics/optimal-control/tosocs/)

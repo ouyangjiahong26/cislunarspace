@@ -41,7 +41,7 @@ related:
     relation: related
   - ref: observation/space-threat-assessment
     relation: related
-  - ref: dynamics/laplace-method
+  - ref: dynamics/foundations/laplace-method
     relation: related
   - ref: navigation/orbit-improvement
     relation: related
@@ -71,7 +71,7 @@ $$\alpha = \arctan \frac{\rho_y}{\rho_x}, \qquad \beta = \arctan \frac{\rho_z}{\
 
 ## 求解思路
 
-初轨确定阶段，经典高斯法与[拉普拉斯法](/glossary/dynamics/laplace-method/)依赖跨越足够弧段的三次方向观测。短弧条件下，可接受域（Admissible Region）方法先以目标处于束缚轨道等物理条件裁剪斜距与斜距率平面，再在域内以观测残差最小化搜索初值 \cite{qiuDroInitialOrbit2025}。当观测批次存在多个局部极小或解不唯一时，多假设方法先诊断既有算法能否收敛，再依据解的唯一性选择求解策略，必要时追加观测消除歧义 \cite{baduraMultihypothesisApproachAnglesonly2026}。统计定轨阶段，扩展卡尔曼滤波与无迹卡尔曼滤波以角度观测更新状态，弱可观测性表现为收敛慢、协方差大、对初值敏感。
+初轨确定阶段，经典高斯法与[拉普拉斯法](/glossary/dynamics/foundations/laplace-method/)依赖跨越足够弧段的三次方向观测。短弧条件下，可接受域（Admissible Region）方法先以目标处于束缚轨道等物理条件裁剪斜距与斜距率平面，再在域内以观测残差最小化搜索初值 \cite{qiuDroInitialOrbit2025}。当观测批次存在多个局部极小或解不唯一时，多假设方法先诊断既有算法能否收敛，再依据解的唯一性选择求解策略，必要时追加观测消除歧义 \cite{baduraMultihypothesisApproachAnglesonly2026}。统计定轨阶段，扩展卡尔曼滤波与无迹卡尔曼滤波以角度观测更新状态，弱可观测性表现为收敛慢、协方差大、对初值敏感。
 
 ## 应用价值
 
@@ -84,6 +84,6 @@ $$\alpha = \arctan \frac{\rho_y}{\rho_x}, \qquad \beta = \arctan \frac{\rho_z}{\
 - [O-C 残差（OC Residual）](/glossary/navigation/oc-residual/)
 - [空间目标威胁评估（Space Threat Assessment）](/glossary/observation/space-threat-assessment/)
 - [六分仪（Sextant）](/glossary/navigation/sextant/)
-- [拉普拉斯方法（Laplace Method）](/glossary/dynamics/laplace-method/)
+- [拉普拉斯方法（Laplace Method）](/glossary/dynamics/foundations/laplace-method/)
 - [可变距离指向矢量（Variable Range Pointing Vector）](/glossary/navigation/variable-range-pointing-vector/)
 - [强跟踪滤波（Strong Tracking Filter）](/glossary/navigation/strong-tracking-filter/)

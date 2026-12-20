@@ -27,7 +27,7 @@ aliases:
   - 空间威胁评估
   - 空间目标威胁度评估
 related:
-  - ref: dynamics/poincare-section
+  - ref: dynamics/libration-point-orbits/poincare-section
     relation: related
   - ref: orbits/distant-retrograde-orbit-dro
     relation: related
@@ -144,13 +144,13 @@ $$P_c = \int_{\lVert \delta \boldsymbol{r} \rVert \le R} p(\delta \boldsymbol{r}
 
 第一，观测稀疏与编目精度低。目标距离远、光照条件受限、观测弧短，纯角度定轨的视线深度方向弱可观测，状态协方差大。威胁评估必须把这一不确定性显式传播到判据中，否则碰撞概率与可拦截时间都会给出虚假的精确值 \cite{baduraMultihypothesisApproachAnglesonly2026,chenResearchObservationMechanism2025}。
 
-第二，可达域由三体动力学塑形。平动点附近的不变流形构成低能量通道，小速度增量即可把目标送入远距离区域，开普勒式的可达域估计会严重低估威胁范围。庞加莱截面与不变流形可用于构造转移窗口与可达域的几何图像，[庞加莱截面](/glossary/dynamics/poincare-section/)在轨道族辨识与穿越行为分类中的作用即属此类。逃逸方还可主动调整参考轨道相位，以较大代价换取规避空间，这类行为需用微分博弈建模 \cite{fotiadisAdversarialPursuits2025}。
+第二，可达域由三体动力学塑形。平动点附近的不变流形构成低能量通道，小速度增量即可把目标送入远距离区域，开普勒式的可达域估计会严重低估威胁范围。庞加莱截面与不变流形可用于构造转移窗口与可达域的几何图像，[庞加莱截面](/glossary/dynamics/libration-point-orbits/poincare-section/)在轨道族辨识与穿越行为分类中的作用即属此类。逃逸方还可主动调整参考轨道相位，以较大代价换取规避空间，这类行为需用微分博弈建模 \cite{fotiadisAdversarialPursuits2025}。
 
 第三，高价值目标长期驻留。[远距离逆行轨道](/glossary/orbits/distant-retrograde-orbit-dro/)线性稳定，航天器可在其附近驻留数十年，是监视平台与高价值资产的候选轨道。稳定的另一面是相位与位置可长期预报，攻击方有充足时间选择转移窗口。对这类目标做威胁评估时，可拦截时间通常以天至月计，攻防代价比与安全间距维持能力比碰撞概率更能区分威胁等级。
 
 ## 相关概念
 
-- [庞加莱截面（Poincaré Section / Surface of Section）](/glossary/dynamics/poincare-section/)
+- [庞加莱截面（Poincaré Section / Surface of Section）](/glossary/dynamics/libration-point-orbits/poincare-section/)
 - [远距离逆行轨道（Distant Retrograde Orbit, DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
 - [纯角度定轨（Angles-Only Orbit Determination）](/glossary/navigation/angles-only-orbit-determination/)
 - [有价值区域（Valuable Region）](/glossary/observation/valuable-region/)

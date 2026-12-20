@@ -53,12 +53,11 @@ describe('issue #191: 术语表可按 long short-term memory (LSTM) 检索长短
   const entries = categories.flatMap((category) => category.entries);
 
   it('dynamics 分类新增长短期记忆网络词条并补齐检索字段', () => {
-    const dynamics = categories.find((category) => category.slug === 'dynamics');
-    const entry = dynamics?.entries.find((item) => item.slug === 'long-short-term-memory');
+    const entry = entries.find((item) => item.slug === 'long-short-term-memory');
     expect(entry).toBeDefined();
     expect(entry?.title).toBe('长短期记忆网络');
     expect(entry?.otherTitle).toBe('Long Short-Term Memory');
-    expect(entry?.url).toBe('/glossary/dynamics/long-short-term-memory/');
+    expect(entry?.url).toBe('/glossary/dynamics/foundations/long-short-term-memory/');
     expect(entry?.aliases).toEqual(
       expect.arrayContaining([
         'LSTM',
@@ -100,7 +99,7 @@ describe('issue #191: 术语表可按 long short-term memory (LSTM) 检索长短
     expect(entry?.citations?.length).toBeGreaterThan(0);
     for (const key of entry?.citations ?? []) expect(keys.has(key)).toBe(true);
     const source = fs.readFileSync(
-      path.join(webDir, 'glossary', 'dynamics', 'long-short-term-memory.md'),
+      path.join(webDir, 'glossary', 'dynamics', 'foundations', 'long-short-term-memory.md'),
       'utf-8',
     );
     expect(source).toContain('平动点轨道');

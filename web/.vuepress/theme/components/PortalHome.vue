@@ -56,6 +56,9 @@
           <ul class="portal-links is-compact">
             <li v-for="cat in glossaryCategories" :key="cat.path">
               <a :href="cat.path">{{ cat.label }}</a>
+              <span v-if="cat.count !== undefined" class="portal-count"
+                >（{{ cat.count }} 条）</span
+              >
             </li>
           </ul>
         </div>
@@ -117,13 +120,16 @@ import {
   SITE_SECTION_ORDER,
   buildPortalGlossaryLinks,
   isPortalCardSection,
+  parseGlossaryCategoryCounts,
 } from '../navigation/page-navigation';
+import glossaryIndexSource from '../../../glossary/README.md?raw';
 import { localizedLabel, localizePath, type SiteLocale } from '../../utils/locale';
 import { useSiteI18n } from '../i18n';
 
 interface PortalLink {
   label: string;
   path: string;
+  count?: number;
 }
 
 interface PortalEntry extends PortalLink {
@@ -195,8 +201,15 @@ const bands = computed<PortalBand[]>(() =>
     })),
 );
 
+const glossaryCategoryCounts = parseGlossaryCategoryCounts(glossaryIndexSource);
+
 const glossaryCategories = computed<PortalLink[]>(() =>
-  buildPortalGlossaryLinks(taxonomy.children(GLOSSARY_ROOT_ID), locale.value, routeExists),
+  buildPortalGlossaryLinks(
+    taxonomy.children(GLOSSARY_ROOT_ID),
+    locale.value,
+    routeExists,
+    glossaryCategoryCounts,
+  ),
 );
 
 const toolEntries = computed<PortalLink[]>(

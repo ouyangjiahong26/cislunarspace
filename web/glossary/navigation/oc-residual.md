@@ -28,7 +28,7 @@ aliases:
 related:
   - ref: navigation/very-short-arc
     relation: related
-  - ref: dynamics/differential-correction
+  - ref: dynamics/numerical-methods/differential-correction
     relation: related
   - ref: navigation/variable-range-pointing-vector
     relation: related
@@ -56,7 +56,7 @@ $$
 
 ## 在轨道确定中的通用角色
 
-批处理最小二乘估计以残差平方和（常配观测权矩阵）为目标函数，迭代修正轨道状态直至残差收敛到观测噪声水平，观测残差在此代替打靶问题中的终端约束 \cite{valladoFundamentalsAstrodynamicsApplications2022}。这套估计框架与[微分修正](/glossary/dynamics/differential-correction/)共用同一数学基础，Vallado 2022 将相应的最小二乘算法直接命名为 Differential Correction。残差序列还用于评估观测质量、剔除粗差与监视定轨精度。
+批处理最小二乘估计以残差平方和（常配观测权矩阵）为目标函数，迭代修正轨道状态直至残差收敛到观测噪声水平，观测残差在此代替打靶问题中的终端约束 \cite{valladoFundamentalsAstrodynamicsApplications2022}。这套估计框架与[微分修正](/glossary/dynamics/numerical-methods/differential-correction/)共用同一数学基础，Vallado 2022 将相应的最小二乘算法直接命名为 Differential Correction。残差序列还用于评估观测质量、剔除粗差与监视定轨精度。
 
 ## 在可接受域初轨确定中的用法
 
@@ -71,5 +71,5 @@ $$
 ## 相关概念
 
 - [极短弧（Very Short Arc）](/glossary/navigation/very-short-arc/)
-- [微分修正与打靶法](/glossary/dynamics/differential-correction/)
+- [微分修正与打靶法](/glossary/dynamics/numerical-methods/differential-correction/)
 - [可变距离指向矢量（Variable Range Pointing Vector）](/glossary/navigation/variable-range-pointing-vector/)

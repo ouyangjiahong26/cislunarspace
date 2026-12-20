@@ -41,4 +41,4 @@ permalink: /glossary/fundamentals/augmented-state-vector/
 - 牛顿万有引力定律（Newton's Law of Gravitation）
 - 三角级数（Trigonometric Series）
 - 发射三要素（Three Launch Elements）
-- [伪势（Pseudo-Potential）](/glossary/dynamics/jacobi-integral/)
+- [伪势（Pseudo-Potential）](/glossary/dynamics/libration-point-orbits/jacobi-integral/)

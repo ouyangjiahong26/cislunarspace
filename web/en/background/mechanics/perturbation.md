@@ -57,7 +57,7 @@ By Taylor-expanding the solution at $\varepsilon = 0$, approximate solutions of 
 
 ## Related Concepts
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/glossary/dynamics/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/glossary/dynamics/libration-point-orbits/cr3bp/)
 - Ephemeris Model
 
 ## References

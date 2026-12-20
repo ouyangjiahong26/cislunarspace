@@ -21,9 +21,9 @@ twitter:
   image: /logo.png
 permalink: /glossary/fundamentals/lindstedt-poincare-method/
 related:
-  - ref: dynamics/gmos-algorithm
+  - ref: dynamics/foundations/gmos-algorithm
     relation: related
-  - ref: dynamics/multiple-poincare-sections
+  - ref: dynamics/libration-point-orbits/multiple-poincare-sections
     relation: related
 ---
 
@@ -76,30 +76,30 @@ $\omega,\nu$ 本身也展开为 $\alpha,\beta$ 的幂级数（喻圣贤 2013; Ri
 Lindstedt-Poincaré 近似通常不是最终产物，其作用是为数值精化提供初值：
 
 1. Lindstedt-Poincaré 级数在指定雅可比常数处给出粗略的周期/准周期解。
-2. 周期轨道由 [微分修正](/glossary/dynamics/differential-correction/)（打靶法，Howell 1984）精化 \cite{howellThreedimensionalPeriodicHalo1984}。
+2. 周期轨道由 [微分修正](/glossary/dynamics/numerical-methods/differential-correction/)（打靶法，Howell 1984）精化 \cite{howellThreedimensionalPeriodicHalo1984}。
 3. 准周期轨道由多次打靶 + 傅里叶级数（在多个庞加莱截面上）精化（Kolemen et al. 2006；Jorba 2001；Gómez & Mondelo 2001）。
 
 这一流程稳健，但已知存在局限：Lindstedt-Poincaré 构造本身繁复（不同轨道族需不同半解析形式）、准周期轨道的傅里叶修正耗时、靠近平面 Lyapunov 族的准周期轨道（不变曲线有尖角）难以用低阶傅里叶展开逼近。纯数值替代方案（如 Ren & Shan 2014）以一段轨迹弧为种子、通过参数优化延拓，完全跳过解析步骤 \cite{renNovelAlgorithmGenerating2014}。
 
 ## 相关概念
 
-- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
+- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 - [会合坐标系（Synodic Frame）](/glossary/fundamentals/synodic-frame/)
 
 - [平动点（Libration Point）](/glossary/fundamentals/libration-point/)
 
-- [微分修正（Differential Correction）](/glossary/dynamics/differential-correction/)
+- [微分修正（Differential Correction）](/glossary/dynamics/numerical-methods/differential-correction/)
 
-- [延拓（Continuation）](/glossary/dynamics/continuation/)
+- [延拓（Continuation）](/glossary/dynamics/numerical-methods/continuation/)
 
-- [中心流形（Central Manifold）](/glossary/dynamics/center-manifold/)
+- [中心流形（Central Manifold）](/glossary/dynamics/libration-point-orbits/center-manifold/)
 
 - [小分母（Small Denominator）](/glossary/fundamentals/small-denominator/)
 
-- [GMOS 算法（GMOS Algorithm）](/glossary/dynamics/gmos-algorithm/)
+- [GMOS 算法（GMOS Algorithm）](/glossary/dynamics/foundations/gmos-algorithm/)
 
-- [多重庞加莱截面（Multiple Poincaré Sections）](/glossary/dynamics/multiple-poincare-sections/)
+- [多重庞加莱截面（Multiple Poincaré Sections）](/glossary/dynamics/libration-point-orbits/multiple-poincare-sections/)
 
 ## 参考文献
 

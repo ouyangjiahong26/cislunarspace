@@ -52,7 +52,7 @@ wechatShare:
 - [辛积分器（Symplectic Integrator）](/background/math/symplectic-integrator/)
 - [远距离逆行轨道（DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
 - [近直线晕轨道（NRHO）](/glossary/orbits/nrho/)
-- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
+- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 ## 参考文献
 

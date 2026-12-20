@@ -81,7 +81,7 @@ $$
 
 ## 相关概念
 
-- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
+- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 - [会合坐标系（Synodic Frame）](/glossary/fundamentals/synodic-frame/)
 

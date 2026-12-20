@@ -12,6 +12,7 @@ import {
   classifyPageTemplate,
   isPortalCardSection,
   isWideSurface,
+  parseGlossaryCategoryCounts,
 } from './page-navigation';
 
 const nodes: TaxonomyNode[] = [
@@ -538,5 +539,78 @@ describe('isPortalCardSection', () => {
     expect(isPortalCardSection('cislunar-orbits')).toBe(true);
     expect(isPortalCardSection('research-frontiers')).toBe(true);
     expect(isPortalCardSection('resources-tools')).toBe(true);
+  });
+});
+
+describe('glossary subcategory navigation and homepage counts', () => {
+  const subCategories = [
+    ...glossaryCategories,
+    {
+      slug: 'dynamics/optimal-control',
+      label: '最优控制与轨迹优化',
+      order: 21,
+      parentSlug: 'dynamics',
+    },
+  ];
+
+  it('classifies a subcategory index as section-index and its entries as glossary-entry', () => {
+    expect(classifyPageTemplate('/glossary/dynamics/optimal-control/')).toBe('section-index');
+    expect(classifyPageTemplate('/glossary/dynamics/optimal-control/collocation/')).toBe(
+      'glossary-entry',
+    );
+  });
+
+  it('builds breadcrumbs with both the parent category and the subcategory', () => {
+    expect(
+      buildBreadcrumbs(
+        '/glossary/dynamics/optimal-control/collocation/',
+        '配点法',
+        taxonomy,
+        subCategories,
+      ),
+    ).toEqual([
+      { label: '首页', path: '/' },
+      { label: '术语词典', path: '/glossary/' },
+      { label: '动力学与数学基础', path: '/glossary/dynamics/' },
+      { label: '最优控制与轨迹优化', path: '/glossary/dynamics/optimal-control/' },
+      { label: '配点法', path: '/glossary/dynamics/optimal-control/collocation/' },
+    ]);
+  });
+
+  it('nests subcategories under their parent in glossary section navigation', () => {
+    const nav = buildSectionNavigation(
+      '/glossary/dynamics/optimal-control/collocation/',
+      taxonomy,
+      subCategories,
+    );
+    const dynamics = nav?.items.find((item) => item.id === 'glossary/dynamics');
+    expect(dynamics?.children).toEqual([
+      {
+        id: 'glossary/dynamics/optimal-control',
+        label: '最优控制与轨迹优化',
+        path: '/glossary/dynamics/optimal-control/',
+        depth: 1,
+        current: true,
+        children: [],
+      },
+    ]);
+  });
+
+  it('parses glossary homepage counts and attaches them to portal links', () => {
+    const counts = parseGlossaryCategoryCounts(
+      '| [基础概念](/glossary/fundamentals/) | 94 | 概览。 |\n' +
+        '| [动力学与数学基础](/glossary/dynamics/) | 399 | 概览。 |\n',
+    );
+    expect(counts).toEqual({ fundamentals: 94, dynamics: 399 });
+    const links = buildPortalGlossaryLinks(
+      siteTaxonomy.children(GLOSSARY_ROOT_ID),
+      'zh',
+      (path) => path === '/glossary/fundamentals/' || path === '/glossary/dynamics/',
+      counts,
+    );
+    expect(links).toEqual([
+      { label: '基础概念', path: '/glossary/fundamentals/', count: 94 },
+      { label: '动力学与数学基础', path: '/glossary/dynamics/', count: 399 },
+    ]);
   });
 });

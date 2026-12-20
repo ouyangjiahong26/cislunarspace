@@ -30,21 +30,21 @@ aliases:
 related:
   - ref: orbits/distant-retrograde-orbit-dro
     relation: related
-  - ref: dynamics/station-keeping
+  - ref: dynamics/relative-guidance-control/station-keeping
     relation: related
-  - ref: dynamics/lyapunov-exponent
+  - ref: dynamics/libration-point-orbits/lyapunov-exponent
     relation: related
   - ref: navigation/iterative-guidance
     relation: related
-  - ref: dynamics/lambert-guidance-routine
+  - ref: dynamics/relative-guidance-control/lambert-guidance-routine
     relation: related
   - ref: navigation/lyapunov-optimal-feedback-guidance
     relation: related
-  - ref: dynamics/adams-cowell-integrator
+  - ref: dynamics/numerical-methods/adams-cowell-integrator
     relation: related
-  - ref: dynamics/continuation
+  - ref: dynamics/numerical-methods/continuation
     relation: related
-  - ref: dynamics/homotopy-method
+  - ref: dynamics/numerical-methods/homotopy-method
     relation: related
   - ref: orbits/tcm
     relation: related
@@ -84,8 +84,8 @@ $$
 
 同一个词在三个语境里出现，对象不同，不能混用。
 
-- 数值积分：多步法用预测公式给出初估，再用校正公式精化，见 [多步积分器（Adams-Cowell Integrator）](/glossary/dynamics/adams-cowell-integrator/)。这里预测与校正的对象是微分方程的状态量与导数值。
-- 延拓与同伦：路径跟踪先用切向预测走出一步，再用牛顿校正回到解曲线，见 [数值延拓（Numerical Continuation）](/glossary/dynamics/continuation/) 与 [同伦方法（Homotopy Method）](/glossary/dynamics/homotopy-method/)。这里预测与校正的对象是解曲线上的点。
+- 数值积分：多步法用预测公式给出初估，再用校正公式精化，见 [多步积分器（Adams-Cowell Integrator）](/glossary/dynamics/numerical-methods/adams-cowell-integrator/)。这里预测与校正的对象是微分方程的状态量与导数值。
+- 延拓与同伦：路径跟踪先用切向预测走出一步，再用牛顿校正回到解曲线，见 [数值延拓（Numerical Continuation）](/glossary/dynamics/numerical-methods/continuation/) 与 [同伦方法（Homotopy Method）](/glossary/dynamics/numerical-methods/homotopy-method/)。这里预测与校正的对象是解曲线上的点。
 - 制导：预测与校正的对象是终端状态与机动量，本词条只讲这一种。
 
 三者共享先预测再校正的结构，但预测对象、校正对象与收敛判据都不同。站内检索或写作时不要因为出现 predictor-corrector 就把它们当成同一个概念。
@@ -94,11 +94,11 @@ $$
 
 DRO 是绕月运行的一类逆行周期轨道，稳定性好，适合部署地月空间站 \cite{huangRobustIntelligentGuidance2026}。导航误差、控制误差与动力学参数不确定性会使实际轨迹偏离标称 DRO，需要轨道维持 \cite{foltaEarthMoonLibration2014}。DRO 轨道维持可以看作按初始状态与期望状态修正实际轨迹的制导过程，预测-校正制导是其中一类策略 \cite{huangRobustIntelligentGuidance2026}。
 
-Huang 等 2026 在椭圆限制性三体问题下研究 2:1 共振 DRO 的保持点，用[李雅普诺夫指数（Lyapunov Exponent）](/glossary/dynamics/lyapunov-exponent/)挑选对初始位置与速度误差不敏感的鲁棒保持点，再以该保持点为周期目标构造双环预测-校正制导框架。内环用强化学习识别并拟合动力学参数的不确定性，外环优化轨迹修正机动。算例中保持点段约 16 359 s，初始位置误差 10 km、初始速度误差约 11.7 mm/s 的轨迹能收敛到保持点 \cite{huangRobustIntelligentGuidance2026}。这个例子说明预测-校正制导在地月空间的价值：终端目标明确，轨迹可以随导航与模型更新而调整，适合长期在轨维持。
+Huang 等 2026 在椭圆限制性三体问题下研究 2:1 共振 DRO 的保持点，用[李雅普诺夫指数（Lyapunov Exponent）](/glossary/dynamics/libration-point-orbits/lyapunov-exponent/)挑选对初始位置与速度误差不敏感的鲁棒保持点，再以该保持点为周期目标构造双环预测-校正制导框架。内环用强化学习识别并拟合动力学参数的不确定性，外环优化轨迹修正机动。算例中保持点段约 16 359 s，初始位置误差 10 km、初始速度误差约 11.7 mm/s 的轨迹能收敛到保持点 \cite{huangRobustIntelligentGuidance2026}。这个例子说明预测-校正制导在地月空间的价值：终端目标明确，轨迹可以随导航与模型更新而调整，适合长期在轨维持。
 
 ## 其他应用
 
-预测-校正制导不限于地月空间。高速飞行器方向已有基于 DDPG 的预测校正制导律研究 \cite{WangXiaoWeiJiYuDDPGDeGaoSuFeiXingQiYuCeXiaoZhengZhiDaoLuSheJi2024}。弹道拦截把[零耗努力脱靶量（ZEM）](/glossary/dynamics/linear-quadratic-optimal-control/)与预测-校正步骤结合，用校正环节修正拦截弹道 \cite{jungCompositeZeroEffortMiss2024}。这些应用的动力学与控制手段不同，共同点是每个制导周期都重新预报并修正。
+预测-校正制导不限于地月空间。高速飞行器方向已有基于 DDPG 的预测校正制导律研究 \cite{WangXiaoWeiJiYuDDPGDeGaoSuFeiXingQiYuCeXiaoZhengZhiDaoLuSheJi2024}。弹道拦截把[零耗努力脱靶量（ZEM）](/glossary/dynamics/optimal-control/linear-quadratic-optimal-control/)与预测-校正步骤结合，用校正环节修正拦截弹道 \cite{jungCompositeZeroEffortMiss2024}。这些应用的动力学与控制手段不同，共同点是每个制导周期都重新预报并修正。
 
 ## 局限与工程约束
 
@@ -107,12 +107,12 @@ Huang 等 2026 在椭圆限制性三体问题下研究 2:1 共振 DRO 的保持�
 ## 相关概念
 
 - [远距离逆行轨道（DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
-- [轨道维持（Station-Keeping）](/glossary/dynamics/station-keeping/)
-- [李雅普诺夫指数（Lyapunov Exponent）](/glossary/dynamics/lyapunov-exponent/)
+- [轨道维持（Station-Keeping）](/glossary/dynamics/relative-guidance-control/station-keeping/)
+- [李雅普诺夫指数（Lyapunov Exponent）](/glossary/dynamics/libration-point-orbits/lyapunov-exponent/)
 - [迭代制导（Iterative Guidance）](/glossary/navigation/iterative-guidance/)
-- [Lambert 制导例程（Lambert Guidance Routine）](/glossary/dynamics/lambert-guidance-routine/)
+- [Lambert 制导例程（Lambert Guidance Routine）](/glossary/dynamics/relative-guidance-control/lambert-guidance-routine/)
 - [Lyapunov最优反馈制导（Lyapunov Optimal Feedback Guidance）](/glossary/navigation/lyapunov-optimal-feedback-guidance/)
-- [多步积分器（Adams-Cowell Integrator）](/glossary/dynamics/adams-cowell-integrator/)
-- [数值延拓（Numerical Continuation）](/glossary/dynamics/continuation/)
-- [同伦方法（Homotopy Method）](/glossary/dynamics/homotopy-method/)
+- [多步积分器（Adams-Cowell Integrator）](/glossary/dynamics/numerical-methods/adams-cowell-integrator/)
+- [数值延拓（Numerical Continuation）](/glossary/dynamics/numerical-methods/continuation/)
+- [同伦方法（Homotopy Method）](/glossary/dynamics/numerical-methods/homotopy-method/)
 - [轨迹修正机动（Trajectory Correction Maneuver）](/glossary/orbits/tcm/)

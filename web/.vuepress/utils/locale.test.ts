@@ -4,7 +4,7 @@ import { localeFromPath, localizePath, localizedLabel, stripLocalePrefix } from 
 describe('locale utilities', () => {
   it('detects English paths with and without query or hash', () => {
     expect(localeFromPath('/en/')).toBe('en');
-    expect(localeFromPath('/en/glossary/dynamics/allowed-region/')).toBe('en');
+    expect(localeFromPath('/en/glossary/dynamics/foundations/allowed-region/')).toBe('en');
     expect(localeFromPath('/en/ai-chat?x=1')).toBe('en');
     expect(localeFromPath('/en/GLOSSARY.html')).toBe('en');
     expect(localeFromPath('/english/')).toBe('zh');

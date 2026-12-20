@@ -50,7 +50,7 @@ describe("issue #190: 术语表可按 Gooding's algorithm 检索", () => {
     const entry = entries.find((item) => item.slug === 'goodings-method');
     expect(entry).toBeDefined();
     expect(entry?.title).toBe('Gooding 方法与轨道边值问题数值求解器');
-    expect(entry?.url).toBe('/glossary/dynamics/goodings-method/');
+    expect(entry?.url).toBe('/glossary/dynamics/foundations/goodings-method/');
     expect(entry?.aliases).toContain("Gooding's algorithm");
     expect(new Set(entry?.aliases ?? []).size).toBe(entry?.aliases?.length);
   });

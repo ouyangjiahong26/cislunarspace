@@ -34,9 +34,9 @@ related:
     relation: related
   - ref: fundamentals/vsi
     relation: related
-  - ref: dynamics/mass-consumption-rate
+  - ref: dynamics/foundations/mass-consumption-rate
     relation: related
-  - ref: dynamics/fuel-optimal
+  - ref: dynamics/optimal-control/fuel-optimal
     relation: related
 ---
 
@@ -126,8 +126,8 @@ $$
 - [速度增量预算（Delta-V Budget）](/glossary/fundamentals/delta-v-budget/)：按飞行阶段汇总速度增量
 - [电推进（Electric Propulsion）](/glossary/fundamentals/ep/)：高比冲、低推力的推进方式
 - [变比冲发动机（Variable-specific-impulse engine）](/glossary/fundamentals/vsi/)：排气速度可调的电推进发动机
-- [质量消耗率（Mass Consumption Rate）](/glossary/dynamics/mass-consumption-rate/)：质量变化方程中的推进剂消耗系数
-- [燃料最优控制（Fuel-optimal Control）](/glossary/dynamics/fuel-optimal/)：以终端质量最大化为目标的最优控制
+- [质量消耗率（Mass Consumption Rate）](/glossary/dynamics/foundations/mass-consumption-rate/)：质量变化方程中的推进剂消耗系数
+- [燃料最优控制（Fuel-optimal Control）](/glossary/dynamics/optimal-control/fuel-optimal/)：以终端质量最大化为目标的最优控制
 
 ## 参考文献
 

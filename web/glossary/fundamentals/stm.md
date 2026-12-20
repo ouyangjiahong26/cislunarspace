@@ -21,7 +21,7 @@ twitter:
   image: /logo.png
 permalink: /glossary/fundamentals/stm/
 related:
-  - ref: dynamics/finite-time-lyapunov-exponent
+  - ref: dynamics/libration-point-orbits/finite-time-lyapunov-exponent
     relation: related
 ---
 
@@ -42,7 +42,7 @@ related:
 ## 相关概念
 
 - 变结构滑模控制（Variable Structure Sliding Mode Control）
-- [庞特里亚金最小值原理（Pontryagin Minimum Principle）](/glossary/dynamics/pontryagins-maximum-principle/)
+- [庞特里亚金最小值原理（Pontryagin Minimum Principle）](/glossary/dynamics/optimal-control/pontryagins-maximum-principle/)
 - 误差函数（Error Function）
-- [直接打靶（Direct Shooting）](/glossary/dynamics/direct-shooting/)
-- [有限时间李雅普诺夫指数（Finite-Time Lyapunov Exponent）](/glossary/dynamics/finite-time-lyapunov-exponent/)
+- [直接打靶（Direct Shooting）](/glossary/dynamics/optimal-control/direct-shooting/)
+- [有限时间李雅普诺夫指数（Finite-Time Lyapunov Exponent）](/glossary/dynamics/libration-point-orbits/finite-time-lyapunov-exponent/)

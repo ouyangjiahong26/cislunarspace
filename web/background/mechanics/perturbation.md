@@ -57,7 +57,7 @@ $$\ddot{\mathbf{r}} = \mathbf{F}_0(\mathbf{r}) + \varepsilon \mathbf{F}_p(\mathb
 
 ## 相关概念
 
-- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
+- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 - 星历模型（Ephemeris Model）
 
 ## 参考文献

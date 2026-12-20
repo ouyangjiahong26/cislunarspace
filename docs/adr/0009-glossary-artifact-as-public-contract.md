@@ -8,7 +8,7 @@
 
 站外的 AI 客户端要按关键词取站内词典数据。这类客户端接入外部数据只有一条通用路径：本地或远程的 MCP server，内置 web search 的后端不可配置成自建端点。所以站点能承诺的东西是一份可下载的数据，不是一个查询接口。
 
-站内已有 `public/glossary-dictionary.json`（约 316 KB，8 类 720 条），构建期生成，线上可跨域 GET，同时被站内词典页 `GlossaryDict.vue` 消费。它今天不能直接对外用，有三处缺陷。条目键是裸文件名 slug，14 组跨分类同名条目互相覆盖，实测 `fundamentals/vsi` 与 `dynamics/vsi` 拿到同一段定义。定义正文保留 `\cite{key}` 与 LaTeX 原文，720 条里 594 条含引用标记。条目没有页面路径，客户端只能按目录规则自己拼，而路径真源是词条 frontmatter 的 `permalink`。
+站内已有 `public/glossary-dictionary.json`（约 316 KB，8 类 720 条），构建期生成，线上可跨域 GET，同时被站内词典页 `GlossaryDict.vue` 消费。它今天不能直接对外用，有三处缺陷。条目键是裸文件名 slug，14 组跨分类同名条目互相覆盖，实测 `fundamentals/vsi` 与 `dynamics/foundations/vsi` 拿到同一段定义。定义正文保留 `\cite{key}` 与 LaTeX 原文，720 条里 594 条含引用标记。条目没有页面路径，客户端只能按目录规则自己拼，而路径真源是词条 frontmatter 的 `permalink`。
 
 ## Decision
 

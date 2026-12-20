@@ -36,7 +36,7 @@ related:
     relation: related
   - ref: orbits/tcm
     relation: related
-  - ref: dynamics/forced-coast
+  - ref: dynamics/perturbation-models/forced-coast
     relation: related
 ---
 
@@ -104,7 +104,7 @@ $$
 - [低推力轨迹（Low-Thrust Trajectory）](/glossary/orbits/low-thrust-trajectory/)：MTE 分析的场景，推力弧长、终端约束紧
 - [近直线晕轨道（Near-Rectilinear Halo Orbit, NRHO）](/glossary/orbits/nrho/)：Gateway 的标称轨道，低推力螺旋插入是 MTE 分析的典型场景
 - [轨迹修正机动（Trajectory Correction Maneuver, TCM）](/glossary/orbits/tcm/)：事件后用剩余推进能力补足偏差的机动，与 MTE 的恢复手段重叠
-- [强制滑行（Forced Coast）](/glossary/dynamics/forced-coast/)：在参考轨迹指定历元用固定时长滑行表示一次中断的建模手段
+- [强制滑行（Forced Coast）](/glossary/dynamics/perturbation-models/forced-coast/)：在参考轨迹指定历元用固定时长滑行表示一次中断的建模手段
 
 ## 参考文献
 

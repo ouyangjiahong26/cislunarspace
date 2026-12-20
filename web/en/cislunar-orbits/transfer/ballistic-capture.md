@@ -68,5 +68,5 @@ Japan's lunar probe Hiten was the first to demonstrate WSB ballistic capture tra
 
 The dynamical basis of ballistic capture involves the restricted three-body problem CR3BP and weak stability boundary theory, the latter appearing mathematically as a fractal boundary formed by a family of Cantor sets under infinitely many revolutions \cite{belbrunoCantorSetStructure2024}; the algorithmically weakly stable boundary-associated set within the lunar sphere of influence has also been systematically dynamically characterized \cite{sousasilvaApplicabilityDynamicalCharacterization2012}. See:
 
-- [Restricted Three-Body Problem](/glossary/dynamics/cr3bp/)
+- [Restricted Three-Body Problem](/glossary/dynamics/libration-point-orbits/cr3bp/)
 - [Weak Stability Boundary](/glossary/)

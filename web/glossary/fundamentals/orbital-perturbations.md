@@ -164,13 +164,13 @@ $$
 
 ## 相关概念
 
-- [非球形引力摄动](/glossary/dynamics/non-spherical-gravity-perturbation/)
+- [非球形引力摄动](/glossary/dynamics/perturbation-models/non-spherical-gravity-perturbation/)
 
-- [大气阻力摄动](/glossary/dynamics/atmospheric-drag/)
+- [大气阻力摄动](/glossary/dynamics/perturbation-models/atmospheric-drag/)
 
-- [太阳辐射压摄动（SRP）](/glossary/dynamics/srp/)
+- [太阳辐射压摄动（SRP）](/glossary/dynamics/perturbation-models/srp/)
 
-- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
+- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 - [密切轨道根数](/glossary/fundamentals/osculating-orbital-elements/)
 
@@ -180,7 +180,7 @@ $$
 
 - [会合坐标系](/glossary/fundamentals/synodic-frame/)
 
-- [雅可比常数](/glossary/dynamics/jacobi-integral/)
+- [雅可比常数](/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 
 - [拱线进动（Precession of the Line of Apsides）](/glossary/fundamentals/apsidal-precession/)
 

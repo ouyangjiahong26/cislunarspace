@@ -50,7 +50,7 @@ describe('issue #153: 术语表可按 LVLH frame 检索', () => {
     const entry = entries.find((item) => item.slug === 'orbital-coordinate-frames');
     expect(entry).toBeDefined();
     expect(entry?.title).toBe('航天器局部轨道坐标系');
-    expect(entry?.url).toBe('/glossary/dynamics/orbital-coordinate-frames/');
+    expect(entry?.url).toBe('/glossary/dynamics/libration-point-orbits/orbital-coordinate-frames/');
     expect(entry?.aliases).toContain('LVLH frame');
     expect(new Set(entry?.aliases ?? []).size).toBe(entry?.aliases?.length);
   });
