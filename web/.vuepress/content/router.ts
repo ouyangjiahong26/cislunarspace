@@ -2,15 +2,15 @@
  * 内容路径约定的唯一表达（ADR-0003：路径约定只表达一次）。
  *
  * 规则来源（沿用既有目录约定，未引入新约定）：
- *   - glossary 词条：glossary/<category>/<slug>.md
- *     （glossary/README.md 与各分类索引页 glossary/<category>/README.md 同理不识别）
+ *   - glossary 词条：glossary/<category>/<slug>.md 或 glossary/<category>/<subcategory>/<slug>.md
+ *     （glossary/README.md 与各层分类索引页 glossary/<category>/README.md、glossary/<category>/<subcategory>/README.md 同理不识别）
  *   - kb-section 页面：<section>/ 下任意深度的 .md（含各层 README）。
  *     section 目录列表由调用方注入 。 生产环境从 taxonomy 的
  *     kind:'section' 节点派生，测试传 fixture 列表。
  */
 import type { ContentFamily, ContentRoute } from './types.ts';
 
-const GLOSSARY_ENTRY = /^glossary\/([^/]+)\/([^/]+)\.md$/;
+const GLOSSARY_ENTRY = /^glossary\/((?:[^/]+\/)?[^/]+)\/([^/]+)\.md$/;
 
 /** 路径的安全检查：拒绝绝对路径与穿越（router 只认 web/ 内的相对路径）。 */
 function isSafeRelPath(relPath: string): boolean {

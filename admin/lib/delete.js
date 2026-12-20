@@ -89,7 +89,7 @@ function collectReadmeRefs(mdList) {
       candidates = parts.length >= 3
         ? [
             {
-              path: `glossary/${parts[1]}/README.md`,
+              path: `glossary/${parts.slice(1, -1).join('/')}/README.md`,
               token: `/glossary/${parts.slice(1).join('/').replace(/\.md$/, '')}/`,
             },
           ]
