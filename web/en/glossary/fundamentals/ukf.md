@@ -4,12 +4,15 @@ description: A high-accuracy recursive state estimation algorithm that uses dete
 keywords: unscented Kalman filter, UKF, filtering algorithm, autonomous navigation, nonlinear estimation
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-10-01
+lastUpdated: 2026-12-20
 wechatShare:
   title: Unscented Kalman Filter (UKF)
   desc: One-stop learning for cislunar research frontiers, term definitions, and tool resources.
   image: /logo.png
 permalink: /en/glossary/fundamentals/ukf/
+related:
+  - ref: navigation/strong-tracking-filter
+    relation: related
 ---
 
 # Unscented Kalman Filter (UKF)
@@ -36,6 +39,7 @@ This algorithm has become one of the core benchmark algorithms for high-precisio
 - [Uncertainty Propagation](/en/glossary/fundamentals/uncertainty-propagation/)
 - [Unscented Transform](/en/glossary/navigation/ut/)
 - [Bidirectional Inter-Satellite Ranging](/en/glossary/navigation/bidirectional-inter-satellite-ranging/)
+- [Strong Tracking Filter](/en/glossary/navigation/strong-tracking-filter/)
 
 ## References
 

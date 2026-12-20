@@ -27,7 +27,7 @@ twitter:
   image: /logo.png
 permalink: /en/glossary/navigation/sun-referenced-lvlh/
 related:
-  - ref: dynamics/orbital-coordinate-frames
+  - ref: dynamics/libration-point-orbits/orbital-coordinate-frames
     relation: related
   - ref: navigation/rendezvous-interoperability-standard
     relation: related
@@ -47,7 +47,7 @@ The standard designates it as the primary coordinate system for expressing relat
 
 ## Differences from the General LVLH Frame
 
-The LVLH in the [spacecraft local orbital coordinate frames](/en/glossary/dynamics/orbital-coordinate-frames/) entry is a collective term for a family of named variants, whose vertical axis is along the spacecraft's radial direction relative to the central body and whose horizontal axis is along the orbital motion direction, used for low Earth orbit relative motion and formation flying. The Sun-Referenced LVLH retains the LVLH skeleton with one axis as the vertical axis, but changes the vertical axis from the central-body radial direction to the direction toward the Sun; the Sun direction is always the +Z axis in this frame. The standard designates this frame as the primary expression frame for relative motion dynamics and kinematics and requires rendezvous and docking to share the same coordinate system\cite{internationalRendezvousSystemInteroperability2019}.
+The LVLH in the [spacecraft local orbital coordinate frames](/en/glossary/dynamics/libration-point-orbits/orbital-coordinate-frames/) entry is a collective term for a family of named variants, whose vertical axis is along the spacecraft's radial direction relative to the central body and whose horizontal axis is along the orbital motion direction, used for low Earth orbit relative motion and formation flying. The Sun-Referenced LVLH retains the LVLH skeleton with one axis as the vertical axis, but changes the vertical axis from the central-body radial direction to the direction toward the Sun; the Sun direction is always the +Z axis in this frame. The standard designates this frame as the primary expression frame for relative motion dynamics and kinematics and requires rendezvous and docking to share the same coordinate system\cite{internationalRendezvousSystemInteroperability2019}.
 
 The two must not be confused: before reading relative motion data, one must confirm whether its LVLH vertical axis points toward the central body or toward the Sun.
 
@@ -59,7 +59,7 @@ The Synodic Rotating Frame (SRF, also called the Earth-Moon Rotational, EM-ROT f
 
 ## Related Concepts
 
-- [Spacecraft Local Orbital Coordinate Frames (RSW / LVLH / VNC / Hill / Euler-Hill Frame)](/en/glossary/dynamics/orbital-coordinate-frames/)
+- [Spacecraft Local Orbital Coordinate Frames (RSW / LVLH / VNC / Hill / Euler-Hill Frame)](/en/glossary/dynamics/libration-point-orbits/orbital-coordinate-frames/)
 - [International Rendezvous System Interoperability Standards (IRSIS)](/en/glossary/navigation/rendezvous-interoperability-standard/)
 - [Synodic Frame / Rotating Frame](/en/glossary/fundamentals/synodic-frame/)
 - [NRHO Rendezvous and Docking](/en/glossary/navigation/nrho-rendezvous-and-docking/)

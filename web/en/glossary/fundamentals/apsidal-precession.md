@@ -31,11 +31,11 @@ aliases:
 related:
   - ref: fundamentals/orbital-perturbations
     relation: related
-  - ref: dynamics/orbital-element-drift
+  - ref: dynamics/foundations/orbital-element-drift
     relation: related
   - ref: fundamentals/osculating-orbital-elements
     relation: related
-  - ref: dynamics/cr3bp
+  - ref: dynamics/libration-point-orbits/cr3bp
     relation: related
   - ref: fundamentals/lunar-orbit-eccentricity
     relation: related
@@ -92,7 +92,7 @@ Orbital element drift is a broader concept, encompassing the secular variation o
 ## Related Concepts
 
 - [Orbital Perturbations](/en/glossary/fundamentals/orbital-perturbations/)
-- [Orbital Element Drift](/en/glossary/dynamics/orbital-element-drift/)
+- [Orbital Element Drift](/en/glossary/dynamics/foundations/orbital-element-drift/)
 - [Osculating Orbital Elements](/en/glossary/fundamentals/osculating-orbital-elements/)
-- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 - [Lunar Orbit Eccentricity](/en/glossary/fundamentals/lunar-orbit-eccentricity/)

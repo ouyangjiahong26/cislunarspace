@@ -28,10 +28,10 @@ permalink: /glossary/fundamentals/grid-search-method/
 
 ## 相关概念
 
-- [蒙特卡洛轨迹射击法（Monte Carlo Trajectory Shooting）](/glossary/dynamics/monte-carlo-trajectory-shooting/)
+- [蒙特卡洛轨迹射击法（Monte Carlo Trajectory Shooting）](/glossary/dynamics/numerical-methods/monte-carlo-trajectory-shooting/)
 - [网格划分方法（Grid Division Method）](/glossary/navigation/grid-division-method/)
-- [滑动规则（Sliding Rule）](/glossary/dynamics/sliding-rule/)
-- [庞加莱截面（Poincare Section）](/glossary/dynamics/poincare-section/)
+- [滑动规则（Sliding Rule）](/glossary/dynamics/optimal-control/sliding-rule/)
+- [庞加莱截面（Poincare Section）](/glossary/dynamics/libration-point-orbits/poincare-section/)
 
 ## 参考文献
 

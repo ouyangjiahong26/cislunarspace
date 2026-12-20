@@ -35,6 +35,6 @@ The multi-moon orbiter concept makes full use of natural dynamical channels in m
 ## Related Concepts
 
 - [Low-Energy Transfer](/en/glossary/orbits/low-energy-transfer/)
-- [Invariant Manifold](/en/glossary/dynamics/invariant-manifold/)
+- [Invariant Manifold](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 - Resonance Channel
 - Multi-Target Mission

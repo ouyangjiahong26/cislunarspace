@@ -50,7 +50,7 @@ describe('issue #155: 术语表可按 Poincaré 截面检索', () => {
     const entry = entries.find((item) => item.slug === 'poincare-section');
     expect(entry).toBeDefined();
     expect(entry?.title).toBe('庞加莱截面');
-    expect(entry?.url).toBe('/glossary/dynamics/poincare-section/');
+    expect(entry?.url).toBe('/glossary/dynamics/libration-point-orbits/poincare-section/');
     expect(entry?.aliases).toEqual(expect.arrayContaining(['Poincaré 截面', 'Poincare 截面']));
   });
 

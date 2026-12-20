@@ -39,6 +39,6 @@ The variable-specific-impulse engine is a foundational concept in cislunar missi
 
 - [Non-dominated Sorting Genetic Algorithm II (NSGA-II)](/en/glossary/fundamentals/nsga-ii/)
 - Ion Propulsion
-- [Tisserand-Poincaré Graph](/en/glossary/dynamics/poincare-section/)
+- [Tisserand-Poincaré Graph](/en/glossary/dynamics/libration-point-orbits/poincare-section/)
 - Mid-course Correction
 - [Tsiolkovsky Rocket Equation](/en/glossary/fundamentals/tsiolkovsky-rocket-equation/): generalized to the integral form when exhaust velocity varies

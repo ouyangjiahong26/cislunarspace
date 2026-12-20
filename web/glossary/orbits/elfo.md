@@ -33,7 +33,7 @@ related:
     relation: related
   - ref: orbits/stationkeeping
     relation: related
-  - ref: dynamics/orbital-element-drift
+  - ref: dynamics/foundations/orbital-element-drift
     relation: related
   - ref: navigation/lunar-global-positioning-satellite-constellation
     relation: related
@@ -91,7 +91,7 @@ ELFO 是绕月球运行的一类高偏心、高倾角椭圆轨道，近月点较
 - [远距离逆行轨道（Distant Retrograde Orbit, DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
 - [星座（Multi-Body Constellation）](/glossary/orbits/multi-body-constellation/)
 - [轨道保持（Stationkeeping）](/glossary/orbits/stationkeeping/)
-- [轨道要素漂移（Orbital Element Drift）](/glossary/dynamics/orbital-element-drift/)
+- [轨道要素漂移（Orbital Element Drift）](/glossary/dynamics/foundations/orbital-element-drift/)
 - [月球全球定位卫星星座（Lunar Global Positioning Satellite Constellation）](/glossary/navigation/lunar-global-positioning-satellite-constellation/)
 - [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
 

@@ -37,4 +37,4 @@ Based on the definition of this term, it has important application value in cisl
 - Orbital Period
 - [Nondimensionalization](/en/glossary/fundamentals/nondimensionalization/)
 - Inertial Coordinate System
-- [Hamiltonian](/en/glossary/dynamics/hamiltonian/)
+- [Hamiltonian](/en/glossary/dynamics/foundations/hamiltonian/)

@@ -21,9 +21,9 @@ twitter:
   image: /logo.png
 permalink: /en/glossary/fundamentals/lindstedt-poincare-method/
 related:
-  - ref: dynamics/gmos-algorithm
+  - ref: dynamics/foundations/gmos-algorithm
     relation: related
-  - ref: dynamics/multiple-poincare-sections
+  - ref: dynamics/libration-point-orbits/multiple-poincare-sections
     relation: related
 ---
 
@@ -72,30 +72,30 @@ The frequencies $\omega,\nu$ themselves are also expanded as power series in $\a
 Lindstedt-Poincaré approximations are usually not the final product; their role is to provide initial guesses for numerical refinement:
 
 1. The Lindstedt-Poincaré series gives a rough periodic/quasi-periodic solution at a specified Jacobi constant.
-2. Periodic orbits are refined by [differential correction](/en/glossary/dynamics/differential-correction/) (shooting method, Howell 1984)\cite{howellThreedimensionalPeriodicHalo1984}.
+2. Periodic orbits are refined by [differential correction](/en/glossary/dynamics/numerical-methods/differential-correction/) (shooting method, Howell 1984)\cite{howellThreedimensionalPeriodicHalo1984}.
 3. Quasi-periodic orbits are refined by multiple shooting plus Fourier series (on multiple Poincaré sections) (Kolemen et al. 2006; Jorba 2001; Gómez & Mondelo 2001).
 
 This workflow is robust, but known limitations exist: the Lindstedt-Poincaré construction itself is intricate (different orbit families require different semi-analytical forms); Fourier correction of quasi-periodic orbits is time-consuming; and quasi-periodic orbits close to the planar Lyapunov family (whose invariant curves have cusps) are difficult to approximate with low-order Fourier expansions. Purely numerical alternatives (such as Ren & Shan 2014) use a trajectory arc as a seed and extend it via parameter optimization, completely skipping the analytical step \cite{renNovelAlgorithmGenerating2014}.
 
 ## Related Concepts
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 - [Synodic Frame](/en/glossary/fundamentals/synodic-frame/)
 
 - [Libration Point](/en/glossary/fundamentals/libration-point/)
 
-- [Differential Correction](/en/glossary/dynamics/differential-correction/)
+- [Differential Correction](/en/glossary/dynamics/numerical-methods/differential-correction/)
 
-- [Continuation](/en/glossary/dynamics/continuation/)
+- [Continuation](/en/glossary/dynamics/numerical-methods/continuation/)
 
-- [Center Manifold](/en/glossary/dynamics/center-manifold/)
+- [Center Manifold](/en/glossary/dynamics/libration-point-orbits/center-manifold/)
 
 - [Small Denominator](/en/glossary/fundamentals/small-denominator/)
 
-- [GMOS Algorithm](/en/glossary/dynamics/gmos-algorithm/)
+- [GMOS Algorithm](/en/glossary/dynamics/foundations/gmos-algorithm/)
 
-- [Multiple Poincaré Sections](/en/glossary/dynamics/multiple-poincare-sections/)
+- [Multiple Poincaré Sections](/en/glossary/dynamics/libration-point-orbits/multiple-poincare-sections/)
 
 ## References
 

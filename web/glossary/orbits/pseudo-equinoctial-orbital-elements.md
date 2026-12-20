@@ -38,4 +38,4 @@ permalink: /glossary/orbits/pseudo-equinoctial-orbital-elements/
 - 最大偏离距离（Maximum Excursion Distance）
 - [短路径转移轨道（Short-Path Transfer Orbit）](/glossary/orbits/short-path-transfer-orbit/)
 - 圆锥曲线轨道（Conic Orbit）
-- [平均相对轨道要素（Mean Relative Orbital Elements）](/glossary/dynamics/mean-relative-orbital-elements/)
+- [平均相对轨道要素（Mean Relative Orbital Elements）](/glossary/dynamics/relative-guidance-control/mean-relative-orbital-elements/)

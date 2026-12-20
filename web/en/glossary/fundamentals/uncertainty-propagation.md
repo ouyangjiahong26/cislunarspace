@@ -32,8 +32,8 @@ This theory is a core foundation for cislunar space situational awareness, rende
 
 - [Unscented Kalman Filter (UKF)](/en/glossary/fundamentals/ukf/)
 - [Unscented Transform](/en/glossary/navigation/ut/)
-- [State Transition Matrix](/en/glossary/dynamics/state-jacobian-matrix/)
-- [Station-Keeping](/en/glossary/dynamics/station-keeping/)
+- [State Transition Matrix](/en/glossary/dynamics/libration-point-orbits/state-jacobian-matrix/)
+- [Station-Keeping](/en/glossary/dynamics/relative-guidance-control/station-keeping/)
 
 ## References
 

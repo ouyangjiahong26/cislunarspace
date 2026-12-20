@@ -35,15 +35,15 @@ related:
     relation: related
   - ref: orbits/hoi
     relation: related
-  - ref: dynamics/station-keeping
+  - ref: dynamics/relative-guidance-control/station-keeping
     relation: related
-  - ref: dynamics/differential-correction
+  - ref: dynamics/numerical-methods/differential-correction
     relation: related
   - ref: navigation/predictor-corrector-guidance
     relation: related
   - ref: orbits/capstone
     relation: related
-  - ref: dynamics/station-keeping-point
+  - ref: dynamics/relative-guidance-control/station-keeping-point
     relation: related
   - ref: orbits/indirect-transfer
     relation: related
@@ -113,7 +113,7 @@ $$
 \Delta\mathbf{v}_k=-\mathbf{B}^{+}\delta\mathbf{r}_f
 $$
 
-$\mathbf{B}$ 取终端位置对修正速度增量的敏感度矩阵，维数为 $3\times3$，伪逆在矩阵奇异时给出最小范数解。这是[微分修正与打靶法](/glossary/dynamics/differential-correction/)的标准用法 \cite{valladoFundamentalsAstrodynamicsApplications2022}。Yin 等用高阶状态转移张量给出地月转移 TCM 的半解析公式，把线性化从一阶扩展到高阶，再用蒙特卡洛检验 \cite{yinMidcourseCorrectionEarthmoon2023}。误差较大或修正间隔较长时线性化会失准，实际任务要用数值打靶或序列优化复核。
+$\mathbf{B}$ 取终端位置对修正速度增量的敏感度矩阵，维数为 $3\times3$，伪逆在矩阵奇异时给出最小范数解。这是[微分修正与打靶法](/glossary/dynamics/numerical-methods/differential-correction/)的标准用法 \cite{valladoFundamentalsAstrodynamicsApplications2022}。Yin 等用高阶状态转移张量给出地月转移 TCM 的半解析公式，把线性化从一阶扩展到高阶，再用蒙特卡洛检验 \cite{yinMidcourseCorrectionEarthmoon2023}。误差较大或修正间隔较长时线性化会失准，实际任务要用数值打靶或序列优化复核。
 
 修正时刻本身是设计变量。修正太早会把导航误差打进速度增量，修正太晚则要用更大的速度增量追回漂移，Geller 等因此把 TCM 位置与光学导航观测时刻放在一起优化 \cite{gellerRobustCislunarTrajectory}。
 
@@ -123,7 +123,7 @@ $\mathbf{B}$ 取终端位置对修正速度增量的敏感度矩阵，维数为 
 
 NRHO 入轨是确定性的主机动，把航天器从转移轨道送入目标轨道。以 HTV-X 补给任务的转移方案对比为例，间接转移的 NRHO 入轨约 240 m/s，近月点交会法约 55 m/s \cite{kikuchiComparisonTransferTrajectory2024}。TCM 瞄准这个机动的初始状态，不代替它执行入轨。CAPSTONE 的 TCM-4 到 TCM-6 都标为瞄准 NRHO 入轨，入轨本身仍由 120 m/s 的 NRHO 入轨机动执行 \cite{agasidCapstoneMissionOverview2023}。
 
-[轨道维持](/glossary/dynamics/station-keeping/)在入轨之后才开始，按周期反复施加，抵消不稳定轨道上的漂移。CAPSTONE 的 18 个月维持预算为 40 m/s \cite{agasidCapstoneMissionOverview2023}。TCM 发生在转移段，目标是一次性到达。轨道维持发生在任务运行段，目标是长期保持在标称轨道附近。把 TCM 与轨道维持混为一谈，会掩盖转移段的误差修正成本。
+[轨道维持](/glossary/dynamics/relative-guidance-control/station-keeping/)在入轨之后才开始，按周期反复施加，抵消不稳定轨道上的漂移。CAPSTONE 的 18 个月维持预算为 40 m/s \cite{agasidCapstoneMissionOverview2023}。TCM 发生在转移段，目标是一次性到达。轨道维持发生在任务运行段，目标是长期保持在标称轨道附近。把 TCM 与轨道维持混为一谈，会掩盖转移段的误差修正成本。
 
 Huang 等在 DRO 轨道维持里把保持点上的修正机动称为轨迹修正机动，因为它的作用同样是抵消轨迹偏差 \cite{huangRobustIntelligentGuidance2026}。判断一个机动属于哪一类，看任务阶段与目标，不看名称。转移段、瞄准入轨或交会接口的是 TCM，入轨后、按周期维持标称轨道的是轨道维持机动。
 
@@ -150,11 +150,11 @@ Nakamura 等针对 HTV-X 向 Gateway 的物流补给，设计地球到 NRHO 的�
 - [月转移入射（Trans-Lunar Injection, TLI）](/glossary/orbits/trans-lunar-injection/)
 - [近直线晕轨道（Near-Rectilinear Halo Orbit, NRHO）](/glossary/orbits/nrho/)
 - [Halo轨道插入（Halo Orbit Insertion, HOI）](/glossary/orbits/hoi/)
-- [轨道维持（Station-Keeping / Orbit Maintenance）](/glossary/dynamics/station-keeping/)
-- [微分修正与打靶法](/glossary/dynamics/differential-correction/)
+- [轨道维持（Station-Keeping / Orbit Maintenance）](/glossary/dynamics/relative-guidance-control/station-keeping/)
+- [微分修正与打靶法](/glossary/dynamics/numerical-methods/differential-correction/)
 - [预测-校正制导（Predictor-Corrector Guidance）](/glossary/navigation/predictor-corrector-guidance/)
 - [CAPSTONE 任务（CAPSTONE Mission）](/glossary/orbits/capstone/)
-- [轨道保持点（Station-Keeping Point）](/glossary/dynamics/station-keeping-point/)
+- [轨道保持点（Station-Keeping Point）](/glossary/dynamics/relative-guidance-control/station-keeping-point/)
 - [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)
 - [地月转移轨道（Earth-Moon Transfer Orbit）](/glossary/orbits/earth-moon-transfer-orbit/)
 - [推力中断事件（Missed Thrust Event, MTE）](/glossary/orbits/missed-thrust-event/)：事件后用剩余推进能力补足偏差的故障恢复情形

@@ -70,11 +70,11 @@ For assumptions involving polynomially varying amplitude and phase: in low-thrus
 
 - [Low-Energy Transfer](/en/glossary/orbits/low-energy-transfer/)
 
-- [Invariant Manifold](/en/glossary/dynamics/invariant-manifold/)
+- [Invariant Manifold](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [Newton-Raphson Method](/en/glossary/dynamics/newton-raphson-method/)
+- [Newton-Raphson Method](/en/glossary/dynamics/numerical-methods/newton-raphson-method/)
 
 ## References
 

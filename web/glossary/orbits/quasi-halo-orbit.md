@@ -33,11 +33,11 @@ related:
     relation: related
   - ref: orbits/qpo
     relation: related
-  - ref: dynamics/multiple-poincare-sections
+  - ref: dynamics/libration-point-orbits/multiple-poincare-sections
     relation: related
   - ref: orbits/dynamical-substitute
     relation: related
-  - ref: dynamics/expansion-maps
+  - ref: dynamics/foundations/expansion-maps
     relation: related
 ---
 
@@ -61,6 +61,6 @@ related:
 - [晕轨道](/glossary/orbits/halo-orbit/)
 - [Lissajous 轨道](/glossary/orbits/lissajous-orbit/)
 - [准周期轨道](/glossary/orbits/qpo/)
-- [展开映射（Expansion Maps）](/glossary/dynamics/expansion-maps/)
-- [多重庞加莱截面（Multiple Poincaré Sections）](/glossary/dynamics/multiple-poincare-sections/)
+- [展开映射（Expansion Maps）](/glossary/dynamics/foundations/expansion-maps/)
+- [多重庞加莱截面（Multiple Poincaré Sections）](/glossary/dynamics/libration-point-orbits/multiple-poincare-sections/)
 - [动力学替代轨道（Dynamical Substitute）](/glossary/orbits/dynamical-substitute/)

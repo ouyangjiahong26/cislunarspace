@@ -39,7 +39,7 @@ It is used to analyze the stability and transfer characteristics of periodic orb
 
 ## Related Concepts
 
-- [Manifold Propagation](/en/glossary/dynamics/invariant-manifold/)
+- [Manifold Propagation](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 - [Low Lunar Orbit (LLO)](/en/glossary/orbits/llo/)
 - Complex Periodic Orbit
 - Orbital Transfer Stage

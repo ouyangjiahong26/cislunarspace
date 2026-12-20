@@ -35,6 +35,6 @@ It provides target surveillance and orbit cataloging capabilities for space situ
 
 ## Related Concepts
 
-- [Manifold Propagation](/en/glossary/dynamics/invariant-manifold/)
+- [Manifold Propagation](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 - [Halo Orbit Insertion (HOI)](/en/glossary/orbits/hoi/)
 - Collision Warning

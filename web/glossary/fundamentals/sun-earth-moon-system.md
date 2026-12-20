@@ -37,5 +37,5 @@ permalink: /glossary/fundamentals/sun-earth-moon-system/
 ## 相关概念
 
 - [雅可比矩阵（Jacobian Matrix）](/glossary/fundamentals/jacobian-matrix/)
-- [伪势函数（Pseudo-Potential Function）](/glossary/dynamics/jacobi-integral/)
+- [伪势函数（Pseudo-Potential Function）](/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 - 处理器在回路测试（Processor-in-the-Loop）

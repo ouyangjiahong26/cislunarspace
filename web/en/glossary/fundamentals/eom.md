@@ -74,11 +74,11 @@ An autonomous system has time-translation invariance: a trajectory launched at $
 
 ## Related Concepts
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 - [Synodic Frame](/en/glossary/fundamentals/synodic-frame/)
 
-- [Jacobi Constant](/en/glossary/dynamics/jacobi-integral/)
+- [Jacobi Constant](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 
 - [Nondimensionalization](/en/glossary/fundamentals/nondimensionalization/)
 

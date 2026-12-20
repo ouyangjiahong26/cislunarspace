@@ -40,5 +40,5 @@ The orthogonal plane-crossing condition is a core concept in cislunar orbit desi
 - True Anomaly
 - Vertical Orbit at Triangular Libration Point
 - [9:2 Resonant NRHO](/en/glossary/orbits/nrho/)
-- [Mirror Configuration](/en/glossary/dynamics/mirror-configuration/)
+- [Mirror Configuration](/en/glossary/dynamics/foundations/mirror-configuration/)
 - [Multi-Revolution Transfer](/en/glossary/orbits/multi-revolution-transfer/)

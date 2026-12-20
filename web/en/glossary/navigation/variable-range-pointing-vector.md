@@ -4,7 +4,7 @@ description: An observation modeling approach in angles-only tracking that const
 keywords: Variable Range Pointing Vector, VRPV, variable range pointing vector, pointing vector, pseudo-measurement, pseudomeasurement, pseudo-measurement, angles-only tracking, angles-only orbit determination, cislunar space, non-cooperative maneuvering target, observation gap, strong tracking filter, fading factor, radial noise
 author: 天疆说
 date: 2026-12-19
-lastUpdated: 2026-12-19
+lastUpdated: 2026-12-20
 wechatShare:
   title: Variable Range Pointing Vector (VRPV)
   desc: An angles-only tracking modeling approach that constructs a three-dimensional pseudo-measurement from predicted range and line-of-sight direction and injects artificial radial noise.
@@ -33,6 +33,8 @@ related:
   - ref: navigation/very-short-arc
     relation: related
   - ref: navigation/oc-residual
+    relation: related
+  - ref: navigation/strong-tracking-filter
     relation: related
 ---
 
@@ -91,3 +93,4 @@ The VRPV residual is the vector used in the filter update. It belongs to the sam
 - [Extended Kalman Filter (EKF)](/en/glossary/navigation/ekf/)
 - [Very Short Arc (VSA)](/en/glossary/navigation/very-short-arc/)
 - [OC Residual](/en/glossary/navigation/oc-residual/)
+- [Strong Tracking Filter](/en/glossary/navigation/strong-tracking-filter/)

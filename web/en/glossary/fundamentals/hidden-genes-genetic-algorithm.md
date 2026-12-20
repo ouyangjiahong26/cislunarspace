@@ -34,7 +34,7 @@ Algorithms are the core of navigation, control, and orbit computation; efficient
 
 ## Related Concepts
 
-- [Multiple Shooting Method](/en/glossary/dynamics/differential-correction/)
+- [Multiple Shooting Method](/en/glossary/dynamics/numerical-methods/differential-correction/)
 - [Continuous Low Thrust](/en/glossary/fundamentals/ep/)
 - [Variable-Size Design Space (VSDS)](/en/glossary/fundamentals/variable-size-design-space/)
 - Two-Way Link

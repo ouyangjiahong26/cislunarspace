@@ -37,7 +37,7 @@ The coast arc provides a basic framework for spacecraft orbital mechanics resear
 
 ## Related Concepts
 
-- [Bang-off-Bang Thrust Profile](/en/glossary/dynamics/bang-bang-control/)
+- [Bang-off-Bang Thrust Profile](/en/glossary/dynamics/optimal-control/bang-bang-control/)
 - Vernal Equinox
-- [L2-L1 Homotopy](/en/glossary/dynamics/continuation/)
-- [Forced Coast](/en/glossary/dynamics/forced-coast/)
+- [L2-L1 Homotopy](/en/glossary/dynamics/numerical-methods/continuation/)
+- [Forced Coast](/en/glossary/dynamics/perturbation-models/forced-coast/)

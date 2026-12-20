@@ -37,5 +37,5 @@ permalink: /glossary/fundamentals/gauss-legendre-collocation-method/
 - 轨道周期
 - [量纲归一化](/glossary/fundamentals/nondimensionalization/)
 - 惯性坐标系
-- [哈密顿量](/glossary/dynamics/hamiltonian/)
-- [配点法（Collocation）](/glossary/dynamics/collocation/)
+- [哈密顿量](/glossary/dynamics/foundations/hamiltonian/)
+- [配点法（Collocation）](/glossary/dynamics/optimal-control/collocation/)

@@ -24,7 +24,7 @@ Reference frames and coordinates, orbital geometry, mathematical tools, and opti
 - [Cislunar Space](/en/glossary/fundamentals/cislunar-space/)
 - [Coast Arc](/en/glossary/fundamentals/coast-arc/)
 - [Collinear Lagrange Point](/en/glossary/fundamentals/collinear-lagrange-point/)
-- [Conjugate Points, Extremal Curves, and Second-Order Optimality Conditions](/en/glossary/fundamentals/conjugate-point/)
+- [Conjugate Points, Extremal Curves, and Optimality Conditions](/en/glossary/fundamentals/conjugate-point/)
 - [Control Regularization](/en/glossary/fundamentals/control-regularization/)
 - [Declination Deviation](/en/glossary/fundamentals/declination-deviation/)
 - [Delta-v](/en/glossary/fundamentals/delta-v/)

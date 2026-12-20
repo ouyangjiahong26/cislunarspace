@@ -27,7 +27,7 @@ related:
     relation: related
   - ref: navigation/rendezvous-interoperability-standard
     relation: related
-  - ref: dynamics/plume-impingement
+  - ref: dynamics/perturbation-models/plume-impingement
     relation: related
   - ref: navigation/proximity-operations
     relation: related
@@ -59,7 +59,7 @@ It is used to analyze the stability and transfer characteristics of periodic orb
 - [Halo Orbit Insertion, HOI](/en/glossary/orbits/hoi/)
 - [Passive Safety](/en/glossary/navigation/passive-safety/)
 - [Rendezvous Interoperability Standard, IRSIS](/en/glossary/navigation/rendezvous-interoperability-standard/)
-- [Plume Impingement](/en/glossary/dynamics/plume-impingement/)
+- [Plume Impingement](/en/glossary/dynamics/perturbation-models/plume-impingement/)
 - [Proximity Operations](/en/glossary/navigation/proximity-operations/)
 - [Sun-Referenced LVLH Frame](/en/glossary/navigation/sun-referenced-lvlh/)
 - [Keep-Out Sphere, KOS](/en/glossary/navigation/keep-out-sphere/)

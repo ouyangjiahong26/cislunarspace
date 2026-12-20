@@ -42,4 +42,4 @@ related:
 - [平面月球轨道（Planar Lunar Orbit）](/glossary/orbits/moon-centered-orbit/)
 - [单次打靶微分修正器（Single-shooting Differential Corrector）](/glossary/orbits/ssdc/)
 - [多圈转移（Multi-Revolution Transfer）](/glossary/orbits/multi-revolution-transfer/)
-- [强制滑行（Forced Coast）](/glossary/dynamics/forced-coast/)
+- [强制滑行（Forced Coast）](/glossary/dynamics/perturbation-models/forced-coast/)

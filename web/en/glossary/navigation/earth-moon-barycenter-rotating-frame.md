@@ -32,8 +32,8 @@ This frame is the standard reference framework for all cislunar orbit dynamics a
 
 - [Synodic Frame](/en/glossary/fundamentals/synodic-frame/)
 - [Barycentric Rotating Frame](/en/glossary/navigation/barycentric-rotating-frame/)
-- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/)
-- [Jacobi Integral](/en/glossary/dynamics/jacobi-integral/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
+- [Jacobi Integral](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 
 ## References
 

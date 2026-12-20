@@ -137,7 +137,7 @@ $$
 
 - 直接法：将状态和控制变量在时间网格上离散化，直接转化为大规模稀疏 NLP 问题，利用成熟 NLP 求解器（如 SNOPT、IPOPT）求解。收敛性好但最优性难以严格保证\cite{bettsVeryLowthrustTrajectory2000}。
 
-对于燃耗最优问题，最优推力幅值呈 Bang-bang 形式（见本词典 [Bang-bang 控制](/glossary/dynamics/bang-bang-control/) 词条）。
+对于燃耗最优问题，最优推力幅值呈 Bang-bang 形式（见本词典 [Bang-bang 控制](/glossary/dynamics/optimal-control/bang-bang-control/) 词条）。
 
 ## 低推力对 CR3BP 动力学结构的影响
 
@@ -151,21 +151,21 @@ $$
 
 ## 相关概念
 
-- [Bang-bang 控制](/glossary/dynamics/bang-bang-control/)：推力幅值最优开关律，电推进燃耗最优问题的必然结果
+- [Bang-bang 控制](/glossary/dynamics/optimal-control/bang-bang-control/)：推力幅值最优开关律，电推进燃耗最优问题的必然结果
 
-- [推力方向与控制（Tangential Thrust）](/glossary/dynamics/tangential-thrust-control/)：推力方向的简化策略与轨道保持
+- [推力方向与控制（Tangential Thrust）](/glossary/dynamics/relative-guidance-control/tangential-thrust-control/)：推力方向的简化策略与轨道保持
 
-- [脉冲机动（Two-Impulse Rendezvous）](/glossary/dynamics/two-impulse-rendezvous/)：化学推进脉冲模型的机动方法
+- [脉冲机动（Two-Impulse Rendezvous）](/glossary/dynamics/relative-guidance-control/two-impulse-rendezvous/)：化学推进脉冲模型的机动方法
 
-- [庞特里亚金极小值原理](/glossary/dynamics/pontryagins-maximum-principle/)
+- [庞特里亚金极小值原理](/glossary/dynamics/optimal-control/pontryagins-maximum-principle/)
 
-- [协态变量](/glossary/dynamics/co-state-variables/)
+- [协态变量](/glossary/dynamics/optimal-control/co-state-variables/)
 
-- [先驱向量](/glossary/dynamics/primer-vector/)：Lawden 引入的优化理论工具
+- [先驱向量](/glossary/dynamics/foundations/primer-vector/)：Lawden 引入的优化理论工具
 
-- [CR3BP（圆形限制性三体问题）](/glossary/dynamics/cr3bp/)
+- [CR3BP（圆形限制性三体问题）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [零速度面](/glossary/dynamics/zero-velocity-surface/)
+- [零速度面](/glossary/dynamics/libration-point-orbits/zero-velocity-surface/)
 
 - [齐奥尔科夫斯基火箭方程（Tsiolkovsky Rocket Equation）](/glossary/fundamentals/tsiolkovsky-rocket-equation/)：比冲与速度增量、推进剂质量比的换算基础
 

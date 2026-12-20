@@ -38,4 +38,4 @@ permalink: /glossary/fundamentals/jacobi-field/
 
 - [时变系统（Time-Varying System）](/glossary/fundamentals/eom/)
 - 利普希茨条件（Lipschitz Condition）
-- [变时间瞄准（Variable-Time Targeting）](/glossary/dynamics/differential-correction/)
+- [变时间瞄准（Variable-Time Targeting）](/glossary/dynamics/numerical-methods/differential-correction/)

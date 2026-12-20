@@ -35,7 +35,7 @@ related:
     relation: related
   - ref: orbits/approach-phase
     relation: related
-  - ref: dynamics/scp
+  - ref: dynamics/optimal-control/scp
     relation: related
   - ref: navigation/rendezvous-interoperability-standard
     relation: related
@@ -85,7 +85,7 @@ Relative motion in cislunar space is dominated by three-body dynamics; periodic 
 - [NRHO Rendezvous and Docking](/en/glossary/navigation/nrho-rendezvous-and-docking/)
 - [Close-Range Rendezvous](/en/glossary/navigation/close-range-rendezvous/)
 - [Approach Phase](/en/glossary/orbits/approach-phase/)
-- [Successive Convex Programming](/en/glossary/dynamics/scp/)
+- [Successive Convex Programming](/en/glossary/dynamics/optimal-control/scp/)
 - [Rendezvous Interoperability Standard (IRSIS)](/en/glossary/navigation/rendezvous-interoperability-standard/)
 - [Collision Avoidance Maneuver (CAM)](/en/glossary/navigation/collision-avoidance-maneuver/)
 - [Proximity Operations](/en/glossary/navigation/proximity-operations/)

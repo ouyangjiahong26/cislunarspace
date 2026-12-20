@@ -37,4 +37,4 @@ During the orbit design phase, this orbit type can be used to build a candidate 
 - [Geocentric Celestial Reference Frame](/en/glossary/fundamentals/inertial-reference-frames/)
 - Lunar Free-Return Orbit (LFO)
 - Critical Orbit
-- [Inner Frequencies](/en/glossary/dynamics/inner-frequencies/)
+- [Inner Frequencies](/en/glossary/dynamics/foundations/inner-frequencies/)

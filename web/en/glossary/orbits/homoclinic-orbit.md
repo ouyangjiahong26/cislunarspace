@@ -26,7 +26,7 @@ aliases:
   - 同宿连接
   - Homoclinic Connection
 related:
-  - ref: dynamics/heteroclinic-orbit-transfer
+  - ref: dynamics/libration-point-orbits/heteroclinic-orbit-transfer
     relation: related
   - ref: orbits/distant-retrograde-orbit-dro
     relation: related
@@ -38,7 +38,7 @@ related:
 
 ## Definition
 
-A homoclinic orbit is a connecting orbit that departs from a given periodic orbit, loops around, and returns to the same periodic orbit. In dynamical-systems language, it is formed by joining an asymptotically departing segment on the unstable manifold of that periodic orbit with an asymptotically returning segment on the stable manifold; the intersection of the two manifolds in phase space produces a homoclinic connection \cite{mcgeheeSorrceHomoclinicOrbits1969,gideaGeometryHomoclinicConnections2007}. In contrast, an orbit connecting two different periodic orbits is called a heteroclinic orbit; see [Heteroclinic Orbit Transfer](/en/glossary/dynamics/heteroclinic-orbit-transfer/).
+A homoclinic orbit is a connecting orbit that departs from a given periodic orbit, loops around, and returns to the same periodic orbit. In dynamical-systems language, it is formed by joining an asymptotically departing segment on the unstable manifold of that periodic orbit with an asymptotically returning segment on the stable manifold; the intersection of the two manifolds in phase space produces a homoclinic connection \cite{mcgeheeSorrceHomoclinicOrbits1969,gideaGeometryHomoclinicConnections2007}. In contrast, an orbit connecting two different periodic orbits is called a heteroclinic orbit; see [Heteroclinic Orbit Transfer](/en/glossary/dynamics/libration-point-orbits/heteroclinic-orbit-transfer/).
 
 ## Lineage and Research Context
 
@@ -50,6 +50,6 @@ In cislunar orbit design, homoclinic connections are used to construct capture a
 
 ## Related Concepts
 
-- [Heteroclinic Orbit Transfer](/en/glossary/dynamics/heteroclinic-orbit-transfer/)
+- [Heteroclinic Orbit Transfer](/en/glossary/dynamics/libration-point-orbits/heteroclinic-orbit-transfer/)
 - [Distant Retrograde Orbit (DRO)](/en/glossary/orbits/distant-retrograde-orbit-dro/)
 - [Lyapunov Orbit](/en/glossary/orbits/lyapunov-orbit/)

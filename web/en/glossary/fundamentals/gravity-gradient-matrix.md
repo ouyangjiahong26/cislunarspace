@@ -21,7 +21,7 @@ twitter:
   image: /logo.png
 permalink: /en/glossary/fundamentals/gravity-gradient-matrix/
 related:
-  - ref: dynamics/coupled-attitude-orbit-dynamics
+  - ref: dynamics/relative-guidance-control/coupled-attitude-orbit-dynamics
     relation: related
 ---
 
@@ -91,11 +91,11 @@ This invariance is often used as a self-check for the correctness of numerical d
 
 - [State Transition Matrix](/en/glossary/fundamentals/stm/)
 
-- [Primer Vector](/en/glossary/dynamics/primer-vector/)
+- [Primer Vector](/en/glossary/dynamics/foundations/primer-vector/)
 
-- [J2 Perturbation](/en/glossary/dynamics/non-spherical-gravity-perturbation/)
+- [J2 Perturbation](/en/glossary/dynamics/perturbation-models/non-spherical-gravity-perturbation/)
 
-- [Coupled Attitude-Orbit Dynamics](/en/glossary/dynamics/coupled-attitude-orbit-dynamics/)
+- [Coupled Attitude-Orbit Dynamics](/en/glossary/dynamics/relative-guidance-control/coupled-attitude-orbit-dynamics/)
 
 ## References
 

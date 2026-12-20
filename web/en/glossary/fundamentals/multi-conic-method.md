@@ -35,6 +35,6 @@ This orbit design method can be used in cislunar missions for transfer orbit des
 ## Related Concepts
 
 - Moon-Centered Rotating Frame
-- [Effective Pseudo-Potential](/en/glossary/dynamics/jacobi-integral/)
+- [Effective Pseudo-Potential](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 - Specific Impulse
 - Two-Body Energy with Respect to the Moon

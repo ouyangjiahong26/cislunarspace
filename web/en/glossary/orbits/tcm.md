@@ -35,15 +35,15 @@ related:
     relation: related
   - ref: orbits/hoi
     relation: related
-  - ref: dynamics/station-keeping
+  - ref: dynamics/relative-guidance-control/station-keeping
     relation: related
-  - ref: dynamics/differential-correction
+  - ref: dynamics/numerical-methods/differential-correction
     relation: related
   - ref: navigation/predictor-corrector-guidance
     relation: related
   - ref: orbits/capstone
     relation: related
-  - ref: dynamics/station-keeping-point
+  - ref: dynamics/relative-guidance-control/station-keeping-point
     relation: related
   - ref: orbits/indirect-transfer
     relation: related
@@ -113,7 +113,7 @@ $$
 \Delta\mathbf{v}_k=-\mathbf{B}^{+}\delta\mathbf{r}_f
 $$
 
-$\mathbf{B}$ is the sensitivity matrix of terminal position to correction velocity increment, with dimensions $3\times3$; the pseudoinverse gives a minimum-norm solution when the matrix is singular. This is the standard use of [differential correction and shooting methods](/en/glossary/dynamics/differential-correction/) \cite{valladoFundamentalsAstrodynamicsApplications2022}. Yin et al. use higher-order state transition tensors to give a semi-analytical formula for Earth-Moon transfer TCMs, extending linearization from first order to higher order, and then verify it with Monte Carlo \cite{yinMidcourseCorrectionEarthmoon2023}. When errors are large or correction intervals are long, linearization loses accuracy, and actual missions must verify with numerical shooting or sequence optimization.
+$\mathbf{B}$ is the sensitivity matrix of terminal position to correction velocity increment, with dimensions $3\times3$; the pseudoinverse gives a minimum-norm solution when the matrix is singular. This is the standard use of [differential correction and shooting methods](/en/glossary/dynamics/numerical-methods/differential-correction/) \cite{valladoFundamentalsAstrodynamicsApplications2022}. Yin et al. use higher-order state transition tensors to give a semi-analytical formula for Earth-Moon transfer TCMs, extending linearization from first order to higher order, and then verify it with Monte Carlo \cite{yinMidcourseCorrectionEarthmoon2023}. When errors are large or correction intervals are long, linearization loses accuracy, and actual missions must verify with numerical shooting or sequence optimization.
 
 The correction epoch itself is a design variable. Correcting too early bakes navigation error into the velocity increment, while correcting too late requires a larger velocity increment to recover the drift; Geller et al. therefore optimize TCM locations together with optical navigation observation epochs \cite{gellerRobustCislunarTrajectory}.
 
@@ -123,7 +123,7 @@ All three are expressed as velocity increments, but they serve different purpose
 
 NRHO insertion is a deterministic main maneuver that brings the spacecraft from the transfer trajectory into the target orbit. In a comparison of transfer schemes for the HTV-X resupply mission, indirect-transfer NRHO insertion is about 240 m/s and the perilune rendezvous method about 55 m/s \cite{kikuchiComparisonTransferTrajectory2024}. TCMs target the initial state of this maneuver; they do not replace it in performing insertion. CAPSTONE's TCM-4 through TCM-6 are all labeled as targeting NRHO insertion, while insertion itself is still performed by the 120 m/s NRHO insertion maneuver \cite{agasidCapstoneMissionOverview2023}.
 
-[Stationkeeping](/en/glossary/dynamics/station-keeping/) begins only after insertion and is applied repeatedly at periodic intervals to counter drift on unstable orbits. CAPSTONE's 18-month maintenance budget was 40 m/s \cite{agasidCapstoneMissionOverview2023}. A TCM occurs during the transfer phase and aims at a one-time arrival. Stationkeeping occurs during the mission operations phase and aims at long-term maintenance near the nominal orbit. Confusing TCMs with stationkeeping obscures the error-correction cost of the transfer phase.
+[Stationkeeping](/en/glossary/dynamics/relative-guidance-control/station-keeping/) begins only after insertion and is applied repeatedly at periodic intervals to counter drift on unstable orbits. CAPSTONE's 18-month maintenance budget was 40 m/s \cite{agasidCapstoneMissionOverview2023}. A TCM occurs during the transfer phase and aims at a one-time arrival. Stationkeeping occurs during the mission operations phase and aims at long-term maintenance near the nominal orbit. Confusing TCMs with stationkeeping obscures the error-correction cost of the transfer phase.
 
 In DRO stationkeeping, Huang et al. call the correction maneuver at a maintenance point a trajectory correction maneuver because its role is likewise to cancel trajectory deviations \cite{huangRobustIntelligentGuidance2026}. Judging which class a maneuver belongs to depends on the mission phase and objective, not the name. During transfer, targeting insertion or a rendezvous interface means a TCM; after insertion, periodic maintenance of the nominal orbit means a stationkeeping maneuver.
 
@@ -150,11 +150,11 @@ For HTV-X logistics resupply to Gateway, Nakamura et al. designed the Earth-to-N
 - [Trans-Lunar Injection (TLI)](/en/glossary/orbits/trans-lunar-injection/)
 - [Near-Rectilinear Halo Orbit (NRHO)](/en/glossary/orbits/nrho/)
 - [Halo Orbit Insertion (HOI)](/en/glossary/orbits/hoi/)
-- [Station-Keeping / Orbit Maintenance](/en/glossary/dynamics/station-keeping/)
-- [Differential Correction and Shooting Methods](/en/glossary/dynamics/differential-correction/)
+- [Station-Keeping / Orbit Maintenance](/en/glossary/dynamics/relative-guidance-control/station-keeping/)
+- [Differential Correction and Shooting Methods](/en/glossary/dynamics/numerical-methods/differential-correction/)
 - [Predictor-Corrector Guidance](/en/glossary/navigation/predictor-corrector-guidance/)
 - [CAPSTONE Mission](/en/glossary/orbits/capstone/)
-- [Station-Keeping Point](/en/glossary/dynamics/station-keeping-point/)
+- [Station-Keeping Point](/en/glossary/dynamics/relative-guidance-control/station-keeping-point/)
 - [Ballistic Lunar Transfer](/en/glossary/orbits/ballistic-lunar-transfer/)
 - [Earth-Moon Transfer Orbit](/en/glossary/orbits/earth-moon-transfer-orbit/)
 - [Missed Thrust Event (MTE)](/en/glossary/orbits/missed-thrust-event/): a fault-recovery case in which remaining propulsion capability corrects the deviation after the event

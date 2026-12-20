@@ -21,7 +21,7 @@ twitter:
   image: /logo.png
 permalink: /en/glossary/orbits/earth-escape-spiral/
 related:
-  - ref: dynamics/ballistic-escape
+  - ref: dynamics/foundations/ballistic-escape
     relation: related
   - ref: orbits/multi-revolution-transfer
     relation: related
@@ -42,4 +42,4 @@ The Earth-escape spiral is a core concept in cislunar orbit design, used during 
 - True Anomaly
 - [Multi-Revolution Transfer](/en/glossary/orbits/multi-revolution-transfer/)
 - [Orthogonal Plane-Crossing Condition](/en/glossary/orbits/orthogonal-plane-crossing-condition/)
-- [Ballistic Escape](/en/glossary/dynamics/ballistic-escape/)
+- [Ballistic Escape](/en/glossary/dynamics/foundations/ballistic-escape/)

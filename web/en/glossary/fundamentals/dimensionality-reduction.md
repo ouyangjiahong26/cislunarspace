@@ -35,6 +35,6 @@ Multi-impulse maneuvers apply delta-v in segments, enabling more flexible cislun
 ## Related Concepts
 
 - Moon-Centered Rotating Frame
-- [Effective Pseudo-Potential](/en/glossary/dynamics/jacobi-integral/)
+- [Effective Pseudo-Potential](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 - Specific Impulse
 - Two-Body Energy with Respect to the Moon

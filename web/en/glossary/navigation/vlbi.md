@@ -39,7 +39,7 @@ related:
     relation: related
   - ref: fundamentals/inertial-reference-frames
     relation: related
-  - ref: dynamics/periodic-orbit-family-at-triangular-libration-point
+  - ref: dynamics/libration-point-orbits/periodic-orbit-family-at-triangular-libration-point
     relation: related
 ---
 
@@ -73,7 +73,7 @@ Deep space station interferometry is a common means of angle measurement for cis
 
 VLBI contributes differently to different orbit segments. Analysis of Chang'e-5 measured data shows that using deep space network measurements alone in the transfer segment yields orbit accuracy better than 1 km, improving to better than 500 m after calibrating VLBI systematic biases, and VLBI data can reduce formal error in the transfer segment by nearly an order of magnitude. The improvement in the lunar orbit segment is less than 10\%, and without systematic bias calibration accuracy can even worsen \cite{KongJingShenKongWangGanSheCeLiangShuJuDuiChangEWuHaoDingGuiNengLiFenXi2022}. Simulations of distant retrograde orbits show a similar trend: with ranging-only 2-day short-arc orbit determination, position and velocity accuracy are on the order of kilometers and better than 3 cm/s, respectively, reaching the order of hundreds of meters and better than 0.4 cm/s after adding VLBI data \cite{huangAnalysisCislunarDRO2024}.
 
-Space-based VLBI places one end of the baseline in lunar orbit, overcoming the Earth-size limit on baselines. The relay satellite of the Chang'e-7 mission is planned to carry a 4.2 m aperture X-band telescope, forming an Earth-space baseline of about 400000 km with ground-based telescopes and using weighted full-spectrum synthesis to improve baseline sensitivity \cite{LiZhiHuiYongYuDiYueKongJianVLBIDeJiaQuanQuanPinPuXinHaoHeChengJiShu2023}. Space-based VLBI requires highly synchronized time and frequency across nodes; inter-satellite link time transfer can achieve stability better than 14.3 ps within 1000 s, supporting the frequency reference for such experiments \cite{liuAccuracyStabilityStudy2025}. Periodic orbits at Earth-Moon L4 and L5 are long-term stable and inexpensive to maintain, and are envisioned as sites for deploying space-based VLBI baseline nodes, see [Periodic Orbit Family at Triangular Libration Points](/en/glossary/dynamics/periodic-orbit-family-at-triangular-libration-point/).
+Space-based VLBI places one end of the baseline in lunar orbit, overcoming the Earth-size limit on baselines. The relay satellite of the Chang'e-7 mission is planned to carry a 4.2 m aperture X-band telescope, forming an Earth-space baseline of about 400000 km with ground-based telescopes and using weighted full-spectrum synthesis to improve baseline sensitivity \cite{LiZhiHuiYongYuDiYueKongJianVLBIDeJiaQuanQuanPinPuXinHaoHeChengJiShu2023}. Space-based VLBI requires highly synchronized time and frequency across nodes; inter-satellite link time transfer can achieve stability better than 14.3 ps within 1000 s, supporting the frequency reference for such experiments \cite{liuAccuracyStabilityStudy2025}. Periodic orbits at Earth-Moon L4 and L5 are long-term stable and inexpensive to maintain, and are envisioned as sites for deploying space-based VLBI baseline nodes, see [Periodic Orbit Family at Triangular Libration Points](/en/glossary/dynamics/libration-point-orbits/periodic-orbit-family-at-triangular-libration-point/).
 
 Another fundamental role of VLBI is realizing the celestial reference frame. The second realization of the International Celestial Reference Frame, ICRF2, is realized by 3414 extragalactic radio sources observed by VLBI, and the Geocentric Celestial Reference Frame (GCRF) is the geocentric copy of ICRF, see [Inertial Reference Frames](/en/glossary/fundamentals/inertial-reference-frames/) \cite{valladoFundamentalsAstrodynamicsApplications2022}.
 
@@ -94,4 +94,4 @@ VLBI differs from ranging and ranging-rate measurement in observable type. Rangi
 - [Lunar Global Navigation Satellite System](/en/glossary/navigation/lgnss/)
 - [Navigation Constellation](/en/glossary/navigation/navigation-constellation/)
 - [Inertial Reference Frames](/en/glossary/fundamentals/inertial-reference-frames/)
-- [Periodic Orbit Family at Triangular Libration Points](/en/glossary/dynamics/periodic-orbit-family-at-triangular-libration-point/)
+- [Periodic Orbit Family at Triangular Libration Points](/en/glossary/dynamics/libration-point-orbits/periodic-orbit-family-at-triangular-libration-point/)

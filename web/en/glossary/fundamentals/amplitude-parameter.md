@@ -46,10 +46,10 @@ In the numerical computation of DRO periodic orbits, the amplitude parameter and
 
 - [Distant Retrograde Orbit (DRO)](/en/glossary/programs/dro/)
 
-- [Differential Correction Method](/en/glossary/dynamics/differential-correction/)
+- [Differential Correction Method](/en/glossary/dynamics/numerical-methods/differential-correction/)
 
 - [Synodic Frame](/en/glossary/fundamentals/synodic-frame/)
 
-- [Poincaré Section](/en/glossary/dynamics/poincare-section/)
+- [Poincaré Section](/en/glossary/dynamics/libration-point-orbits/poincare-section/)
 
-- [Invariant Manifold](/en/glossary/dynamics/invariant-manifold/)
+- [Invariant Manifold](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/)

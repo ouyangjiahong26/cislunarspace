@@ -80,5 +80,5 @@ Lyapunov-like orbits: In NRHO-to-DRO exterior transfers, the arc after a lunar f
 - [Lissajous Orbit](/en/glossary/orbits/lissajous-orbit/)
 - [Manifold Connection](/en/glossary/orbits/manifold-connection/)
 - [Weak Stability Boundary Transfer Trajectory](/en/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
-- [Mirror Configuration](/en/glossary/dynamics/mirror-configuration/)
+- [Mirror Configuration](/en/glossary/dynamics/foundations/mirror-configuration/)
 - [Vertical Critical Orbit](/en/glossary/orbits/vertical-critical-orbit/)

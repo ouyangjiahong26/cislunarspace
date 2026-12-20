@@ -86,15 +86,15 @@ where $\dot{c}_1$ is the secular coefficient, and the following terms are the lo
 
 - [Hodograph](/en/glossary/fundamentals/hodograph/)
 
-- [Gauss Planetary Equations](/en/glossary/dynamics/gauss-planetary-equations/)
+- [Gauss Planetary Equations](/en/glossary/dynamics/foundations/gauss-planetary-equations/)
 
-- [Orbital Element Drift](/en/glossary/dynamics/orbital-element-drift/)
+- [Orbital Element Drift](/en/glossary/dynamics/foundations/orbital-element-drift/)
 
-- [Poincaré Section](/en/glossary/dynamics/poincare-section/)
+- [Poincaré Section](/en/glossary/dynamics/libration-point-orbits/poincare-section/)
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [Mean Relative Orbital Elements](/en/glossary/dynamics/mean-relative-orbital-elements/)
+- [Mean Relative Orbital Elements](/en/glossary/dynamics/relative-guidance-control/mean-relative-orbital-elements/)
 
 - [State Transition Matrix (STM)](/en/glossary/fundamentals/stm/)
 

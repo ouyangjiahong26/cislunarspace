@@ -28,9 +28,9 @@ aliases:
 related:
   - ref: orbits/eprm
     relation: related
-  - ref: dynamics/nrhoi
+  - ref: dynamics/relative-guidance-control/nrhoi
     relation: related
-  - ref: dynamics/lunar-flyby
+  - ref: dynamics/perturbation-models/lunar-flyby
     relation: broader
   - ref: orbits/nrho
     relation: related
@@ -63,7 +63,7 @@ In typical routes from Earth-Moon transfer to NRHO, PLSB plays different roles.
 
 ## Concept Distinction
 
-PLSB and powered lunar flyby (PLF) both refer to a lunar flyby with an impulse applied near perilune and belong mechanically to the same class of maneuver. Cislunar transfer and NRHO literature mostly uses swing-by and PLSB, emphasizing the use of entering an elliptical lunar orbit after the flyby, whereas this site's [Lunar Flyby and Lunar Gravity Assist](/en/glossary/dynamics/lunar-flyby/) entry describes the general mechanics under PLF.
+PLSB and powered lunar flyby (PLF) both refer to a lunar flyby with an impulse applied near perilune and belong mechanically to the same class of maneuver. Cislunar transfer and NRHO literature mostly uses swing-by and PLSB, emphasizing the use of entering an elliptical lunar orbit after the flyby, whereas this site's [Lunar Flyby and Lunar Gravity Assist](/en/glossary/dynamics/perturbation-models/lunar-flyby/) entry describes the general mechanics under PLF.
 
 The division of labor between PLSB and NRHO insertion (NRHOI) is that PLSB occurs in the lunar swing-by leg and changes the post-flyby geocentric orbit, while NRHOI occurs at the end of the transfer and inserts the spacecraft from the elliptical lunar orbit into NRHO. PRM and EPRM design both as impulses along the velocity direction to reduce the total velocity increment.
 
@@ -71,6 +71,6 @@ The division of labor between PLSB and NRHO insertion (NRHOI) is that PLSB occur
 
 - [Indirect Transfer](/en/glossary/orbits/indirect-transfer/)
 - [Extended Perilune Rendezvous Method](/en/glossary/orbits/eprm/)
-- [NRHO Insertion](/en/glossary/dynamics/nrhoi/)
-- [Lunar Flyby and Lunar Gravity Assist](/en/glossary/dynamics/lunar-flyby/)
+- [NRHO Insertion](/en/glossary/dynamics/relative-guidance-control/nrhoi/)
+- [Lunar Flyby and Lunar Gravity Assist](/en/glossary/dynamics/perturbation-models/lunar-flyby/)
 - [Near Rectilinear Halo Orbit](/en/glossary/orbits/nrho/)

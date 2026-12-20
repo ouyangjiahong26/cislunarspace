@@ -21,13 +21,13 @@ This glossary builds a complete and rigorous terminology system for cislunar spa
 | [Fundamentals](/en/glossary/fundamentals/) | 94 | Reference frames and coordinates, orbital geometry, mathematical tools, and optimization fundamentals. |
 | [Dynamics and Mathematics](/en/glossary/dynamics/) | 399 | Multibody dynamics, libration point orbits, optimal control, numerical integration, and orbit determination methods. |
 | [Mission Orbits](/en/glossary/orbits/) | 167 | Libration point orbit families, cislunar transfers, and mission orbit design. |
-| [Navigation Technology and Systems](/en/glossary/navigation/) | 91 | Navigation, guidance and control, including navigation constellations, measurement architectures, and autonomous navigation. |
+| [Navigation Technology and Systems](/en/glossary/navigation/) | 92 | Navigation, guidance and control, including navigation constellations, measurement architectures, and autonomous navigation. |
 | [Astronomical Observation](/en/glossary/observation/) | 27 | Observation equipment, lunar gravity field models, and space situational observation. |
 | [Communications](/en/glossary/communication/) | 12 | Cislunar relay, inter-satellite links, and communication systems. |
 | [Programs and Missions](/en/glossary/programs/) | 18 | Cislunar exploration programs, missions, and active facilities of various countries. |
 | [Other Technologies](/en/glossary/other/) | 17 | General software tools and concepts not classified in other categories. |
 
-The 8 categories above contain 825 entries in total. Category pages list every entry in that category. Use the dictionary search below or site search for global lookup.
+The 8 categories above contain 826 entries in total. Category pages list direct entries and subcategory entries, and the dictionary search below or site search provides global lookup.
 
 ## Dictionary Search
 

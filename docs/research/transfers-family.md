@@ -52,7 +52,7 @@
 ### 1.6 heteroclinic-orbit-transfer（并入 manifold-connection / heteroclinic-connection）
 
 - **`orbits/heteroclinic-orbit-transfer`**：定义「连接不同周期轨道或不同平动点附近 Lyapunov 轨道的轨道，可实现不同动力学区域之间的低能转移」与 heteroclinic-connection 高度重复，参考文献 Belbruno 2010 与该概念非直接关联（Belbruno 2010 讨论 WSB 与流形的关系，不专门讨论异宿连接）。内容空泛，直接并入。
-- **`dynamics/heteroclinic-orbit-transfer`**：内容更充实（数学定义、同宿/异宿区分、星际高速公路理论）。但有若干问题：(a)「从地球转移到 L2 Halo 的路径……1. 施加初始冲量进入异宿轨道」：异宿连接在理想 CR3BP 中是零 ΔV 的，不应需要「初始冲量」（该描述与词条自述的「极低能量」矛盾，来源是郭建宇 2020 学位论文，不在库）；(b)「星际高速公路」（Martin Lo）作为概念确实存在，但 Lo 2002 的报告（参考文献）不在库，无法核对细节；(c) 表格中「周期轨道：起点平动点、终点平动点（同宿特例）」表述不准确：周期轨道不是同宿轨道的特例，同宿连接是 t→±∞ 都趋近同一条轨道。
+- **`dynamics/libration-point-orbits/heteroclinic-orbit-transfer`**：内容更充实（数学定义、同宿/异宿区分、星际高速公路理论）。但有若干问题：(a)「从地球转移到 L2 Halo 的路径……1. 施加初始冲量进入异宿轨道」：异宿连接在理想 CR3BP 中是零 ΔV 的，不应需要「初始冲量」（该描述与词条自述的「极低能量」矛盾，来源是郭建宇 2020 学位论文，不在库）；(b)「星际高速公路」（Martin Lo）作为概念确实存在，但 Lo 2002 的报告（参考文献）不在库，无法核对细节；(c) 表格中「周期轨道：起点平动点、终点平动点（同宿特例）」表述不准确：周期轨道不是同宿轨道的特例，同宿连接是 t→±∞ 都趋近同一条轨道。
 
 ### 1.7 orbit-chain / orbit-chaining
 

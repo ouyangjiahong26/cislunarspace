@@ -38,4 +38,4 @@ In practical missions, numerical simulation and analytical methods need to be co
 
 - [Time-Varying System](/en/glossary/fundamentals/eom/)
 - Lipschitz Condition
-- [Variable-Time Targeting](/en/glossary/dynamics/differential-correction/)
+- [Variable-Time Targeting](/en/glossary/dynamics/numerical-methods/differential-correction/)

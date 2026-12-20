@@ -37,5 +37,5 @@ In spacecraft dynamics modeling, the gravitational field, perturbation forces, a
 ## Related Concepts
 
 - [Jacobian Matrix](/en/glossary/fundamentals/jacobian-matrix/)
-- [Pseudo-Potential Function](/en/glossary/dynamics/jacobi-integral/)
+- [Pseudo-Potential Function](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 - Processor-in-the-Loop

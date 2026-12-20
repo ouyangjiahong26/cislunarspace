@@ -37,4 +37,4 @@ Resonant orbits are an important concept in cislunar orbit design and are signif
 - Libration Point Orbit
 - State Transition Matrix
 - Six-Degree-of-Freedom
-- [Gauss Pseudospectral Method](/en/glossary/dynamics/pseudospectral-method/)
+- [Gauss Pseudospectral Method](/en/glossary/dynamics/optimal-control/pseudospectral-method/)

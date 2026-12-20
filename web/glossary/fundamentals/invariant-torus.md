@@ -21,13 +21,13 @@ twitter:
   image: /logo.png
 permalink: /glossary/fundamentals/invariant-torus/
 related:
-  - ref: dynamics/modal-decomposition
+  - ref: dynamics/foundations/modal-decomposition
     relation: related
-  - ref: dynamics/gmos-algorithm
+  - ref: dynamics/foundations/gmos-algorithm
     relation: related
-  - ref: dynamics/multiple-poincare-sections
+  - ref: dynamics/libration-point-orbits/multiple-poincare-sections
     relation: related
-  - ref: dynamics/expansion-maps
+  - ref: dynamics/foundations/expansion-maps
     relation: related
   - ref: orbits/dynamical-substitute
     relation: related
@@ -61,27 +61,27 @@ QPT（Quasi-Periodic Invariant Tori）是 CRTBP 中由拟周期非共振轨道�
 
 ## 相关概念
 
-- [中心流形](/glossary/dynamics/center-manifold/)
+- [中心流形](/glossary/dynamics/libration-point-orbits/center-manifold/)
 
-- [模态分解（Modal Decomposition）](/glossary/dynamics/modal-decomposition/)
+- [模态分解（Modal Decomposition）](/glossary/dynamics/foundations/modal-decomposition/)
 
-- [KAM 定理](/glossary/dynamics/kam-theory/)
+- [KAM 定理](/glossary/dynamics/libration-point-orbits/kam-theory/)
 
-- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
+- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 - [Halo 轨道](/glossary/orbits/halo-orbit/)
 
 - [Lyapunov 轨道](/glossary/orbits/lyapunov-orbit/)
 
-- [不变流形（Invariant Manifold）](/glossary/dynamics/invariant-manifold/)
+- [不变流形（Invariant Manifold）](/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 
-- [弱稳定边界（WSB）](/glossary/dynamics/wsb/)
+- [弱稳定边界（WSB）](/glossary/dynamics/libration-point-orbits/wsb/)
 
-- [GMOS 算法（GMOS Algorithm）](/glossary/dynamics/gmos-algorithm/)
-- [展开映射（Expansion Maps）](/glossary/dynamics/expansion-maps/)
+- [GMOS 算法（GMOS Algorithm）](/glossary/dynamics/foundations/gmos-algorithm/)
+- [展开映射（Expansion Maps）](/glossary/dynamics/foundations/expansion-maps/)
 - [拟周期远距离逆行轨道（Quasi-Periodic Distant Retrograde Orbit, QPDRO）](/glossary/orbits/quasi-periodic-dro/)
 
-- [多重庞加莱截面（Multiple Poincaré Sections）](/glossary/dynamics/multiple-poincare-sections/)
+- [多重庞加莱截面（Multiple Poincaré Sections）](/glossary/dynamics/libration-point-orbits/multiple-poincare-sections/)
 
 - [动力学替代轨道（Dynamical Substitute）](/glossary/orbits/dynamical-substitute/)
 

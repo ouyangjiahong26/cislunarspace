@@ -44,7 +44,7 @@ Orbital rendezvous technology is general key technical support for on-orbit tran
 - [Halo Orbit Rendezvous](/en/glossary/navigation/halo-orbit-rendezvous/)
 - [Reference Orbit](/en/glossary/navigation/reference-orbit/)
 - [Approach Phase](/en/glossary/orbits/approach-phase/)
-- [Two-Impulse Rendezvous](/en/glossary/dynamics/two-impulse-rendezvous/)
+- [Two-Impulse Rendezvous](/en/glossary/dynamics/relative-guidance-control/two-impulse-rendezvous/)
 - [Passive Safety](/en/glossary/navigation/passive-safety/)
 - [Rendezvous Interoperability Standard (IRSIS)](/en/glossary/navigation/rendezvous-interoperability-standard/)
 - [Collision Avoidance Maneuver (CAM)](/en/glossary/navigation/collision-avoidance-maneuver/)

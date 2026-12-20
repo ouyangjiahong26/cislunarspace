@@ -35,9 +35,9 @@ related:
     relation: related
   - ref: orbits/halo-orbit
     relation: related
-  - ref: dynamics/stability-index
+  - ref: dynamics/libration-point-orbits/stability-index
     relation: related
-  - ref: dynamics/floquet-multiplier
+  - ref: dynamics/libration-point-orbits/floquet-multiplier
     relation: related
 ---
 
@@ -75,7 +75,7 @@ $$a_v=\frac12\operatorname{tr}M_v=\frac12\left[z_1(T)+\dot z_2(T)\right].$$
 
 ## 与稳定性指数的换算
 
-站内[稳定性指数](/glossary/dynamics/stability-index/)有两种常用写法，垂直临界在两种写法下的读数不同。
+站内[稳定性指数](/glossary/dynamics/libration-point-orbits/stability-index/)有两种常用写法，垂直临界在两种写法下的读数不同。
 
 有符号写法 $\nu_v=(\lambda_v+1/\lambda_v)/2$ 就是 $a_v$，稳定区为 $|\nu_v|<1$，临界为 $|\nu_v|=1$。用它画 $\nu_v$ 随族参数变化的曲线，穿越 $\pm1$ 的位置即垂直临界成员。
 
@@ -92,7 +92,7 @@ $$a_v=\frac12\operatorname{tr}M_v=\frac12\left[z_1(T)+\dot z_2(T)\right].$$
 ## 与相邻概念的区别
 
 - 与垂直轨道：垂直轨道是三维族本身，轨道有非零面外幅值。垂直临界轨道是平面族上的成员，面外幅值为零，只标记三维族分支的起点。两者不能互换 \cite{henonVerticalStabilityPeriodic1973}。
-- 与垂直 Lyapunov 轨道：后者是垂直轨道的另一叫法，仍是三维族。站内另有[垂直Lyapunov轨道族](/glossary/dynamics/vertical-lyapunov-orbit/)条目，两者指向同一族，三维族的完整介绍见[垂直轨道](/glossary/orbits/vertical-orbit/)。
+- 与垂直 Lyapunov 轨道：后者是垂直轨道的另一叫法，仍是三维族。站内另有[垂直Lyapunov轨道族](/glossary/dynamics/libration-point-orbits/vertical-lyapunov-orbit/)条目，两者指向同一族，三维族的完整介绍见[垂直轨道](/glossary/orbits/vertical-orbit/)。
 - 与一般分岔点：分岔是更宽的机制，可由面内乘子、面外乘子或复共轭对穿越单位圆触发。垂直临界只指面外乘子对在 $\pm1$ 处的穿越，是分岔在平面到三维这一特定方向上的入口 \cite{seydelPracticalBifurcationStability2010}。
 
 ## 工程用法
@@ -107,5 +107,5 @@ $$a_v=\frac12\operatorname{tr}M_v=\frac12\left[z_1(T)+\dot z_2(T)\right].$$
 - [分岔（Bifurcation）](/glossary/orbits/bifurcation/)
 - [垂直轨道（Vertical Orbit）](/glossary/orbits/vertical-orbit/)
 - [晕轨道（Halo Orbit）](/glossary/orbits/halo-orbit/)
-- [稳定性指数（Stability Index）](/glossary/dynamics/stability-index/)
-- [Floquet 乘子（Floquet Multiplier）](/glossary/dynamics/floquet-multiplier/)
+- [稳定性指数（Stability Index）](/glossary/dynamics/libration-point-orbits/stability-index/)
+- [Floquet 乘子（Floquet Multiplier）](/glossary/dynamics/libration-point-orbits/floquet-multiplier/)

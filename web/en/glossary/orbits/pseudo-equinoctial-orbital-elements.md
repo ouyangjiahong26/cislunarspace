@@ -38,4 +38,4 @@ This term has important application value in cislunar missions. In orbit design,
 - Maximum Excursion Distance
 - [Short-Path Transfer Orbit](/en/glossary/orbits/short-path-transfer-orbit/)
 - Conic Orbit
-- [Mean Relative Orbital Elements](/en/glossary/dynamics/mean-relative-orbital-elements/)
+- [Mean Relative Orbital Elements](/en/glossary/dynamics/relative-guidance-control/mean-relative-orbital-elements/)

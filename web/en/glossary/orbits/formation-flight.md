@@ -21,7 +21,7 @@ twitter:
   image: /logo.png
 permalink: /en/glossary/orbits/formation-flight/
 related:
-  - ref: dynamics/geometric-configuration-invariant
+  - ref: dynamics/foundations/geometric-configuration-invariant
     relation: related
 ---
 
@@ -78,5 +78,5 @@ The angular separation along the orbit between two spacecraft on the same halo o
 - [Distant Retrograde Orbit (DRO)](/en/glossary/orbits/distant-retrograde-orbit-dro/)
 - [Multi-Body Constellation](/en/glossary/orbits/multi-body-constellation/)
 - [Halo Orbit](/en/glossary/orbits/halo-orbit/)
-- [Expansion Maps](/en/glossary/dynamics/expansion-maps/)
-- [Geometric Configuration Invariant](/en/glossary/dynamics/geometric-configuration-invariant/)
+- [Expansion Maps](/en/glossary/dynamics/foundations/expansion-maps/)
+- [Geometric Configuration Invariant](/en/glossary/dynamics/foundations/geometric-configuration-invariant/)

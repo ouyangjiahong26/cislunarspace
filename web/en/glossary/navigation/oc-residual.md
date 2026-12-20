@@ -28,7 +28,7 @@ aliases:
 related:
   - ref: navigation/very-short-arc
     relation: related
-  - ref: dynamics/differential-correction
+  - ref: dynamics/numerical-methods/differential-correction
     relation: related
   - ref: navigation/variable-range-pointing-vector
     relation: related
@@ -52,7 +52,7 @@ where $(\rho, \dot{\rho})$ is a candidate combination of slant range and slant r
 
 ## General Role in Orbit Determination
 
-Batch least-squares estimation uses the sum of squared residuals (usually with an observation weight matrix) as its objective function, iteratively correcting the orbital state until the residuals converge to the observation noise level; here the observation residuals replace the terminal constraints in the shooting problem \cite{valladoFundamentalsAstrodynamicsApplications2022}. This estimation framework shares the same mathematical foundation as [differential correction](/en/glossary/dynamics/differential-correction/), and Vallado 2022 directly names the corresponding least-squares algorithm Differential Correction. Residual sequences are also used to evaluate observation quality, reject gross errors, and monitor orbit determination accuracy.
+Batch least-squares estimation uses the sum of squared residuals (usually with an observation weight matrix) as its objective function, iteratively correcting the orbital state until the residuals converge to the observation noise level; here the observation residuals replace the terminal constraints in the shooting problem \cite{valladoFundamentalsAstrodynamicsApplications2022}. This estimation framework shares the same mathematical foundation as [differential correction](/en/glossary/dynamics/numerical-methods/differential-correction/), and Vallado 2022 directly names the corresponding least-squares algorithm Differential Correction. Residual sequences are also used to evaluate observation quality, reject gross errors, and monitor orbit determination accuracy.
 
 ## Use in Acceptable-Region Initial Orbit Determination
 
@@ -67,5 +67,5 @@ The optimal combination directly yields the state vector of the DRO target. Comp
 ## Related Concepts
 
 - [Very Short Arc](/en/glossary/navigation/very-short-arc/)
-- [Differential Correction and Shooting Method](/en/glossary/dynamics/differential-correction/)
+- [Differential Correction and Shooting Method](/en/glossary/dynamics/numerical-methods/differential-correction/)
 - [Variable Range Pointing Vector](/en/glossary/navigation/variable-range-pointing-vector/)

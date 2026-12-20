@@ -35,5 +35,5 @@ In spacecraft dynamics modeling, the gravitational field, perturbing forces, and
 ## Related Concepts
 
 - [Jacobian Matrix](/en/glossary/fundamentals/jacobian-matrix/)
-- [Pseudo-Potential Function](/en/glossary/dynamics/jacobi-integral/)
+- [Pseudo-Potential Function](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 - [Sun-Earth-Moon System](/en/glossary/fundamentals/sun-earth-moon-system/)

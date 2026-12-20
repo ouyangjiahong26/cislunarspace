@@ -11,7 +11,7 @@ wechatShare:
   image: /logo.png
 permalink: /glossary/fundamentals/mact/
 related:
-  - ref: dynamics/costate-mapping
+  - ref: dynamics/optimal-control/costate-mapping
     relation: related
 ---
 
@@ -21,7 +21,7 @@ related:
 
 ## 定义
 
-映射伴随控制变换（Mapped Adjoint Control Transformation, MACT）是一种用于求解空间航天器小推力最优轨迹间接法（Indirect Method）两点边值问题（TPBVP）的变量映射正则化技术。该方法将抽象且物理意义模糊的协态变量（Costate Variables）非线性变换至有明确几何物理边界的参数空间（如推力方向角、无量纲开关函数与瞬时主引向矢量模值），从而显著拓宽[间接打靶法](/glossary/dynamics/indirect-shooting/)的初值收敛域\cite{jawaharlalayyanathanMappedAdjointControl2022}。
+映射伴随控制变换（Mapped Adjoint Control Transformation, MACT）是一种用于求解空间航天器小推力最优轨迹间接法（Indirect Method）两点边值问题（TPBVP）的变量映射正则化技术。该方法将抽象且物理意义模糊的协态变量（Costate Variables）非线性变换至有明确几何物理边界的参数空间（如推力方向角、无量纲开关函数与瞬时主引向矢量模值），从而显著拓宽[间接打靶法](/glossary/dynamics/optimal-control/indirect-shooting/)的初值收敛域\cite{jawaharlalayyanathanMappedAdjointControl2022}。
 
 ## 物理机制与工程价值
 
@@ -37,7 +37,7 @@ MACT 技术的物理机制与工程价值体现为：
 
 ## 相关概念
 
-- [伴随控制变换（Adjoint Control Transformation）](/glossary/dynamics/adjoint-control-transformation/)
-- [伴随方法（Adjoint Method）](/glossary/dynamics/adjoint-method/)
-- [微分修正（Differential Correction）](/glossary/dynamics/differential-correction/)
-- [协态映射（Costate Mapping）](/glossary/dynamics/costate-mapping/)
+- [伴随控制变换（Adjoint Control Transformation）](/glossary/dynamics/optimal-control/adjoint-control-transformation/)
+- [伴随方法（Adjoint Method）](/glossary/dynamics/optimal-control/adjoint-method/)
+- [微分修正（Differential Correction）](/glossary/dynamics/numerical-methods/differential-correction/)
+- [协态映射（Costate Mapping）](/glossary/dynamics/optimal-control/costate-mapping/)

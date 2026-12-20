@@ -40,5 +40,5 @@ related:
 - 真近点角（True Anomaly）
 - 三角平动点垂直轨道（Vertical Orbit at Triangular Libration Point）
 - [近直线晕轨道9:2共振（9:2 Resonant NRHO）](/glossary/orbits/nrho/)
-- [镜像构型（Mirror Configuration）](/glossary/dynamics/mirror-configuration/)
+- [镜像构型（Mirror Configuration）](/glossary/dynamics/foundations/mirror-configuration/)
 - [多圈转移（Multi-Revolution Transfer）](/glossary/orbits/multi-revolution-transfer/)

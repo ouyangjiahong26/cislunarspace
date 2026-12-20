@@ -27,7 +27,7 @@ twitter:
   image: /logo.png
 permalink: /glossary/navigation/sun-referenced-lvlh/
 related:
-  - ref: dynamics/orbital-coordinate-frames
+  - ref: dynamics/libration-point-orbits/orbital-coordinate-frames
     relation: related
   - ref: navigation/rendezvous-interoperability-standard
     relation: related
@@ -47,7 +47,7 @@ related:
 
 ## 与一般 LVLH 系的区别
 
-[航天器局部轨道坐标系](/glossary/dynamics/orbital-coordinate-frames/)词条中的 LVLH 是一族命名变体的统称，其竖轴沿航天器相对中心天体的径向，横轴沿轨道运动方向，用于近地轨道相对运动与编队飞行。太阳参考 LVLH 保留 LVLH 以一轴作竖轴的骨架，但把竖轴从中心天体径向改为指向太阳的方向，太阳方向在该系中恒为 +Z 轴。标准把该系定为相对运动动力学与运动学的主用表达系，并要求交会与对接共用同一坐标系\cite{internationalRendezvousSystemInteroperability2019}。
+[航天器局部轨道坐标系](/glossary/dynamics/libration-point-orbits/orbital-coordinate-frames/)词条中的 LVLH 是一族命名变体的统称，其竖轴沿航天器相对中心天体的径向，横轴沿轨道运动方向，用于近地轨道相对运动与编队飞行。太阳参考 LVLH 保留 LVLH 以一轴作竖轴的骨架，但把竖轴从中心天体径向改为指向太阳的方向，太阳方向在该系中恒为 +Z 轴。标准把该系定为相对运动动力学与运动学的主用表达系，并要求交会与对接共用同一坐标系\cite{internationalRendezvousSystemInteroperability2019}。
 
 两者不可混用：读一份相对运动数据前，必须确认其 LVLH 竖轴指向中心天体还是太阳。
 
@@ -59,7 +59,7 @@ IRSIS 要求交会期间经星间链路双向交换的遥测最小数据集中�
 
 ## 相关概念
 
-- [航天器局部轨道坐标系（RSW / LVLH / VNC / Hill / Euler-Hill Frame）](/glossary/dynamics/orbital-coordinate-frames/)
+- [航天器局部轨道坐标系（RSW / LVLH / VNC / Hill / Euler-Hill Frame）](/glossary/dynamics/libration-point-orbits/orbital-coordinate-frames/)
 - [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
 - [会合坐标系（Synodic Frame / Rotating Frame）](/glossary/fundamentals/synodic-frame/)
 - [近直线晕轨道交会对接（NRHO Rendezvous and Docking）](/glossary/navigation/nrho-rendezvous-and-docking/)

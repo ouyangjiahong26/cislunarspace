@@ -31,7 +31,7 @@ aliases:
 related:
   - ref: fundamentals/nsga-iii
     relation: related
-  - ref: dynamics/v-tof-pareto-front
+  - ref: dynamics/foundations/v-tof-pareto-front
     relation: related
   - ref: fundamentals/hidden-genes-genetic-algorithm
     relation: related
@@ -98,6 +98,6 @@ Klonowski 等用多目标进化算法搜索地月空间态势感知的观测架�
 ## 相关概念
 
 - [非支配排序遗传算法 III（NSGA-III）](/glossary/fundamentals/nsga-iii/)
-- [ΔV-TOF帕累托前沿（ΔV-TOF Pareto Front）](/glossary/dynamics/v-tof-pareto-front/)
+- [ΔV-TOF帕累托前沿（ΔV-TOF Pareto Front）](/glossary/dynamics/foundations/v-tof-pareto-front/)
 - [隐藏基因遗传算法（Hidden-Genes Genetic Algorithm）](/glossary/fundamentals/hidden-genes-genetic-algorithm/)
 - [变长设计空间（Variable-Size Design Space, VSDS）](/glossary/fundamentals/variable-size-design-space/)

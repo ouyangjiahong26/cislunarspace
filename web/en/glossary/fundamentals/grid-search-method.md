@@ -28,10 +28,10 @@ The grid search method can comprehensively reveal the connected domains of stabl
 
 ## Related Concepts
 
-- [Monte Carlo Trajectory Shooting](/en/glossary/dynamics/monte-carlo-trajectory-shooting/)
+- [Monte Carlo Trajectory Shooting](/en/glossary/dynamics/numerical-methods/monte-carlo-trajectory-shooting/)
 - [Grid Division Method](/en/glossary/navigation/grid-division-method/)
-- [Sliding Rule](/en/glossary/dynamics/sliding-rule/)
-- [Poincare Section](/en/glossary/dynamics/poincare-section/)
+- [Sliding Rule](/en/glossary/dynamics/optimal-control/sliding-rule/)
+- [Poincare Section](/en/glossary/dynamics/libration-point-orbits/poincare-section/)
 
 ## References
 

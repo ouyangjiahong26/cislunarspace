@@ -28,7 +28,7 @@ aliases:
 related:
   - ref: fundamentals/nsga-ii
     relation: related
-  - ref: dynamics/v-tof-pareto-front
+  - ref: dynamics/foundations/v-tof-pareto-front
     relation: related
   - ref: fundamentals/hidden-genes-genetic-algorithm
     relation: related
@@ -93,5 +93,5 @@ Chen 等 2026 用 NSGA-III 求解地月空间态势感知星座的多目标优�
 ## 相关概念
 
 - [非支配排序遗传算法 II（NSGA-II）](/glossary/fundamentals/nsga-ii/)
-- [ΔV-TOF帕累托前沿（ΔV-TOF Pareto Front）](/glossary/dynamics/v-tof-pareto-front/)
+- [ΔV-TOF帕累托前沿（ΔV-TOF Pareto Front）](/glossary/dynamics/foundations/v-tof-pareto-front/)
 - [隐藏基因遗传算法（Hidden-Genes Genetic Algorithm）](/glossary/fundamentals/hidden-genes-genetic-algorithm/)

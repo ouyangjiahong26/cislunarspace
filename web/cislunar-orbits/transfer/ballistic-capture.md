@@ -62,5 +62,5 @@ WSB 理论由 Belbruno 在 1980 年代后期提出，他与 Miller 于 1993 年�
 
 弹道捕获的动力学基础涉及限制性三体问题 CR3BP 和弱稳定边界理论，后者在数学上表现为无穷多圈次环绕下由康托集族构成的分形边界 \cite{belbrunoCantorSetStructure2024}，月球影响球内的算法弱稳定边界关联集也已有系统的动力学表征 \cite{sousasilvaApplicabilityDynamicalCharacterization2012}。详见：
 
-- [限制性三体问题](/glossary/dynamics/cr3bp/)
+- [限制性三体问题](/glossary/dynamics/libration-point-orbits/cr3bp/)
 - [弱稳定边界](/glossary/)

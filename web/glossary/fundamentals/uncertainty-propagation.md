@@ -32,8 +32,8 @@ permalink: /glossary/fundamentals/uncertainty-propagation/
 
 - [无迹卡尔曼滤波（UKF）](/glossary/fundamentals/ukf/)
 - [无迹变换（Unscented Transform）](/glossary/navigation/ut/)
-- [状态转移矩阵（State Transition Matrix）](/glossary/dynamics/state-jacobian-matrix/)
-- [轨道保持（Station-Keeping）](/glossary/dynamics/station-keeping/)
+- [状态转移矩阵（State Transition Matrix）](/glossary/dynamics/libration-point-orbits/state-jacobian-matrix/)
+- [轨道保持（Station-Keeping）](/glossary/dynamics/relative-guidance-control/station-keeping/)
 
 ## 参考文献
 

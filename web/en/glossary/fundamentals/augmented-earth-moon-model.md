@@ -36,7 +36,7 @@ The augmented Earth-Moon model is an improved model based on the standard Earth-
 
 - [Center-of-Mass Rotating Frame](/en/glossary/fundamentals/synodic-frame/)
 - Mass Parameter
-- [Jacobi Constant (JC)](/en/glossary/dynamics/jacobi-integral/)
+- [Jacobi Constant (JC)](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 - [Normalized Units](/en/glossary/fundamentals/nondimensionalization/)
 
 ## References

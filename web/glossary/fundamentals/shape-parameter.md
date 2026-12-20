@@ -70,11 +70,11 @@ $$
 
 - [低能量转移（Low-Energy Transfer）](/glossary/orbits/low-energy-transfer/)
 
-- [不变流形（Invariant Manifold）](/glossary/dynamics/invariant-manifold/)
+- [不变流形（Invariant Manifold）](/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 
-- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
+- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [牛顿-拉夫逊方法（Newton-Raphson Method）](/glossary/dynamics/newton-raphson-method/)
+- [牛顿-拉夫逊方法（Newton-Raphson Method）](/glossary/dynamics/numerical-methods/newton-raphson-method/)
 
 ## 参考文献
 

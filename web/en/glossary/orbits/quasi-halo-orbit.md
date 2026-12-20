@@ -33,11 +33,11 @@ related:
     relation: related
   - ref: orbits/qpo
     relation: related
-  - ref: dynamics/multiple-poincare-sections
+  - ref: dynamics/libration-point-orbits/multiple-poincare-sections
     relation: related
   - ref: orbits/dynamical-substitute
     relation: related
-  - ref: dynamics/expansion-maps
+  - ref: dynamics/foundations/expansion-maps
     relation: related
 ---
 
@@ -61,6 +61,6 @@ In the circular restricted three-body problem, Gómez, Masdemont, and Simó syst
 - [Halo Orbit](/en/glossary/orbits/halo-orbit/)
 - [Lissajous Orbit](/en/glossary/orbits/lissajous-orbit/)
 - [Quasi-Periodic Orbit](/en/glossary/orbits/qpo/)
-- [Expansion Maps](/en/glossary/dynamics/expansion-maps/)
-- [Multiple Poincaré Sections](/en/glossary/dynamics/multiple-poincare-sections/)
+- [Expansion Maps](/en/glossary/dynamics/foundations/expansion-maps/)
+- [Multiple Poincaré Sections](/en/glossary/dynamics/libration-point-orbits/multiple-poincare-sections/)
 - [Dynamical Substitute](/en/glossary/orbits/dynamical-substitute/)

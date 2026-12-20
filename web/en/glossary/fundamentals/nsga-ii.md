@@ -31,7 +31,7 @@ aliases:
 related:
   - ref: fundamentals/nsga-iii
     relation: related
-  - ref: dynamics/v-tof-pareto-front
+  - ref: dynamics/foundations/v-tof-pareto-front
     relation: related
   - ref: fundamentals/hidden-genes-genetic-algorithm
     relation: related
@@ -98,6 +98,6 @@ Klonowski et al. use multi-objective evolutionary algorithms to search for obser
 ## Related Concepts
 
 - [Non-Dominated Sorting Genetic Algorithm III (NSGA-III)](/en/glossary/fundamentals/nsga-iii/)
-- [ΔV-TOF Pareto Front](/en/glossary/dynamics/v-tof-pareto-front/)
+- [ΔV-TOF Pareto Front](/en/glossary/dynamics/foundations/v-tof-pareto-front/)
 - [Hidden-Genes Genetic Algorithm](/en/glossary/fundamentals/hidden-genes-genetic-algorithm/)
 - [Variable-Size Design Space (VSDS)](/en/glossary/fundamentals/variable-size-design-space/)

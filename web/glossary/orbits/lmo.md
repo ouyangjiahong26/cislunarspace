@@ -34,9 +34,9 @@ related:
     relation: related
   - ref: orbits/low-energy-transfer
     relation: related
-  - ref: dynamics/atmospheric-drag
+  - ref: dynamics/perturbation-models/atmospheric-drag
     relation: related
-  - ref: dynamics/non-spherical-gravity-perturbation
+  - ref: dynamics/perturbation-models/non-spherical-gravity-perturbation
     relation: related
 ---
 
@@ -71,5 +71,5 @@ LMO 的轨道速度与周期由火星引力常数和轨道半径按二体关系�
 - [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)
 - [远距离逆行轨道（Distant Retrograde Orbit, DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
 - [低能转移（Low-Energy Transfer）](/glossary/orbits/low-energy-transfer/)
-- [大气阻力摄动（Atmospheric Drag Perturbation）](/glossary/dynamics/atmospheric-drag/)
-- [非球形引力摄动（Non-Spherical Gravity Perturbation）](/glossary/dynamics/non-spherical-gravity-perturbation/)
+- [大气阻力摄动（Atmospheric Drag Perturbation）](/glossary/dynamics/perturbation-models/atmospheric-drag/)
+- [非球形引力摄动（Non-Spherical Gravity Perturbation）](/glossary/dynamics/perturbation-models/non-spherical-gravity-perturbation/)

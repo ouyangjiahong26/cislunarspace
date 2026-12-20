@@ -37,4 +37,4 @@ The Jacobian matrix is part of the fundamental theory and methods of cislunar sp
 - Newton's Law of Gravitation
 - Trigonometric Series
 - Three Launch Elements
-- [Pseudo-Potential](/en/glossary/dynamics/jacobi-integral/)
+- [Pseudo-Potential](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)

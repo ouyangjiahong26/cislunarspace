@@ -37,7 +37,7 @@ permalink: /glossary/fundamentals/coast-arc/
 
 ## 相关概念
 
-- [Bang-off-Bang推力剖面（Bang-off-Bang Thrust Profile）](/glossary/dynamics/bang-bang-control/)
+- [Bang-off-Bang推力剖面（Bang-off-Bang Thrust Profile）](/glossary/dynamics/optimal-control/bang-bang-control/)
 - 春分点（Vernal Equinox）
-- [L2-L1同伦法（L2-L1 Homotopy）](/glossary/dynamics/continuation/)
-- [强制滑行（Forced Coast）](/glossary/dynamics/forced-coast/)
+- [L2-L1同伦法（L2-L1 Homotopy）](/glossary/dynamics/numerical-methods/continuation/)
+- [强制滑行（Forced Coast）](/glossary/dynamics/perturbation-models/forced-coast/)

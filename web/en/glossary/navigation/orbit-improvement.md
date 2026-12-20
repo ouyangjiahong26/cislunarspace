@@ -31,9 +31,9 @@ related:
     relation: related
   - ref: navigation/angles-only-orbit-determination
     relation: related
-  - ref: dynamics/laplace-method
+  - ref: dynamics/foundations/laplace-method
     relation: related
-  - ref: dynamics/differential-correction
+  - ref: dynamics/numerical-methods/differential-correction
     relation: related
   - ref: navigation/ekf
     relation: related
@@ -102,8 +102,8 @@ Orbit improvement and differential correction share the same mathematical struct
 - [Batch Least-Squares Differential Correction](/en/glossary/navigation/batch-least-squares-differential-correction/)
 - [Ground-Space Joint Orbit Determination](/en/glossary/navigation/ground-space-joint-orbit-determination/)
 - [Angles-Only Orbit Determination](/en/glossary/navigation/angles-only-orbit-determination/)
-- [Laplace Method](/en/glossary/dynamics/laplace-method/)
-- [Differential Correction and Shooting Method](/en/glossary/dynamics/differential-correction/)
+- [Laplace Method](/en/glossary/dynamics/foundations/laplace-method/)
+- [Differential Correction and Shooting Method](/en/glossary/dynamics/numerical-methods/differential-correction/)
 - [Extended Kalman Filter](/en/glossary/navigation/ekf/)
 - [Joint Autonomous Orbit Determination](/en/glossary/navigation/laod/)
 - [Kinematic Orbit Determination](/en/glossary/navigation/kinematic-orbit-determination/)

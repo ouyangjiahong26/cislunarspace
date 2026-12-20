@@ -4,7 +4,7 @@ description: A method for determining the orbital parameters of a space object u
 keywords: angles-only orbit determination, Angles-Only Orbit Determination, angles-only OD, initial orbit determination, admissible region, weak observability, cislunar space situational awareness, angles-only tracking, angles-only orbit tracking
 author: 天疆说
 date: 2026-10-23
-lastUpdated: 2026-12-19
+lastUpdated: 2026-12-20
 wechatShare:
   title: Angles-Only Orbit Determination
   desc: A one-stop learning resource for cislunar space research frontiers, term definitions, and tools.
@@ -27,6 +27,7 @@ aliases:
   - angles-only initial orbit determination
   - angles-only tracking
   - angles-only orbit tracking
+  - angles-only measurement
   - 纯角度跟踪
   - 仅测角跟踪
   - 纯角度轨道确定
@@ -40,11 +41,13 @@ related:
     relation: related
   - ref: observation/space-threat-assessment
     relation: related
-  - ref: dynamics/laplace-method
+  - ref: dynamics/foundations/laplace-method
     relation: related
   - ref: navigation/orbit-improvement
     relation: related
   - ref: navigation/variable-range-pointing-vector
+    relation: related
+  - ref: navigation/strong-tracking-filter
     relation: related
 ---
 
@@ -64,7 +67,7 @@ The observation equation is written as $\boldsymbol{y}_k = \boldsymbol{h}(\bolds
 
 ## Solution Approach
 
-In the initial orbit determination stage, the classical Gauss method and the [Laplace method](/en/glossary/dynamics/laplace-method/) rely on three direction observations spanning a sufficiently long arc. Under short-arc conditions, the Admissible Region method first prunes the slant range and range rate plane using physical conditions such as the target being on a bound orbit, then searches for initial values within the region by minimizing observation residuals \cite{qiuDroInitialOrbit2025}. When an observation batch has multiple local minima or non-unique solutions, the multihypothesis approach first diagnoses whether existing algorithms can converge, then selects a solution strategy based on solution uniqueness, appending observations when necessary to remove ambiguity \cite{baduraMultihypothesisApproachAnglesonly2026}. In the statistical orbit determination stage, the extended Kalman filter and unscented Kalman filter update the state with angular observations; weak observability manifests as slow convergence, large covariance, and sensitivity to initial values.
+In the initial orbit determination stage, the classical Gauss method and the [Laplace method](/en/glossary/dynamics/foundations/laplace-method/) rely on three direction observations spanning a sufficiently long arc. Under short-arc conditions, the Admissible Region method first prunes the slant range and range rate plane using physical conditions such as the target being on a bound orbit, then searches for initial values within the region by minimizing observation residuals \cite{qiuDroInitialOrbit2025}. When an observation batch has multiple local minima or non-unique solutions, the multihypothesis approach first diagnoses whether existing algorithms can converge, then selects a solution strategy based on solution uniqueness, appending observations when necessary to remove ambiguity \cite{baduraMultihypothesisApproachAnglesonly2026}. In the statistical orbit determination stage, the extended Kalman filter and unscented Kalman filter update the state with angular observations; weak observability manifests as slow convergence, large covariance, and sensitivity to initial values.
 
 ## Application Value
 
@@ -77,5 +80,6 @@ Angles-only orbit determination is the entry link of space object surveillance a
 - [OC Residual](/en/glossary/navigation/oc-residual/)
 - [Space Threat Assessment](/en/glossary/observation/space-threat-assessment/)
 - [Sextant](/en/glossary/navigation/sextant/)
-- [Laplace Method](/en/glossary/dynamics/laplace-method/)
+- [Laplace Method](/en/glossary/dynamics/foundations/laplace-method/)
 - [Variable Range Pointing Vector](/en/glossary/navigation/variable-range-pointing-vector/)
+- [Strong Tracking Filter](/en/glossary/navigation/strong-tracking-filter/)

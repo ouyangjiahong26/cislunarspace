@@ -89,7 +89,7 @@ The customary segment stitching in orbit design: the geocentric segment uses ECI
 
 - [Synodic Frame / Rotating Frame](/en/glossary/fundamentals/synodic-frame/)
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 - [Line of Nodes of the Lunar Orbit](/en/glossary/fundamentals/line-of-nodes-of-the-lunar-orbit/)
 

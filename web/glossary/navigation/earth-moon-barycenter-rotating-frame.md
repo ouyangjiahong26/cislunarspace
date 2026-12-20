@@ -32,8 +32,8 @@ permalink: /glossary/navigation/earth-moon-barycenter-rotating-frame/
 
 - [会合坐标系（Synodic Frame）](/glossary/fundamentals/synodic-frame/)
 - [质心旋转系（Barycentric Rotating Frame）](/glossary/navigation/barycentric-rotating-frame/)
-- [圆型限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
-- [雅可比积分（Jacobi Integral）](/glossary/dynamics/jacobi-integral/)
+- [圆型限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
+- [雅可比积分（Jacobi Integral）](/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 
 ## 参考文献
 

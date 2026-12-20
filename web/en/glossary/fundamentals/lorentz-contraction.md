@@ -35,6 +35,6 @@ In spacecraft dynamics analysis and design, this concept plays an important role
 ## Related Concepts
 
 - Suborbital
-- [Optimal Relative Motion Control](/en/glossary/dynamics/fuel-optimal/)
+- [Optimal Relative Motion Control](/en/glossary/dynamics/optimal-control/fuel-optimal/)
 - Rocket Staging
 - Cross-Product Matrix / Skew-Symmetric Matrix

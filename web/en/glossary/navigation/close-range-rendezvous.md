@@ -27,7 +27,7 @@ related:
     relation: related
   - ref: navigation/ground-space-joint-orbit-determination
     relation: related
-  - ref: dynamics/plume-impingement
+  - ref: dynamics/perturbation-models/plume-impingement
     relation: related
   - ref: navigation/proximity-operations
     relation: related
@@ -57,7 +57,7 @@ Through close-range rendezvous, spacecraft can achieve precise autonomous positi
 - [Cislunar Space Satellite Navigation System](/en/glossary/navigation/cislunar-space-satellite-navigation-system/)
 - [Passive Safety](/en/glossary/navigation/passive-safety/)
 - [International Rendezvous System Interoperability Standards (IRSIS)](/en/glossary/navigation/rendezvous-interoperability-standard/)
-- [Plume Impingement](/en/glossary/dynamics/plume-impingement/)
+- [Plume Impingement](/en/glossary/dynamics/perturbation-models/plume-impingement/)
 - [Proximity Operations](/en/glossary/navigation/proximity-operations/)
 - [Keep-Out Sphere (KOS)](/en/glossary/navigation/keep-out-sphere/)
 - [Approach Ellipsoid (AE)](/en/glossary/navigation/approach-ellipsoid/)

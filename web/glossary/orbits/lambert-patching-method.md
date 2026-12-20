@@ -38,4 +38,4 @@ permalink: /glossary/orbits/lambert-patching-method/
 - [晕轨道族（Halo Orbit Family）](/glossary/orbits/halo-orbit/)
 - 转移-停泊-交会一体化轨道设计（Integrated Transfer-Parking-Rendezvous Orbit Design）
 - [EL1-Lyapunov轨道（EL1 Lyapunov Orbit）](/glossary/orbits/lyapunov-orbit/)
-- [摄动 Lambert 问题（Perturbed Lambert Problem）](/glossary/dynamics/perturbed-lambert-problem/)
+- [摄动 Lambert 问题（Perturbed Lambert Problem）](/glossary/dynamics/perturbation-models/perturbed-lambert-problem/)

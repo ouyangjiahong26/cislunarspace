@@ -71,7 +71,7 @@ Versus invariant tori. A dynamical substitute is a quasi-periodic orbit whose st
 
 ## Related Concepts
 
-- [Collinear Libration Points](/en/glossary/dynamics/collinear-libration-points/)
+- [Collinear Libration Points](/en/glossary/dynamics/libration-point-orbits/collinear-libration-points/)
 - [Libration Point / Lagrangian Point](/en/glossary/orbits/lagrangian-point/)
 - [Invariant Torus & Quasi-Periodic Tori](/en/glossary/fundamentals/invariant-torus/)
 - [Numerical Ephemeris](/en/glossary/fundamentals/numerical-ephemeris/)

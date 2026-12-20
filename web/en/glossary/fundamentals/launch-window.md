@@ -29,7 +29,7 @@ aliases:
 related:
   - ref: programs/lunar-landing-window
     relation: related
-  - ref: dynamics/offset
+  - ref: dynamics/foundations/offset
     relation: related
   - ref: navigation/phasing-maneuver
     relation: related
@@ -65,7 +65,7 @@ Multiple-launch missions also have to handle delays. A dual-launch lunar orbit r
 
 ### Long-Term DRO
 
-The window of a long-term DRO lies on the feasible set of the initial solar phase angle. In engineering, the window boundary is inferred within a given lifetime from the deviation of the perturbed DRO from the ideal DRO, namely the [Offset](/en/glossary/dynamics/offset/) \cite{minghuTransferLongTerm2014}.
+The window of a long-term DRO lies on the feasible set of the initial solar phase angle. In engineering, the window boundary is inferred within a given lifetime from the deviation of the perturbed DRO from the ideal DRO, namely the [Offset](/en/glossary/dynamics/foundations/offset/) \cite{minghuTransferLongTerm2014}.
 
 ### DRO Rendezvous
 
@@ -88,7 +88,7 @@ Airline-style round-trip transport requires continuous traffic between cislunar 
 ## Related Concepts
 
 - [Lunar Landing Window](/en/glossary/programs/lunar-landing-window/)
-- [Offset](/en/glossary/dynamics/offset/)
+- [Offset](/en/glossary/dynamics/foundations/offset/)
 - [Phasing Maneuver](/en/glossary/navigation/phasing-maneuver/)
 - [Distant Retrograde Orbit (DRO)](/en/glossary/orbits/distant-retrograde-orbit-dro/)
 - [Synodic Period](/en/glossary/fundamentals/synodic-period/)

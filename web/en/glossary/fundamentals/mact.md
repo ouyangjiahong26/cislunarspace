@@ -11,7 +11,7 @@ wechatShare:
   image: /logo.png
 permalink: /en/glossary/fundamentals/mact/
 related:
-  - ref: dynamics/costate-mapping
+  - ref: dynamics/optimal-control/costate-mapping
     relation: related
 ---
 
@@ -21,7 +21,7 @@ related:
 
 ## Definition
 
-The Mapped Adjoint Control Transformation (MACT) is a variable-mapping regularization technique for solving the two-point boundary value problem (TPBVP) of the indirect method for low-thrust optimal spacecraft trajectories. The method nonlinearly transforms abstract costate variables whose physical meaning is vague into a parameter space with clear geometric and physical bounds (such as thrust direction angles, dimensionless switching function, and modulus of the instantaneous primer vector), thereby significantly widening the initial-guess convergence domain of the [indirect shooting method](/en/glossary/dynamics/indirect-shooting/)\cite{jawaharlalayyanathanMappedAdjointControl2022}.
+The Mapped Adjoint Control Transformation (MACT) is a variable-mapping regularization technique for solving the two-point boundary value problem (TPBVP) of the indirect method for low-thrust optimal spacecraft trajectories. The method nonlinearly transforms abstract costate variables whose physical meaning is vague into a parameter space with clear geometric and physical bounds (such as thrust direction angles, dimensionless switching function, and modulus of the instantaneous primer vector), thereby significantly widening the initial-guess convergence domain of the [indirect shooting method](/en/glossary/dynamics/optimal-control/indirect-shooting/)\cite{jawaharlalayyanathanMappedAdjointControl2022}.
 
 ## Physical Mechanism and Engineering Value
 
@@ -37,7 +37,7 @@ This technique is a key mathematical tool for fast optimization of lunar Gateway
 
 ## Related Concepts
 
-- [Adjoint Control Transformation](/en/glossary/dynamics/adjoint-control-transformation/)
-- [Adjoint Method](/en/glossary/dynamics/adjoint-method/)
-- [Differential Correction](/en/glossary/dynamics/differential-correction/)
-- [Costate Mapping](/en/glossary/dynamics/costate-mapping/)
+- [Adjoint Control Transformation](/en/glossary/dynamics/optimal-control/adjoint-control-transformation/)
+- [Adjoint Method](/en/glossary/dynamics/optimal-control/adjoint-method/)
+- [Differential Correction](/en/glossary/dynamics/numerical-methods/differential-correction/)
+- [Costate Mapping](/en/glossary/dynamics/optimal-control/costate-mapping/)

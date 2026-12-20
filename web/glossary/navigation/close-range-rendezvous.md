@@ -27,7 +27,7 @@ related:
     relation: related
   - ref: navigation/ground-space-joint-orbit-determination
     relation: related
-  - ref: dynamics/plume-impingement
+  - ref: dynamics/perturbation-models/plume-impingement
     relation: related
   - ref: navigation/proximity-operations
     relation: related
@@ -57,7 +57,7 @@ related:
 - [地月空间卫星导航系统（Cislunar Space Satellite Navigation System）](/glossary/navigation/cislunar-space-satellite-navigation-system/)
 - [被动安全（Passive Safety）](/glossary/navigation/passive-safety/)
 - [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
-- [羽流冲击（Plume Impingement）](/glossary/dynamics/plume-impingement/)
+- [羽流冲击（Plume Impingement）](/glossary/dynamics/perturbation-models/plume-impingement/)
 - [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
 - [安全球（Keep-Out Sphere, KOS）](/glossary/navigation/keep-out-sphere/)
 - [接近椭球（Approach Ellipsoid, AE）](/glossary/navigation/approach-ellipsoid/)

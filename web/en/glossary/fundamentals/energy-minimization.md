@@ -38,4 +38,4 @@ In practical missions, energy minimization needs to be analyzed and verified by 
 
 - [Time-Varying System](/en/glossary/fundamentals/eom/)
 - Lipschitz Condition
-- [Variable-Time Targeting](/en/glossary/dynamics/differential-correction/)
+- [Variable-Time Targeting](/en/glossary/dynamics/numerical-methods/differential-correction/)

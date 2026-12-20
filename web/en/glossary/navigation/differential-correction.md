@@ -30,10 +30,10 @@ This method eliminates manifold drift caused by non-autonomous ephemeris perturb
 
 ## Related Concepts
 
-- [Differential Correction Algorithm](/en/glossary/dynamics/an-iterative-method-that-maps-terminal-constraint-residuals-back-to-initial-velocity-corrections-via/)
-- [Full Force Model](/en/glossary/dynamics/full-force-model/)
-- [Ephemeris-Based N-Body Model](/en/glossary/dynamics/ephemeris-based-n-body-model/)
-- [State Jacobian Matrix](/en/glossary/dynamics/state-jacobian-matrix/)
+- [Differential Correction Algorithm](/en/glossary/dynamics/optimal-control/an-iterative-method-that-maps-terminal-constraint-residuals-back-to-initial-velocity-corrections-via/)
+- [Full Force Model](/en/glossary/dynamics/perturbation-models/full-force-model/)
+- [Ephemeris-Based N-Body Model](/en/glossary/dynamics/libration-point-orbits/ephemeris-based-n-body-model/)
+- [State Jacobian Matrix](/en/glossary/dynamics/libration-point-orbits/state-jacobian-matrix/)
 
 ## References
 

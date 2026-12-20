@@ -34,7 +34,7 @@ This concept has important application value in cislunar orbit design, navigatio
 
 ## Related Concepts
 
-- [Heteroclinic Orbit Transfer](/en/glossary/dynamics/heteroclinic-orbit-transfer/)
+- [Heteroclinic Orbit Transfer](/en/glossary/dynamics/libration-point-orbits/heteroclinic-orbit-transfer/)
 - Lunar Flyby
 - Geosynchronous Orbit (GSO)
 - Deployment Trajectory

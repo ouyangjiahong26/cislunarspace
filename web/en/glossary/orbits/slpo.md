@@ -36,5 +36,5 @@ The special long-period orbit is an important concept in cislunar orbit design a
 
 - State Transition Matrix
 - Six-Degree-of-Freedom
-- [Gauss Pseudospectral Method](/en/glossary/dynamics/pseudospectral-method/)
-- [Circular Non-linear Equations of Relative Motion](/en/glossary/dynamics/cnerm/)
+- [Gauss Pseudospectral Method](/en/glossary/dynamics/optimal-control/pseudospectral-method/)
+- [Circular Non-linear Equations of Relative Motion](/en/glossary/dynamics/relative-guidance-control/cnerm/)

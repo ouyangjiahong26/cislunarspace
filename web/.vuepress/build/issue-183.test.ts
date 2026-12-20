@@ -53,12 +53,11 @@ describe('issue #183: 术语表可按 isoperimetric reformulation 检索等周�
   const entries = categories.flatMap((category) => category.entries);
 
   it('dynamics 分类新增等周重构词条并补齐检索字段', () => {
-    const dynamics = categories.find((category) => category.slug === 'dynamics');
-    const entry = dynamics?.entries.find((item) => item.slug === 'isoperimetric-reformulation');
+    const entry = entries.find((item) => item.slug === 'isoperimetric-reformulation');
     expect(entry).toBeDefined();
     expect(entry?.title).toBe('等周重构');
     expect(entry?.otherTitle).toBe('Isoperimetric Reformulation');
-    expect(entry?.url).toBe('/glossary/dynamics/isoperimetric-reformulation/');
+    expect(entry?.url).toBe('/glossary/dynamics/optimal-control/isoperimetric-reformulation/');
     expect(entry?.aliases).toEqual(
       expect.arrayContaining([
         'isoperimetric reformulation',

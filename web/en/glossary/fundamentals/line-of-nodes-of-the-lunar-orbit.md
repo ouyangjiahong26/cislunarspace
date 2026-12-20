@@ -36,5 +36,5 @@ The line of nodes of the lunar orbit is the intersection line of the lunar orbit
 
 - [Center-of-Mass Rotating Frame](/en/glossary/fundamentals/synodic-frame/)
 - Mass Parameter
-- [Jacobi Constant (JC)](/en/glossary/dynamics/jacobi-integral/)
+- [Jacobi Constant (JC)](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 - [Normalized Units](/en/glossary/fundamentals/nondimensionalization/)

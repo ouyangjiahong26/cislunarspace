@@ -21,7 +21,7 @@ twitter:
   image: /logo.png
 permalink: /en/glossary/navigation/multiple-solutions-phenomenon/
 related:
-  - ref: dynamics/laplace-method
+  - ref: dynamics/foundations/laplace-method
     relation: related
 ---
 
@@ -41,4 +41,4 @@ This navigation technology provides high-precision orbit determination capabilit
 - Free Space Loss
 - Flyby Phase
 - Sum Linear Combination
-- [Laplace Method](/en/glossary/dynamics/laplace-method/)
+- [Laplace Method](/en/glossary/dynamics/foundations/laplace-method/)

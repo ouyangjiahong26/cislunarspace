@@ -31,7 +31,7 @@ related:
     relation: related
   - ref: orbits/halo-orbit
     relation: related
-  - ref: dynamics/gmos-algorithm
+  - ref: dynamics/foundations/gmos-algorithm
     relation: related
   - ref: orbits/multi-revolution-transfer
     relation: related
@@ -41,7 +41,7 @@ related:
 
 ## Definition
 
-The multiple shooting method is a class of numerical methods for solving orbital boundary value problems: split the entire trajectory into several short segments, set state and time variables simultaneously at each node, integrate each segment independently first, then construct correction equations from inter-segment state continuity conditions and boundary conditions, and iteratively adjust all variables simultaneously by differential correction or optimization. Compared with single shooting, which sets initial values only at the starting point, multiple shooting shortens the sensitivity accumulation time of each segment, keeps the condition number of the state transition matrix controllable, and thus significantly improves convergence for long-arc problems. The selection of shooting segments and the placement of patch points are themselves key to the method's success \cite{liuNoteComputationMultirevolution2025}. Unlike the nested iteration of [two-level differential correction](/en/glossary/dynamics/two-level-differential-correction/), multiple shooting puts all patch point states and times into one correction system solved at once, with no position-level and velocity-level distinction among patch points.
+The multiple shooting method is a class of numerical methods for solving orbital boundary value problems: split the entire trajectory into several short segments, set state and time variables simultaneously at each node, integrate each segment independently first, then construct correction equations from inter-segment state continuity conditions and boundary conditions, and iteratively adjust all variables simultaneously by differential correction or optimization. Compared with single shooting, which sets initial values only at the starting point, multiple shooting shortens the sensitivity accumulation time of each segment, keeps the condition number of the state transition matrix controllable, and thus significantly improves convergence for long-arc problems. The selection of shooting segments and the placement of patch points are themselves key to the method's success \cite{liuNoteComputationMultirevolution2025}. Unlike the nested iteration of [two-level differential correction](/en/glossary/dynamics/numerical-methods/two-level-differential-correction/), multiple shooting puts all patch point states and times into one correction system solved at once, with no position-level and velocity-level distinction among patch points.
 
 ## Lineage and Applications in Cislunar Orbit Design
 
@@ -53,11 +53,11 @@ The multiple shooting method is a class of numerical methods for solving orbital
 ## Related Concepts
 
 - [Single Shooting Differential Corrector](/en/glossary/orbits/ssdc/)
-- [Two-Level Differential Correction](/en/glossary/dynamics/two-level-differential-correction/)
-- [Indirect Shooting](/en/glossary/dynamics/indirect-shooting/)
-- [Direct Shooting](/en/glossary/dynamics/direct-shooting/)
+- [Two-Level Differential Correction](/en/glossary/dynamics/numerical-methods/two-level-differential-correction/)
+- [Indirect Shooting](/en/glossary/dynamics/optimal-control/indirect-shooting/)
+- [Direct Shooting](/en/glossary/dynamics/optimal-control/direct-shooting/)
 - [Near-Rectilinear Halo Orbit](/en/glossary/orbits/nrho/)
 - [Halo Orbit](/en/glossary/orbits/halo-orbit/)
 
-- [GMOS Algorithm](/en/glossary/dynamics/gmos-algorithm/)
+- [GMOS Algorithm](/en/glossary/dynamics/foundations/gmos-algorithm/)
 - [Multi-Revolution Transfer](/en/glossary/orbits/multi-revolution-transfer/)

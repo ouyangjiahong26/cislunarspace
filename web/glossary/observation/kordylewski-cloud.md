@@ -35,6 +35,6 @@ permalink: /glossary/observation/kordylewski-cloud/
 
 ## 相关概念
 
-- [流形传播（Manifold Propagation）](/glossary/dynamics/invariant-manifold/)
+- [流形传播（Manifold Propagation）](/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 - [Halo轨道插入（Halo Orbit Insertion, HOI）](/glossary/orbits/hoi/)
 - 碰撞预警（Collision Warning）

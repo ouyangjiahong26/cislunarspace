@@ -28,7 +28,7 @@ permalink: /en/glossary/fundamentals/cislunar-space/
 related:
   - ref: fundamentals/multi-body-dynamical-environment
     relation: related
-  - ref: dynamics/cislunar-transfer-design-elements
+  - ref: dynamics/foundations/cislunar-transfer-design-elements
     relation: related
   - ref: orbits/cislunar-periodic-orbit
     relation: related
@@ -57,6 +57,6 @@ This region is also a transit corridor for deep space missions: relying on libra
 ## Related Concepts
 
 - [Multi-Body Dynamical Environment](/en/glossary/fundamentals/multi-body-dynamical-environment/)
-- [Cislunar Transfer Design Elements](/en/glossary/dynamics/cislunar-transfer-design-elements/)
+- [Cislunar Transfer Design Elements](/en/glossary/dynamics/foundations/cislunar-transfer-design-elements/)
 - [Cislunar Periodic Orbit](/en/glossary/orbits/cislunar-periodic-orbit/)
-- [Lunar Synodic Resonance (LSR)](/en/glossary/dynamics/lsr/)
+- [Lunar Synodic Resonance (LSR)](/en/glossary/dynamics/libration-point-orbits/lsr/)

@@ -35,7 +35,7 @@ It can be used to analyze the stability and transfer characteristics of periodic
 
 ## Related Concepts
 
-- [Manifold Propagation](/en/glossary/dynamics/invariant-manifold/)
+- [Manifold Propagation](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 - [Low Lunar Orbit (LLO)](/en/glossary/orbits/llo/)
 - [Gravitational Asymmetry at Libration Points](/en/glossary/fundamentals/gravitational-asymmetry-at-libration-points/)
 - Complex Periodic Orbit

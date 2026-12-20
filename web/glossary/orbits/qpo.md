@@ -36,6 +36,6 @@ permalink: /glossary/orbits/qpo/
 
 - 地球-月球L1光环轨道（Earth-Moon L1 Halo Orbit）
 - [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)
-- [弱稳定区（Weak Stability Region）](/glossary/dynamics/wsb/)
-- [三角平动点（Triangular Libration Points）](/glossary/dynamics/l4-l5/)
-- [展开映射（Expansion Maps）](/glossary/dynamics/expansion-maps/)
+- [弱稳定区（Weak Stability Region）](/glossary/dynamics/libration-point-orbits/wsb/)
+- [三角平动点（Triangular Libration Points）](/glossary/dynamics/libration-point-orbits/l4-l5/)
+- [展开映射（Expansion Maps）](/glossary/dynamics/foundations/expansion-maps/)

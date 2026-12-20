@@ -28,7 +28,7 @@ permalink: /glossary/fundamentals/cislunar-space/
 related:
   - ref: fundamentals/multi-body-dynamical-environment
     relation: related
-  - ref: dynamics/cislunar-transfer-design-elements
+  - ref: dynamics/foundations/cislunar-transfer-design-elements
     relation: related
   - ref: orbits/cislunar-periodic-orbit
     relation: related
@@ -57,6 +57,6 @@ related:
 ## 相关概念
 
 - [多体动力学环境（Multi-Body Dynamical Environment）](/glossary/fundamentals/multi-body-dynamical-environment/)
-- [地月转移轨道设计要素（Cislunar Transfer Design Elements）](/glossary/dynamics/cislunar-transfer-design-elements/)
+- [地月转移轨道设计要素（Cislunar Transfer Design Elements）](/glossary/dynamics/foundations/cislunar-transfer-design-elements/)
 - [地月周期轨道（Cislunar Periodic Orbit）](/glossary/orbits/cislunar-periodic-orbit/)
-- [月球会合共振（Lunar Synodic Resonance, LSR）](/glossary/dynamics/lsr/)
+- [月球会合共振（Lunar Synodic Resonance, LSR）](/glossary/dynamics/libration-point-orbits/lsr/)

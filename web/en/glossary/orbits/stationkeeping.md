@@ -36,7 +36,7 @@ related:
     relation: related
   - ref: orbits/distant-retrograde-orbit-dro
     relation: related
-  - ref: dynamics/lbmpc
+  - ref: dynamics/libration-point-orbits/lbmpc
     relation: related
 ---
 
@@ -60,4 +60,4 @@ Stationkeeping is the control process of periodically applying small velocity-in
 - [Near-Rectilinear Halo Orbit (NRHO)](/en/glossary/orbits/nrho/)
 - [Lissajous Orbit](/en/glossary/orbits/lissajous-orbit/)
 - [Distant Retrograde Orbit (DRO)](/en/glossary/orbits/distant-retrograde-orbit-dro/)
-- [Lyapunov-Based Model Predictive Control (LBMPC)](/en/glossary/dynamics/lbmpc/)
+- [Lyapunov-Based Model Predictive Control (LBMPC)](/en/glossary/dynamics/libration-point-orbits/lbmpc/)

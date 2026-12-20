@@ -89,9 +89,9 @@ When the two-body assumption fails ($J_2$ Earth oblateness, third-body gravity, 
 
 1. Use the two-body Lambert solution as an initial guess.
 2. Numerically integrate to the final end under the full force model to obtain the position deviation $\delta\vec r_2$.
-3. Use [differential correction](/en/glossary/dynamics/differential-correction/) or a [homotopy method](/en/glossary/dynamics/homotopy-method/) to iteratively correct $\vec v_1$ until the final position meets the accuracy requirement.
+3. Use [differential correction](/en/glossary/dynamics/numerical-methods/differential-correction/) or a [homotopy method](/en/glossary/dynamics/numerical-methods/homotopy-method/) to iteratively correct $\vec v_1$ until the final position meets the accuracy requirement.
 
-This process is also called a perturbed Lambert arc. It is a basic tool in midcourse correction of cislunar transfers, multi-arc stitching, and intermediate arc computation in two-impulse cislunar transfers. The theoretically equivalent problems are the more general [two-point boundary value problem](/en/glossary/dynamics/tpbvp/) and Cowell numerical integration (see [Cowell's Perturbation Method](/en/glossary/fundamentals/orbital-perturbations/)). Criscola et al. (2024) gave a direct solution of the perturbed Lambert problem using the theory of functional connections, bypassing iteration \cite{criscolaApplicationTheoryFunctional2024}. For a complete discussion of model hierarchy, convergence, and engineering usage, see the [Perturbed Lambert Problem](/en/glossary/dynamics/perturbed-lambert-problem/).
+This process is also called a perturbed Lambert arc. It is a basic tool in midcourse correction of cislunar transfers, multi-arc stitching, and intermediate arc computation in two-impulse cislunar transfers. The theoretically equivalent problems are the more general [two-point boundary value problem](/en/glossary/dynamics/numerical-methods/tpbvp/) and Cowell numerical integration (see [Cowell's Perturbation Method](/en/glossary/fundamentals/orbital-perturbations/)). Criscola et al. (2024) gave a direct solution of the perturbed Lambert problem using the theory of functional connections, bypassing iteration \cite{criscolaApplicationTheoryFunctional2024}. For a complete discussion of model hierarchy, convergence, and engineering usage, see the [Perturbed Lambert Problem](/en/glossary/dynamics/perturbation-models/perturbed-lambert-problem/).
 
 ## Uncertain Lambert Problem and Linear Variational Form
 
@@ -113,25 +113,25 @@ Robust Lambert Solver (RLS): an engineering-grade implementation that needs no i
 
 - Initial orbit determination: infer the orbit from positions at two epochs (such as radar three-station localization or two position vectors).
 
-- Midcourse correction: use the perturbed Lambert solution as a reference to determine midcourse impulse vectors (see [Multi-Impulse Maneuvers](/en/glossary/dynamics/two-impulse-rendezvous/), [Two-Impulse Orbit Transfer](/en/glossary/dynamics/cislunar-transfer-design-elements/)).
+- Midcourse correction: use the perturbed Lambert solution as a reference to determine midcourse impulse vectors (see [Multi-Impulse Maneuvers](/en/glossary/dynamics/relative-guidance-control/two-impulse-rendezvous/), [Two-Impulse Orbit Transfer](/en/glossary/dynamics/foundations/cislunar-transfer-design-elements/)).
 
-- Lambert guidance: embed the Lambert solution into real-time closed-loop guidance; see [Lambert Guidance Routine](/en/glossary/dynamics/lambert-guidance-routine/).
+- Lambert guidance: embed the Lambert solution into real-time closed-loop guidance; see [Lambert Guidance Routine](/en/glossary/dynamics/relative-guidance-control/lambert-guidance-routine/).
 
 ## Related Concepts
 
-- [Lambert Guidance Routine](/en/glossary/dynamics/lambert-guidance-routine/)
+- [Lambert Guidance Routine](/en/glossary/dynamics/relative-guidance-control/lambert-guidance-routine/)
 
-- [Three-Body Lambert Problem](/en/glossary/dynamics/three-body-lambert-problem/)
+- [Three-Body Lambert Problem](/en/glossary/dynamics/libration-point-orbits/three-body-lambert-problem/)
 
-- [Perturbed Lambert Problem](/en/glossary/dynamics/perturbed-lambert-problem/)
+- [Perturbed Lambert Problem](/en/glossary/dynamics/perturbation-models/perturbed-lambert-problem/)
 
-- [Two-Point Boundary Value Problem](/en/glossary/dynamics/tpbvp/)
+- [Two-Point Boundary Value Problem](/en/glossary/dynamics/numerical-methods/tpbvp/)
 
-- [Differential Correction](/en/glossary/dynamics/differential-correction/)
+- [Differential Correction](/en/glossary/dynamics/numerical-methods/differential-correction/)
 
-- [Homotopy Method](/en/glossary/dynamics/homotopy-method/)
+- [Homotopy Method](/en/glossary/dynamics/numerical-methods/homotopy-method/)
 
-- [Universal Variable Method](/en/glossary/dynamics/universal-variable-method/)
+- [Universal Variable Method](/en/glossary/dynamics/foundations/universal-variable-method/)
 
 - [Cowell's Perturbation Method](/en/glossary/fundamentals/orbital-perturbations/)
 

@@ -28,9 +28,9 @@ aliases:
 related:
   - ref: orbits/eprm
     relation: related
-  - ref: dynamics/nrhoi
+  - ref: dynamics/relative-guidance-control/nrhoi
     relation: related
-  - ref: dynamics/lunar-flyby
+  - ref: dynamics/perturbation-models/lunar-flyby
     relation: broader
   - ref: orbits/nrho
     relation: related
@@ -63,7 +63,7 @@ PLSB 的脉冲沿速度方向施加时，全部用于改变速度大小，不产
 
 ## 概念辨析
 
-PLSB 与动力月球飞越（PLF）都指在近月点附近施加脉冲的月球飞越，力学上属于同一类机动。地月转移与 NRHO 文献多用 swing-by 与 PLSB，强调借力后进入绕月椭圆轨道的用法，本站[月球飞越与月球引力辅助](/glossary/dynamics/lunar-flyby/)词条以 PLF 叙述通用力学。
+PLSB 与动力月球飞越（PLF）都指在近月点附近施加脉冲的月球飞越，力学上属于同一类机动。地月转移与 NRHO 文献多用 swing-by 与 PLSB，强调借力后进入绕月椭圆轨道的用法，本站[月球飞越与月球引力辅助](/glossary/dynamics/perturbation-models/lunar-flyby/)词条以 PLF 叙述通用力学。
 
 PLSB 与 NRHO 入轨（NRHOI）的分工在于，PLSB 发生在月球借力段，改变的是飞越后的地心轨道。NRHOI 发生在转移末段，把航天器从绕月椭圆轨道送入 NRHO。PRM 与 EPRM 把两者都设计成沿速度方向的脉冲，以降低总速度增量。
 
@@ -71,6 +71,6 @@ PLSB 与 NRHO 入轨（NRHOI）的分工在于，PLSB 发生在月球借力段�
 
 - [间接转移（Indirect Transfer）](/glossary/orbits/indirect-transfer/)
 - [扩展近月交会法](/glossary/orbits/eprm/)
-- [NRHO入轨](/glossary/dynamics/nrhoi/)
-- [月球飞越与月球引力辅助](/glossary/dynamics/lunar-flyby/)
+- [NRHO入轨](/glossary/dynamics/relative-guidance-control/nrhoi/)
+- [月球飞越与月球引力辅助](/glossary/dynamics/perturbation-models/lunar-flyby/)
 - [近直线晕轨道](/glossary/orbits/nrho/)

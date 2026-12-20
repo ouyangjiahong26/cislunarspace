@@ -137,7 +137,7 @@ There are two mainstream methods for low-thrust trajectory optimization:
 
 - Direct method: discretizes state and control variables on a time grid, directly transforms the problem into a large-scale sparse NLP problem, and solves it with mature NLP solvers (such as SNOPT, IPOPT). It has good convergence but optimality is difficult to guarantee strictly\cite{bettsVeryLowthrustTrajectory2000}.
 
-For fuel-optimal problems, the optimal thrust magnitude takes the bang-bang form (see the [Bang-bang Control](/en/glossary/dynamics/bang-bang-control/) entry in this glossary).
+For fuel-optimal problems, the optimal thrust magnitude takes the bang-bang form (see the [Bang-bang Control](/en/glossary/dynamics/optimal-control/bang-bang-control/) entry in this glossary).
 
 ## Effect of Low Thrust on CR3BP Dynamical Structure
 
@@ -151,21 +151,21 @@ Applying a constant low thrust changes the equilibrium point positions and orbit
 
 ## Related Concepts
 
-- [Bang-bang Control](/en/glossary/dynamics/bang-bang-control/): optimal thrust magnitude switching law, the inevitable result of fuel-optimal electric propulsion problems
+- [Bang-bang Control](/en/glossary/dynamics/optimal-control/bang-bang-control/): optimal thrust magnitude switching law, the inevitable result of fuel-optimal electric propulsion problems
 
-- [Thrust Direction and Control (Tangential Thrust)](/en/glossary/dynamics/tangential-thrust-control/): simplified thrust direction strategy and orbit maintenance
+- [Thrust Direction and Control (Tangential Thrust)](/en/glossary/dynamics/relative-guidance-control/tangential-thrust-control/): simplified thrust direction strategy and orbit maintenance
 
-- [Two-Impulse Rendezvous](/en/glossary/dynamics/two-impulse-rendezvous/): maneuver method of the chemical propulsion impulsive model
+- [Two-Impulse Rendezvous](/en/glossary/dynamics/relative-guidance-control/two-impulse-rendezvous/): maneuver method of the chemical propulsion impulsive model
 
-- [Pontryagin Maximum Principle](/en/glossary/dynamics/pontryagins-maximum-principle/)
+- [Pontryagin Maximum Principle](/en/glossary/dynamics/optimal-control/pontryagins-maximum-principle/)
 
-- [Co-state Variables](/en/glossary/dynamics/co-state-variables/)
+- [Co-state Variables](/en/glossary/dynamics/optimal-control/co-state-variables/)
 
-- [Primer Vector](/en/glossary/dynamics/primer-vector/): an optimization theory tool introduced by Lawden
+- [Primer Vector](/en/glossary/dynamics/foundations/primer-vector/): an optimization theory tool introduced by Lawden
 
-- [CR3BP (Circular Restricted Three-Body Problem)](/en/glossary/dynamics/cr3bp/)
+- [CR3BP (Circular Restricted Three-Body Problem)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [Zero-Velocity Surface](/en/glossary/dynamics/zero-velocity-surface/)
+- [Zero-Velocity Surface](/en/glossary/dynamics/libration-point-orbits/zero-velocity-surface/)
 
 - [Tsiolkovsky Rocket Equation](/en/glossary/fundamentals/tsiolkovsky-rocket-equation/): the basis for converting specific impulse and delta-v to propellant mass ratio
 

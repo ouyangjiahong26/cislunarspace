@@ -42,4 +42,4 @@ This concept has important applications in cislunar orbit design and transfer, a
 - [Planar Lunar Orbit](/en/glossary/orbits/moon-centered-orbit/)
 - [Single-shooting Differential Corrector](/en/glossary/orbits/ssdc/)
 - [Multi-Revolution Transfer](/en/glossary/orbits/multi-revolution-transfer/)
-- [Forced Coast](/en/glossary/dynamics/forced-coast/)
+- [Forced Coast](/en/glossary/dynamics/perturbation-models/forced-coast/)

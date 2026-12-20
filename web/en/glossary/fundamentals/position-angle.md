@@ -36,5 +36,5 @@ The position angle is an important part of the fundamental theory of cislunar sp
 
 - Local Vertical Local Horizontal Coordinate System
 - Power Spectral Density
-- [Control Parametrization](/en/glossary/dynamics/control-parametrization/)
+- [Control Parametrization](/en/glossary/dynamics/foundations/control-parametrization/)
 - Coplanar Orbital Plane Constraint

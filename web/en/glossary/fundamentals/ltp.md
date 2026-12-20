@@ -35,5 +35,5 @@ Linear time-periodic system theory applies to elliptic orbit dynamics and period
 ## Related Concepts
 
 - Variable Structure Sliding Mode Control
-- [Pontryagin Minimum Principle](/en/glossary/dynamics/pontryagins-maximum-principle/)
+- [Pontryagin Minimum Principle](/en/glossary/dynamics/optimal-control/pontryagins-maximum-principle/)
 - Error Function

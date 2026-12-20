@@ -46,10 +46,10 @@ DRO 是一族包围月球、与会合坐标系旋转方向相反（逆行）的�
 
 - [远距离逆行轨道（DRO）](/glossary/programs/dro/)
 
-- [微分修正法（Differential Correction Method）](/glossary/dynamics/differential-correction/)
+- [微分修正法（Differential Correction Method）](/glossary/dynamics/numerical-methods/differential-correction/)
 
 - [会合坐标系（Synodic Frame）](/glossary/fundamentals/synodic-frame/)
 
-- [庞加莱截面（Poincaré Section）](/glossary/dynamics/poincare-section/)
+- [庞加莱截面（Poincaré Section）](/glossary/dynamics/libration-point-orbits/poincare-section/)
 
-- [不变流形（Invariant Manifold）](/glossary/dynamics/invariant-manifold/)
+- [不变流形（Invariant Manifold）](/glossary/dynamics/libration-point-orbits/invariant-manifold/)

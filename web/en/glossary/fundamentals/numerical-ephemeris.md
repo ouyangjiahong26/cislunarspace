@@ -77,7 +77,7 @@ The full ephemeris model is the final verification environment for any CR3BP des
 
 ## Related Concepts
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 - [Synodic Frame](/en/glossary/fundamentals/synodic-frame/)
 

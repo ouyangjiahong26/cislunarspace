@@ -30,21 +30,21 @@ aliases:
 related:
   - ref: orbits/distant-retrograde-orbit-dro
     relation: related
-  - ref: dynamics/station-keeping
+  - ref: dynamics/relative-guidance-control/station-keeping
     relation: related
-  - ref: dynamics/lyapunov-exponent
+  - ref: dynamics/libration-point-orbits/lyapunov-exponent
     relation: related
   - ref: navigation/iterative-guidance
     relation: related
-  - ref: dynamics/lambert-guidance-routine
+  - ref: dynamics/relative-guidance-control/lambert-guidance-routine
     relation: related
   - ref: navigation/lyapunov-optimal-feedback-guidance
     relation: related
-  - ref: dynamics/adams-cowell-integrator
+  - ref: dynamics/numerical-methods/adams-cowell-integrator
     relation: related
-  - ref: dynamics/continuation
+  - ref: dynamics/numerical-methods/continuation
     relation: related
-  - ref: dynamics/homotopy-method
+  - ref: dynamics/numerical-methods/homotopy-method
     relation: related
   - ref: orbits/tcm
     relation: related
@@ -80,8 +80,8 @@ Iterative guidance repeatedly solves an optimal control problem during flight an
 
 The same term appears in three contexts, with different objects, and they must not be conflated.
 
-- Numerical integration: multistep methods use a predictor formula to give an initial estimate and then a corrector formula to refine it; see [Adams-Cowell Integrator](/en/glossary/dynamics/adams-cowell-integrator/). Here the predicted and corrected objects are the state and derivative values of the differential equation.
-- Continuation and homotopy: path following first takes a step by tangential prediction and then returns to the solution curve by Newton correction; see [Numerical Continuation](/en/glossary/dynamics/continuation/) and [Homotopy Method](/en/glossary/dynamics/homotopy-method/). Here the predicted and corrected object is a point on the solution curve.
+- Numerical integration: multistep methods use a predictor formula to give an initial estimate and then a corrector formula to refine it; see [Adams-Cowell Integrator](/en/glossary/dynamics/numerical-methods/adams-cowell-integrator/). Here the predicted and corrected objects are the state and derivative values of the differential equation.
+- Continuation and homotopy: path following first takes a step by tangential prediction and then returns to the solution curve by Newton correction; see [Numerical Continuation](/en/glossary/dynamics/numerical-methods/continuation/) and [Homotopy Method](/en/glossary/dynamics/numerical-methods/homotopy-method/). Here the predicted and corrected object is a point on the solution curve.
 - Guidance: the predicted and corrected objects are the terminal state and the maneuver; this entry discusses only this kind.
 
 The three share the structure of predicting first and correcting second, but the prediction object, correction object, and convergence criterion differ. When searching or writing on this site, do not treat them as the same concept just because "predictor-corrector" appears.
@@ -90,11 +90,11 @@ The three share the structure of predicting first and correcting second, but the
 
 DRO is a class of retrograde periodic orbits around the Moon with good stability, suitable for deploying cislunar space stations \cite{huangRobustIntelligentGuidance2026}. Navigation errors, control errors, and dynamical parameter uncertainty cause the actual trajectory to drift from the nominal DRO, requiring orbit maintenance \cite{foltaEarthMoonLibration2014}. DRO orbit maintenance can be viewed as a guidance process that corrects the actual trajectory from the initial state toward the desired state, and predictor-corrector guidance is one class of such strategies \cite{huangRobustIntelligentGuidance2026}.
 
-Huang et al. 2026 studied holding points for a 2:1 resonant DRO under the elliptic restricted three-body problem, using the [Lyapunov Exponent](/en/glossary/dynamics/lyapunov-exponent/) to select robust holding points insensitive to initial position and velocity errors, and then constructed a dual-loop predictor-corrector guidance framework with that holding point as the periodic target. The inner loop uses reinforcement learning to identify and fit the uncertainty in dynamical parameters, and the outer loop optimizes trajectory correction maneuvers. In the example, the holding-point segment is about 16,359 s, and a trajectory with an initial position error of 10 km and an initial velocity error of about 11.7 mm/s can converge to the holding point \cite{huangRobustIntelligentGuidance2026}. This example illustrates the value of predictor-corrector guidance in cislunar space: the terminal target is clear, the trajectory can be adjusted as navigation and the model are updated, and it is suitable for long-term on-orbit maintenance.
+Huang et al. 2026 studied holding points for a 2:1 resonant DRO under the elliptic restricted three-body problem, using the [Lyapunov Exponent](/en/glossary/dynamics/libration-point-orbits/lyapunov-exponent/) to select robust holding points insensitive to initial position and velocity errors, and then constructed a dual-loop predictor-corrector guidance framework with that holding point as the periodic target. The inner loop uses reinforcement learning to identify and fit the uncertainty in dynamical parameters, and the outer loop optimizes trajectory correction maneuvers. In the example, the holding-point segment is about 16,359 s, and a trajectory with an initial position error of 10 km and an initial velocity error of about 11.7 mm/s can converge to the holding point \cite{huangRobustIntelligentGuidance2026}. This example illustrates the value of predictor-corrector guidance in cislunar space: the terminal target is clear, the trajectory can be adjusted as navigation and the model are updated, and it is suitable for long-term on-orbit maintenance.
 
 ## Other Applications
 
-Predictor-corrector guidance is not limited to cislunar space. In high-speed flight vehicle research, DDPG-based predictor-corrector guidance laws have been studied \cite{WangXiaoWeiJiYuDDPGDeGaoSuFeiXingQiYuCeXiaoZhengZhiDaoLuSheJi2024}. Ballistic interception combines [Zero-Effort-Miss (ZEM)](/en/glossary/dynamics/linear-quadratic-optimal-control/) with a predictor-corrector step, using the correction step to correct the interception trajectory \cite{jungCompositeZeroEffortMiss2024}. These applications use different dynamics and control means, but share the feature of re-predicting and correcting in every guidance cycle.
+Predictor-corrector guidance is not limited to cislunar space. In high-speed flight vehicle research, DDPG-based predictor-corrector guidance laws have been studied \cite{WangXiaoWeiJiYuDDPGDeGaoSuFeiXingQiYuCeXiaoZhengZhiDaoLuSheJi2024}. Ballistic interception combines [Zero-Effort-Miss (ZEM)](/en/glossary/dynamics/optimal-control/linear-quadratic-optimal-control/) with a predictor-corrector step, using the correction step to correct the interception trajectory \cite{jungCompositeZeroEffortMiss2024}. These applications use different dynamics and control means, but share the feature of re-predicting and correcting in every guidance cycle.
 
 ## Limitations and Engineering Constraints
 
@@ -103,12 +103,12 @@ There are two main limitations. First, prediction accuracy is affected by initia
 ## Related Concepts
 
 - [Distant Retrograde Orbit (DRO)](/en/glossary/orbits/distant-retrograde-orbit-dro/)
-- [Station-Keeping](/en/glossary/dynamics/station-keeping/)
-- [Lyapunov Exponent](/en/glossary/dynamics/lyapunov-exponent/)
+- [Station-Keeping](/en/glossary/dynamics/relative-guidance-control/station-keeping/)
+- [Lyapunov Exponent](/en/glossary/dynamics/libration-point-orbits/lyapunov-exponent/)
 - [Iterative Guidance](/en/glossary/navigation/iterative-guidance/)
-- [Lambert Guidance Routine](/en/glossary/dynamics/lambert-guidance-routine/)
+- [Lambert Guidance Routine](/en/glossary/dynamics/relative-guidance-control/lambert-guidance-routine/)
 - [Lyapunov Optimal Feedback Guidance](/en/glossary/navigation/lyapunov-optimal-feedback-guidance/)
-- [Adams-Cowell Integrator](/en/glossary/dynamics/adams-cowell-integrator/)
-- [Numerical Continuation](/en/glossary/dynamics/continuation/)
-- [Homotopy Method](/en/glossary/dynamics/homotopy-method/)
+- [Adams-Cowell Integrator](/en/glossary/dynamics/numerical-methods/adams-cowell-integrator/)
+- [Numerical Continuation](/en/glossary/dynamics/numerical-methods/continuation/)
+- [Homotopy Method](/en/glossary/dynamics/numerical-methods/homotopy-method/)
 - [Trajectory Correction Maneuver](/en/glossary/orbits/tcm/)

@@ -37,5 +37,5 @@ Based on this definition, the term has important application value in cislunar m
 - Orbital Period
 - [Nondimensionalization](/en/glossary/fundamentals/nondimensionalization/)
 - Inertial Coordinate System
-- [Hamiltonian](/en/glossary/dynamics/hamiltonian/)
-- [Collocation](/en/glossary/dynamics/collocation/)
+- [Hamiltonian](/en/glossary/dynamics/foundations/hamiltonian/)
+- [Collocation](/en/glossary/dynamics/optimal-control/collocation/)

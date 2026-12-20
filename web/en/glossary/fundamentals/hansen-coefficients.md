@@ -29,7 +29,7 @@ permalink: /en/glossary/fundamentals/hansen-coefficients/
 related:
   - ref: fundamentals/orbital-perturbations
     relation: related
-  - ref: dynamics/averaging-method
+  - ref: dynamics/foundations/averaging-method
     relation: related
   - ref: fundamentals/small-denominator
     relation: related
@@ -94,6 +94,6 @@ Hansen coefficients are also not Fourier coefficients in the general sense. They
 ## Related Concepts
 
 - [Orbital Perturbations](/en/glossary/fundamentals/orbital-perturbations/)
-- [Averaging Method](/en/glossary/dynamics/averaging-method/)
+- [Averaging Method](/en/glossary/dynamics/foundations/averaging-method/)
 - [Small Denominator](/en/glossary/fundamentals/small-denominator/)
 - [Osculating Orbital Elements](/en/glossary/fundamentals/osculating-orbital-elements/)

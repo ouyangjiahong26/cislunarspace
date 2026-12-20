@@ -79,9 +79,9 @@ The truncation degree $N$ of a gravity field model is not the larger the better.
 
 - [Gravity Gradient Matrix](/en/glossary/fundamentals/gravity-gradient-matrix/)
 
-- [J2 Perturbation](/en/glossary/dynamics/non-spherical-gravity-perturbation/)
+- [J2 Perturbation](/en/glossary/dynamics/perturbation-models/non-spherical-gravity-perturbation/)
 
-- [Third-Body Gravitational Perturbation](/en/glossary/dynamics/third-body-perturbation/)
+- [Third-Body Gravitational Perturbation](/en/glossary/dynamics/libration-point-orbits/third-body-perturbation/)
 
 - [Non-Spherical Gravitational Potential](/en/glossary/fundamentals/gravitational-potential/)
 

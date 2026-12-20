@@ -35,6 +35,6 @@ permalink: /glossary/programs/multi-moon-orbiter/
 ## 相关概念
 
 - [低能转移（Low-Energy Transfer）](/glossary/orbits/low-energy-transfer/)
-- [不变流形（Invariant Manifold）](/glossary/dynamics/invariant-manifold/)
+- [不变流形（Invariant Manifold）](/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 - 共振通道（Resonance Channel）
 - 多目标探测（Multi-Target Mission）

@@ -36,5 +36,5 @@ permalink: /glossary/fundamentals/ill-conditioned-state-transition-matrix/
 
 - [质心旋转坐标系（Center-of-Mass Rotating Frame）](/glossary/fundamentals/synodic-frame/)
 - 质量参数（Mass Parameter）
-- [雅可比常数（Jacobi Constant, JC）](/glossary/dynamics/jacobi-integral/)
+- [雅可比常数（Jacobi Constant, JC）](/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 - [归一化单位（Normalized Units）](/glossary/fundamentals/nondimensionalization/)

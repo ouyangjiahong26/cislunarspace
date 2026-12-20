@@ -21,9 +21,9 @@ twitter:
   image: /logo.png
 permalink: /en/glossary/orbits/lissajous-orbit/
 related:
-  - ref: dynamics/multiple-poincare-sections
+  - ref: dynamics/libration-point-orbits/multiple-poincare-sections
     relation: related
-  - ref: dynamics/expansion-maps
+  - ref: dynamics/foundations/expansion-maps
     relation: related
 ---
 
@@ -72,5 +72,5 @@ When the in-plane and out-of-plane frequencies are equal, the Lissajous orbit de
 - [Lyapunov Orbit](/en/glossary/orbits/lyapunov-orbit/)
 - [Quasi-Periodic Orbit (QPO)](/en/glossary/orbits/qpo/)
 - [Weak Stability Boundary Transfer Trajectory](/en/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
-- [Multiple Poincaré Sections](/en/glossary/dynamics/multiple-poincare-sections/)
-- [Expansion Maps](/en/glossary/dynamics/expansion-maps/)
+- [Multiple Poincaré Sections](/en/glossary/dynamics/libration-point-orbits/multiple-poincare-sections/)
+- [Expansion Maps](/en/glossary/dynamics/foundations/expansion-maps/)

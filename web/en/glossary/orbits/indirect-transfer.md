@@ -36,7 +36,7 @@ related:
     relation: related
   - ref: orbits/plsb
     relation: related
-  - ref: dynamics/nrhoi
+  - ref: dynamics/relative-guidance-control/nrhoi
     relation: related
   - ref: orbits/tcm
     relation: related
@@ -88,7 +88,7 @@ The difference between an indirect transfer and the perilune rendezvous method l
 - [Direct Transfer](/en/glossary/orbits/direct-transfer/)
 - [Extended Perilune Rendezvous Method](/en/glossary/orbits/eprm/)
 - [Powered Lunar Swingby](/en/glossary/orbits/plsb/)
-- [NRHO Insertion](/en/glossary/dynamics/nrhoi/)
+- [NRHO Insertion](/en/glossary/dynamics/relative-guidance-control/nrhoi/)
 - [Near-Rectilinear Halo Orbit](/en/glossary/orbits/nrho/)
 - [Weak Stability Boundary Transfer Trajectory](/en/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
 - [Trajectory Correction Maneuver](/en/glossary/orbits/tcm/)

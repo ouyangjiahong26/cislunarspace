@@ -86,15 +86,15 @@ $$
 
 - [速端曲线（Hodograph）](/glossary/fundamentals/hodograph/)
 
-- [高斯行星方程（Gauss Planetary Equations）](/glossary/dynamics/gauss-planetary-equations/)
+- [高斯行星方程（Gauss Planetary Equations）](/glossary/dynamics/foundations/gauss-planetary-equations/)
 
-- [轨道根数漂移（Orbital Element Drift）](/glossary/dynamics/orbital-element-drift/)
+- [轨道根数漂移（Orbital Element Drift）](/glossary/dynamics/foundations/orbital-element-drift/)
 
-- [庞加莱截面（Poincaré Section）](/glossary/dynamics/poincare-section/)
+- [庞加莱截面（Poincaré Section）](/glossary/dynamics/libration-point-orbits/poincare-section/)
 
-- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
+- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [平均相对轨道要素（Mean Relative Orbital Elements）](/glossary/dynamics/mean-relative-orbital-elements/)
+- [平均相对轨道要素（Mean Relative Orbital Elements）](/glossary/dynamics/relative-guidance-control/mean-relative-orbital-elements/)
 
 - [状态转移矩阵（STM）](/glossary/fundamentals/stm/)
 

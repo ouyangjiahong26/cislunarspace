@@ -35,4 +35,4 @@ permalink: /glossary/fundamentals/linearization/
 ## 相关概念
 
 - 定时定点着陆（Scheduled and Pinpoint Landing）
-- [截面（Surface of Section, SOS）](/glossary/dynamics/poincare-section/)
+- [截面（Surface of Section, SOS）](/glossary/dynamics/libration-point-orbits/poincare-section/)

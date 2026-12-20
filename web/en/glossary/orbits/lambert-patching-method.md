@@ -38,4 +38,4 @@ By applying velocity increments in stages, multi-impulse maneuvers allow more fl
 - [Halo Orbit Family](/en/glossary/orbits/halo-orbit/)
 - Integrated Transfer-Parking-Rendezvous Orbit Design
 - [EL1 Lyapunov Orbit](/en/glossary/orbits/lyapunov-orbit/)
-- [Perturbed Lambert Problem](/en/glossary/dynamics/perturbed-lambert-problem/)
+- [Perturbed Lambert Problem](/en/glossary/dynamics/perturbation-models/perturbed-lambert-problem/)

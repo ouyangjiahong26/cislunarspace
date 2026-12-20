@@ -53,7 +53,7 @@ related:
     relation: related
   - ref: orbits/thrust-magnitude-continuation
     relation: related
-  - ref: dynamics/spacecraft-formation-flying
+  - ref: dynamics/relative-guidance-control/spacecraft-formation-flying
     relation: related
   - ref: navigation/on-orbit-servicing
     relation: related
@@ -117,7 +117,7 @@ Versus [close-range rendezvous](/en/glossary/navigation/close-range-rendezvous/)
 
 Versus [station-keeping](/en/glossary/orbits/stationkeeping/): station-keeping maintains a spacecraft on its nominal orbit and is not directed at a specific target. Proximity operations control the relative state with respect to a target, aiming not at maintaining an orbit but at completing an operation.
 
-Versus [Spacecraft Formation Flying](/en/glossary/dynamics/spacecraft-formation-flying/): formation keeping maintains the relative geometry among multiple spacecraft and usually does not involve approach and contact. Proximity operations include approach and pre-contact operations, with stronger safety constraints.
+Versus [Spacecraft Formation Flying](/en/glossary/dynamics/relative-guidance-control/spacecraft-formation-flying/): formation keeping maintains the relative geometry among multiple spacecraft and usually does not involve approach and contact. Proximity operations include approach and pre-contact operations, with stronger safety constraints.
 
 ## Related Concepts
 
@@ -133,6 +133,6 @@ Versus [Spacecraft Formation Flying](/en/glossary/dynamics/spacecraft-formation-
 - [Low-Thrust Trajectory](/en/glossary/orbits/low-thrust-trajectory/)
 - [Position-Keeping](/en/glossary/orbits/position-keeping/)
 - [Thrust-Magnitude Continuation](/en/glossary/orbits/thrust-magnitude-continuation/)
-- [Spacecraft Formation Flying](/en/glossary/dynamics/spacecraft-formation-flying/)
+- [Spacecraft Formation Flying](/en/glossary/dynamics/relative-guidance-control/spacecraft-formation-flying/)
 - [On-Orbit Servicing (OOS)](/en/glossary/navigation/on-orbit-servicing/)
-- [Mean Relative Orbital Elements](/en/glossary/dynamics/mean-relative-orbital-elements/)
+- [Mean Relative Orbital Elements](/en/glossary/dynamics/relative-guidance-control/mean-relative-orbital-elements/)

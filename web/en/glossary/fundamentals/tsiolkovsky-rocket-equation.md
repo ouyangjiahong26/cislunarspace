@@ -34,9 +34,9 @@ related:
     relation: related
   - ref: fundamentals/vsi
     relation: related
-  - ref: dynamics/mass-consumption-rate
+  - ref: dynamics/foundations/mass-consumption-rate
     relation: related
-  - ref: dynamics/fuel-optimal
+  - ref: dynamics/optimal-control/fuel-optimal
     relation: related
 ---
 
@@ -122,8 +122,8 @@ Reusable launch and on-orbit refueling change the initial mass and the resupplia
 - [Delta-V Budget](/en/glossary/fundamentals/delta-v-budget/): delta-v summarized by flight phase
 - [Electric Propulsion](/en/glossary/fundamentals/ep/): high specific impulse, low thrust propulsion
 - [Variable-specific-impulse engine](/en/glossary/fundamentals/vsi/): electric propulsion engine with adjustable exhaust velocity
-- [Mass Consumption Rate](/en/glossary/dynamics/mass-consumption-rate/): propellant consumption coefficient in the mass variation equation
-- [Fuel-optimal Control](/en/glossary/dynamics/fuel-optimal/): optimal control with terminal mass maximization as the objective
+- [Mass Consumption Rate](/en/glossary/dynamics/foundations/mass-consumption-rate/): propellant consumption coefficient in the mass variation equation
+- [Fuel-optimal Control](/en/glossary/dynamics/optimal-control/fuel-optimal/): optimal control with terminal mass maximization as the objective
 
 ## References
 

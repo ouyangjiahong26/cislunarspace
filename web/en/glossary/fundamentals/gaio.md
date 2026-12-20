@@ -35,7 +35,7 @@ This method studies the chaotic characteristics of dynamical systems by globally
 ## Related Concepts
 
 - Variable Structure Sliding Mode Control
-- [Pontryagin Minimum Principle](/en/glossary/dynamics/pontryagins-maximum-principle/)
+- [Pontryagin Minimum Principle](/en/glossary/dynamics/optimal-control/pontryagins-maximum-principle/)
 - Error Function
 
 ## References

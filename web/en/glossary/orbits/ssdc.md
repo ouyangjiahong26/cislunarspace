@@ -38,4 +38,4 @@ This concept has application value in cislunar research and engineering practice
 - [Weak Stability Boundary-like Ballistic Transfer (WSB-like)](/en/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
 - [Planar Lunar Orbit](/en/glossary/orbits/moon-centered-orbit/)
 - [Low-thrust Orbit Transfer](/en/glossary/orbits/low-thrust-orbit-transfer/)
-- [Direct Shooting](/en/glossary/dynamics/direct-shooting/)
+- [Direct Shooting](/en/glossary/dynamics/optimal-control/direct-shooting/)

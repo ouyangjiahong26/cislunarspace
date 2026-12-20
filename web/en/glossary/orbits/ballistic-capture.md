@@ -21,7 +21,7 @@ twitter:
   image: /logo.png
 permalink: /en/glossary/orbits/ballistic-capture/
 related:
-  - ref: dynamics/weak-capture
+  - ref: dynamics/foundations/weak-capture
     relation: related
   - ref: orbits/ballistic-lunar-transfer
     relation: related
@@ -75,5 +75,5 @@ For a WSB transfer passing through LL2-Halo, the capture/escape window is jointl
 - [Low-Energy Transfer](/en/glossary/orbits/low-energy-transfer/)
 - [Weak Stability Boundary Transfer Trajectory](/en/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
 - [Lyapunov Orbit](/en/glossary/orbits/lyapunov-orbit/)
-- [Weak Capture](/en/glossary/dynamics/weak-capture/)
+- [Weak Capture](/en/glossary/dynamics/foundations/weak-capture/)
 - [Ballistic Lunar Transfer](/en/glossary/orbits/ballistic-lunar-transfer/)

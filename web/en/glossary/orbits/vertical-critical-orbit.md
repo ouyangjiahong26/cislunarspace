@@ -35,9 +35,9 @@ related:
     relation: related
   - ref: orbits/halo-orbit
     relation: related
-  - ref: dynamics/stability-index
+  - ref: dynamics/libration-point-orbits/stability-index
     relation: related
-  - ref: dynamics/floquet-multiplier
+  - ref: dynamics/libration-point-orbits/floquet-multiplier
     relation: related
 ---
 
@@ -75,7 +75,7 @@ The criterion uses only the out-of-plane monodromy matrix and is independent of 
 
 ## Conversion with the Stability Index
 
-The site's [stability index](/en/glossary/dynamics/stability-index/) page describes two common conventions, and the vertical critical reading differs between them.
+The site's [stability index](/en/glossary/dynamics/libration-point-orbits/stability-index/) page describes two common conventions, and the vertical critical reading differs between them.
 
 The signed convention $\nu_v=(\lambda_v+1/\lambda_v)/2$ is simply $a_v$, with the stable region $|\nu_v|<1$ and the critical value $|\nu_v|=1$. When plotting $\nu_v$ against the family parameter, the members where the curve crosses $\pm1$ are the vertical critical members.
 
@@ -92,7 +92,7 @@ The halo orbit family is the most typical example. A vertical critical member of
 ## Distinction from Adjacent Concepts
 
 - Vertical orbit: a vertical orbit is the three-dimensional family itself, and the orbit has nonzero out-of-plane amplitude. A vertical critical orbit is a member of the planar family with zero out-of-plane amplitude, marking only the starting point of the three-dimensional branch. The two cannot be used interchangeably \cite{henonVerticalStabilityPeriodic1973}.
-- Vertical Lyapunov orbit: this is another name for the vertical orbit and still refers to the three-dimensional family. The site also has a [Vertical Lyapunov Orbit Family](/en/glossary/dynamics/vertical-lyapunov-orbit/) entry; both point to the same family, and for a complete introduction to the three-dimensional family see [Vertical Orbit](/en/glossary/orbits/vertical-orbit/).
+- Vertical Lyapunov orbit: this is another name for the vertical orbit and still refers to the three-dimensional family. The site also has a [Vertical Lyapunov Orbit Family](/en/glossary/dynamics/libration-point-orbits/vertical-lyapunov-orbit/) entry; both point to the same family, and for a complete introduction to the three-dimensional family see [Vertical Orbit](/en/glossary/orbits/vertical-orbit/).
 - General bifurcation point: bifurcation is a broader mechanism that can be triggered by in-plane multipliers, out-of-plane multipliers, or a complex conjugate pair crossing the unit circle. Vertical criticality refers only to the out-of-plane multiplier pair crossing at $\pm1$, and is the entry point of bifurcation in this particular planar-to-three-dimensional direction \cite{seydelPracticalBifurcationStability2010}.
 
 ## Engineering Usage
@@ -107,5 +107,5 @@ The halo orbit family is the most typical example. A vertical critical member of
 - [Bifurcation](/en/glossary/orbits/bifurcation/)
 - [Vertical Orbit](/en/glossary/orbits/vertical-orbit/)
 - [Halo Orbit](/en/glossary/orbits/halo-orbit/)
-- [Stability Index](/en/glossary/dynamics/stability-index/)
-- [Floquet Multiplier](/en/glossary/dynamics/floquet-multiplier/)
+- [Stability Index](/en/glossary/dynamics/libration-point-orbits/stability-index/)
+- [Floquet Multiplier](/en/glossary/dynamics/libration-point-orbits/floquet-multiplier/)

@@ -169,9 +169,14 @@ function glossaryCategoryForPath(
   route: string,
   glossaryCategories: readonly GlossaryCategoryMeta[],
 ): GlossaryCategoryMeta | null {
-  const slug = route.replace(/^\/glossary\//, '').split('/')[0] ?? '';
-  if (!slug) return null;
-  return glossaryCategories.find((category) => category.slug === slug) ?? null;
+  const rest = route.replace(/^\/glossary\//, '').replace(/\/$/, '');
+  let match: GlossaryCategoryMeta | null = null;
+  for (const category of glossaryCategories) {
+    if (rest === category.slug || rest.startsWith(`${category.slug}/`)) {
+      if (!match || category.slug.length > match.slug.length) match = category;
+    }
+  }
+  return match;
 }
 
 function isGlossaryEntry(route: string): boolean {
@@ -208,7 +213,7 @@ export function classifyPageTemplate(
   }
 
   if (route === '/glossary/') return 'section-index';
-  const glossaryCategorySlug = route.match(/^\/glossary\/([^/]+)\/$/)?.[1];
+  const glossaryCategorySlug = route.replace(/^\/glossary\//, '').replace(/\/$/, '');
   const categories = categoriesFor(locale);
   if (
     glossaryCategorySlug &&
@@ -244,6 +249,15 @@ export function buildBreadcrumbs(
     if (isGlossaryEntry(route)) {
       const category = glossaryCategoryForPath(route, categories);
       if (category) {
+        if (category.parentSlug) {
+          const parent = categories.find((candidate) => candidate.slug === category.parentSlug);
+          if (parent) {
+            crumbs.push({
+              label: parent.label,
+              path: localizePath(`/glossary/${parent.slug}/`, locale, routeExists),
+            });
+          }
+        }
         const baseCategoryPath = `/glossary/${category.slug}/`;
         const categoryPath = localizePath(baseCategoryPath, locale, routeExists);
         crumbs.push({ label: category.label, path: categoryPath });
@@ -313,16 +327,26 @@ export function buildSectionNavigation(
   const route = normalizeRoute(stripLocalePrefix(path));
   if (route.startsWith('/glossary/')) {
     const categories = categoriesFor(locale, glossaryCategories);
+    const topLevel = categories.filter((category) => !category.parentSlug);
     return {
       label: locale === 'en' ? 'Glossary' : '术语词典',
       path: localizePath('/glossary/', locale, routeExists),
-      items: categories.map((category) => ({
+      items: topLevel.map((category) => ({
         id: `glossary/${category.slug}`,
         label: category.label,
         path: localizePath(`/glossary/${category.slug}/`, locale, routeExists),
         depth: 0,
         current: route.startsWith(`/glossary/${category.slug}/`),
-        children: [],
+        children: categories
+          .filter((child) => child.parentSlug === category.slug)
+          .map((child) => ({
+            id: `glossary/${child.slug}`,
+            label: child.label,
+            path: localizePath(`/glossary/${child.slug}/`, locale, routeExists),
+            depth: 1,
+            current: route.startsWith(`/glossary/${child.slug}/`),
+            children: [],
+          })),
       })),
     };
   }
@@ -367,7 +391,14 @@ export function buildRelatedPages(
   const categories = categoriesFor(locale, glossaryCategories);
   if (isGlossaryEntry(route)) {
     const category = glossaryCategoryForPath(route, categories);
+    const parents = category?.parentSlug
+      ? categories.filter((candidate) => candidate.slug === category.parentSlug)
+      : [];
     return [
+      ...parents.map((parent) => ({
+        label: parent.label,
+        path: localizePath(`/glossary/${parent.slug}/`, locale, routeExists),
+      })),
       ...(category
         ? [
             {
@@ -458,6 +489,19 @@ export function buildSiteNavigation(
 export interface PortalGlossaryLink {
   label: string;
   path: string;
+  count?: number;
+}
+
+const GLOSSARY_COUNT_ROW = /^\|\s*\[[^\]]*\]\(\/glossary\/([^)]+?)\/?\)\s*\|\s*(\d+)\s*\|/;
+
+/** 从 /glossary/ 首页的分类板块表读出各分类词条数。 */
+export function parseGlossaryCategoryCounts(markdown: string): Record<string, number> {
+  const counts: Record<string, number> = {};
+  for (const line of markdown.split('\n')) {
+    const match = line.match(GLOSSARY_COUNT_ROW);
+    if (match) counts[match[1]!] = Number(match[2]);
+  }
+  return counts;
 }
 
 /** 首页术语词典卡片入口：只保留存在实际页面（含英文路径回退）的分类。 */
@@ -465,13 +509,19 @@ export function buildPortalGlossaryLinks(
   categories: readonly TaxonomyNode[],
   locale: SiteLocale,
   routeExists: RouteExists,
+  counts?: Readonly<Record<string, number>>,
 ): PortalGlossaryLink[] {
   return categories
     .filter((node) => node.kind === 'glossary-category')
     .map((node) => {
       const slug = String(node.meta?.slug ?? '');
       const path = localizePath(`/glossary/${slug}/`, locale, routeExists);
-      return { label: localizedLabel(node, locale), path };
+      const count = counts?.[slug];
+      return {
+        label: localizedLabel(node, locale),
+        path,
+        ...(count === undefined ? {} : { count }),
+      };
     })
     .filter((link) => routeExists(link.path));
 }

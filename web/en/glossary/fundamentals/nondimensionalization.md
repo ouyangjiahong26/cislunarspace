@@ -64,6 +64,6 @@ A common misreading: the dimensionless equations do not assume that the true dis
 
 - [Synodic Frame](/en/glossary/fundamentals/synodic-frame/)
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [Jacobi Constant](/en/glossary/dynamics/jacobi-integral/)
+- [Jacobi Constant](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)

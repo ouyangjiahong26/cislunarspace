@@ -36,7 +36,7 @@ In resonance and secular perturbation analysis, small-denominator terms correspo
 
 ## Related Concepts
 
-- [Full Force Model](/en/glossary/dynamics/full-force-model/)
-- [Averaging Method](/en/glossary/dynamics/averaging-method/)
-- [State Jacobian Matrix](/en/glossary/dynamics/state-jacobian-matrix/)
+- [Full Force Model](/en/glossary/dynamics/perturbation-models/full-force-model/)
+- [Averaging Method](/en/glossary/dynamics/foundations/averaging-method/)
+- [State Jacobian Matrix](/en/glossary/dynamics/libration-point-orbits/state-jacobian-matrix/)
 - [Hansen Coefficients](/en/glossary/fundamentals/hansen-coefficients/)

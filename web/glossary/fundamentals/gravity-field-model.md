@@ -79,9 +79,9 @@ EGM2008 是当前最常用的静态地球引力场模型之一，完整版包含
 
 - [重力梯度矩阵（Gravity Gradient Matrix）](/glossary/fundamentals/gravity-gradient-matrix/)
 
-- [J2 摄动](/glossary/dynamics/non-spherical-gravity-perturbation/)
+- [J2 摄动](/glossary/dynamics/perturbation-models/non-spherical-gravity-perturbation/)
 
-- [第三体引力摄动](/glossary/dynamics/third-body-perturbation/)
+- [第三体引力摄动](/glossary/dynamics/libration-point-orbits/third-body-perturbation/)
 
 - [非球形引力位](/glossary/fundamentals/gravitational-potential/)
 

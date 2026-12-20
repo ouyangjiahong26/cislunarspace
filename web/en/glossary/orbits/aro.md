@@ -37,7 +37,7 @@ The axial resonant orbit is an important concept in cislunar space orbit design 
 - Libration Point Orbit
 - State Transition Matrix
 - Six-Degree-of-Freedom
-- [Gauss Pseudospectral Method](/en/glossary/dynamics/pseudospectral-method/)
+- [Gauss Pseudospectral Method](/en/glossary/dynamics/optimal-control/pseudospectral-method/)
 
 ## References
 

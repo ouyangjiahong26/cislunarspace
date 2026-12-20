@@ -160,13 +160,13 @@ Under this model framework, prediction accuracy of up to 2 years is achieved for
 
 ## Related Concepts
 
-- [Nonspherical Gravity Perturbation](/en/glossary/dynamics/non-spherical-gravity-perturbation/)
+- [Nonspherical Gravity Perturbation](/en/glossary/dynamics/perturbation-models/non-spherical-gravity-perturbation/)
 
-- [Atmospheric Drag Perturbation](/en/glossary/dynamics/atmospheric-drag/)
+- [Atmospheric Drag Perturbation](/en/glossary/dynamics/perturbation-models/atmospheric-drag/)
 
-- [Solar Radiation Pressure (SRP) Perturbation](/en/glossary/dynamics/srp/)
+- [Solar Radiation Pressure (SRP) Perturbation](/en/glossary/dynamics/perturbation-models/srp/)
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 - [Osculating Orbital Elements](/en/glossary/fundamentals/osculating-orbital-elements/)
 
@@ -176,7 +176,7 @@ Under this model framework, prediction accuracy of up to 2 years is achieved for
 
 - [Synodic Frame](/en/glossary/fundamentals/synodic-frame/)
 
-- [Jacobi Constant](/en/glossary/dynamics/jacobi-integral/)
+- [Jacobi Constant](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 
 - [Precession of the Line of Apsides](/en/glossary/fundamentals/apsidal-precession/)
 

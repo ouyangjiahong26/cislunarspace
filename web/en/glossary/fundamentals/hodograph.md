@@ -24,9 +24,9 @@ aliases:
   - hodograph
   - velocity hodograph
 related:
-  - ref: dynamics/shape-based-method
+  - ref: dynamics/optimal-control/shape-based-method
     relation: related
-  - ref: dynamics/phase-space
+  - ref: dynamics/libration-point-orbits/phase-space
     relation: broader
   - ref: fundamentals/osculating-orbital-elements
     relation: related
@@ -87,7 +87,7 @@ Under multi-body gravity (such as the CR3BP), these closed properties do not hol
 
 The velocity hodograph shaping method treats the hodograph as design coordinates: instead of guessing the geometric shape of the orbit first, it directly constructs shape functions for the components of the velocity vector that satisfy the boundary conditions. Gondelach and Noomen write each velocity component as a sum of analytically integrable basis functions, providing one scheme in each of two independent variables, time and polar angle. Integrating the basis functions gives position; the boundary conditions required by departure and rendezvous can be satisfied directly without iteration, and the remaining free parameters are used to search for the minimum-delta-v solution\cite{gondelachHodographicShapingMethodLowThrust2015}.
 
-For the genealogy of this family of methods (its relation to exponential sinusoids and inverse polynomials, its feasibility conditions, and its place in global search), see the [Shape-Based Method and Velocity Hodograph](/en/glossary/dynamics/shape-based-method/) entry; this entry only fills in the object itself that the other entry lacks.
+For the genealogy of this family of methods (its relation to exponential sinusoids and inverse polynomials, its feasibility conditions, and its place in global search), see the [Shape-Based Method and Velocity Hodograph](/en/glossary/dynamics/optimal-control/shape-based-method/) entry; this entry only fills in the object itself that the other entry lacks.
 
 ## Distinction from Neighboring Concepts
 
@@ -97,6 +97,6 @@ Trajectory. A trajectory is drawn in configuration space, whereas a hodograph is
 
 ## Related Concepts
 
-- [Shape-Based Method and Velocity Hodograph](/en/glossary/dynamics/shape-based-method/)
-- [Phase Space & Phase Space Conduit](/en/glossary/dynamics/phase-space/)
+- [Shape-Based Method and Velocity Hodograph](/en/glossary/dynamics/optimal-control/shape-based-method/)
+- [Phase Space & Phase Space Conduit](/en/glossary/dynamics/libration-point-orbits/phase-space/)
 - [Osculating Orbital Elements](/en/glossary/fundamentals/osculating-orbital-elements/)

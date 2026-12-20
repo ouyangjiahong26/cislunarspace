@@ -39,7 +39,7 @@ related:
     relation: related
   - ref: fundamentals/inertial-reference-frames
     relation: related
-  - ref: dynamics/periodic-orbit-family-at-triangular-libration-point
+  - ref: dynamics/libration-point-orbits/periodic-orbit-family-at-triangular-libration-point
     relation: related
 ---
 
@@ -73,7 +73,7 @@ VLBI 的误差分为几何、时间与传播三类。几何类包括测站坐标
 
 VLBI 对不同轨道段的贡献不同。嫦娥五号的实测数据分析表明，转移段单独使用深空网测量可得到优于 1 km 的轨道精度，标校 VLBI 系统偏差后可优于 500 m，VLBI 数据能把转移段的形式误差降低近一个量级。环月段的改进小于 10\%，系统偏差未标校时甚至会使精度变差\cite{KongJingShenKongWangGanSheCeLiangShuJuDuiChangEWuHaoDingGuiNengLiFenXi2022}。远距离逆行轨道的仿真给出类似趋势，仅用测距做 2 天短弧定轨时位置与速度精度分别为公里量级与优于 3 cm/s，加入 VLBI 数据后分别达到百米量级与优于 0.4 cm/s\cite{huangAnalysisCislunarDRO2024}。
 
-天基 VLBI 把基线的一端放到月球轨道，突破地球尺寸对基线的限制。嫦娥七号任务的中继星计划搭载 4.2 m 口径 X 波段望远镜，与地基望远镜构成约 400000 km 的空地基线，并采用加权全频谱合成提高基线灵敏度\cite{LiZhiHuiYongYuDiYueKongJianVLBIDeJiaQuanQuanPinPuXinHaoHeChengJiShu2023}。天基 VLBI 要求各节点的时间与频率高度同步，星间链路的时间传递在 1000 s 内可达到优于 14.3 ps 的稳定度，支撑这类实验的频率基准\cite{liuAccuracyStabilityStudy2025}。地月 L4 与 L5 的周期轨道长期稳定、轨道维持代价低，被设想为布设天基 VLBI 基线节点的场所，见[三角平动点周期轨道族](/glossary/dynamics/periodic-orbit-family-at-triangular-libration-point/)。
+天基 VLBI 把基线的一端放到月球轨道，突破地球尺寸对基线的限制。嫦娥七号任务的中继星计划搭载 4.2 m 口径 X 波段望远镜，与地基望远镜构成约 400000 km 的空地基线，并采用加权全频谱合成提高基线灵敏度\cite{LiZhiHuiYongYuDiYueKongJianVLBIDeJiaQuanQuanPinPuXinHaoHeChengJiShu2023}。天基 VLBI 要求各节点的时间与频率高度同步，星间链路的时间传递在 1000 s 内可达到优于 14.3 ps 的稳定度，支撑这类实验的频率基准\cite{liuAccuracyStabilityStudy2025}。地月 L4 与 L5 的周期轨道长期稳定、轨道维持代价低，被设想为布设天基 VLBI 基线节点的场所，见[三角平动点周期轨道族](/glossary/dynamics/libration-point-orbits/periodic-orbit-family-at-triangular-libration-point/)。
 
 VLBI 的另一个基础作用是天球参考系的实现。国际天球参考系 ICRF 的第二次实现 ICRF2 由 VLBI 观测的 3414 颗河外射电源实现，地球天球参考系 GCRF 是 ICRF 的地心副本，见[惯性参考系](/glossary/fundamentals/inertial-reference-frames/)\cite{valladoFundamentalsAstrodynamicsApplications2022}。
 
@@ -94,4 +94,4 @@ VLBI 与测距测速的观测量不同。测距给出斜距，测速给出距离
 - [月球全球导航卫星系统（Lunar Global Navigation Satellite System）](/glossary/navigation/lgnss/)
 - [导航星座（Navigation Constellation）](/glossary/navigation/navigation-constellation/)
 - [惯性参考系](/glossary/fundamentals/inertial-reference-frames/)
-- [三角平动点周期轨道族](/glossary/dynamics/periodic-orbit-family-at-triangular-libration-point/)
+- [三角平动点周期轨道族](/glossary/dynamics/libration-point-orbits/periodic-orbit-family-at-triangular-libration-point/)

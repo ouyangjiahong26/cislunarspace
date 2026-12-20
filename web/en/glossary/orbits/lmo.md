@@ -34,9 +34,9 @@ related:
     relation: related
   - ref: orbits/low-energy-transfer
     relation: related
-  - ref: dynamics/atmospheric-drag
+  - ref: dynamics/perturbation-models/atmospheric-drag
     relation: related
-  - ref: dynamics/non-spherical-gravity-perturbation
+  - ref: dynamics/perturbation-models/non-spherical-gravity-perturbation
     relation: related
 ---
 
@@ -71,5 +71,5 @@ The orbital velocity and period of an LMO are determined from the Martian gravit
 - [Low Lunar Orbit (LLO)](/en/glossary/orbits/llo/)
 - [Distant Retrograde Orbit (DRO)](/en/glossary/orbits/distant-retrograde-orbit-dro/)
 - [Low-Energy Transfer](/en/glossary/orbits/low-energy-transfer/)
-- [Atmospheric Drag Perturbation](/en/glossary/dynamics/atmospheric-drag/)
-- [Non-Spherical Gravity Perturbation](/en/glossary/dynamics/non-spherical-gravity-perturbation/)
+- [Atmospheric Drag Perturbation](/en/glossary/dynamics/perturbation-models/atmospheric-drag/)
+- [Non-Spherical Gravity Perturbation](/en/glossary/dynamics/perturbation-models/non-spherical-gravity-perturbation/)

@@ -36,7 +36,7 @@ related:
     relation: related
   - ref: orbits/tcm
     relation: related
-  - ref: dynamics/forced-coast
+  - ref: dynamics/perturbation-models/forced-coast
     relation: related
 ---
 
@@ -100,7 +100,7 @@ A problem adjacent to MTE is insufficient thrust rather than missing thrust. Kik
 - [Low-Thrust Trajectory](/en/glossary/orbits/low-thrust-trajectory/): the scenario of MTE analysis, with long thrust arcs and tight terminal constraints
 - [Near-Rectilinear Halo Orbit (NRHO)](/en/glossary/orbits/nrho/): Gateway's nominal orbit; low-thrust spiral insertion is a typical MTE analysis scenario
 - [Trajectory Correction Maneuver (TCM)](/en/glossary/orbits/tcm/): a maneuver that uses remaining propulsion capability to make up deviations after an event, overlapping with MTE recovery means
-- [Forced Coast](/en/glossary/dynamics/forced-coast/): a modeling method that represents an interruption as a fixed-duration coast at a specified epoch of the reference trajectory
+- [Forced Coast](/en/glossary/dynamics/perturbation-models/forced-coast/): a modeling method that represents an interruption as a fixed-duration coast at a specified epoch of the reference trajectory
 
 ## References
 

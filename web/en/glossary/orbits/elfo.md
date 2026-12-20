@@ -33,7 +33,7 @@ related:
     relation: related
   - ref: orbits/stationkeeping
     relation: related
-  - ref: dynamics/orbital-element-drift
+  - ref: dynamics/foundations/orbital-element-drift
     relation: related
   - ref: navigation/lunar-global-positioning-satellite-constellation
     relation: related
@@ -91,7 +91,7 @@ Mean versus instantaneous. The frozen solution is an equilibrium point in the se
 - [Distant Retrograde Orbit (DRO)](/en/glossary/orbits/distant-retrograde-orbit-dro/)
 - [Multi-Body Constellation](/en/glossary/orbits/multi-body-constellation/)
 - [Stationkeeping](/en/glossary/orbits/stationkeeping/)
-- [Orbital Element Drift](/en/glossary/dynamics/orbital-element-drift/)
+- [Orbital Element Drift](/en/glossary/dynamics/foundations/orbital-element-drift/)
 - [Lunar Global Positioning Satellite Constellation](/en/glossary/navigation/lunar-global-positioning-satellite-constellation/)
 - [Low Lunar Orbit (LLO)](/en/glossary/orbits/llo/)
 

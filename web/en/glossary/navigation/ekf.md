@@ -4,7 +4,7 @@ description: 'An estimation algorithm that linearizes the state equation and mea
 keywords: Extended Kalman Filter, EKF, navigation
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-12-19
+lastUpdated: 2026-12-20
 wechatShare:
   title: Extended Kalman Filter (EKF)
   desc: A one-stop learning resource for cislunar space research frontiers, term definitions, and tools.
@@ -29,6 +29,8 @@ related:
     relation: related
   - ref: navigation/variable-range-pointing-vector
     relation: related
+  - ref: navigation/strong-tracking-filter
+    relation: related
 ---
 
 # Extended Kalman Filter (EKF)
@@ -48,3 +50,4 @@ The extended Kalman filter handles nonlinear problems through linearization and 
 - [Deep Space Network](/en/glossary/communication/deep-space-network/)
 - [Kinematic Orbit Determination](/en/glossary/navigation/kinematic-orbit-determination/)
 - [Variable Range Pointing Vector](/en/glossary/navigation/variable-range-pointing-vector/)
+- [Strong Tracking Filter](/en/glossary/navigation/strong-tracking-filter/)

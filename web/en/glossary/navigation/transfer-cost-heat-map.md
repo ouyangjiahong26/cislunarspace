@@ -37,4 +37,4 @@ This concept has application value in cislunar navigation and orbit determinatio
 - [Summation Combination of Dual One-Way Ranging](/en/glossary/navigation/bidirectional-inter-satellite-ranging/)
 - Cuboidal Spatial Grid
 - Deflection Angle
-- [Time-Optimal Transfer](/en/glossary/dynamics/fuel-optimal/)
+- [Time-Optimal Transfer](/en/glossary/dynamics/optimal-control/fuel-optimal/)

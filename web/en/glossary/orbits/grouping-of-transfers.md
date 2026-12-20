@@ -34,7 +34,7 @@ Orbit transfer design is a key link in mission success; choosing a transfer stra
 
 ## Related Concepts
 
-- [Heteroclinic Orbit Transfer](/en/glossary/dynamics/heteroclinic-orbit-transfer/)
+- [Heteroclinic Orbit Transfer](/en/glossary/dynamics/libration-point-orbits/heteroclinic-orbit-transfer/)
 - Lunar Flyby
 - Geosynchronous Orbit (GSO)
 - Deployment Trajectory

@@ -35,4 +35,4 @@ This control method is widely used in orbit keeping, attitude control, and rende
 ## Related Concepts
 
 - Scheduled and Pinpoint Landing
-- [Surface of Section (SOS)](/en/glossary/dynamics/poincare-section/)
+- [Surface of Section (SOS)](/en/glossary/dynamics/libration-point-orbits/poincare-section/)

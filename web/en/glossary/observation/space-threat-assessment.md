@@ -27,7 +27,7 @@ aliases:
   - 空间威胁评估
   - 空间目标威胁度评估
 related:
-  - ref: dynamics/poincare-section
+  - ref: dynamics/libration-point-orbits/poincare-section
     relation: related
   - ref: orbits/distant-retrograde-orbit-dro
     relation: related
@@ -140,13 +140,13 @@ Cislunar threat assessment differs from low Earth orbit threat assessment in thr
 
 First, observations are sparse and cataloging accuracy is low. Targets are distant, illumination conditions are limited, and observation arcs are short; in angles-only orbit determination the line-of-sight depth direction is weakly observable, so state covariance is large. Threat assessment must explicitly propagate this uncertainty into its criteria; otherwise collision probability and time to intercept both give falsely precise values \cite{baduraMultihypothesisApproachAnglesonly2026,chenResearchObservationMechanism2025}.
 
-Second, the reachable domain is shaped by three-body dynamics. Invariant manifolds near libration points form low-energy channels through which a small velocity increment can send a target into distant regions; Keplerian reachable domain estimates severely underestimate the threat scope. Poincaré sections and invariant manifolds can be used to construct transfer windows and geometric pictures of reachable domains; the role of [Poincaré sections](/en/glossary/dynamics/poincare-section/) in identifying orbit families and classifying crossing behavior is an example. An escaping party can also actively adjust the reference orbit phase, trading greater cost for evasion space, and such behavior requires differential game modeling \cite{fotiadisAdversarialPursuits2025}.
+Second, the reachable domain is shaped by three-body dynamics. Invariant manifolds near libration points form low-energy channels through which a small velocity increment can send a target into distant regions; Keplerian reachable domain estimates severely underestimate the threat scope. Poincaré sections and invariant manifolds can be used to construct transfer windows and geometric pictures of reachable domains; the role of [Poincaré sections](/en/glossary/dynamics/libration-point-orbits/poincare-section/) in identifying orbit families and classifying crossing behavior is an example. An escaping party can also actively adjust the reference orbit phase, trading greater cost for evasion space, and such behavior requires differential game modeling \cite{fotiadisAdversarialPursuits2025}.
 
 Third, high-value targets stay for long periods. The [distant retrograde orbit](/en/glossary/orbits/distant-retrograde-orbit-dro/) is linearly stable, and spacecraft can remain near it for decades, making it a candidate orbit for surveillance platforms and high-value assets. The other side of stability is that phase and position are predictable long in advance, giving an attacker ample time to choose a transfer window. When assessing threats to such targets, time to intercept is usually measured in days to months, and attacker-defender cost ratio and safety distance maintenance capability discriminate threat levels better than collision probability.
 
 ## Related Concepts
 
-- [Poincaré Section / Surface of Section](/en/glossary/dynamics/poincare-section/)
+- [Poincaré Section / Surface of Section](/en/glossary/dynamics/libration-point-orbits/poincare-section/)
 - [Distant Retrograde Orbit (DRO)](/en/glossary/orbits/distant-retrograde-orbit-dro/)
 - [Angles-Only Orbit Determination](/en/glossary/navigation/angles-only-orbit-determination/)
 - [Valuable Region](/en/glossary/observation/valuable-region/)

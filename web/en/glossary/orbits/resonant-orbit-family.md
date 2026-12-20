@@ -91,4 +91,4 @@ Under the forward convention of Vaquero & Howell (p/q = T_Moon/T_spacecraft): p 
 - [Distant Retrograde Orbit (DRO)](/en/glossary/orbits/distant-retrograde-orbit-dro/)
 - [Axial Orbit](/en/glossary/orbits/axial-orbit/)
 - [Lyapunov Orbit](/en/glossary/orbits/lyapunov-orbit/)
-- [Poincaré Section](/en/glossary/dynamics/poincare-section/)
+- [Poincaré Section](/en/glossary/dynamics/libration-point-orbits/poincare-section/)

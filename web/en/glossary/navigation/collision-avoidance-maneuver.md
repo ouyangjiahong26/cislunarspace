@@ -39,13 +39,13 @@ related:
     relation: related
   - ref: observation/space-threat-assessment
     relation: related
-  - ref: dynamics/penalty-coefficient
+  - ref: dynamics/foundations/penalty-coefficient
     relation: related
-  - ref: dynamics/scp
+  - ref: dynamics/optimal-control/scp
     relation: related
   - ref: navigation/proximity-operations
     relation: related
-  - ref: dynamics/chance-constraint
+  - ref: dynamics/optimal-control/chance-constraint
     relation: related
 ---
 
@@ -77,9 +77,9 @@ Avoidance maneuvers are divided into impulsive and finite-thrust categories by t
 
 Impulsive avoidance targeting minimum fuel is an optimal control problem with terminal miss-distance constraints. Bombardelli and Hernando-Ayuso provide a method for solving optimal impulsive avoidance in low Earth orbit\cite{bombardelliOptimalImpulsiveCollision2015}. Armellin models short-term conjunction avoidance as a multi-impulse sequence solved through a series of convex optimization problems without presetting thrust arc structure or thrust direction; a single problem solves in under 1 s, making it suitable for onboard computation\cite{armellinCollisionAvoidanceManeuver2021}. The multi-impulse form covers both the pure impulsive case and approximations of finite-thrust arcs.
 
-Low-thrust avoidance treats thrust magnitude and direction as continuous control variables. De Vittori et al. study optimization methods for low-thrust avoidance\cite{devittoriLowthrustCollisionAvoidance2022}, Salemme et al. provide an optimization framework for continuous-thrust avoidance\cite{salemmeContinuousthrustCollisionAvoidance2020}, and Ströbel and Stoll give an analytical assessment of short-duration low-thrust avoidance\cite{strobelAnalyticalAssessmentShortduration2024}. In metrics that consider both fuel and collision probability, the penalty coefficient balances the two weights: a larger coefficient favors safety more, at the cost of more fuel, see [Penalty Coefficient](/en/glossary/dynamics/penalty-coefficient/). Reiter and Spencer treat mission performance requirements as constraints and discuss feasible solutions for rapid avoidance\cite{reiterSolutionsRapidCollisionavoidance2018}.
+Low-thrust avoidance treats thrust magnitude and direction as continuous control variables. De Vittori et al. study optimization methods for low-thrust avoidance\cite{devittoriLowthrustCollisionAvoidance2022}, Salemme et al. provide an optimization framework for continuous-thrust avoidance\cite{salemmeContinuousthrustCollisionAvoidance2020}, and Ströbel and Stoll give an analytical assessment of short-duration low-thrust avoidance\cite{strobelAnalyticalAssessmentShortduration2024}. In metrics that consider both fuel and collision probability, the penalty coefficient balances the two weights: a larger coefficient favors safety more, at the cost of more fuel, see [Penalty Coefficient](/en/glossary/dynamics/foundations/penalty-coefficient/). Reiter and Spencer treat mission performance requirements as constraints and discuss feasible solutions for rapid avoidance\cite{reiterSolutionsRapidCollisionavoidance2018}.
 
-A common difficulty of optimization models is that collision probability is nonconvex and nonlinear in the state, so placing it directly as a path constraint makes the problem hard to solve. The engineering approach converts probability constraints into miss-distance or keep-out-zone constraints and approaches them iteratively with successive convexification, see [Successive Convex Programming](/en/glossary/dynamics/scp/).
+A common difficulty of optimization models is that collision probability is nonconvex and nonlinear in the state, so placing it directly as a path constraint makes the problem hard to solve. The engineering approach converts probability constraints into miss-distance or keep-out-zone constraints and approaches them iteratively with successive convexification, see [Successive Convex Programming](/en/glossary/dynamics/optimal-control/scp/).
 
 ## Characteristics in Cislunar Space
 
@@ -109,7 +109,7 @@ Formation keeping versus avoidance. Formation-keeping algorithms such as relativ
 - [Relative Trajectory Following](/en/glossary/navigation/relative-trajectory-following/)
 - [Orbital Rendezvous](/en/glossary/navigation/orbital-rendezvous/)
 - [Space Threat Assessment](/en/glossary/observation/space-threat-assessment/)
-- [Penalty Coefficient](/en/glossary/dynamics/penalty-coefficient/)
-- [Successive Convex Programming](/en/glossary/dynamics/scp/)
+- [Penalty Coefficient](/en/glossary/dynamics/foundations/penalty-coefficient/)
+- [Successive Convex Programming](/en/glossary/dynamics/optimal-control/scp/)
 - [Proximity Operations](/en/glossary/navigation/proximity-operations/)
-- [Chance Constraint](/en/glossary/dynamics/chance-constraint/)
+- [Chance Constraint](/en/glossary/dynamics/optimal-control/chance-constraint/)

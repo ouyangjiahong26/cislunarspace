@@ -34,7 +34,7 @@ Caption: The Earth-Moon synodic frame has its origin at the Earth-Moon barycente
 
 The price of rotation is that Coriolis and centrifugal terms appear in the equations of motion. The benefit is that both primaries remain fixed on the x-axis in this frame, and the equations no longer depend explicitly on time, making the system autonomous. This is the geometric reason why the Jacobi constant exists as a conserved quantity and why the five libration points become stationary equilibrium points. Libration point locations, zero-velocity surfaces, families of periodic and quasi-periodic orbits, invariant manifolds, Poincaré sections, and all other dynamical structures of the CR3BP are expressed and visualized in the synodic frame.
 
-Taking the Earth-Moon system as an example: the origin is at the Earth-Moon barycenter (about 4671 km from the center of Earth toward the Moon), the x-axis points from Earth $P_1$ (the larger primary) to the Moon $P_2$, and the z-axis points along the lunar orbital angular momentum direction. Under the CR3BP convention of nondimensionalization (distance unit = separation of the primaries, mass unit = sum of the masses of the two primaries, time unit chosen so that $n=1$), $P_1$ is at $(-\mu,0,0)$ and $P_2$ is at $(1-\mu,0,0)$, where the mass parameter is $\mu = m_2/(m_1+m_2)$. For the Earth-Moon system, $\mu \approx 0.01215$. See [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/) for the complete equations of motion.
+Taking the Earth-Moon system as an example: the origin is at the Earth-Moon barycenter (about 4671 km from the center of Earth toward the Moon), the x-axis points from Earth $P_1$ (the larger primary) to the Moon $P_2$, and the z-axis points along the lunar orbital angular momentum direction. Under the CR3BP convention of nondimensionalization (distance unit = separation of the primaries, mass unit = sum of the masses of the two primaries, time unit chosen so that $n=1$), $P_1$ is at $(-\mu,0,0)$ and $P_2$ is at $(1-\mu,0,0)$, where the mass parameter is $\mu = m_2/(m_1+m_2)$. For the Earth-Moon system, $\mu \approx 0.01215$. See [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/) for the complete equations of motion.
 
 ## Axis Convention: Two Coexisting Conventions
 
@@ -61,8 +61,8 @@ The same set of definitions applies to different pairs of primaries. In engineer
 
 ## Related Concepts
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/)
-- [Jacobi Constant](/en/glossary/dynamics/jacobi-integral/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
+- [Jacobi Constant](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 - [Libration Point](/en/glossary/fundamentals/libration-point/)
 
 ## References

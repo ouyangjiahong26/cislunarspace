@@ -26,7 +26,7 @@ permalink: /glossary/fundamentals/small-denominator/
 
 ## 相关概念
 
-- [全摄动模型（Full Force Model）](/glossary/dynamics/full-force-model/)
-- [平均化方法（Averaging Method）](/glossary/dynamics/averaging-method/)
-- [状态雅可比矩阵（State Jacobian Matrix）](/glossary/dynamics/state-jacobian-matrix/)
+- [全摄动模型（Full Force Model）](/glossary/dynamics/perturbation-models/full-force-model/)
+- [平均化方法（Averaging Method）](/glossary/dynamics/foundations/averaging-method/)
+- [状态雅可比矩阵（State Jacobian Matrix）](/glossary/dynamics/libration-point-orbits/state-jacobian-matrix/)
 - [汉森系数（Hansen Coefficients）](/glossary/fundamentals/hansen-coefficients/)

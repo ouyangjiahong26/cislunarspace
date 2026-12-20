@@ -1,0 +1,43 @@
+---
+title: 稀疏最优控制轨迹优化软件
+description: Lockheed Martin公司开发的三自由度开放轨迹设计与优化工具，基于商业优化引擎SOCS构建，用于高保真全历表模型下的DRO转移轨道优化设计。
+keywords: 稀疏最优控制轨迹优化软件, Trajectory Optimization with Sparse Optimal Control Software, TOSOCS, TOSOCS, 轨道优化, 粒子群, 遗传算法, 控制理论
+author: 天疆说
+date: 2026-07-31
+lastUpdated: 2026-11-12
+wechatShare:
+  title: 稀疏最优控制轨迹优化软件
+  desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
+  image: /logo.png
+og:
+  title: 稀疏最优控制轨迹优化软件详解 | 术语定义
+  description: Lockheed Martin公司开发的三自由度开放轨迹设计与优化工具，基于商业优化引擎SOCS构建，用于高保真全历表模型下的DRO转移轨道优化设计。
+  image: /logo.png
+  type: article
+twitter:
+  card: summary_large_image
+  title: 稀疏最优控制轨迹优化软件详解 | 术语定义
+  description: Lockheed Martin公司开发的三自由度开放轨迹设计与优化工具，基于商业优化引擎SOCS构建，用于高保真全历表模型下的DRO转移轨道优化设计。
+  image: /logo.png
+permalink: /glossary/dynamics/optimal-control/tosocs/
+related:
+  - ref: other/otis
+    relation: related
+---
+
+# 稀疏最优控制轨迹优化软件
+
+## 定义
+
+Lockheed Martin公司开发的三自由度开放轨迹设计与优化工具，基于商业优化引擎SOCS构建，用于高保真全历表模型下的DRO转移轨道优化设计\cite{welchMissionConsiderationsTransfers2015a}。
+
+## 应用价值
+
+稀疏最优控制轨迹优化软件在轨道优化和多体动力学分析中起关键作用，用于求解复杂轨迹设计问题。
+
+## 相关概念
+
+- RKF7(8)积分器（RKF7(8) Integrator）
+- [复合粒子群算法（Compound Particle Swarm Optimization）](/glossary/dynamics/optimal-control/cpso/)
+- 平均运动共振（Mean Motion Resonance, MMR）
+- 推力加速度（Thrust Acceleration）

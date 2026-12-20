@@ -37,4 +37,4 @@ This orbit design method is widely used in cislunar missions. By optimizing orbi
 - Secularly Precessing Elliptical Orbit
 - Spiral Transfer
 - [Halo Orbit Classification](/en/glossary/orbits/halo-orbit/)
-- [L4](/en/glossary/dynamics/l4/)
+- [L4](/en/glossary/dynamics/foundations/l4/)

@@ -102,7 +102,7 @@ Initial value construction: Richardson used the Lindstedt-Poincaré method to gi
 - [Distant Retrograde Orbit (DRO)](/en/glossary/orbits/distant-retrograde-orbit-dro/)
 - [Manifold Connection](/en/glossary/orbits/manifold-connection/)
 - [Weak Stability Boundary Transfer Trajectory](/en/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
-- [Mirror Configuration](/en/glossary/dynamics/mirror-configuration/)
+- [Mirror Configuration](/en/glossary/dynamics/foundations/mirror-configuration/)
 - [Vertical Critical Orbit](/en/glossary/orbits/vertical-critical-orbit/)
 
 ## References

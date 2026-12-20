@@ -66,7 +66,7 @@ The Floquet mode method has important application value in libration point orbit
 
 ## Related Concepts
 
-- [Monodromy Matrix](/en/glossary/dynamics/monodromy-matrix/)
+- [Monodromy Matrix](/en/glossary/dynamics/libration-point-orbits/monodromy-matrix/)
 - Orbit maintenance
 - Stability index
-- [Libration Point](/en/glossary/dynamics/libration-point/)
+- [Libration Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)

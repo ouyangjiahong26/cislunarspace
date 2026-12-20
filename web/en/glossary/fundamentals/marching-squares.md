@@ -33,7 +33,7 @@ related:
     relation: related
   - ref: fundamentals/grid-search
     relation: related
-  - ref: dynamics/poincare-section
+  - ref: dynamics/libration-point-orbits/poincare-section
     relation: related
 ---
 
@@ -104,4 +104,4 @@ In cislunar applications, all three costs correspond directly to diagnostic conc
 - [Angles-Only Orbit Determination](/en/glossary/navigation/angles-only-orbit-determination/)
 - [Adaptive Grid Subdivision](/en/glossary/fundamentals/adaptive-grid-subdivision/)
 - [Grid Search](/en/glossary/fundamentals/grid-search/)
-- [Poincaré Section / Surface of Section](/en/glossary/dynamics/poincare-section/)
+- [Poincaré Section / Surface of Section](/en/glossary/dynamics/libration-point-orbits/poincare-section/)

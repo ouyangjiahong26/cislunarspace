@@ -39,6 +39,6 @@ The delta-v budget is a core tool for evaluating mission fuel requirements and f
 
 - [Center-of-Mass Rotating Frame](/en/glossary/fundamentals/synodic-frame/)
 - Mass Parameter
-- [Jacobi Constant (JC)](/en/glossary/dynamics/jacobi-integral/)
+- [Jacobi Constant (JC)](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 - [Normalized Units](/en/glossary/fundamentals/nondimensionalization/)
 - [Tsiolkovsky Rocket Equation](/en/glossary/fundamentals/tsiolkovsky-rocket-equation/): converts the delta-v of each segment into propellant mass

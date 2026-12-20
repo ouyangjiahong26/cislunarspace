@@ -28,7 +28,7 @@ aliases:
 related:
   - ref: fundamentals/nsga-ii
     relation: related
-  - ref: dynamics/v-tof-pareto-front
+  - ref: dynamics/foundations/v-tof-pareto-front
     relation: related
   - ref: fundamentals/hidden-genes-genetic-algorithm
     relation: related
@@ -93,5 +93,5 @@ This paper has only two objectives, and the authors state in the text that domin
 ## Related Concepts
 
 - [Non-Dominated Sorting Genetic Algorithm II (NSGA-II)](/en/glossary/fundamentals/nsga-ii/)
-- [ΔV-TOF Pareto Front](/en/glossary/dynamics/v-tof-pareto-front/)
+- [ΔV-TOF Pareto Front](/en/glossary/dynamics/foundations/v-tof-pareto-front/)
 - [Hidden-Genes Genetic Algorithm](/en/glossary/fundamentals/hidden-genes-genetic-algorithm/)

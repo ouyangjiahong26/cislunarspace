@@ -37,7 +37,7 @@ related:
     relation: related
   - ref: orbits/orbit-maintenance-cost
     relation: related
-  - ref: dynamics/non-spherical-gravity-perturbation
+  - ref: dynamics/perturbation-models/non-spherical-gravity-perturbation
     relation: related
   - ref: navigation/lunar-global-positioning-satellite-constellation
     relation: related
@@ -87,7 +87,7 @@ A common countermeasure for long-term residence is frozen orbit design. Nie and 
 - [Distant Retrograde Orbit (DRO)](/en/glossary/orbits/distant-retrograde-orbit-dro/)
 - [Elliptical Lunar Frozen Orbit (ELFO)](/en/glossary/orbits/elfo/)
 - [Orbit Maintenance Cost](/en/glossary/orbits/orbit-maintenance-cost/)
-- [Non-Spherical Gravity Perturbation](/en/glossary/dynamics/non-spherical-gravity-perturbation/)
+- [Non-Spherical Gravity Perturbation](/en/glossary/dynamics/perturbation-models/non-spherical-gravity-perturbation/)
 - [Lunar Global Positioning Satellite Constellation](/en/glossary/navigation/lunar-global-positioning-satellite-constellation/)
 - [NRHO Rendezvous and Docking](/en/glossary/navigation/nrho-rendezvous-and-docking/)
 - [Low Mars Orbit (LMO)](/en/glossary/orbits/lmo/)

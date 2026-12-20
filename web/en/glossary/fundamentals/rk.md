@@ -69,15 +69,15 @@ The Runge-Kutta method is preferred for eccentric orbits with thrust or drag: va
 
 ## Related Concepts
 
-- [Multistep Integrators (Adams-Cowell, Gauss-Jackson)](/en/glossary/dynamics/adams-cowell-integrator/)
+- [Multistep Integrators (Adams-Cowell, Gauss-Jackson)](/en/glossary/dynamics/numerical-methods/adams-cowell-integrator/)
 
-- [Direct Collocation and Numerical Optimal Control](/en/glossary/dynamics/hermite-simpson-method/)
+- [Direct Collocation and Numerical Optimal Control](/en/glossary/dynamics/optimal-control/hermite-simpson-method/)
 
 - [State Transition Matrix (STM)](/en/glossary/fundamentals/stm/)
 
-- [Differential Correction](/en/glossary/dynamics/differential-correction/)
+- [Differential Correction](/en/glossary/dynamics/numerical-methods/differential-correction/)
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 ## References
 

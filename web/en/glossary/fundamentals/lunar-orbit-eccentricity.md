@@ -57,9 +57,9 @@ Kulik et al. (2023) applied the method to relative motion near Sun-Earth Halo or
 
 ## Related Concepts
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [Orbital Element Drift](/en/glossary/dynamics/orbital-element-drift/)
+- [Orbital Element Drift](/en/glossary/dynamics/foundations/orbital-element-drift/)
 
 - [Low-Energy Transfer](/en/glossary/orbits/low-energy-transfer/)
 

@@ -33,7 +33,7 @@ related:
     relation: related
   - ref: fundamentals/grid-search
     relation: related
-  - ref: dynamics/poincare-section
+  - ref: dynamics/libration-point-orbits/poincare-section
     relation: related
 ---
 
@@ -104,4 +104,4 @@ marching squares 适合已经有一张规则网格、需要快速拿到等值线
 - [纯角度定轨（Angles-Only Orbit Determination）](/glossary/navigation/angles-only-orbit-determination/)
 - [自适应网格细分（Adaptive Grid Subdivision）](/glossary/fundamentals/adaptive-grid-subdivision/)
 - [网格搜索（Grid Search）](/glossary/fundamentals/grid-search/)
-- [庞加莱截面（Poincaré Section / Surface of Section）](/glossary/dynamics/poincare-section/)
+- [庞加莱截面（Poincaré Section / Surface of Section）](/glossary/dynamics/libration-point-orbits/poincare-section/)

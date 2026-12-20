@@ -4,7 +4,7 @@ description: 将非线性系统的状态方程和量测方程在当前估计点�
 keywords: 扩展卡尔曼滤波, Extended Kalman Filter, EKF, navigation
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-12-19
+lastUpdated: 2026-12-20
 wechatShare:
   title: 扩展卡尔曼滤波（Extended Kalman Filter）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -29,6 +29,8 @@ related:
     relation: related
   - ref: navigation/variable-range-pointing-vector
     relation: related
+  - ref: navigation/strong-tracking-filter
+    relation: related
 ---
 
 # 扩展卡尔曼滤波（Extended Kalman Filter）
@@ -48,3 +50,4 @@ related:
 - [深空网络（Deep Space Network）](/glossary/communication/deep-space-network/)
 - [运动学法定轨（Kinematic Orbit Determination）](/glossary/navigation/kinematic-orbit-determination/)
 - [可变距离指向矢量（Variable Range Pointing Vector）](/glossary/navigation/variable-range-pointing-vector/)
+- [强跟踪滤波（Strong Tracking Filter）](/glossary/navigation/strong-tracking-filter/)

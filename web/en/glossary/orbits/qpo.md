@@ -36,6 +36,6 @@ The quasi-periodic orbit is a key element of cislunar orbit design and is import
 
 - Earth-Moon L1 Halo Orbit
 - [Ballistic Lunar Transfer](/en/glossary/orbits/ballistic-lunar-transfer/)
-- [Weak Stability Region](/en/glossary/dynamics/wsb/)
-- [Triangular Libration Points](/en/glossary/dynamics/l4-l5/)
-- [Expansion Maps](/en/glossary/dynamics/expansion-maps/)
+- [Weak Stability Region](/en/glossary/dynamics/libration-point-orbits/wsb/)
+- [Triangular Libration Points](/en/glossary/dynamics/libration-point-orbits/l4-l5/)
+- [Expansion Maps](/en/glossary/dynamics/foundations/expansion-maps/)

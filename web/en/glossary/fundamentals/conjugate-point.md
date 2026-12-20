@@ -65,10 +65,10 @@ In libration point mission design, conjugate-point mapping identifies connecting
 
 ## Related Concepts
 
-- [Pontryagin Maximum Principle (PMP)](/en/glossary/dynamics/pontryagins-maximum-principle/)
-- [Costate Variables and Conjugate Equations](/en/glossary/dynamics/co-state-variables/)
-- [Hamiltonian](/en/glossary/dynamics/hamiltonian/)
-- [Primer Vector](/en/glossary/dynamics/primer-vector/)
+- [Pontryagin Maximum Principle (PMP)](/en/glossary/dynamics/optimal-control/pontryagins-maximum-principle/)
+- [Costate Variables and Conjugate Equations](/en/glossary/dynamics/optimal-control/co-state-variables/)
+- [Hamiltonian](/en/glossary/dynamics/foundations/hamiltonian/)
+- [Primer Vector](/en/glossary/dynamics/foundations/primer-vector/)
 
 ## References
 

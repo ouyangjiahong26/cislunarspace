@@ -21,13 +21,13 @@ twitter:
   image: /logo.png
 permalink: /en/glossary/fundamentals/invariant-torus/
 related:
-  - ref: dynamics/modal-decomposition
+  - ref: dynamics/foundations/modal-decomposition
     relation: related
-  - ref: dynamics/gmos-algorithm
+  - ref: dynamics/foundations/gmos-algorithm
     relation: related
-  - ref: dynamics/multiple-poincare-sections
+  - ref: dynamics/libration-point-orbits/multiple-poincare-sections
     relation: related
-  - ref: dynamics/expansion-maps
+  - ref: dynamics/foundations/expansion-maps
     relation: related
   - ref: orbits/dynamical-substitute
     relation: related
@@ -61,27 +61,27 @@ In the bicircular restricted four-body problem (BCR4BP), the Sun acts as a fourt
 
 ## Related Concepts
 
-- [Center Manifold](/en/glossary/dynamics/center-manifold/)
+- [Center Manifold](/en/glossary/dynamics/libration-point-orbits/center-manifold/)
 
-- [Modal Decomposition](/en/glossary/dynamics/modal-decomposition/)
+- [Modal Decomposition](/en/glossary/dynamics/foundations/modal-decomposition/)
 
-- [KAM Theorem](/en/glossary/dynamics/kam-theory/)
+- [KAM Theorem](/en/glossary/dynamics/libration-point-orbits/kam-theory/)
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 - [Halo Orbit](/en/glossary/orbits/halo-orbit/)
 
 - [Lyapunov Orbit](/en/glossary/orbits/lyapunov-orbit/)
 
-- [Invariant Manifold](/en/glossary/dynamics/invariant-manifold/)
+- [Invariant Manifold](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 
-- [Weak Stability Boundary (WSB)](/en/glossary/dynamics/wsb/)
+- [Weak Stability Boundary (WSB)](/en/glossary/dynamics/libration-point-orbits/wsb/)
 
-- [GMOS Algorithm](/en/glossary/dynamics/gmos-algorithm/)
-- [Expansion Maps](/en/glossary/dynamics/expansion-maps/)
+- [GMOS Algorithm](/en/glossary/dynamics/foundations/gmos-algorithm/)
+- [Expansion Maps](/en/glossary/dynamics/foundations/expansion-maps/)
 - [Quasi-Periodic Distant Retrograde Orbit (QPDRO)](/en/glossary/orbits/quasi-periodic-dro/)
 
-- [Multiple Poincaré Sections](/en/glossary/dynamics/multiple-poincare-sections/)
+- [Multiple Poincaré Sections](/en/glossary/dynamics/libration-point-orbits/multiple-poincare-sections/)
 
 - [Dynamical Substitute](/en/glossary/orbits/dynamical-substitute/)
 

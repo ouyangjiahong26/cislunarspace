@@ -87,11 +87,11 @@ The irregularity of the lunar gravity field is a key constraint in cislunar miss
 
 - [Gravity Gradient Matrix](/en/glossary/fundamentals/gravity-gradient-matrix/)
 
-- [J2 Perturbation](/en/glossary/dynamics/non-spherical-gravity-perturbation/)
+- [J2 Perturbation](/en/glossary/dynamics/perturbation-models/non-spherical-gravity-perturbation/)
 
-- [Third-Body Gravitational Perturbation](/en/glossary/dynamics/third-body-perturbation/)
+- [Third-Body Gravitational Perturbation](/en/glossary/dynamics/libration-point-orbits/third-body-perturbation/)
 
-- [CR3BP](/en/glossary/dynamics/cr3bp/)
+- [CR3BP](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 - [Libration Point](/en/glossary/fundamentals/libration-point/)
 

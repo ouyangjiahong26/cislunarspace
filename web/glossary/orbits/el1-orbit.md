@@ -34,6 +34,6 @@ permalink: /glossary/orbits/el1-orbit/
 
 ## 相关概念
 
-- [异宿轨道转移（Heteroclinic Orbit Transfer）](/glossary/dynamics/heteroclinic-orbit-transfer/)
+- [异宿轨道转移（Heteroclinic Orbit Transfer）](/glossary/dynamics/libration-point-orbits/heteroclinic-orbit-transfer/)
 - 月球借力（Lunar Flyby）
 - 地球同步轨道（Geosynchronous Orbit, GSO）

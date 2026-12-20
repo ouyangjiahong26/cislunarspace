@@ -36,5 +36,5 @@ The Interplanetary Superhighway is a key element of cislunar orbit design and is
 
 - Earth-Moon L1 Halo Orbit
 - [Ballistic Lunar Transfer](/en/glossary/orbits/ballistic-lunar-transfer/)
-- [Weak Stability Region](/en/glossary/dynamics/wsb/)
+- [Weak Stability Region](/en/glossary/dynamics/libration-point-orbits/wsb/)
 - [Quasi-Periodic Orbit](/en/glossary/orbits/qpo/)

@@ -38,5 +38,5 @@ Slack variables are an important part of the fundamentals of cislunar space, pro
 
 - Local Vertical Local Horizon
 - Power Spectral Density
-- [Control Parametrization](/en/glossary/dynamics/control-parametrization/)
+- [Control Parametrization](/en/glossary/dynamics/foundations/control-parametrization/)
 - Coplanar Orbital Plane Constraint

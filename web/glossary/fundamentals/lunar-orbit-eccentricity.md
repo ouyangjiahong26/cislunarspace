@@ -57,9 +57,9 @@ Kulik et al. (2023) 将方法应用于日地 Halo 轨道附近的相对运动，
 
 ## 相关概念
 
-- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/cr3bp/)
+- [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [轨道根数漂移（Orbital Element Drift）](/glossary/dynamics/orbital-element-drift/)
+- [轨道根数漂移（Orbital Element Drift）](/glossary/dynamics/foundations/orbital-element-drift/)
 
 - [低能量转移（Low-Energy Transfer）](/glossary/orbits/low-energy-transfer/)
 

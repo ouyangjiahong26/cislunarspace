@@ -4,7 +4,7 @@ description: 仅测角跟踪中由预测距离与测得的视线方向构造三�
 keywords: Variable Range Pointing Vector, VRPV, variable range pointing vector, pointing vector, pseudo-measurement, pseudomeasurement, 伪量测, 仅测角跟踪, angles-only tracking, 仅测角定轨, 地月空间, 非合作机动目标, 观测间隙, 强跟踪滤波, 渐消因子, 径向噪声
 author: 天疆说
 date: 2026-12-19
-lastUpdated: 2026-12-19
+lastUpdated: 2026-12-20
 wechatShare:
   title: 可变距离指向矢量（Variable Range Pointing Vector）
   desc: 由预测距离与视线方向构造三维伪量测并注入人工径向噪声的仅测角跟踪建模方式。
@@ -33,6 +33,8 @@ related:
   - ref: navigation/very-short-arc
     relation: related
   - ref: navigation/oc-residual
+    relation: related
+  - ref: navigation/strong-tracking-filter
     relation: related
 ---
 
@@ -91,3 +93,4 @@ VRPV 残差是滤波器更新时使用的向量，与轨道确定中常用的[O-
 - [扩展卡尔曼滤波（Extended Kalman Filter）](/glossary/navigation/ekf/)
 - [极短弧（Very Short Arc）](/glossary/navigation/very-short-arc/)
 - [O-C 残差（OC Residual）](/glossary/navigation/oc-residual/)
+- [强跟踪滤波（Strong Tracking Filter）](/glossary/navigation/strong-tracking-filter/)

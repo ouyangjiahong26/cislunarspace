@@ -21,7 +21,7 @@ twitter:
   image: /logo.png
 permalink: /glossary/navigation/multiple-solutions-phenomenon/
 related:
-  - ref: dynamics/laplace-method
+  - ref: dynamics/foundations/laplace-method
     relation: related
 ---
 
@@ -41,4 +41,4 @@ related:
 - 自由空间损耗（Free Space Loss）
 - 绕飞段（Flyby Phase）
 - 求和线性组合（Sum Linear Combination）
-- [拉普拉斯方法（Laplace Method）](/glossary/dynamics/laplace-method/)
+- [拉普拉斯方法（Laplace Method）](/glossary/dynamics/foundations/laplace-method/)

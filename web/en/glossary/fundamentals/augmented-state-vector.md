@@ -37,4 +37,4 @@ The augmented state vector is a fundamental theory and method in cislunar space 
 - Newton's Law of Gravitation
 - Trigonometric Series
 - Three Launch Elements
-- [Pseudo-Potential](/en/glossary/dynamics/jacobi-integral/)
+- [Pseudo-Potential](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)

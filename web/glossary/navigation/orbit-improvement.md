@@ -31,9 +31,9 @@ related:
     relation: related
   - ref: navigation/angles-only-orbit-determination
     relation: related
-  - ref: dynamics/laplace-method
+  - ref: dynamics/foundations/laplace-method
     relation: related
-  - ref: dynamics/differential-correction
+  - ref: dynamics/numerical-methods/differential-correction
     relation: related
   - ref: navigation/ekf
     relation: related
@@ -102,8 +102,8 @@ $$\left(\sum_k \mathbf{H}_k^{\mathsf T}\mathbf{W}_k\mathbf{H}_k\right)\delta\mat
 - [批最小二乘微分修正](/glossary/navigation/batch-least-squares-differential-correction/)
 - [星地联合定轨（Ground-Space Joint Orbit Determination）](/glossary/navigation/ground-space-joint-orbit-determination/)
 - [纯角度定轨（Angles-Only Orbit Determination）](/glossary/navigation/angles-only-orbit-determination/)
-- [拉普拉斯方法（Laplace Method）](/glossary/dynamics/laplace-method/)
-- [微分修正与打靶法](/glossary/dynamics/differential-correction/)
+- [拉普拉斯方法（Laplace Method）](/glossary/dynamics/foundations/laplace-method/)
+- [微分修正与打靶法](/glossary/dynamics/numerical-methods/differential-correction/)
 - [扩展卡尔曼滤波（Extended Kalman Filter）](/glossary/navigation/ekf/)
 - [联合自主定轨](/glossary/navigation/laod/)
 - [运动学法定轨（Kinematic Orbit Determination）](/glossary/navigation/kinematic-orbit-determination/)

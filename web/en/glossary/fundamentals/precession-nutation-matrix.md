@@ -35,4 +35,4 @@ This coordinate frame is the standard reference frame for studying cislunar orbi
 ## Related Concepts
 
 - Scheduled and Pinpoint Landing
-- [Surface of Section (SOS)](/en/glossary/dynamics/poincare-section/)
+- [Surface of Section (SOS)](/en/glossary/dynamics/libration-point-orbits/poincare-section/)

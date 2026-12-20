@@ -35,6 +35,6 @@ This fundamental concept is part of the theoretical basis of cislunar orbital me
 ## Related Concepts
 
 - Analytic Hierarchy Process
-- [Costate Equations](/en/glossary/dynamics/co-state-variables/)
+- [Costate Equations](/en/glossary/dynamics/optimal-control/co-state-variables/)
 - [Delta-v, Δv](/en/glossary/fundamentals/delta-v/)
 - Continued Fraction

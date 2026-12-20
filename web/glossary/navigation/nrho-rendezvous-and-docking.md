@@ -27,7 +27,7 @@ related:
     relation: related
   - ref: navigation/rendezvous-interoperability-standard
     relation: related
-  - ref: dynamics/plume-impingement
+  - ref: dynamics/perturbation-models/plume-impingement
     relation: related
   - ref: navigation/proximity-operations
     relation: related
@@ -59,7 +59,7 @@ related:
 - [Halo轨道插入（Halo Orbit Insertion, HOI）](/glossary/orbits/hoi/)
 - [被动安全（Passive Safety）](/glossary/navigation/passive-safety/)
 - [交会对接互操作标准（IRSIS）](/glossary/navigation/rendezvous-interoperability-standard/)
-- [羽流冲击（Plume Impingement）](/glossary/dynamics/plume-impingement/)
+- [羽流冲击（Plume Impingement）](/glossary/dynamics/perturbation-models/plume-impingement/)
 - [接近操作（Proximity Operations）](/glossary/navigation/proximity-operations/)
 - [太阳参考 LVLH 系（Sun-Referenced LVLH Frame）](/glossary/navigation/sun-referenced-lvlh/)
 - [安全球（Keep-Out Sphere, KOS）](/glossary/navigation/keep-out-sphere/)

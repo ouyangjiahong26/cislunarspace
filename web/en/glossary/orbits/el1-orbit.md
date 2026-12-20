@@ -34,6 +34,6 @@ Orbital mechanics is the foundation of cislunar mission design, and accurate orb
 
 ## Related Concepts
 
-- [Heteroclinic Orbit Transfer](/en/glossary/dynamics/heteroclinic-orbit-transfer/)
+- [Heteroclinic Orbit Transfer](/en/glossary/dynamics/libration-point-orbits/heteroclinic-orbit-transfer/)
 - Lunar Flyby
 - Geosynchronous Orbit (GSO)

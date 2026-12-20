@@ -36,6 +36,6 @@ This term has important application value in cislunar space missions. In the orb
 
 ## Related Concepts
 
-- [Characteristic Exponents](/en/glossary/dynamics/lyapunov-exponent/)
+- [Characteristic Exponents](/en/glossary/dynamics/libration-point-orbits/lyapunov-exponent/)
 - Capture Docking Phase
 - Lunar Flyby Transfer

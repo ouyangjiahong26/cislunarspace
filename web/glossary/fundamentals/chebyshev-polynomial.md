@@ -64,9 +64,9 @@ $$
 
 - [状态转移矩阵（STM）](/glossary/fundamentals/stm/)
 
-- [直接配点法与最优控制数值方法](/glossary/dynamics/hermite-simpson-method/)
+- [直接配点法与最优控制数值方法](/glossary/dynamics/optimal-control/hermite-simpson-method/)
 
-- [形状基法（Shape-Based Method）](/glossary/dynamics/shape-based-method/)
+- [形状基法（Shape-Based Method）](/glossary/dynamics/optimal-control/shape-based-method/)
 
 ## 参考文献
 

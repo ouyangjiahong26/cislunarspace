@@ -34,7 +34,7 @@ The method of variation of constants is an important bridge between analytical a
 
 ## Related Concepts
 
-- [Gauss Pseudospectral Method](/en/glossary/dynamics/pseudospectral-method/)
+- [Gauss Pseudospectral Method](/en/glossary/dynamics/optimal-control/pseudospectral-method/)
 - Periodic Orbit
 - [Halo Orbit](/en/glossary/orbits/halo-orbit/)
 - Shape Function

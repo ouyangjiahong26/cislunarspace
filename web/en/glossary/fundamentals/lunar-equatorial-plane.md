@@ -37,6 +37,6 @@ The lunar equatorial plane provides the basic framework for spacecraft orbital m
 
 ## Related Concepts
 
-- [Bang-off-Bang Thrust Profile](/en/glossary/dynamics/bang-bang-control/)
+- [Bang-off-Bang Thrust Profile](/en/glossary/dynamics/optimal-control/bang-bang-control/)
 - Vernal Equinox
-- [L2-L1 Homotopy](/en/glossary/dynamics/continuation/)
+- [L2-L1 Homotopy](/en/glossary/dynamics/numerical-methods/continuation/)

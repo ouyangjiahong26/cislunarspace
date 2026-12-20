@@ -16,7 +16,7 @@ aliases:
   - SpiceyPy
   - Spacecraft Planet Instrument C-matrix Events
 related:
-  - ref: dynamics/ephemeris-based-n-body-model
+  - ref: dynamics/libration-point-orbits/ephemeris-based-n-body-model
     relation: related
   - ref: other/stk
     relation: related
@@ -61,13 +61,13 @@ Rendezvous and observation geometry. Relative motion in near-rectilinear halo or
 
 Difference from mission-level simulation platforms. [Systems Tool Kit (STK)](/en/glossary/other/stk/) and [General Mission Analysis Tool (GMAT)](/en/glossary/other/gmat/) are mission-level platforms providing orbit propagation, optimization, coverage analysis, and mission workflow orchestration. SPICE sits at a lower layer, providing only geometry and ephemeris data plus computation functions to read them, with no propagator or optimizer.
 
-Relationship to ephemeris models. The [Ephemeris-Based N-Body Model](/en/glossary/dynamics/ephemeris-based-n-body-model/) is a dynamical model that explains how ephemeris data are written into equations of motion and integrated. SPICE is a tool for reading and using ephemerides; the ephemeris itself is data, so the two occupy the model layer and the data interface layer respectively.
+Relationship to ephemeris models. The [Ephemeris-Based N-Body Model](/en/glossary/dynamics/libration-point-orbits/ephemeris-based-n-body-model/) is a dynamical model that explains how ephemeris data are written into equations of motion and integrated. SPICE is a tool for reading and using ephemerides; the ephemeris itself is data, so the two occupy the model layer and the data interface layer respectively.
 
 Relationship to SpiceyPy. SpiceyPy is not an independent data source; it wraps the same kernel-reading and geometric computation interfaces, and query results match those of other language versions of the toolkit.
 
 ## Related Concepts
 
-- [Ephemeris-Based N-Body Model](/en/glossary/dynamics/ephemeris-based-n-body-model/)
+- [Ephemeris-Based N-Body Model](/en/glossary/dynamics/libration-point-orbits/ephemeris-based-n-body-model/)
 - [Systems Tool Kit (STK)](/en/glossary/other/stk/)
 - [General Mission Analysis Tool (GMAT)](/en/glossary/other/gmat/)
 

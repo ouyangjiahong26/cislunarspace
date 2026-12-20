@@ -37,4 +37,4 @@ permalink: /glossary/orbits/two-maneuver-transfer-design/
 - 长期进动椭圆轨道（Secularly Precessing Elliptical Orbit）
 - 螺旋转移（Spiral Transfer）
 - [Halo轨道类别（Halo Orbit Classification）](/glossary/orbits/halo-orbit/)
-- [L4（L4）](/glossary/dynamics/l4/)
+- [L4（L4）](/glossary/dynamics/foundations/l4/)

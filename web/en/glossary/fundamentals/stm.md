@@ -21,7 +21,7 @@ twitter:
   image: /logo.png
 permalink: /en/glossary/fundamentals/stm/
 related:
-  - ref: dynamics/finite-time-lyapunov-exponent
+  - ref: dynamics/libration-point-orbits/finite-time-lyapunov-exponent
     relation: related
 ---
 
@@ -38,7 +38,7 @@ Space traffic management coordinates space asset operations and is the basis for
 ## Related Concepts
 
 - Variable Structure Sliding Mode Control
-- [Pontryagin Minimum Principle](/en/glossary/dynamics/pontryagins-maximum-principle/)
+- [Pontryagin Minimum Principle](/en/glossary/dynamics/optimal-control/pontryagins-maximum-principle/)
 - Error Function
-- [Direct Shooting](/en/glossary/dynamics/direct-shooting/)
-- [Finite-Time Lyapunov Exponent](/en/glossary/dynamics/finite-time-lyapunov-exponent/)
+- [Direct Shooting](/en/glossary/dynamics/optimal-control/direct-shooting/)
+- [Finite-Time Lyapunov Exponent](/en/glossary/dynamics/libration-point-orbits/finite-time-lyapunov-exponent/)

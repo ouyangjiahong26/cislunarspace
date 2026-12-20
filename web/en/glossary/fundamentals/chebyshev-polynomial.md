@@ -64,9 +64,9 @@ The same method is used to fit quasi-periodic invariant tori: a torus is a smoot
 
 - [State Transition Matrix (STM)](/en/glossary/fundamentals/stm/)
 
-- [Direct Collocation and Numerical Optimal Control Methods](/en/glossary/dynamics/hermite-simpson-method/)
+- [Direct Collocation and Numerical Optimal Control Methods](/en/glossary/dynamics/optimal-control/hermite-simpson-method/)
 
-- [Shape-Based Method](/en/glossary/dynamics/shape-based-method/)
+- [Shape-Based Method](/en/glossary/dynamics/optimal-control/shape-based-method/)
 
 ## References
 

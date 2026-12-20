@@ -1,0 +1,40 @@
+---
+title: 中心子空间（Center Subspace）
+description: 在共线平动点线性化分析中，由对应特征值模等于1的特征向量张成的子空间。周期轨道和准周期轨道均存在于中心子空间内。与鞍点子空间的稳定和不稳定方向不同，中心子空间内的运动既不发散也不收敛，而是维持准周期振荡。
+keywords: 中心子空间, Center Subspace, 轨道动力学, 控制理论, 最优控制
+author: 天疆说
+date: 2026-07-31
+lastUpdated: 2026-07-31
+wechatShare:
+  title: 中心子空间（Center Subspace）
+  desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
+  image: /logo.png
+og:
+  title: 中心子空间详解 | 术语定义
+  description: 在共线平动点线性化分析中，由对应特征值模等于1的特征向量张成的子空间。周期轨道和准周期轨道均存在于中心子空间内。与鞍点子空间的稳定和不稳定方向不同，中心子空间内的运动既不发散也不收敛，而是维持准周期振荡。
+  image: /logo.png
+  type: article
+twitter:
+  card: summary_large_image
+  title: 中心子空间详解 | 术语定义
+  description: 在共线平动点线性化分析中，由对应特征值模等于1的特征向量张成的子空间。周期轨道和准周期轨道均存在于中心子空间内。与鞍点子空间的稳定和不稳定方向不同，中心子空间内的运动既不发散也不收敛，而是维持准周期振荡。
+  image: /logo.png
+permalink: /glossary/dynamics/libration-point-orbits/center-subspace/
+---
+
+# 中心子空间（Center Subspace）
+
+## 定义
+
+在共线平动点线性化分析中，由对应特征值模等于1的特征向量张成的子空间\cite{foltaEarthMoonLibration2014}。周期轨道和准周期轨道均存在于中心子空间内\cite{guzzettiRapidTrajectoryDesign2016,spreenTrajectoryDesignTargeting2021}。与鞍点子空间的稳定和不稳定方向不同，中心子空间内的运动既不发散也不收敛，而是维持准周期振荡。
+
+## 应用价值
+
+在轨道设计和转移轨道优化中，该方法用于确定最优转移时机和轨道形状，以最小化燃料消耗或飞行时间。通过数值仿真和迭代优化，可获得满足任务约束的可行轨道方案。
+
+## 相关概念
+
+- [Hill 模型（Hill Model）](/glossary/dynamics/libration-point-orbits/hill-region-and-hill-problem/)
+- [惯性坐标系固定编队（Formation Fixed Relative to Inertial Frame）](/glossary/dynamics/relative-guidance-control/spacecraft-formation-flying/)
+- [摄动 Lambert 问题（Perturbed Lambert Problem）](/glossary/dynamics/perturbation-models/perturbed-lambert-problem/)
+- 探测器定位（Probe Targeting）

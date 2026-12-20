@@ -53,12 +53,11 @@ describe('issue #181: 术语表可按 costate mapping 检索协态映射词条',
   const entries = categories.flatMap((category) => category.entries);
 
   it('dynamics 分类新增协态映射词条并补齐检索字段', () => {
-    const dynamics = categories.find((category) => category.slug === 'dynamics');
-    const entry = dynamics?.entries.find((item) => item.slug === 'costate-mapping');
+    const entry = entries.find((item) => item.slug === 'costate-mapping');
     expect(entry).toBeDefined();
     expect(entry?.title).toBe('协态映射');
     expect(entry?.otherTitle).toBe('Costate Mapping');
-    expect(entry?.url).toBe('/glossary/dynamics/costate-mapping/');
+    expect(entry?.url).toBe('/glossary/dynamics/optimal-control/costate-mapping/');
     expect(entry?.aliases).toEqual(
       expect.arrayContaining(['costate mapping', 'costate maps', '协态映射']),
     );

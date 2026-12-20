@@ -1,0 +1,40 @@
+---
+title: 目标函数（Objective Function）
+description: 优化问题中被最小化或最大化的数学函数。论文目标函数包含最小接近高度偏差项和光环轨道插入速度增量项，通过权重协调两者。
+keywords: 目标函数, Objective Function, 轨道力学, 三体问题, 非线性动力学, 轨道稳定性
+author: 天疆说
+date: 2026-07-31
+lastUpdated: 2026-07-31
+wechatShare:
+  title: 目标函数（Objective Function）
+  desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
+  image: /logo.png
+og:
+  title: 目标函数详解 | 术语定义
+  description: 优化问题中被最小化或最大化的数学函数。论文目标函数包含最小接近高度偏差项和光环轨道插入速度增量项，通过权重协调两者。
+  image: /logo.png
+  type: article
+twitter:
+  card: summary_large_image
+  title: 目标函数详解 | 术语定义
+  description: 优化问题中被最小化或最大化的数学函数。论文目标函数包含最小接近高度偏差项和光环轨道插入速度增量项，通过权重协调两者。
+  image: /logo.png
+permalink: /glossary/dynamics/optimal-control/objective-function/
+---
+
+# 目标函数（Objective Function）
+
+## 定义
+
+优化问题中被最小化或最大化的数学函数。论文目标函数包含最小接近高度偏差项和光环轨道插入速度增量项，通过权重协调两者\cite{neelakantanTwoimpulseTransferMultirevolution2022}。
+
+## 应用价值
+
+目标函数是优化问题中需要最大化或最小化的性能指标。在轨道优化中，常用速度增量、飞行时间或它们的组合作为目标函数，目标函数的形式直接影响优化结果的物理意义和工程适用性。
+
+## 相关概念
+
+- 粒子群优化（Particle Swarm Optimization, PSO）
+- [雅可比常数（Jacobi Constant, JC）](/glossary/dynamics/libration-point-orbits/jacobi-integral/)
+- [希尔区域（Hill Region）](/glossary/dynamics/libration-point-orbits/hill-region-and-hill-problem/)
+- [庞加莱映射（Poincaré Map）](/glossary/dynamics/libration-point-orbits/poincare-section/)

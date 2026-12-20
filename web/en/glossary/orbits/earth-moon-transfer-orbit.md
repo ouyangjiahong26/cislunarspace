@@ -45,7 +45,7 @@ related:
     relation: related
   - ref: orbits/tcm
     relation: related
-  - ref: dynamics/cislunar-transfer-design-elements
+  - ref: dynamics/foundations/cislunar-transfer-design-elements
     relation: related
 ---
 
@@ -102,4 +102,4 @@ NASA's Commercial Lunar Payload Services and the Artemis program likewise use TL
 - [Ballistic Lunar Transfer](/en/glossary/orbits/ballistic-lunar-transfer/)
 - [Free-Return Trajectory](/en/glossary/orbits/free-return-trajectory/)
 - [Trajectory Correction Maneuver](/en/glossary/orbits/tcm/)
-- [Cislunar Transfer Design Elements](/en/glossary/dynamics/cislunar-transfer-design-elements/)
+- [Cislunar Transfer Design Elements](/en/glossary/dynamics/foundations/cislunar-transfer-design-elements/)
