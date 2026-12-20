@@ -114,3 +114,4 @@ wechatShare:
 - [有限时间李雅普诺夫指数（Finite-Time Lyapunov Exponent）](/glossary/dynamics/libration-point-orbits/finite-time-lyapunov-exponent/)
 - [希尔-克洛塞-威尔特希尔方程（Clohessy-Wiltshire Equations）](/glossary/dynamics/libration-point-orbits/hill-clohessy-wiltshire-equations/)
 - [相位重调（Rephasing）](/glossary/dynamics/libration-point-orbits/rephasing/)
+- [非对称天平动（Asymmetric Libration）](/glossary/dynamics/libration-point-orbits/asymmetric-libration/)
