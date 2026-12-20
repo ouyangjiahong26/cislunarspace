@@ -24,10 +24,6 @@ permalink: /glossary/orbits/lambert-problem/
 
 # Lambert问题（Lambert Problem）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 已知两点位置和飞行时间，确定轨道参数的问题，广泛应用于轨道测量和轨道机动 \cite{XiaoYeLunHangTianQiDongLiXue2006}

@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/foundations/canonical-variables/
 
 # Canonical Coordinates and Canonical Transformations
 
-> Author of this article: 天疆说
->
-> Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 Canonical coordinates are a pair of coordinate-momentum variables $(q, p)$ in Hamiltonian mechanics satisfying the Poisson bracket relation, such that the equations of motion take canonical (Hamiltonian) form:
@@ -82,13 +78,13 @@ The value of the canonical framework: first, it systematizes the construction an
 
 ## Related Concepts
 
-- [Hamiltonian](/glossary/dynamics/foundations/hamiltonian/)
+- [Hamiltonian](/en/glossary/dynamics/foundations/hamiltonian/)
 
-- [Symplectic Transformation](/glossary/dynamics/foundations/hamiltonian-normal-form/)
+- [Symplectic Transformation](/en/glossary/dynamics/foundations/hamiltonian-normal-form/)
 
-- [Invariant Torus](/glossary/fundamentals/invariant-torus/)
+- [Invariant Torus](/en/glossary/fundamentals/invariant-torus/)
 
-- [KAM Theory](/glossary/dynamics/libration-point-orbits/kam-theory/)
+- [KAM Theory](/en/glossary/dynamics/libration-point-orbits/kam-theory/)
 
 ## References
 

@@ -27,10 +27,6 @@ related:
 
 # 月球门户（Lunar Gateway）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 NASA主导的月球轨道空间站，计划部署在近直线晕轨道上，作为深空探测的中转枢纽 \cite{kikuchiComparisonTransferTrajectory2024}。Gateway为载人登月任务提供轨道中继、通信导航支持和物资补给节点，是阿尔忒弥斯计划的核心基础设施 \cite{colagrossiEnhancingTechnologiesOperations2021,spreenTrajectoryDesignTargeting2021}。其对地月转移走廊导航服务的需求，是推动异构导航星座发展的重要牵引 \cite{ChenXiaoDiYueKongJianDaoHangXingZuoSheJiJiaGouTeZhengZhiBiaoGouJianYuJiShuYanJin2025}。

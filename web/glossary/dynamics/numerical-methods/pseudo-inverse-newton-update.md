@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/numerical-methods/pseudo-inverse-newton-update/
 
 # 伪逆牛顿更新（Pseudo-inverse Newton Update）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 多重打靶法中因雅可比矩阵不可逆而采用伪逆代替标准牛顿更新的迭代修正方法\cite{kakoiAccessMarsEarth2014}。

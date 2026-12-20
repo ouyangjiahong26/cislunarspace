@@ -37,10 +37,6 @@ related:
 
 # 高地球轨道（High Earth Orbit, HEO）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 高地球轨道（High Earth Orbit, HEO）指轨道高度高于地球静止轨道（GEO）的绕地轨道区带。GEO 的轨道高度约 35786 km，常用作 HEO 的高度下界\cite{valladoFundamentalsAstrodynamicsApplications2022}。不同来源的边界取法不完全一致，有的按近圆轨道高度划分，有的按远地点高度划分，后者允许近地点低于 GEO 高度。GEO 本身位于这一边界上，通常作为独立区带讨论。

@@ -51,10 +51,6 @@ related:
 
 # 李雅普诺夫稳定性（Lyapunov Stability）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 李雅普诺夫稳定性（Lyapunov stability）是常微分方程定性理论中关于平衡点或闭轨在扰动下是否保持在邻域内的性质。考虑自治系统

@@ -24,10 +24,6 @@ permalink: /glossary/programs/electrospray-propulsion/
 
 # 电喷雾推进（Electrospray Propulsion）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用强电场将液体推进剂拉伸并喷射成带电液滴或离子束的微推进技术。比冲可达800秒量级，推力在亚毫牛级别（如Busek Bet-1mN的0.7 mN），适合质量与功率受限的CubeSat。本文研究表明，0.7 mN的电喷雾推力足以完成Halo轨道上的星座部署任务 \cite{chenLunarFarSide2019}。

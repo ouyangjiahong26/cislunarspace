@@ -27,10 +27,6 @@ related:
 
 # 定点保持（Position-Keeping）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 使航天器维持在目标位置附近的轨道控制策略。文中参照地球同步卫星的定位控制经验，采用东西控制（轨道横向推力修正半长轴）和南北控制（法向推力修正轨道倾角）相结合的方式，将探测器维持在三角平动点附近。10⁻⁵N量级的小推力即可实现5000天的定点保持 \cite{LiuLinDiYueXiZhongTanCeQiDingDianZaiSanJiaoPingDongDianFuJinDeWeiZhiPiaoYiJiQiKongZhiWenTi2008}。

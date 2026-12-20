@@ -17,10 +17,6 @@ related:
 
 # 无迹卡尔曼滤波（Unscented Kalman Filter, UKF）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 无迹卡尔曼滤波（Unscented Kalman Filter, UKF）是一种基于无迹变换（Unscented Transform, UT）的非线性统计滤波估计方法。该算法通过在当前估计状态分布周围选取一组确定性采样点（Sigma 点），通过非线性动力学和观测方程进行精确前向传播，进而重构后验状态的高阶均值与协方差，克服了传统扩展卡尔曼滤波（EKF）需要对非线性函数进行局部一阶泰勒线性化求导的限制。

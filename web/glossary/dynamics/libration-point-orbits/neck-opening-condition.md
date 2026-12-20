@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/neck-opening-condition/
 
 # 颈部开启条件（Neck Opening Condition）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 允许航天器通过L₁颈部区域的能量条件：雅可比能量C必须满足 C₂ < C < C₁（在地月系统中为 3.1722 < C < 3.1884）。当C略低于C₁时颈部刚好开启，允许低能量转移。当C < C₂时，L₂颈部也开启，航天器可进出外部区域。

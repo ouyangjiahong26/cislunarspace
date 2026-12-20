@@ -36,10 +36,6 @@ related:
 
 # 同宿轨道（Homoclinic Orbit）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 同宿轨道是一条从给定周期轨道出发、经过绕转之后又回到同一条周期轨道的连接轨道。在动力系统语言中，它由该周期轨道不稳定流形上的渐近出发段与稳定流形上的渐近返回段拼接而成，两条流形在相空间中相交即产生同宿连接 \cite{mcgeheeSorrceHomoclinicOrbits1969,gideaGeometryHomoclinicConnections2007}。与之相对，连接两条不同周期轨道的轨道称为异宿轨道，见[异宿轨道转移](/glossary/dynamics/libration-point-orbits/heteroclinic-orbit-transfer/)。

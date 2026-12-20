@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/perturbation-models/force-function/
 
 # 力函数（Force Function）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 势函数的负值，即F=-V。在限制性三体问题中，力函数显式依赖于时间（惯性系）或不含时间（旋转系）\cite{szebehelyTheoryOrbitRestricted1967}。

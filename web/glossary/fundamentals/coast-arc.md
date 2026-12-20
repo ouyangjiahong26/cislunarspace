@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/coast-arc/
 
 # 滑行弧（Coast Arc）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨迹中发动机关闭的自由飞行区段。小推力最优轨迹通常由推力弧和滑行弧交替组成\cite{zhangSmoothingTechniqueIndirect2025}。

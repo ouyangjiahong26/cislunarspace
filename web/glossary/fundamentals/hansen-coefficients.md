@@ -39,10 +39,6 @@ related:
 
 # 汉森系数（Hansen Coefficients）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 椭圆运动中，半径的幂与真近点角复指数的乘积可以按平近点角展开为傅里叶级数，级数系数称为汉森系数（Hansen coefficients）\cite{correiaTidalEvolutionRheological2022}：

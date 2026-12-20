@@ -31,10 +31,6 @@ aliases:
 
 # 兰伯特问题（Lambert's Problem）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 兰伯特问题（Lambert's problem）是轨道力学的两大经典问题之一（另一个是开普勒问题）：在中心引力场中，给定初始位置矢量 $\vec r_1$、末端位置矢量 $\vec r_2$ 和飞行时间 $\Delta t$，求连接两端的轨道及两端的速度矢量 $\vec v_1$、$\vec v_2$。它既是初始轨道确定的基本工具，也是转移轨道（拦截、交会、再入）设计的基本工具（Vallado 2022；Battin 1999）\cite{valladoFundamentalsAstrodynamicsApplications2022}。

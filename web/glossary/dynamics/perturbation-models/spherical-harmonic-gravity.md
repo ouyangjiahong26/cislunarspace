@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/perturbation-models/spherical-harmonic-gravity/
 
 # 球谐引力（Spherical Harmonic Gravity）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 用球谐函数展开表示真实地球引力位的模型，考虑了地球非球形引力效应\cite{valladoFundamentalsAstrodynamicsApplications2022}。展开系数包括带谐系数（Jl）和扇谐系数（Clm, Slm），用于高精度轨道计算。

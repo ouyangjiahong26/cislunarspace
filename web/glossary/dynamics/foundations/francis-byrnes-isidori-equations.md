@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/francis-byrnes-isidori-equations/
 
 # Francis-Byrnes-Isidori方程（Francis-Byrnes-Isidori Equations）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 非线性输出调节理论的核心方程组，由匹配条件和不变流形条件两部分组成\cite{isidoriOutputRegulationNonlinear1990}。匹配条件要求被控输出与参考信号一致\cite{francisLinearMultivariableRegulator1977}。不变流形条件要求存在一个流形将外系统状态映射到被控系统状态空间，使得系统轨迹在该流形上沿外系统演化。该方程组的可解性是设计调节控制器的前提。

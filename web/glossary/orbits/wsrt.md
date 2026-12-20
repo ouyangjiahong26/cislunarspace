@@ -24,10 +24,6 @@ permalink: /glossary/orbits/wsrt/
 
 # 弱稳定区转移（Weak Stability Region Transfer）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用弱稳定区特性设计的低能量地月转移轨道，利用该区域航天器仅需很小速度增量即可远距离移动的特点 \cite{LiYanJunLiYongLaGeLangRiDianDeShenKongTanCeJiShu2015}。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/perturbation-models/solar-gravity/
 
 # 太阳引力（Solar Gravity）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 太阳对地月系统内航天器的引力作用，是三角平动点附近最主要的摄动源。在限制性三体问题中加入太阳引力构成限制性四体问题，解析求解困难。在NASA戈达德的Swingby软件中，日地距离取1 AU，太阳引力常数是地球的333000倍。对三角平动点相对运动，忽略太阳引力导致的误差峰值可达约110 km（相对位置误差约1800%），必须包含在模型中\cite{catlinEarthmoonTriangularLibration2007}。

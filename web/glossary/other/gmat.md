@@ -17,10 +17,6 @@ related:
 
 # 通用任务分析工具（General Mission Analysis Tool, GMAT）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 通用任务分析工具（General Mission Analysis Tool, GMAT）是由美国国家航空航天局（NASA）戈达德太空飞行中心（GSFC）主导、联合全球工业界和学术界共同开发的一套大型开源航天任务仿真、高精度轨道传播、轨道确定与轨迹优化工程计算软件。

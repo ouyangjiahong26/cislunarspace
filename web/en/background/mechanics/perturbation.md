@@ -14,10 +14,6 @@ wechatShare:
 
 # Perturbation Theory
 
-> Author of this article: 天疆说
->
-> Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 Perturbation theory (Perturbation Theory) is the theoretical framework for studying the motion of celestial bodies under perturbations from other factors in addition to the primary body's gravity. In spacecraft orbital dynamics, perturbation theory is used to analyze the influence of various perturbing factors other than the central body's gravity on orbits.
@@ -57,7 +53,7 @@ By Taylor-expanding the solution at $\varepsilon = 0$, approximate solutions of 
 
 ## Related Concepts
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/glossary/dynamics/libration-point-orbits/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 - Ephemeris Model
 
 ## References

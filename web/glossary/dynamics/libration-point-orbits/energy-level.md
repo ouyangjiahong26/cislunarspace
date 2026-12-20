@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/energy-level/
 
 # 能量水平（Energy Level）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 由雅可比常数C表征的动力学能级。在CR3BP中，相同雅可比常数的轨迹具有相同的能量水平\cite{vaqueroLeveragingResonantorbitManifolds2014}。

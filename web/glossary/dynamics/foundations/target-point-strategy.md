@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/target-point-strategy/
 
 # 目标点策略（Target Point Strategy）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种平动点轨道保持策略。选取标称轨道上的若干节点作为目标点，通过控制使实际轨道与标称轨道在这些目标点处的偏差尽可能小\cite{howellStationkeepingMethodLibration1993}。

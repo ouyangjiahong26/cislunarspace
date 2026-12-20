@@ -27,11 +27,7 @@ related:
 
 # 地心段（Geocentric Segment）
 
-> 本文作者：天疆说
->
 > 术语来源：Minimum-fuel low-thrust trajectories to the moon (Yoon和Petukhov, 2023)
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

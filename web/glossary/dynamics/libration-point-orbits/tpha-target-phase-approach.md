@@ -14,10 +14,6 @@ permalink: /glossary/dynamics/libration-point-orbits/tpha-target-phase-approach/
 
 # 高阶目标相位法（TPhA）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 高阶目标相位法（Target Phase Approach, TPhA）是一种面向平动点周期轨道与拟周期轨道长期维持的高精度控制算法。该算法结合高阶微分代数（Differential Algebra, DA）展开技术，在庞加莱截面上建立包含非线性项的相位角与状态转移映射，通过求解约束优化问题精确计算轨道修正机动历元与控制脉冲矢量\cite{fuHighorderTargetPhase2024}。

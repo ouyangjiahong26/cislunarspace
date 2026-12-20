@@ -34,10 +34,6 @@ related:
 
 # 绝对星等（Absolute Magnitude, H）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 绝对星等（Absolute Magnitude, H）是太阳系天体光度模型中的标准亮度量，定义为天体在日心距与地心距同为 1 AU、相位角为 0 时的 V 波段视星等\cite{bowellApplicationPhotometricModels1989}。实际观测到的视星等随日心距、地心距、观测几何变化，把亮度归算到这个统一几何后，不同天体的反射能力才能直接比较。H 越小表示天体越亮，在反射率相同时尺寸越大。

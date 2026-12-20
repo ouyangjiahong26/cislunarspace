@@ -36,10 +36,6 @@ related:
 
 # O-C 残差（OC Residual）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 O-C 残差（OC residual，observation-minus-computation residual，观测残差）指一次观测的观测值与计算值之差。观测值来自测量设备，计算值由当前估计的轨道状态经动力学模型积分或传播预测得到，天体测量学中记作 O-C，O 取自 observed（观测），C 取自 computed（计算）。残差刻画轨道解与观测数据的符合程度，是轨道确定与精密定轨的基本量度 \cite{valladoFundamentalsAstrodynamicsApplications2022}。在地月空间 DRO 初轨确定中，Qiu 等以可接受域内候选 $(\rho, \dot{\rho})$ 组合传播生成预测观测，与实际观测比对计算 OC 残差，以总残差最小在域内搜索初轨 \cite{qiuDroInitialOrbit2025}。

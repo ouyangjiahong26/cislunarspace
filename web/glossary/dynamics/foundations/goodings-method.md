@@ -26,10 +26,6 @@ aliases:
 
 # Gooding 方法与轨道边值问题数值求解器
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 地月空间任务大量出现两端状态已知、中间动力学已知、求控制或轨道的两点边值问题（TPBVP）：Lambert 问题、初轨确定、平动点轨道保持机动定位等。本词条合并收录这类问题在数值上常用的求解器：Gooding 系列（Lambert 算法 + 三视线初轨确定）、单变量根迭代法（Householder、Powell 混合、割线/双点法）、非线性 TPBVP 的拟线性化方法，以及 Halo 轨道保持专用的阻尼二分修正法。

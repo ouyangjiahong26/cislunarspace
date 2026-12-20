@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/optimal-control/multi-arc-optimal-control/
 
 # 多弧段最优控制（Multi-arc Optimal Control）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 多弧段最优控制（multi-arc optimal control）是把连续时间的最优控制问题扩展到由 $N$ 段弧组成的轨迹：每段弧 $j$ 可以采用不同的状态坐标表示，相邻弧在 $N-1$ 个界面（interface）处通过匹配（角点）条件联立。其单弧对应版（single-arc optimal control）则把转移视为单一连续的 IVP-to-TPBVP 问题，全程使用一套状态坐标\cite{pozziOptimalLowthrustOrbit2025,bettsSurveyNumericalMethods1998}。

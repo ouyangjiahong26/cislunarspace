@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/interior-interval/
 
 # 内部区间（Interior Interval）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 最优轨迹中状态约束处于非激活状态（即严格不等式成立）的子区间\cite{You2022}。在此区间内，约束对应的拉格朗日乘子为零，协态变量连续演化。

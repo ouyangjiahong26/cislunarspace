@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/matching-conditions/
 
 # 匹配条件（Matching Conditions）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 多弧段轨迹优化中，相邻弧段在界面处状态变量和协态变量需满足的连续性条件。

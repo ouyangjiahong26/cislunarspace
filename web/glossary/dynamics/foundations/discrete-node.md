@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/discrete-node/
 
 # 离散节点（Discrete Node）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 最优控制问题离散化后，沿轨迹的时间采样点。节点数量直接影响优化精度和计算时间，节点间距可固定或根据非线性程度自适应分布\cite{yukikayamaLowthrustTrajectoryDesign2022}。

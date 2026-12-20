@@ -24,10 +24,6 @@ permalink: /glossary/navigation/rank-deficiency-problem/
 
 # 秩亏问题（Rank Deficiency Problem）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 星间测距自主定轨中，传统二体轨道星座的状态转移矩阵导致扩展系数矩阵H列向量存在复共线性，使法矩阵不满秩。表现为星座整体旋转的绝对定向参数无法由观测量单独确定\cite{DuLanYuanXingXianZhiXingSanTiWenTiXiaHaloRaoYueGuiDaoDeXingJianCeJuDingGui2013}。

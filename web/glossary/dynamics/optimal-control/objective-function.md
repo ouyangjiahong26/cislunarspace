@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/optimal-control/objective-function/
 
 # 目标函数（Objective Function）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 优化问题中被最小化或最大化的数学函数。论文目标函数包含最小接近高度偏差项和光环轨道插入速度增量项，通过权重协调两者\cite{neelakantanTwoimpulseTransferMultirevolution2022}。

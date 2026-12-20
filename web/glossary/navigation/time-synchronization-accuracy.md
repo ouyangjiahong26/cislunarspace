@@ -27,10 +27,6 @@ related:
 
 # 时间同步精度（Time Synchronization Accuracy）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 卫星间通过测距信号实现的时间对齐精度，本文研究表明基于DRO卫星的LiAISON系统可达到优于100纳秒的时间同步精度\cite{wangJointNavigationPerformance2019}。

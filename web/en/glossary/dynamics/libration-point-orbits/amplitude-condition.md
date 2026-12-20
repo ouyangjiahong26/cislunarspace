@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/libration-point-orbits/amplitude-condition/
 
 # Amplitude Condition & Effective Phase
 
-> Author of this article: 天疆说
->
-> Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## What Is the Amplitude Condition?
 
 The linearized motion near a CR3BP libration point can be decomposed into two approximately independent simple harmonic oscillations in the xy-plane and along the z-axis. The in-plane oscillation frequency is $\omega$ and the out-of-plane frequency is $\nu$; the two are generally incommensurable, which is the linear approximation of a Lissajous orbit\cite{richardsonAnalyticConstructionPeriodic1980a}.
@@ -103,14 +99,14 @@ Increasing the amplitude ($A_z^{(f)} \ge A_z^{(i)}$) can be performed at any tim
 
 ## Related Concepts
 
-- [Halo Orbit](/glossary/orbits/halo-orbit/)
+- [Halo Orbit](/en/glossary/orbits/halo-orbit/)
 
-- [Lissajous Orbit](/glossary/orbits/lissajous-orbit/)
+- [Lissajous Orbit](/en/glossary/orbits/lissajous-orbit/)
 
-- [Lindstedt-Poincaré Method](/glossary/fundamentals/lindstedt-poincare-method/)
+- [Lindstedt-Poincaré Method](/en/glossary/fundamentals/lindstedt-poincare-method/)
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/glossary/dynamics/libration-point-orbits/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [Invariant Manifold](/glossary/dynamics/libration-point-orbits/invariant-manifold/)
+- [Invariant Manifold](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 
 - [Action-Angle Variables](/en/glossary/dynamics/foundations/canonical-variables/)

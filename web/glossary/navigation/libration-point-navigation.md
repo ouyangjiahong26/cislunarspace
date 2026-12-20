@@ -24,11 +24,7 @@ permalink: /glossary/navigation/libration-point-navigation/
 
 # 地月拉格朗日点导航（Libration Point Navigation）
 
-> 本文作者：天疆说
->
 > 本文来源：学术论文与专业资料整理
->
-> 站长地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

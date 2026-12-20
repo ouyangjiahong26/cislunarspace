@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/node/
 
 # 节点（Node）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 沿轨迹分布的标定点，用于施加约束和进行微分修正，可按时间或积分输出等间隔分布。

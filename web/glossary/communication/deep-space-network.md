@@ -40,10 +40,6 @@ related:
 
 # 深空网络（Deep Space Network）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 深空网络（Deep Space Network, DSN）是由分布在不同经度上的地面深空站组成、为月球以远探测器与地月空间目标提供跟踪测量与导航支持的测控通信网络。单座深空站只能在目标过境时观测，网络把多站观测拼接成连续弧段，用无线电测量解算航天器轨道\cite{devraDeepSpaceNetwork2025}。

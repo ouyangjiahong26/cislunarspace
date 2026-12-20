@@ -24,11 +24,7 @@ permalink: /glossary/dynamics/foundations/collision-curve/
 
 # 碰撞曲线（Collision Curve）
 
-> 本文作者：天疆说
->
 > 本文来源：Ding et al., 2025：Cislunar Space Situational Awareness via Earth-Moon Resonant Orbits
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

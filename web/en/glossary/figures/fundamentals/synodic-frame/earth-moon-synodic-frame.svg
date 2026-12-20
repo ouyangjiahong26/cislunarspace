@@ -1,0 +1,43 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-labelledby="fig-title fig-desc">
+  <title id="fig-title">地月会合坐标系示意图</title>
+  <desc id="fig-desc">以地月公共质心为原点，x 轴由地球指向月球，z 轴沿系统角动量方向，坐标系以角速度 n 同步旋转，地球与月球固定在 x 轴上。</desc>
+  <style>
+    .zh { font-family: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 15px; fill: #1f2937; }
+    .small { font-family: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: #1f2937; }
+    .math { font-family: "Times New Roman", "Noto Serif", serif; font-style: italic; font-size: 17px; fill: #1f2937; }
+    .axis { stroke: #1f2937; stroke-width: 1.8; fill: none; }
+    .aux { stroke: #9ca3af; stroke-width: 1.5; fill: none; stroke-dasharray: 6 5; }
+    .accent { stroke: #2563eb; stroke-width: 2; fill: none; }
+    .earth { fill: #1f2937; stroke: #1f2937; stroke-width: 1.5; }
+    .moon { fill: #9ca3af; stroke: #1f2937; stroke-width: 1.5; }
+    .omark { fill: #ffffff; stroke: #2563eb; stroke-width: 1.8; }
+  </style>
+  <defs>
+    <marker id="arrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#1f2937"/>
+    </marker>
+    <marker id="parrow" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse">
+      <path d="M 0 0 L 10 5 L 0 10 z" fill="#2563eb"/>
+    </marker>
+  </defs>
+  <rect width="800" height="480" fill="#ffffff"/>
+  <line x1="60" y1="260" x2="740" y2="260" class="axis" marker-end="url(#arrow)"/>
+  <line x1="184.4" y1="420" x2="184.4" y2="80" class="axis" marker-end="url(#arrow)"/>
+  <line x1="184.4" y1="260" x2="375" y2="115" class="axis" marker-end="url(#arrow)"/>
+  <path d="M 107.4,195.7 A 100,100 0 0 1 234.0,173.4" class="accent" marker-end="url(#parrow)"/>
+  <circle cx="180" cy="260" r="20" class="earth"/>
+  <circle cx="540" cy="260" r="11" class="moon"/>
+  <circle cx="184.4" cy="260" r="3.5" class="omark"/>
+  <line x1="186" y1="264" x2="238" y2="352" class="aux"/>
+  <text x="770" y="266" class="math">x</text>
+  <text x="170" y="68" class="math" text-anchor="middle">y</text>
+  <text x="390" y="110" class="math">z</text>
+  <text x="425" y="95" class="small">沿系统角动量方向</text>
+  <text x="245" y="150" class="small">公转角速度 <tspan class="math">n</tspan></text>
+  <text x="170" y="218" text-anchor="end" class="small">P₁(−μ, 0, 0)</text>
+  <text x="470" y="218" class="small">P₂(1−μ, 0, 0)</text>
+  <text x="150" y="308" text-anchor="end" class="zh">地球</text>
+  <text x="540" y="300" text-anchor="middle" class="zh">月球</text>
+  <text x="246" y="356" class="zh">原点 O（公共质心）</text>
+  <text x="400" y="450" text-anchor="middle" class="small">坐标系随主天体连线以角速度 n 同步旋转，两主天体在会合系中固定于 x 轴上。</text>
+</svg>

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/optimal-control/lagrange-coefficients/
 
 # Lagrange 系数
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 二体问题中，任意时刻 $t$ 的位置与速度可写成初始时刻 $t_0$ 位置 $\vec r_0$ 与速度 $\vec v_0$ 的线性组合\cite{valladoFundamentalsAstrodynamicsApplications2022}，见 Vallado 2022 的 §2.5，另见 Battin 1999：

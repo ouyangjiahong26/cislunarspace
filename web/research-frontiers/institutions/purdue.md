@@ -22,10 +22,6 @@ twitter:
   image: /logo.png
 ---
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 # Purdue University
 
 Purdue University 是美国航空航天人才培养的重镇，其航天动力学方向以 Kathleen Howell 教授的地月三体问题与任务设计研究为代表。围绕地月限制性三体问题、近直线晕轨道与低能转移，学校形成了从基础动力学到任务设计的完整研究谱系，多代学位论文成果持续支撑 Gateway 月球空间站轨道论证与地月轨道设计实践。

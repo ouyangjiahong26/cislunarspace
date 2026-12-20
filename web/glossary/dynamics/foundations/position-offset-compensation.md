@@ -24,11 +24,7 @@ permalink: /glossary/dynamics/foundations/position-offset-compensation/
 
 # 位置偏移补偿（Position Offset Compensation）
 
-> 本文作者：天疆说
->
 > 本文来源：学术论文与专业资料整理
->
-> 站长地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

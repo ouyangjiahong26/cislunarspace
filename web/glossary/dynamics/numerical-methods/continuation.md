@@ -29,10 +29,6 @@ related:
 
 # 数值延拓（Numerical Continuation）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 数值延拓（numerical continuation）是跟踪含参数非线性方程组\cite{allgowerNumericalContinuationMethods1990,kellerNumericalSolutionBifurcation1977}

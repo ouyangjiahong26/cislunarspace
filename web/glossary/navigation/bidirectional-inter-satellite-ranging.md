@@ -24,10 +24,6 @@ related:
 
 # 双向对发星间测距（Bidirectional Inter-Satellite Ranging）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 双向对发星间测距（Bidirectional Inter-Satellite Ranging）是指两颗处于空间轨道运行的航天器，在近似相同的历元时刻互相向对方发射无线电微波（如 Ka 频段）或激光测距测速信号，并分别测量记录各自接收到对方信号的单程传播时延，通过联合差分代数处理消除两星时钟物理钟差的相对测量技术。

@@ -27,7 +27,7 @@ Traditional deep-space missions rely on Earth-based ground tracking and control 
 
 ## Related Concepts
 
-- [Space-based Autonomous Orbit Determination](/glossary/navigation/aod/)
+- [Space-based Autonomous Orbit Determination](/en/glossary/navigation/aod/)
 - [Inter-Satellite Visibility](/en/glossary/communication/inter-satellite-visibility/)
 - [Heterogeneous Relay Constellation](/en/glossary/communication/heterogeneous-relay-constellation/)
-- [Moonlight Initiative](/glossary/programs/moonlight-initiative/)
+- [Moonlight Initiative](/en/glossary/programs/moonlight-initiative/)

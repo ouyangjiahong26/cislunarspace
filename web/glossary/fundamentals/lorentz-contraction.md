@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/lorentz-contraction/
 
 # 洛伦兹收缩（Lorentz Contraction）
 
-> 本文作者：天疆说
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 GCRS与BCRS坐标转换中由两个参考系对时间的不同定义引起的相对论效应，使得坐标矢量在地球公转速度沿迹方向减小。对于地月平动点目标，该效应约为数米量级 \cite{CaoJianFengShiKongCanKaoXiDuiDiYueGuanCeJianMoYuYingYongDeYingXiang2025a}。

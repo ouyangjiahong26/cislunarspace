@@ -55,10 +55,6 @@ related:
 
 # 交会对接互操作标准（IRSIS）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 交会对接互操作标准（International Rendezvous System Interoperability Standards, IRSIS）是国际空间站伙伴机构共同制定的一组接口标准，目标是让不同国家或商业机构研制的追踪航天器与目标航天器，在地月空间与深空载人任务中按统一的术语、阶段划分与安全判据协同完成交会、[接近操作](/glossary/navigation/proximity-operations/)与对接\cite{internationalRendezvousSystemInteroperability2019}。标准只给出接口层面的共同设计参数，不规定接口背后的系统实现，具体任务要求仍由各自的接口控制文件定义。

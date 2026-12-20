@@ -93,4 +93,33 @@ related:
     ];
     expect(scanGlossaryFrontmatter(files)).toEqual([]);
   });
+
+  it('validates English glossary entries and accepts Chinese fallback for related refs', () => {
+    const files = [entry('en/glossary/orbits/nrho.md', validFrontmatter)];
+    const findings = scanGlossaryFrontmatter(
+      files,
+      (rel) => rel === 'glossary/orbits/halo-orbit.md',
+    );
+    expect(findings).toEqual([]);
+  });
+
+  it('flags missing related refs in English entries with the English path', () => {
+    const files = [entry('en/glossary/orbits/nrho.md', validFrontmatter)];
+    const findings = scanGlossaryFrontmatter(files, () => false);
+    expect(findings).toHaveLength(1);
+    expect(findings[0]!.message).toContain('en/glossary/orbits/halo-orbit.md');
+  });
+
+  it('flags long English titles and duplicate aliases', () => {
+    const files = [
+      entry(
+        'en/glossary/dynamics/dup.md',
+        `title: ${'A'.repeat(70)}\naliases:\n  - Same\n  - Same`,
+      ),
+    ];
+    const findings = scanGlossaryFrontmatter(files);
+    expect(findings).toHaveLength(2);
+    expect(findings.some((f) => f.message.includes('英文标题不超过 66 字符'))).toBe(true);
+    expect(findings.some((f) => f.message.includes('aliases 存在重复项'))).toBe(true);
+  });
 });

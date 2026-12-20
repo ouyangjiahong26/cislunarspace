@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/de/
 
 # 差分进化算法（Differential Evolution）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种基于群体差异进化的全局优化算法，在此文中用于搜索最优协态初值和转移时间\cite{pozziOptimalLowthrustOrbit2025}。

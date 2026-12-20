@@ -24,7 +24,7 @@ import { runChecker } from './checker-runner';
 import type { MarkdownFile } from '../utils/markdown-walker.ts';
 
 const REF_PATTERN = /^[a-z0-9-]+(?:\/[a-z0-9-]+)+$/;
-const GLOSSARY_ENTRY_PATTERN = /^glossary\/.+\/[^/]+\.md$/;
+const GLOSSARY_ENTRY_PATTERN = /^(?:en\/)?glossary\/.+\/[^/]+\.md$/;
 const ALLOWED_RELATIONS: Record<string, true> = {
   broader: true,
   transfer: true,
@@ -70,10 +70,13 @@ export function scanGlossaryFrontmatter(
     const fm = extractFrontmatter(file.content);
     if (!fm) continue;
     const fail = (message: string) => findings.push({ file: file.relPath, message });
+    const isEnglish = file.relPath.startsWith('en/');
 
     if (typeof fm.title === 'string' && fm.title.trim().length > 66) {
       fail(
-        `title 超长（${fm.title.trim().length} 字符）：标题应为中国名（可选短英文术语括注），不得携带定义句`,
+        isEnglish
+          ? `title 超长（${fm.title.trim().length} 字符）：英文标题不超过 66 字符，不得携带定义句`
+          : `title 超长（${fm.title.trim().length} 字符）：标题应为中国名（可选短英文术语括注），不得携带定义句`,
       );
     }
     if (fm.aliases !== undefined) {
@@ -106,8 +109,11 @@ export function scanGlossaryFrontmatter(
             `related.ref 非法：${JSON.stringify(item.ref)}（应为词条 slug 路径，如 orbits/halo-orbit）`,
           );
         } else {
-          if (!fileExists(`glossary/${item.ref}.md`)) {
-            fail(`related.ref 指向的词条不存在：glossary/${item.ref}.md`);
+          const expectedPaths = isEnglish
+            ? [`en/glossary/${item.ref}.md`, `glossary/${item.ref}.md`]
+            : [`glossary/${item.ref}.md`];
+          if (!expectedPaths.some((relPath) => fileExists(relPath))) {
+            fail(`related.ref 指向的词条不存在：${expectedPaths[0]}`);
           }
         }
         if (typeof item.relation !== 'string' || !ALLOWED_RELATIONS[item.relation]) {

@@ -31,10 +31,6 @@ related:
 
 # 月球全球定位卫星星座
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 运行在环月轨道上的卫星组成的星座系统，为月面用户提供实时定位和授时服务，功能类似于地球上的GPS或北斗系统。可基于近月轨道、椭圆冻结轨道、平动点轨道或DRO等不同轨道类型构建\cite{zhouDesignCircumlunarGlobal2024}。

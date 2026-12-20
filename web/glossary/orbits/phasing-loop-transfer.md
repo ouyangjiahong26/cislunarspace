@@ -24,10 +24,6 @@ permalink: /glossary/orbits/phasing-loop-transfer/
 
 # 分段环转移（Phasing Loop Transfer）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将地月转移分为多次小推力燃烧以减少引力损失的控制策略 \cite{CaoPengFeiChangEWuHaoTanCeQiDuoQuanDiaoXiangDiYueZhuanYiYingJiGuiDaoSheJiYuFenXi2022}。

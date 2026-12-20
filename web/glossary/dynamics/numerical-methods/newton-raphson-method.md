@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/numerical-methods/newton-raphson-method/
 
 # 牛顿拉夫森法（Newton-Raphson Method）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种迭代求解非线性方程组的数值方法。本文将其应用于轨道设计中的多脉冲机动参数优化，通过线性化方程并迭代求解，使转移轨道满足远地点高度和轨道倾角等约束条件\cite{kikuchiComparisonTransferTrajectory2024}。

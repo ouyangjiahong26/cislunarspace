@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/zero-velocity-surface/
 
 # 零速度曲面（Zero-Velocity Surface, ZVS）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 由 [雅可比积分](/glossary/dynamics/libration-point-orbits/jacobi-integral/) $v^2 = 2\Omega - C$ 出发，令 $v=0$，得到位形空间中的等值面

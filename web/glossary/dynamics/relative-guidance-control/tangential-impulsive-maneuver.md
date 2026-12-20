@@ -24,11 +24,7 @@ permalink: /glossary/dynamics/relative-guidance-control/tangential-impulsive-man
 
 # 切向脉冲机动（Tangential Impulsive Maneuver）
 
-> 本文作者：天疆说
->
 > 本文来源：Transfer to Distant Retrograde Orbits Using Manifold Theory
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

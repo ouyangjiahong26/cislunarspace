@@ -31,10 +31,6 @@ related:
 
 # 电推进（Electric Propulsion, EP）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 电推进（Electric Propulsion, EP）是利用电能（通常来自太阳能电池阵或核电源）将工质电离并加速喷出以产生推力的推进技术。与化学推进依靠化学反应释放能量不同，电推进的能量来源（电源）和工质（推进剂）是分离的，因此比冲不受推进剂化学键能的限制，可达 2000--10000 秒，远高于化学火箭的 100--400 秒\cite{vepaSpaceVehicleManeuvering2024}。

@@ -24,11 +24,7 @@ permalink: /glossary/observation/grgm1200a/
 
 # GRGM1200A 月球重力场模型（GRGM1200A Lunar Gravity Field Model）
 
-> 本文作者：天疆说
->
 > 术语来源：GRGM1200A 月球重力场模型发布文献与数据 (NASA GSFC)
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

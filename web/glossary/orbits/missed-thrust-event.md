@@ -42,10 +42,6 @@ related:
 
 # 推力中断事件（Missed Thrust Event, MTE）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 推力中断事件（missed thrust event, MTE）指低推力任务中一段计划执行的推力弧没有按计划执行，包括完全未点火与点火后提前关机两种情形。航天器因此失去该弧段对应的计划速度增量，沿与参考轨迹不同的路径飞行\cite{mccartyMissedThrustAnalysis2021,venigallaLowthrustTrajectoryOptimization2021}。词条的别名收录漏推力事件与推力失效事件两种写法。

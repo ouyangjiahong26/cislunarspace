@@ -24,10 +24,6 @@ permalink: /glossary/orbits/orbital-stability-index/
 
 # 轨道稳定度（Orbital Stability Index）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 衡量DRO在多体摄动下长期稳定性的指标。用多个过月心且垂直于x-y平面的截面按等相位角间距截取DRO轨迹，统计各截面上轨迹交点间的最大距离（轨迹截面宽度），取所有截面的平均值。值越小，轨道的有界性和构型保持能力越好 \cite{zhouDesignCircumlunarGlobal2024}。

@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/global-search/
 
 # 全局搜索（Global Search）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在初始条件或共态变量的整个允许空间中系统地寻找最优解的策略，区别于从单个初始猜测出发的局部优化。全局搜索能发现多族解和帕累托前沿，但需要降维技术以控制计算成本\cite{oshimaGlobalSearchLowthrust2017}。

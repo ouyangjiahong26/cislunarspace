@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/augmented-earth-moon-model/
 
 # 增强地月模型（Augmented Earth-Moon Model）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将地球和月球合并为单一第二主天体的圆型限制性三体问题简化模型。合并后质量比约为3.04×10⁻⁶，停泊轨道半径相应增大以匹配圆轨道速度。由于质量比很小，该近似在转移持续时间内提供了准确结果\cite{ocampoTransferTrajectoriesDistant1993}。

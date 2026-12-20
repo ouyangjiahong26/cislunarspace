@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/hyperbolic-character-of-col
 
 # 共线平动点双曲特性（Hyperbolic Character of Collinear Points）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 共线平动点（L₁、L₂、L₃）处线性化动力学的不稳定性质。其线性行为类型为中心-中心-鞍点（centre-centre-saddle），鞍点分量产生指数分离的双曲方向，决定了平衡点的不稳定性，并由此产生每个周期/准周期轨道的稳定和不稳定不变流形\cite{alessiLowenergyTransfersEarth2011}。

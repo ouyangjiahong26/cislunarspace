@@ -14,10 +14,6 @@ permalink: /glossary/navigation/ut/
 
 # 无迹变换（Unscented Transformation, UT）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 无迹变换（Unscented Transformation, UT）是一种通过确定性采样策略传播随机变量概率分布矩特征的数值计算方法。它通过在状态先验均值周围精心选取一组对称分布的Sigma样本点并赋予相应权重，将样本点通过真实的非线性动力学或量测方程映射后，加权统计重构出后验概率分布的均值与协方差矩阵。

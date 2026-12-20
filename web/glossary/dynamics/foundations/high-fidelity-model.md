@@ -24,11 +24,7 @@ permalink: /glossary/dynamics/foundations/high-fidelity-model/
 
 # 高保真模型（High-Fidelity Model）
 
-> 本文作者：天疆说
->
 > 本文来源：Sanna et al., 2024, Aerospace 11, 460
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

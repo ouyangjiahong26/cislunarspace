@@ -27,10 +27,6 @@ related:
 
 # 月球全球定位系统（Lunar Global Positioning System, LGPS）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 部署于地月空间平动点轨道或月球周围轨道的导航卫星星座，为月面用户提供测距和定位信息，目标是实现月球全球尤其是极区和背面的持续覆盖。类比地球GPS，服务于未来月球探测与开发任务\cite{JinShouCongJiYuNRHODeYueQiuQuanQiuDingWeiXiTongXingZuoYanJiu2025}。

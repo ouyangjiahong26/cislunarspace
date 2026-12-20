@@ -12,12 +12,6 @@ lastUpdated: 2026-10-01
 permalink: /cislunar-orbits/transfer/launch-windows/
 ---
 
-> 本文作者：天疆说
->
-> 本文编辑来源：[CislunarSpace](https://cislunarspace.cn)
->
-> 来源：<https://cislunarspace.cn>
-
 # 发射窗口分析
 
 ## 发射窗口形成机制

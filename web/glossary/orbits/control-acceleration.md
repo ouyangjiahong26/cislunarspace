@@ -24,10 +24,6 @@ permalink: /glossary/orbits/control-acceleration/
 
 # 控制加速度（Control Acceleration）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 连续推力作用下单位质量所产生的加速度，作为轨道维持的控制输入量。论文中控制输入向量 U=[U_x, U_y, U_z]^T 的物理意义即为三轴控制加速度，通过输入矩阵 B=[0_{3x3}; I_{3x3}]^T 叠加到动力学方程的速度分量上。仿真结果显示控制加速度最大值出现在初始时刻，三轴分别约为 10^{-7} m/s^2 量级，收敛后趋于零 \cite{XuMingHaloGuiDaoWeiChiDeXianXingZhouQiKongZhiCeLue2008}。

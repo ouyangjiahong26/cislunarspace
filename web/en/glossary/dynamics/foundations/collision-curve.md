@@ -24,11 +24,7 @@ permalink: /en/glossary/dynamics/foundations/collision-curve/
 
 # Collision Curve
 
-> Author: 天疆说
->
 > Source: Ding et al., 2025: Cislunar Space Situational Awareness via Earth-Moon Resonant Orbits
->
-> Site: [https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## Definition
 
@@ -40,6 +36,6 @@ This term has important application value in cislunar space missions. In the orb
 
 ## Related Concepts
 
-- [Characteristic Exponents](/glossary/dynamics/libration-point-orbits/lyapunov-exponent/)
+- [Characteristic Exponents](/en/glossary/dynamics/libration-point-orbits/lyapunov-exponent/)
 - Capture Docking Phase
 - Lunar Flyby Transfer

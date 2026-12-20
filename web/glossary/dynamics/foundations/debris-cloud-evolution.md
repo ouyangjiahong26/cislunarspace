@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/debris-cloud-evolution/
 
 # 碎片云演化（Debris Cloud Evolution）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 航天器解体后产生的碎片群在地月空间多体引力场中的时空演变过程。论文通过100年长期传播评估碎片与月球、地球碰撞以及进入受保护区域的时间特性\cite{aAnalysisAccidentalSpacecraft2023}。

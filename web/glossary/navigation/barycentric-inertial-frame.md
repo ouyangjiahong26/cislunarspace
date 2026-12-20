@@ -24,10 +24,6 @@ permalink: /glossary/navigation/barycentric-inertial-frame/
 
 # 质心惯性坐标系（Barycentric Inertial Frame）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 以日地系统质心为原点的惯性参考系。将初始时刻的质心旋转坐标系固化形成：z轴沿黄道面法线，x轴由太阳指向地球的方向，y轴由右手定则确定。在此坐标系中，航天器的位置量级约为10^8 km，变化范围远大于质心旋转系，导致导航滤波精度较低\cite{ZhaoShuGeRiDiXiTongL2DianHaloGuiDaoZiZhuTianWenDaoHangJiJingDuFenXi2013}。

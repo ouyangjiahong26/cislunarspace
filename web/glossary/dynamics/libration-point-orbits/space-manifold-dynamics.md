@@ -41,10 +41,6 @@ related:
 
 # 空间流形动力学（Space Manifold Dynamics）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 空间流形动力学（Space Manifold Dynamics, SMD）是把动力系统理论应用于航天任务设计的统称，核心是借助相空间中的不变流形、平动点周期轨道、异宿或同宿连接来构造低燃料消耗的转移轨道\cite{perozziSpaceManifoldDynamics2010,koonDynamicalSystemsThreeBody2000}。它不把多体引力当作需要抵消的误差，而是把流形管、颈口、共振结构当作可规划的运输通道。

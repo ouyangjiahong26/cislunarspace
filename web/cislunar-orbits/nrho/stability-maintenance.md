@@ -12,12 +12,6 @@ lastUpdated: 2026-10-01
 permalink: /cislunar-orbits/nrho/stability-maintenance/
 ---
 
-> 本文作者：天疆说
->
-> 本文编辑来源：[CislunarSpace](https://cislunarspace.cn)
->
-> 来源：<https://cislunarspace.cn>
-
 # NRHO 稳定性与轨道维持
 
 ## 初值敏感性与发散时标

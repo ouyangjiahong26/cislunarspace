@@ -31,10 +31,6 @@ aliases:
 
 # 轨道共振
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨道共振（orbital resonance），在天体力学中通常特指平均运动共振（mean motion resonance），即两个绕同一中心天体运行的天体，其轨道周期满足简单整数比的力学状态。设天体 A、B 的平均运动分别为 $n_A$、$n_B$，轨道周期为 $T_A$、$T_B$，则 $p:q$ 平均运动共振满足

@@ -24,10 +24,6 @@ permalink: /glossary/programs/multi-moon-orbiter/
 
 # 多卫星轨道器（Multi-Moon Orbiter）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 能依次访问多颗卫星的探测器概念，利用低能通道在多颗卫星之间转移，仅需很少的推进剂 \cite{rossDynamicalSystemsThreebody2022}。

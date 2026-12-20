@@ -30,10 +30,6 @@ permalink: /glossary/dynamics/libration-point-orbits/artificial-libration-point/
 
 # 人工平动点（Artificial Libration Point）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 因太阳光压力的存在，航天器在空间中的受力平衡发生变化而产生的新平衡位置。与天然平动点相比，人工平动点距离太阳更近，这使得航天器在对日观测、深空通信中继等任务上具有更优的性能\cite{HeRenGongPingDongDianFuJinHunHeTuiJinHangTianQiBianDuiHuaMoKongZhiBaoChi2023}。其位置取决于太阳帆光压因子β，可通过调整帆面参数改变。

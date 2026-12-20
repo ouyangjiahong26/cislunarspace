@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/numerical-methods/mcts/
 
 # 蒙特卡洛轨迹打靶法（Monte Carlo Trajectory Shooting, MCTS）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 通过随机采样参数集来生成并传播对应轨迹段，构建数据库的方法。

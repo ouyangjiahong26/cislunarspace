@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/numerical-methods/nekhorosev-estimates/
 
 # 尼霍罗舍夫估计（Nekhorosev Estimates）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 给出近可积哈密顿系统能量面附近轨道保持时间下界的指数型估计，揭示小扰动下稳定性的慢衰减特性\cite{gomezDynamicsMissionDesign2001f}。

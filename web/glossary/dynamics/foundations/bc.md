@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/bc/
 
 # 弹道系数（Ballistic Coefficient）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 描述航天器对大气阻力敏感度的物理量，定义为质量与阻力系数和截面积之比的乘积\cite{pesceModernSpacecraftGuidance2023}。

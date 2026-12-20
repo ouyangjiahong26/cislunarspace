@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/gravitational-potential/
 
 # 引力位（Gravitational Potential）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 引力位（gravitational potential，又称引力势）是描述天体引力场的标量势函数 $U(\mathbf{r})$，其梯度给出该点的引力加速度矢量：

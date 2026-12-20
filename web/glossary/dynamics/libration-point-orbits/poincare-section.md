@@ -37,10 +37,6 @@ related:
 
 # 庞加莱截面（Poincaré Section / Surface of Section）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 庞加莱截面（Poincaré section，又称截面 surface of section、SOS）是相空间中一个低维子流形 $\Sigma$，用于把连续动力系统的轨道约化为离散点列。经典定义：对自治流 $\dot{\mathbf{x}}=\mathbf{f}(\mathbf{x})$，$\mathbf{x}\in\mathbb{R}^N$，取一个 $N-1$ 维超曲面 $\Sigma$，记录轨道每次沿同一方向（单侧截面）穿越 $\Sigma$ 时的交点。这些交点构成的集合即为庞加莱截面图。当系统具有能量积分（如 CR3BP 的 [雅可比常数](/glossary/dynamics/libration-point-orbits/jacobi-integral/) $C$）时，相流被等能面约束，与截面联用共降 2 维：CR3BP 平面问题降为二维、空间问题降为四维\cite{henripoincareMethodesNouvellesMecanique1892,henonNumericalExplorationRestricted1969,haapalaRepresentationsHigherdimensionalPoincare2014}。

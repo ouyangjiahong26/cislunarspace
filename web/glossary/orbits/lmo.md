@@ -42,10 +42,6 @@ related:
 
 # 低火星轨道（Low Mars Orbit, LMO）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 低火星轨道（Low Mars Orbit, LMO）是环绕火星运行、高度在数百千米量级的近圆轨道。它与近地轨道（LEO）、低月球轨道（LLO）同属按中心天体表面高度定义的停泊轨道，角色都是运输与着陆任务的到达、出发和交会终端，区别只在中心天体、引力参数和摄动环境。

@@ -24,10 +24,6 @@ permalink: /glossary/orbits/horseshoe-orbit/
 
 # 马蹄轨道（Horseshoe Orbit）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 三角平动点附近的天平动轨道随振幅增大向 L3 方向拉长。超过临界蝌蚪轨道后，轨道包围 L4 与 L5 两点，称马蹄轨道，更确切地说，是绕 L3、L4、L5 的天平动 \cite{murraySolarSystemDynamics1999}（§3.9/3.11）。马蹄轨道与[蝌蚪轨道](/glossary/orbits/tadpole-orbit/)以雅可比常数 C=C_L3 为分界。其零速度曲线在旋转系中呈马蹄形。

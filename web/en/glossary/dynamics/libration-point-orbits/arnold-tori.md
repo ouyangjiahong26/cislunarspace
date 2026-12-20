@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/libration-point-orbits/arnold-tori/
 
 # Arnold Tori
 
-> Author of this article: 天疆说
->
->Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 A phase-space structure composed of invariant tori in nearly integrable Hamiltonian systems; the KAM theorem guarantees the persistence of some tori under non-resonant conditions\cite{marchalThreebodyProblem1990}.
@@ -38,8 +34,8 @@ Resonant orbits can be used to design long-term stable mission orbits, reducing 
 
 ## Related Concepts
 
-- [Modal Decomposition](/glossary/dynamics/foundations/modal-decomposition/)
+- [Modal Decomposition](/en/glossary/dynamics/foundations/modal-decomposition/)
 - Hill Sphere Radius
-- [Pseudospectral Convex Optimization](/glossary/dynamics/optimal-control/pseudospectral-convex-optimization/)
-- [Poincaré Map Representation](/glossary/dynamics/libration-point-orbits/poincare-section/)
-- [Minimum Norm Targeting](/glossary/dynamics/numerical-methods/differential-correction/)
+- [Pseudospectral Convex Optimization](/en/glossary/dynamics/optimal-control/pseudospectral-convex-optimization/)
+- [Poincaré Map Representation](/en/glossary/dynamics/libration-point-orbits/poincare-section/)
+- [Minimum Norm Targeting](/en/glossary/dynamics/numerical-methods/differential-correction/)

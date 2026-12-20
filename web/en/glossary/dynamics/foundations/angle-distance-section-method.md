@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/foundations/angle-distance-section-method/
 
 # Angle-Distance Section Method
 
-> Author of this article: 天疆说
->
-> Source of this article: [Cislunar Space Primer](https://cislunarspace.cn)
-
 ## Definition
 
 A method that uses angular and distance quantities as Poincaré section coordinates; the section coordinates do not fail as the section inclination angle changes, and are more geometrically meaningful than traditional coordinate representations.
@@ -39,6 +35,6 @@ The angle-distance section method uses angular and distance quantities as Poinca
 ## Related Concepts
 
 - Asymptotic Solution
-- [Perilune Database](/glossary/dynamics/foundations/perilune-database/)
-- [Libration Point Orbit Cataloging](/glossary/orbits/libration-point-periodic-orbit/)
-- [Floquet Modal Method](/glossary/dynamics/libration-point-orbits/floquet-modal-method/)
+- [Perilune Database](/en/glossary/dynamics/foundations/perilune-database/)
+- [Libration Point Orbit Cataloging](/en/glossary/orbits/libration-point-periodic-orbit/)
+- [Floquet Modal Method](/en/glossary/dynamics/libration-point-orbits/floquet-modal-method/)

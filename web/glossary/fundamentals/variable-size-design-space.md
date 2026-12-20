@@ -35,10 +35,6 @@ related:
 
 # 变长设计空间（Variable-Size Design Space, VSDS）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 变长设计空间（variable-size design space）指决策向量的有效长度本身由离散决策变量决定的一类优化问题。连续变量与离散变量同时出现时，若离散变量的取值改变参与评价的连续变量个数与类型，也改变约束的个数与类型，搜索空间的维度就不是常数，而随离散选择在优化过程中变化 \cite{pelamatti2021bayesian}。定长混合变量问题的决策向量长度固定，变长设计空间在此之外多一层耦合，变量集合本身成为设计对象。

@@ -31,10 +31,6 @@ related:
 
 # 直接配点法（Direct Collocation）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 直接配点法（direct collocation，又称直接转录 direct transcription、DCNLP）是 [直接法](/glossary/dynamics/optimal-control/direct-methods/) 中最广泛使用的一类。它把时间区间 $[t_0,t_f]$ 划分为 $N$ 段，每段用低阶分段多项式插值状态（控制则在节点上离散），在每段的配点处强制满足动力学方程 $\dot{\mathbf{x}}=\mathbf{f}(\mathbf{x},\mathbf{u},t)$。这些配点处的动力学满足条件是一组非线性代数约束，称为缺陷约束（defect constraint）。把缺陷约束、边界条件、路径约束、性能指标一起交给 NLP 求解器，就完成了从连续 OCP 到有限维 NLP 的转录\cite{hargravesDirectTrajectoryOptimization1987,bettsSurveyNumericalMethods1998,conwaySpacecraftTrajectoryOptimization2010,enrightDiscreteApproximationsOptimal1992}。

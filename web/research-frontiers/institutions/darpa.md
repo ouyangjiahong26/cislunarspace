@@ -22,10 +22,6 @@ twitter:
   image: /logo.png
 ---
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 # 美国国防高级研究计划局
 
 美国国防高级研究计划局，英文全称 Defense Advanced Research Projects Agency，简称 DARPA，1958 年成立，是美国国防部直属的颠覆性技术研究机构，以小型项目管理办公室配合短期立项与快速迭代的机制，推动前沿技术从概念走向演示验证。在航天方向，该机构擅长借助商业力量验证低成本快速响应的军用空间能力，并将这一项目制思路从近地轨道延伸到地月空间。

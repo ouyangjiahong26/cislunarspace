@@ -35,10 +35,6 @@ related:
 
 # 极短弧（Very Short Arc）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 极短弧（Very Short Arc，VSA）指观测弧段极短的观测条件。目标在观测弧段内只扫过很小一片天区，光学观测直接给出的只有方位角 $\alpha$、俯仰角 $\beta$ 及其变化率 $\dot{\alpha}$、$\dot{\beta}$ 四个量，斜距 $\rho$ 与斜距率 $\dot{\rho}$ 无法直接测量，须借助可接受域（Admissible Region）等约束方法估计 \cite{qiuDroInitialOrbit2025}。观测信息随弧段缩短而严重退化，极短弧下的初轨确定是空间目标监视与地月空间态势感知的基础难题之一。

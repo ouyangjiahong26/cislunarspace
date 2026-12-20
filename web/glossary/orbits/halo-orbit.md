@@ -31,10 +31,6 @@ related:
 
 # 晕轨道（Halo Orbit）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 晕轨道是圆型限制性三体问题（CR3BP）中共线平动点（L1、L2、L3）附近的三维周期轨道 \cite{parkerDirectLunarHalo2008}。当平动点附近轨道的面内频率与面外频率相等时，平面 Lyapunov 族分岔出晕轨道族 \cite{gomezDynamicsMissionDesign2001Vol1,alessiLeavingMoonMeans2009}。也可以说晕轨道是 Lissajous 轨迹中两频率相等退化出的周期解 \cite{howellApplicationDynamicalSystems1997}。轨道在 yz 平面上的投影呈环状（halo 之名由此而来），关于 xz 平面对称，每圈两次垂直穿越该平面 \cite{gomezDynamicsMissionDesign2001Vol1,contiDesignHaloOrbit2025}。

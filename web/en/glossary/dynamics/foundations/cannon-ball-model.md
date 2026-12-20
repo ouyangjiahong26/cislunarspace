@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/foundations/cannon-ball-model/
 
 # Cannonball Model (Cannon Ball Model)
 
-> Author of this article: 天疆说
->
->Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 A simplified spacecraft solar radiation pressure model that treats the spacecraft as an equivalent sphere, assuming a constant cross-sectional area and identical reflectivity in all directions. In libration-point orbit stationkeeping analysis, the cannonball model is used to estimate SRP acceleration, and its parameter (reflectivity coefficient Cr) can be updated from navigation data to improve model accuracy. After updating the Cr value of P2 in the ARTEMIS mission, the stationkeeping cost dropped significantly\cite{foltaEarthMoonLibration2014}.
@@ -39,6 +35,6 @@ This dynamics concept plays an important role in cislunar mission design, analys
 ## Related Concepts
 
 - Retrograde Motion
-- [Absolute Phase Bias](/glossary/dynamics/libration-point-orbits/phase-deviation/)
+- [Absolute Phase Bias](/en/glossary/dynamics/libration-point-orbits/phase-deviation/)
 - Relative Attitude Quaternion
 - Radial-Tangential-Normal Coordinate System (RTN)

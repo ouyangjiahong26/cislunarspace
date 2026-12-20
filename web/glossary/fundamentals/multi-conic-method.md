@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/multi-conic-method/
 
 # 多圆锥截线法（Multi-Conic Method）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种快速轨道传播方法，将转移时间等分为若干段，在每段时间内用圆锥曲线近似轨道弧段，并叠加月球和太阳的平均摄动加速度进行修正。相比圆锥曲线拼接法精度更高，计算效率远高于全数值积分。本文在其基础上引入地球扁率（J2项）修正，当探测器距地心较近时切换为J2模型外推，进一步提升了近地段的求解精度 \cite{LuLinZaiRenYueQiuJiDiTanCeDiYueZhuanYiGuiDaoSheJi2021}。

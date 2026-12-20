@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/foundations/battin-giorgi-method/
 
 # Battin-Giorgi Method
 
-> Author of this article: 天疆说
->
-> Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 The Battin-Giorgi method is a numerically stable computational formulation for third-body gravitational perturbation acceleration. Given the central body $m_1$ (Earth), the perturbing body $m_j$ (Moon or Sun), and the spacecraft $\vec r$, the most direct third-body perturbation acceleration is written as
@@ -75,7 +71,7 @@ $$
 R_j = G m_j\!\left(\frac{1}{d_j}-\frac{\vec r\cdot\vec\rho_j}{\rho_j^3}\right)
 $$
 
-can be expanded as a power series in $x=r/\rho_j$, where $1/d_j=(1+q)^{-1/2}=\sum_k P_k(\cos\alpha)\,x^k$, and Legendre polynomials $P_k$ appear naturally. Thus $q$ is both a cancellation-remedying variable and the independent variable of the classical Legendre expansion. Battin connected this with a unified formulation of perturbation numerical integration methods such as the [Cowell perturbation method](/glossary/fundamentals/orbital-perturbations/), the Encke method, and Hansen's method.
+can be expanded as a power series in $x=r/\rho_j$, where $1/d_j=(1+q)^{-1/2}=\sum_k P_k(\cos\alpha)\,x^k$, and Legendre polynomials $P_k$ appear naturally. Thus $q$ is both a cancellation-remedying variable and the independent variable of the classical Legendre expansion. Battin connected this with a unified formulation of perturbation numerical integration methods such as the [Cowell perturbation method](/en/glossary/fundamentals/orbital-perturbations/), the Encke method, and Hansen's method.
 
 ## Application Scenarios
 
@@ -86,16 +82,16 @@ can be expanded as a power series in $x=r/\rho_j$, where $1/d_j=(1+q)^{-1/2}=\su
 
 ## Common Confusions
 
-- Battin-Vaughan algorithm: a Lambert problem solver based on universal variables, completely different from Battin-Giorgi. Both originate from Battin's work, but the former is a root-finding solution of the [Lambert problem](/glossary/fundamentals/lamberts-problem/), while the latter is numerical stabilization of the perturbation acceleration.
+- Battin-Vaughan algorithm: a Lambert problem solver based on universal variables, completely different from Battin-Giorgi. Both originate from Battin's work, but the former is a root-finding solution of the [Lambert problem](/en/glossary/fundamentals/lamberts-problem/), while the latter is numerical stabilization of the perturbation acceleration.
 - q in the Lambert problem: the universal-variable Lambert algorithm also defines an auxiliary variable of the type $q=\sin^2(\Delta E/2)$, which shares the name $q$ with Battin-Giorgi but has a different meaning.
 - Relationship with the Encke method: the Encke method directly contains differences of the type $1/d^3-1/\rho^3$ in the osculating orbit deviation equations, which essentially faces the same cancellation. Battin-Giorgi provides a single stable evaluation of the perturbation acceleration that can be called directly within the Encke method.
 
 ## Related Concepts
 
-- [Cowell's Perturbation Method](/glossary/fundamentals/orbital-perturbations/)
-- [Lambert's Problem](/glossary/fundamentals/lamberts-problem/)
-- [Inertial Reference Frames](/glossary/fundamentals/inertial-reference-frames/)
-- [High-Fidelity Simulation](/glossary/fundamentals/high-fidelity-simulation/)
+- [Cowell's Perturbation Method](/en/glossary/fundamentals/orbital-perturbations/)
+- [Lambert's Problem](/en/glossary/fundamentals/lamberts-problem/)
+- [Inertial Reference Frames](/en/glossary/fundamentals/inertial-reference-frames/)
+- [High-Fidelity Simulation](/en/glossary/fundamentals/high-fidelity-simulation/)
 
 ## References
 

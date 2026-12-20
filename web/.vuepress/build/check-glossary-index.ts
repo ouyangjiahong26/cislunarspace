@@ -56,17 +56,39 @@ export interface GlossaryIndexScanResult {
   entryCount: number;
 }
 
-const HOMEPAGE = 'glossary/README.md';
-const CATEGORY_ROW_PATTERN = /^\|\s*\[[^\]]*\]\(\/glossary\/([^)]+?)\/?\)\s*\|\s*([^|]*?)\s*\|/;
-const TOTAL_PATTERN = /以上\s*\d+\s*个分类共\s*(\d+)\s*条词条/;
+const LOCALES = ['zh', 'en'] as const;
+type GlossaryLocale = (typeof LOCALES)[number];
 
-function categoryDir(slug: string): string {
-  return `glossary/${slug}/`;
+function homepagePath(locale: GlossaryLocale): string {
+  return locale === 'en' ? 'en/glossary/README.md' : 'glossary/README.md';
+}
+
+function routePrefix(locale: GlossaryLocale): string {
+  return locale === 'en' ? '/en/glossary/' : '/glossary/';
+}
+
+function categoryRowPattern(locale: GlossaryLocale): RegExp {
+  const prefix = locale === 'en' ? '\\/en\\/glossary\\/' : '\\/glossary\\/';
+  return new RegExp(`^\\|\\s*\\[[^\\]]*\\]\\(${prefix}([^)]+?)\\/?\\)\\s*\\|\\s*([^|]*?)\\s*\\|`);
+}
+
+function totalPattern(locale: GlossaryLocale): RegExp {
+  return locale === 'en'
+    ? /The\s+\d+\s+categor(?:y|ies)\s+above\s+contains?\s+(\d+)\s+entr(?:y|ies)/i
+    : /以上\s*\d+\s*个分类共\s*(\d+)\s*条词条/;
+}
+
+function categoryDir(slug: string, locale: GlossaryLocale = 'zh'): string {
+  return `${locale === 'en' ? 'en/' : ''}glossary/${slug}/`;
 }
 
 /** 该分类目录直属的词条文件，按路径排序，排除 README。 */
-function findEntries(files: MarkdownFile[], slug: string): MarkdownFile[] {
-  const dir = categoryDir(slug);
+function findEntries(
+  files: MarkdownFile[],
+  slug: string,
+  locale: GlossaryLocale = 'zh',
+): MarkdownFile[] {
+  const dir = categoryDir(slug, locale);
   return files
     .filter((file) => {
       if (!file.relPath.startsWith(dir)) return false;
@@ -86,8 +108,12 @@ function canonicalGlossaryPath(target: string): string | null {
   return normalized === '' ? '/' : normalized;
 }
 
-function belongsToCategory(canonical: string, slug: string): boolean {
-  const prefix = `/glossary/${slug}/`;
+function belongsToCategory(
+  canonical: string,
+  slug: string,
+  locale: GlossaryLocale = 'zh',
+): boolean {
+  const prefix = `${routePrefix(locale)}${slug}/`;
   if (!canonical.startsWith(prefix)) return false;
   return !canonical.slice(prefix.length).includes('/');
 }
@@ -119,6 +145,7 @@ function scanIndexPage(
   index: MarkdownFile | undefined,
   categoryIndexes: Set<string>,
   findings: GlossaryIndexFinding[],
+  locale: GlossaryLocale = 'zh',
 ): void {
   const expected = new Map<string, MarkdownFile>();
 
@@ -138,7 +165,7 @@ function scanIndexPage(
     expected.set(canonical, entry);
   }
 
-  const indexPath = `${categoryDir(slug)}README.md`;
+  const indexPath = `${categoryDir(slug, locale)}README.md`;
   if (index === undefined) {
     findings.push({
       category: slug,
@@ -160,7 +187,7 @@ function scanIndexPage(
     if (
       canonical === null ||
       categoryIndexes.has(canonical) ||
-      !belongsToCategory(canonical, slug)
+      !belongsToCategory(canonical, slug, locale)
     ) {
       continue;
     }
@@ -208,12 +235,14 @@ function scanHomepage(
   states: CategoryState[],
   totalEntries: number,
   findings: GlossaryIndexFinding[],
+  locale: GlossaryLocale = 'zh',
 ): void {
-  const homepage = filesByPath.get(HOMEPAGE);
+  const homepageRelPath = homepagePath(locale);
+  const homepage = filesByPath.get(homepageRelPath);
   if (homepage === undefined) {
     findings.push({
       category: null,
-      file: HOMEPAGE,
+      file: homepageRelPath,
       line: 0,
       kind: 'missing-homepage',
       message: '术语词典首页不存在，无法校验分类条目数与合计',
@@ -224,15 +253,17 @@ function scanHomepage(
   const rowBySlug = new Map<string, { line: number; rawCount: string }>();
   const lines = homepage.content.split('\n');
   let totalLine: { line: number; total: number } | null = null;
+  const rowPattern = categoryRowPattern(locale);
+  const totalPatternRe = totalPattern(locale);
 
   for (let i = 0; i < lines.length; i += 1) {
     const line = lines[i]!;
-    const row = line.match(CATEGORY_ROW_PATTERN);
+    const row = line.match(rowPattern);
     if (row && !rowBySlug.has(row[1]!)) {
       rowBySlug.set(row[1]!, { line: i + 1, rawCount: row[2]! });
     }
     if (totalLine === null) {
-      const total = line.match(TOTAL_PATTERN);
+      const total = line.match(totalPatternRe);
       if (total) totalLine = { line: i + 1, total: Number(total[1]) };
     }
   }
@@ -251,7 +282,7 @@ function scanHomepage(
     if (row === undefined) {
       findings.push({
         category: slug,
-        file: HOMEPAGE,
+        file: homepageRelPath,
         line: 0,
         kind: 'missing-category-row',
         message: `首页表格缺少分类 ${slug} 的条目行`,
@@ -261,7 +292,7 @@ function scanHomepage(
     if (!/^\d+$/.test(row.rawCount)) {
       findings.push({
         category: slug,
-        file: HOMEPAGE,
+        file: homepageRelPath,
         line: row.line,
         kind: 'unparseable-count',
         message: `分类 ${slug} 的条目数无法解析：${JSON.stringify(row.rawCount)}`,
@@ -271,7 +302,7 @@ function scanHomepage(
     if (Number(row.rawCount) !== expectedCount) {
       findings.push({
         category: slug,
-        file: HOMEPAGE,
+        file: homepageRelPath,
         line: row.line,
         kind: 'count-mismatch',
         message: `分类 ${slug} 的条目数为 ${row.rawCount}，实际 ${expectedCount}`,
@@ -282,7 +313,7 @@ function scanHomepage(
   if (totalLine === null) {
     findings.push({
       category: null,
-      file: HOMEPAGE,
+      file: homepageRelPath,
       line: 0,
       kind: 'missing-total',
       message: '首页缺少“以上 N 个分类共 M 条词条”合计行',
@@ -290,7 +321,7 @@ function scanHomepage(
   } else if (totalLine.total !== totalEntries) {
     findings.push({
       category: null,
-      file: HOMEPAGE,
+      file: homepageRelPath,
       line: totalLine.line,
       kind: 'total-mismatch',
       message: `首页合计为 ${totalLine.total} 条词条，实际 ${totalEntries}`,
@@ -304,30 +335,40 @@ export function scanGlossaryIndex(
 ): GlossaryIndexScanResult {
   const filesByPath = new Map(files.map((file) => [file.relPath, file]));
   const findings: GlossaryIndexFinding[] = [];
-  const states: CategoryState[] = [];
+  let categoryCount = 0;
+  let entryCount = 0;
 
-  for (const spec of categories) {
-    const entries = findEntries(files, spec.slug);
-    const index = filesByPath.get(`${categoryDir(spec.slug)}README.md`);
-    if (entries.length === 0 && index === undefined) continue;
-    states.push({ spec, entries });
+  for (const locale of LOCALES) {
+    const states: CategoryState[] = [];
+
+    for (const spec of categories) {
+      const entries = findEntries(files, spec.slug, locale);
+      const index = filesByPath.get(`${categoryDir(spec.slug, locale)}README.md`);
+      if (entries.length === 0 && index === undefined) continue;
+      states.push({ spec, entries });
+    }
+
+    if (states.length === 0) continue;
+
+    const categoryIndexes = new Set(categories.map((spec) => `${routePrefix(locale)}${spec.slug}`));
+    for (const state of states) {
+      scanIndexPage(
+        state.spec.slug,
+        state.entries,
+        filesByPath.get(`${categoryDir(state.spec.slug, locale)}README.md`),
+        categoryIndexes,
+        findings,
+        locale,
+      );
+    }
+
+    const totalEntries = states.reduce((sum, state) => sum + state.entries.length, 0);
+    scanHomepage(filesByPath, states, totalEntries, findings, locale);
+    categoryCount += states.length;
+    entryCount += totalEntries;
   }
 
-  const categoryIndexes = new Set(categories.map((spec) => `/glossary/${spec.slug}`));
-  for (const state of states) {
-    scanIndexPage(
-      state.spec.slug,
-      state.entries,
-      filesByPath.get(`${categoryDir(state.spec.slug)}README.md`),
-      categoryIndexes,
-      findings,
-    );
-  }
-
-  const totalEntries = states.reduce((sum, state) => sum + state.entries.length, 0);
-  scanHomepage(filesByPath, states, totalEntries, findings);
-
-  return { findings, categoryCount: states.length, entryCount: totalEntries };
+  return { findings, categoryCount, entryCount };
 }
 
 // ── CLI entry via shared runner ──────────────────────────────────────────────

@@ -27,10 +27,6 @@ related:
 
 # 月球上升飞行器（LAE）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 从月面起飞携带样本的上升飞行器，与L2轨道站交会对接\cite{petersGNCLunarAscent2019}。

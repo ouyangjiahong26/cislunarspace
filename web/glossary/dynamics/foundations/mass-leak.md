@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/mass-leak/
 
 # 质量泄漏（Mass Leak）
 
-> 本文作者：天疆说
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在含推力输入的轨道动力学方程中人为引入微小质量流率的技术，用于避免优化过程中质量变量为零或推力方向计算出现奇异性。小推力轨迹优化中，当发动机不工作时质量保持不变，但这种不连续性会导致梯度信息丢失或数值不稳定。质量泄漏通过在零推力阶段也允许极微量的质量流失，使动力学方程处处光滑，优化器可以稳定地搜索最优解\cite{oueLowthrustManyrevolutionTransfer2025}。

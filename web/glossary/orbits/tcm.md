@@ -57,10 +57,6 @@ related:
 
 # 轨迹修正机动（Trajectory Correction Maneuver）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨迹修正机动（Trajectory Correction Maneuver, TCM）是航天器在转移或滑行段施加的小速度增量脉冲。它按导航更新后的实际状态与标称轨迹之差求修正量，用来消除发射入轨误差、机动执行误差、导航误差与动力学建模误差，使航天器在预定时刻到达目标点，或到达入轨机动的初始状态 \cite{yinMidcourseCorrectionEarthmoon2023}。中文文献也把同一类机动写作中途修正或中途修正机动。

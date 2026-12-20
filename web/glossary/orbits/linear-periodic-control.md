@@ -24,11 +24,7 @@ permalink: /glossary/orbits/linear-periodic-control/
 
 # 线性周期控制（Linear Periodic Control）
 
-> 本文作者：天疆说
->
 > 术语来源：徐明和徐世杰 - 2008 - Halo轨道维持的线性周期控制策略
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

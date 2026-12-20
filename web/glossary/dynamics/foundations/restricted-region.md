@@ -14,10 +14,6 @@ permalink: /glossary/dynamics/foundations/restricted-region/
 
 # 限制区（Restricted Region）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 限制区（Restricted Region）是指在地月多体动力学环境下，受引力势阱拓扑结构、能量守恒（希尔曲面）及轨道初末状态边界约束制约，航天器通过无动力或受限单脉冲机动无法从月球表面特定位置直接上升或直接射入特定地月转移轨道（如返回地球轨道或地月平动点轨道）的月表地理经纬度分布盲区。

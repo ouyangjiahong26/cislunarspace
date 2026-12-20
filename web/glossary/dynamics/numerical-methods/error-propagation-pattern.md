@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/numerical-methods/error-propagation-pattern/
 
 # 误差传播规律（Error Propagation Pattern）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 初始状态误差随预报时间增长而在轨道状态中扩散和放大的规律。共线平动点轨道的误差传播与近地卫星有根本区别：近地卫星误差主要沿延迹方向线性增长，平动点轨道误差沿状态转移矩阵的不稳定方向指数增长\cite{DengHuiDiYueXiGongXianPingDongDianTanCeQiDeXingShangGuiDaoYuBaoWenTi2017}。

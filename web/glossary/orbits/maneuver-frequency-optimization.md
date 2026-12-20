@@ -24,10 +24,6 @@ permalink: /glossary/orbits/maneuver-frequency-optimization/
 
 # 机动频率优化（Maneuver Frequency Optimization）
 
-> 本文作者：天疆说
->
-> 本文来源：[地月空间入门指南](https://cislunarspace.cn)
-
 ## 定义
 
 为轨道保持选择最优机动时间间隔的过程。在地月平动点轨道保持中，机动频率直接影响速度增量消耗和操作复杂度。Folta 等（2010）对 ARTEMIS 的研究表明 \cite{foltaStationkeepingLissajousTrajectories2010}：每轨道周期机动一次的速度增量消耗比每两次穿越 X 轴机动一次高出数倍。每周一次的频率既能有效控制累积误差、又能与约三天弧段的导航解交付节奏匹配。进一步缩短至 3.8 天一次的收益有限。最终 ARTEMIS 选择每周一次。

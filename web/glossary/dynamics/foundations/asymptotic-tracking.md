@@ -24,11 +24,7 @@ permalink: /glossary/dynamics/foundations/asymptotic-tracking/
 
 # 渐近跟踪（Asymptotic Tracking）
 
-> 本文作者：天疆说
->
 > 术语来源：Howell K C, Pernicka J. Stationkeeping method for libration point trajectories[J]. JGCD, 1993, 16(1): 151-159
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

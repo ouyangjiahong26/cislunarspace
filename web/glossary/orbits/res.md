@@ -24,10 +24,6 @@ permalink: /glossary/orbits/res/
 
 # 共振轨道（Resonant Orbit, RES）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 航天器轨道周期与月球绕地球公转周期呈整数比的轨道 \cite{vaqueroLeveragingResonantorbitManifolds2014}。

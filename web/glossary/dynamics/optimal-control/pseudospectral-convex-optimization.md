@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/optimal-control/pseudospectral-convex-optimization
 
 # 伪谱凸优化（Pseudospectral Convex Optimization）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用伪谱法对最优控制问题进行离散化，再通过凸优化方法求解的轨迹优化技术。相比欧拉法和龙格库塔法具有更高的收敛阶和求解精度。

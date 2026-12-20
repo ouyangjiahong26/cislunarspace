@@ -24,10 +24,6 @@ permalink: /glossary/orbits/lgawsb/
 
 # LGA+WSB转移（LGA+WSB Transfer）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 结合月球引力辅助（LGA）与弱稳定边界（WSB）的低能转移方式。卫星先经地月转移轨道掠飞月球借力，将远地点抬升至WSB区域，再利用太阳引力低能进入目标轨道。相比直接WSB转移，可降低60至70 m/s的火箭发射脉冲 \cite{ZhangChenJiYuYueQiuJieLiDeDiNengDRORuGuiCeLue2022}。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/optimal-control/shape-based-method/
 
 # 形状基方法与速度 Hodograph
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 形状基方法（shape-based method）是一类小推力轨迹的近似解析设计法：用含少量待定参数的解析函数（形状函数）描述转移轨道的几何形状，通常是极径 $r(\theta)$ 或速度矢量 $\boldsymbol{v}(t)$，再由逆动力学（inverse dynamics）从形状反算出推力加速度 $\boldsymbol{u}(t)$ 和飞行时间。它不求解完整的最优控制问题，只把无限维的轨迹优化降为有限维参数优化，因此算得快、便于全局搜索，但形状受所选函数族限制，得到的解一般非真正最优，相关讨论另见 Petropoulos 和 Longuski 2004\cite{conwaySpacecraftTrajectoryOptimization2010,vellutiniShapebasedDesignLowthrust2014,petropoulosShapeBasedAlgorithmAutomated2004}。

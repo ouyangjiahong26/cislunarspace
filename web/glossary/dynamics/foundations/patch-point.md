@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/patch-point/
 
 # 拼接点（Patch Point）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 拼接点（patch point，又称 splicing point、connection point）是在[多重打靶](/glossary/dynamics/numerical-methods/differential-correction/)和[两级微分修正](/glossary/dynamics/numerical-methods/two-level-differential-correction/)中将长弧段轨迹切分为若干子弧的连接节点。在每一点处相邻子弧必须满足位置和速度的连续性约束，这些约束构成微分修正的自由变量/约束方程体系中的等式约束，其雅可比矩阵对应段的[状态转移矩阵](/glossary/fundamentals/stm/)的分量，见 §3.4\cite{muralidharanStretchingDirectionsCislunar2021}。

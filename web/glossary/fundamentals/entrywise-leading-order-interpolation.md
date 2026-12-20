@@ -24,11 +24,7 @@ permalink: /glossary/fundamentals/entrywise-leading-order-interpolation/
 
 # 逐元主导阶插值（Entrywise Leading Order Interpolation）
 
-> 本文作者：天疆说
->
 > 术语来源：Kulik et al., 2023, JGCD, doi:10.2514/1.G007311
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

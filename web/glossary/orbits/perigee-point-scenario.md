@@ -24,10 +24,6 @@ permalink: /glossary/orbits/perigee-point-scenario/
 
 # 近地点场景（Perigee-Point Scenario）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 晕轨道转移的一种基准构型方法，要求流形插入机动必须在流形段的近地点执行。这种构型方法直观但并非最优，因为限制流形插入点在近地点会损失部分能量变化效率 \cite{parkerDirectLunarHalo2008}。

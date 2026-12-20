@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/perturbation-models/srp/
 
 # 太阳辐射压摄动（Solar Radiation Pressure, SRP）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 太阳辐射压摄动（Solar Radiation Pressure，SRP，又称太阳光压摄动）是太阳光子流与航天器表面碰撞产生动量交换所造成的非保守摄动力。它与大气阻力同属非保守摄动（耗散能量），直接以摄动力形式建模。在 GEO 以上高度和地月空间，大气阻力已消失或很微弱，SRP 上升为最主要的非引力摄动，相关论述见 Vallado 第 8.6.4 节\cite{valladoFundamentalsAstrodynamicsApplications2022}。

@@ -24,10 +24,6 @@ permalink: /glossary/orbits/energy-to-fuel-homotopy-continuation/
 
 # 能量-燃料同伦延拓法（Energy-to-Fuel Homotopy Continuation）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 解决低推力燃料最优问题的数值策略。先求解较容易收敛的最小能量问题（ε=1），再通过同伦参数ε逐步减小到0，将解光滑过渡到燃料最优问题 \cite{zhangLowthrustMinimumfuelOptimization2015,jiangPracticalTechniquesLowThrust2012a}。同伦参数ε的作用是在目标函数中引入正则化项εu(1-u)，使油门因子从连续取值逐步收缩为bang-bang的0或1 \cite{jiangPracticalTechniquesLowThrust2012a}。

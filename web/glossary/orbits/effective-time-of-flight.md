@@ -14,10 +14,6 @@ permalink: /glossary/orbits/effective-time-of-flight/
 
 # 有效飞行时间（Effective Time of Flight, ETOF）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 有效飞行时间（Effective Time of Flight, ETOF）指在多体引力场低能转移轨道设计中，通过施加微小的轨道切断或插入机动跳过渐近稳定/不稳定流形在源轨道或目标周期轨道附近的无限渐近盘旋段后，航天器从出发点实质性飞抵目标区域所消耗的真实飞行时间 \cite{parker2014low}。

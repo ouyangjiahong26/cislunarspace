@@ -24,11 +24,7 @@ permalink: /glossary/programs/terrestrial-segment-constellation/
 
 # 地球段星座（Terrestrial Segment Constellation）
 
-> 本文作者：天疆说
->
 > 本文来源：Conti and Circi, 2025, Design of halo orbit constellation for lunar global positioning and communication services
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

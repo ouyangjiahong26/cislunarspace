@@ -46,10 +46,6 @@ related:
 ---
 # 平均相对轨道要素（Mean Relative Orbital Elements）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 平均相对轨道要素（mean relative orbital elements，ROE）是主星与副星平均绝对轨道要素之差构造的六维相对状态，用来描述两航天器在近圆轨道上的相对运动 \cite{dAmicoAutonomousFormationFlying2010}。它描述的不是两个位置矢量的算术差，而是绝对轨道要素的非线性组合，因此同时给出相对几何、相对周期、相对相位。常用的准非奇异形式为

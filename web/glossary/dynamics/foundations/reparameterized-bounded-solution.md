@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/reparameterized-bounded-solution/
 
 # 再参数化有界解（Reparameterized bounded solution）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将DRO上线性化相对运动有界解表示为三个振幅和两个初始相角的函数形式，实现参数化设计，便于编队轨道快速设计\cite{yangCloseRelativeMotion2023}。

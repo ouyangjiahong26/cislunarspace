@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/optimal-control/hddp/
 
 # 差分动态规划与灵敏度矩阵方法
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 差分动态规划（Differential Dynamic Programming, DDP）和迭代线性二次型调节器（iterative LQR, iLQR）是一类轨迹优化算法：在一条标称轨迹 $\bar{\boldsymbol{x}}(t), \bar{\boldsymbol{u}}(t)$ 附近对动力学和价值函数做 Taylor 展开，通过前向积分（forward pass）评估轨迹、后向扫描（backward sweep）逐级求解局部二次子问题，迭代修正控制序列 $\delta\boldsymbol{u}$ 直至收敛。它们把 Bellman 动态规划从高维状态空间降为沿轨迹的一维递推，是直接配点法之外求解连续小推力最优控制问题的主流途径，相关方法可追溯到 Mayne 1966、Jacobson 与 Mayne 1970 及 Todorov 与 Li 2005\cite{mayneSecondorderGradientMethod1966,jacobsonDifferentialDynamicProgramming1970,todorovGeneralizedIterativeLQG2005}。

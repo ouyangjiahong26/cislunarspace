@@ -27,10 +27,6 @@ related:
 
 # 编队飞行（Formation Flight）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 编队飞行是多颗航天器保持特定相对构型协同飞行的任务模式。三体环境下，相对运动用线性化相对运动方程加 Floquet 分解分析：有界解集本身就包含周期解与准周期解，只有发散解需要剔除，有界性是防止成员间漂移与碰撞的本质要求 \cite{yangCloseRelativeMotion2023}。相比二体轨道，三体动力学的强非线性使编队构型的维持更依赖动力学结构的选择。

@@ -24,10 +24,6 @@ permalink: /glossary/orbits/heterospace-system-manifold-connection/
 
 # 异系统流形拼接（Heterospace-system Manifold Connection）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将日地系统和地月系统的不变流形在庞加莱截面上拼接，实现跨三体系统的低能轨道转移 \cite{LiChenShuoJiYuRuoWenDingBianJieLiLunDeDiNengDiYueZhuanYiGuiDaoSheJi2024}。

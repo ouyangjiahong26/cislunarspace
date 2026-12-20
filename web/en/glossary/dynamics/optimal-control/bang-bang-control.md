@@ -4,7 +4,6 @@ description: 'The optimal switching law for thrust magnitude in fuel-optimal con
 keywords: Bang-bang control, Bang-bang Control, optimal control, fuel-optimal, switching function, thrust on-off control, thrust magnitude, thrust ratio, energy-fuel homotopy, indirect method, singular arc
 aliases:
   - Bang-bang Control
-  - Bang-bang Control
   - Thrust On-Off Control
 author: 天疆说
 date: 2026-07-31
@@ -33,17 +32,13 @@ related:
 
 # Bang-bang Control
 
-> Author of this article: 天疆说
->
-> Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 Bang-bang control is the standard form of thrust magnitude in fuel-optimal control problems: the control variable switches only between the two extrema of the allowed range: thrust is either at its maximum value $F = F_{\max}$ (on) or zero $F = 0$ (off), and there is no sustained burning at an intermediate thrust value\cite{brysonAppliedOptimalControl1975}. The term bang-bang comes from the bang sound produced when a relay switch toggles.
 
 This is a direct corollary of Pontryagin's Minimum Principle\cite{pontryaginMathematicalTheoryOptimal2018}. Under the fuel-minimization objective, the Hamiltonian depends linearly on the thrust magnitude $F$, and minimizing the Hamiltonian is equivalent to pushing the thrust magnitude to the boundary of the constraint: either maximum or minimum (zero). Intermediate values can occur only when the switching function is identically zero, which is a singular arc.
 
-The classification rule that divides a thrust trajectory into three arc types according to the sign of the switching function (maximum-thrust arc, zero-thrust arc, and intermediate-thrust arc) is the content of [Lawden's Arc Law](/glossary/dynamics/foundations/lawden-arc-law/). This entry discusses only the switching law of the thrust magnitude itself; see that entry for arc classification and its physical meaning.
+The classification rule that divides a thrust trajectory into three arc types according to the sign of the switching function (maximum-thrust arc, zero-thrust arc, and intermediate-thrust arc) is the content of [Lawden's Arc Law](/en/glossary/dynamics/foundations/lawden-arc-law/). This entry discusses only the switching law of the thrust magnitude itself; see that entry for arc classification and its physical meaning.
 
 ## Mathematical Derivation
 
@@ -101,7 +96,7 @@ F_{\max}, & S < 0 \\[4pt]
 \end{cases}
 $$
 
-For the naming of the arcs corresponding to the three cases and the basis of their classification, see [Lawden's Arc Law](/glossary/dynamics/foundations/lawden-arc-law/). The sign of $S(t)$ changes during flight, forming an on-off-on-off alternating bang-bang structure. The key point is that the switching times (the times when $S(t)=0$) and the number of switches are unknown in advance and must be determined as part of the optimization problem.
+For the naming of the arcs corresponding to the three cases and the basis of their classification, see [Lawden's Arc Law](/en/glossary/dynamics/foundations/lawden-arc-law/). The sign of $S(t)$ changes during flight, forming an on-off-on-off alternating bang-bang structure. The key point is that the switching times (the times when $S(t)=0$) and the number of switches are unknown in advance and must be determined as part of the optimization problem.
 
 Under nondimensionalization, the thrust ratio can be defined as $u = F/F_{\max} \in [0,1]$, and the switching function can be equivalently expressed as\cite{ZhuZhengFanKongJianXiaoTuiLiGuiDaoZuiYouBangBangKongZhiDeLiangLeiYanTuoJieFaZongShu2017}:
 
@@ -154,28 +149,28 @@ Under the cislunar CR3BP+LT model, bang-bang control is closely related to the f
 
 - CR3BP+LT trajectory optimization: considering low thrust in the restricted three-body framework, the indirect method (a two-point boundary value problem via costate variables) naturally yields a bang-bang thrust profile. Fahey\cite{faheyDesignStrategiesLow2024}, in the Howell group's work, used sigmoid-function smoothing to approximate bang-bang jumps as an intermediate step in the minimum-fuel problem.
 
-- TCT sequence: Thrust-Coast-Thrust in Earth-Moon transfers corresponds to the alternation of three thrust arcs; for arc criteria and naming see [Lawden's Arc Law](/glossary/dynamics/foundations/lawden-arc-law/).
+- TCT sequence: Thrust-Coast-Thrust in Earth-Moon transfers corresponds to the alternation of three thrust arcs; for arc criteria and naming see [Lawden's Arc Law](/en/glossary/dynamics/foundations/lawden-arc-law/).
 
 - Continuous-thrust station-keeping (Station-Keeping): in long-term station-keeping of libration-point orbits such as NRHO and Halo, the optimal control law also exhibits bang-bang characteristics, applying thrust only when the orbit deviation exceeds a threshold\cite{zhangContinuousthrustStationkeepingCislunar2022}.
 
 ## Related Concepts
 
-- [Lawden's Arc Law](/glossary/dynamics/foundations/lawden-arc-law/): three types of thrust arcs classified by the sign of the switching function and their physical meaning
+- [Lawden's Arc Law](/en/glossary/dynamics/foundations/lawden-arc-law/): three types of thrust arcs classified by the sign of the switching function and their physical meaning
 
-- [Electric Propulsion](/glossary/fundamentals/ep/): the physical carrier of bang-bang control, the propulsion basis of low-thrust systems
+- [Electric Propulsion](/en/glossary/fundamentals/ep/): the physical carrier of bang-bang control, the propulsion basis of low-thrust systems
 
-- [Tangential Thrust Control](/glossary/dynamics/relative-guidance-control/tangential-thrust-control/): optimal and simplified strategies for thrust direction
+- [Tangential Thrust Control](/en/glossary/dynamics/relative-guidance-control/tangential-thrust-control/): optimal and simplified strategies for thrust direction
 
-- [Pontryagin's Minimum Principle](/glossary/dynamics/optimal-control/pontryagins-maximum-principle/): the mathematical basis for deriving bang-bang control
+- [Pontryagin's Minimum Principle](/en/glossary/dynamics/optimal-control/pontryagins-maximum-principle/): the mathematical basis for deriving bang-bang control
 
 - [Costate Variables](/en/glossary/dynamics/optimal-control/co-state-variables/): the direct physical source of the primer vector
 
-- [Primer Vector](/glossary/dynamics/foundations/primer-vector/): the tool proposed by Lawden for determining the optimal thrust direction
+- [Primer Vector](/en/glossary/dynamics/foundations/primer-vector/): the tool proposed by Lawden for determining the optimal thrust direction
 
-- [Homotopy Method](/glossary/dynamics/numerical-methods/homotopy-method/): the core technique for numerically solving bang-bang control
+- [Homotopy Method](/en/glossary/dynamics/numerical-methods/homotopy-method/): the core technique for numerically solving bang-bang control
 
-- [Subarc](/glossary/dynamics/foundations/subarc/): a continuous time interval during which the thrust magnitude takes one extremum, the unit by which the three arc types are partitioned
+- [Subarc](/en/glossary/dynamics/foundations/subarc/): a continuous time interval during which the thrust magnitude takes one extremum, the unit by which the three arc types are partitioned
 
-- [Fuel-Optimal Control](/glossary/dynamics/optimal-control/fuel-optimal/): the performance-index framework to which the bang-bang structure belongs
+- [Fuel-Optimal Control](/en/glossary/dynamics/optimal-control/fuel-optimal/): the performance-index framework to which the bang-bang structure belongs
 
-- [Two-Impulse Rendezvous](/glossary/dynamics/relative-guidance-control/two-impulse-rendezvous/): maneuver methods under the impulsive propulsion model; two impulses are the source of initial guesses for the impulsive limit of bang-bang control
+- [Two-Impulse Rendezvous](/en/glossary/dynamics/relative-guidance-control/two-impulse-rendezvous/): maneuver methods under the impulsive propulsion model; two impulses are the source of initial guesses for the impulsive limit of bang-bang control

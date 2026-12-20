@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/relative-guidance-control/departure-velocity/
 
 # 出发速度（Departure Velocity）
 
-> 本文作者：天疆说
->
-> 本文来源：[地月空间入门指南](https://cislunarspace.cn)
-
 ## 定义
 
 航天器从月面出发时的速度大小。由于月面各点的几何位置变化对势能影响极小（量级为10的负5次方归一化单位），出发速度主要取决于目标轨道的雅可比常数，接近月球逃逸速度（约2.4千米每秒），沿halo轨道族的变化幅度约为10米每秒\cite{alessiLeavingMoonMeans2009}。

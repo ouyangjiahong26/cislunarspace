@@ -12,12 +12,6 @@ lastUpdated: 2026-10-01
 permalink: /en/cislunar-orbits/transfer/tli-overview/
 ---
 
-> Author: 天疆说
->
-> Editing source: [CislunarSpace](https://cislunarspace.cn)
->
-> Source: <https://cislunarspace.cn>
-
 # TLI Overview
 
 ## Definition

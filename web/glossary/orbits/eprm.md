@@ -29,10 +29,6 @@ related:
 
 # 扩展近月交会法
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种介于[间接转移（IDT）](/glossary/orbits/indirect-transfer/)和弱稳定边界（WSB）之间的地月转移方法。飞船经地月转移注入（TLI）和动力月球借力飞行（PLSB）后，进入长半轴较大的椭圆月球轨道，通过多次小推力机动逐步调整轨道面角和近月点高度，最终在近月点以小速度增量注入近直线晕轨道（NRHO）\cite{kikuchiExtendedPeriluneRendezvous2024}。该方法用较长的转移时间（19至37天）换取转移段速度增量的显著节省（从IDT的390 m/s降至最低260 m/s，不含 TLI），适用于货运补给等对时效要求不高的任务 \cite{kikuchiExtendedPeriluneRendezvous2024}。论文提出四种子类型，通过逐步增加机动次数和调整机动时机来优化速度增量 \cite{kikuchiExtendedPeriluneRendezvous2024}。

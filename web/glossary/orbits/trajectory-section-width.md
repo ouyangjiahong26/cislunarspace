@@ -14,10 +14,6 @@ permalink: /glossary/orbits/trajectory-section-width/
 
 # 轨迹截面宽度（Trajectory Section Width）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨迹截面宽度（Trajectory Section Width）指在圆形限制性三体问题或受摄星历模型中，取特定的庞加莱截面（如地月连线方向的 $y=0$ 截面）时，围绕周期轨道（如远距离逆行轨道DRO）运动的有界准周期轨迹在截面上所产生的所有穿越点位置坐标的最大跨距与几何包络宽度 \cite{zhouDesignCircumlunarGlobal2024}。

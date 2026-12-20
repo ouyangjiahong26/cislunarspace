@@ -38,10 +38,6 @@ related:
 
 # 线性协方差分析（Linear Covariance Analysis）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 线性协方差分析（Linear Covariance Analysis，常缩写为 LinCov 或 LCA）是一种把非线性动力学与测量模型沿参考轨迹线性化，用状态转移矩阵递推误差协方差、按卡尔曼更新公式注入量测信息，从而在不开蒙特卡洛仿真的前提下评估闭环制导导航控制系统统计性能的分析方法 \cite{gellerLinearCovarianceTechniques2006}。它给出 3$\sigma$ 弹道离散、导航误差与速度增量变化的预测，误差源覆盖初始状态误差、敏感器噪声、机动执行偏差与未建模动力学。

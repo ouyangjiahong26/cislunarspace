@@ -45,10 +45,6 @@ related:
 
 # 甚长基线干涉测量（Very Long Baseline Interferometry）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 甚长基线干涉测量（Very Long Baseline Interferometry, VLBI）是用相距很远的多台天线同时接收同一射电源或航天器信号，由相关处理提取同一波前到达各站的时延，再由基线矢量解算信号方向的测量技术。与单站测角不同，它的角分辨率由观测波长与基线长度之比决定，不依赖单台天线的口径。基线可以跨洲，也可以由地基望远镜与天基望远镜组合构成\cite{LiZhiHuiYongYuDiYueKongJianVLBIDeJiaQuanQuanPinPuXinHaoHeChengJiShu2023}。

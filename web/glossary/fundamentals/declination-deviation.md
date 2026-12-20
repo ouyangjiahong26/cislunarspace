@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/declination-deviation/
 
 # 赤纬偏差（Declination Deviation）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 航天器与目标天体在地心赤道惯性坐标系中赤纬之差。与赤经偏差配合使用，构成分层搜索第一层的两个终端约束条件\cite{GaoYuDongDiYueKongJianFeiXingGuiDaoFenCengSouSuoSheJi2006}。

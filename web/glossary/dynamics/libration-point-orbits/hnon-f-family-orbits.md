@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/hnon-f-family-orbits/
 
 # Hénon f族轨道（Hénon f-Family Orbits）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Hénon在限制性三体问题中通过数值探索发现的周期轨道族之一\cite{henonNumericalExplorationRestricted1969}。f族轨道的特征是飞行器围绕两个主天体运动，绕行方向与第三体公转方向相反，远距离逆行轨道即属于此族\cite{minghuTransferLongTerm2014}。

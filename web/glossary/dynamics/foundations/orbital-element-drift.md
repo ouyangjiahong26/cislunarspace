@@ -29,10 +29,6 @@ related:
 
 # 轨道根数漂移（Orbital Element Drift）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨道根数漂移（orbital element drift）指在非二体引力（非球形引力场、第三体引力、大气阻力、太阳光压等）摄动力作用下，航天器轨道根数随时间缓慢而持续的变化，本质上是吻切根数中长期项（secular terms）的表现\cite{valladoFundamentalsAstrodynamicsApplications2022}。

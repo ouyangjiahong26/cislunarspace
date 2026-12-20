@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/foundations/birkhoff-equations/
 
 # Birkhoff Equations
 
-> Author of this article: 天疆说
->
->Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 An equivalent set of equations of motion for the circular restricted three-body problem, reducing the state variables from (x, y, vx, vy) to (x, y, γ), where γ is the angle between the velocity vector and the x-axis. By using the Jacobi integral to express the speed magnitude as a function of position, the equations contain no explicit velocity components, reducing the four-dimensional phase space on an energy surface to three dimensions and facilitating geometric visualization\cite{pontaniPolyhedralRepresentationInvariant2016,giancottiLunarCaptureTrajectories2012}.

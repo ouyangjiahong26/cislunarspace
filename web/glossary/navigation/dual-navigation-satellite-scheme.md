@@ -24,10 +24,6 @@ permalink: /glossary/navigation/dual-navigation-satellite-scheme/
 
 # 双导航星方案（Dual Navigation Satellite Scheme）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在同一 halo 轨道上布设两颗导航星、初始相位相差 180 度的星座配置方案。针对单颗 halo 导航星对地月转移轨道定轨精度不足的问题，双导航星方案通过增加观测量，将地月转移轨道的定轨精度提高至少 2 倍，同时可观测度也显著改善\cite{LiuLeiLiYonghaloDaoHangXingDeDiYueKongJianLianHeZiZhuGuiDaoQueDing2023}。

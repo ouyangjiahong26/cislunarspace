@@ -32,10 +32,6 @@ related:
 
 # 月球飞越与月球引力辅助（Lunar Flyby and Lunar Gravity Assist）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 月球飞越（lunar flyby，又称月球旁转向、lunar swingby）指航天器进入月球引力作用球（SOI）后不被捕获、以双曲线轨道离开的事件。月球引力辅助（lunar gravity assist，LGA）则强调这一事件对航天器相对第三体（地心二体、日心系等）的轨道能量/动量的影响：航天器进入月心双曲线后出射，相对月球的双曲线超速度大小 $v_\infty$ 守恒，唯一被月球引力改变的是 $\vec v_\infty$ 矢量的方向。这一转向把月球的部分公转动量传递给航天器（或反之），等效于一次无须耗工质的 $\Delta\vec v$，差额由月球承担，因为月球质量远大于航天器、月球轨道的扰动可忽略，详见该文第 12.4 节\cite{valladoFundamentalsAstrodynamicsApplications2022}。

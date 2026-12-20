@@ -24,10 +24,6 @@ permalink: /glossary/programs/l2-halo-orbit-space-station/
 
 # L2点Halo轨道空间站（L2 Halo Orbit Space Station）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 运行在地月L2平动点附近Halo轨道上的载人空间设施。L2点位于月球背面，直接定点会被月球遮挡通信，Halo轨道的高度使其可避免遮挡，实现与地面测控通信。L2点Halo轨道的不变流形可延伸到深空，是支持载人深空探测的理想驻留平台。综合评价中得分最高，总速度增量需求约9 952 m/s \cite{PengKunLiYongDiYueJianKongJianZhanDeZaiRenDengYueFeiXingMoShiFenXi2018}。

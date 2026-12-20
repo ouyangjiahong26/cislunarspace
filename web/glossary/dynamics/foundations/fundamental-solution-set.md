@@ -24,11 +24,7 @@ permalink: /glossary/dynamics/foundations/fundamental-solution-set/
 
 # 基础解集（Fundamental Solution Set）
 
-> 本文作者：天疆说
->
 > 本文来源：航空学报, 2023, 44(5): 326563
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

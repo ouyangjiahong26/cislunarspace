@@ -14,10 +14,6 @@ permalink: /glossary/dynamics/libration-point-orbits/n-body-dynamics/
 
 # n体动力学（N-Body Dynamics）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 n体动力学（N-Body Dynamics）是天体力学与航天动力学的经典模型，用于精确描述 $n$ 个具有质量的质点在相互万有引力作用下的运动微分方程系统\cite{battinIntroductionMathematicsMethods1999}。对于地月空间航天器，通常采用限制性 $n$ 体模型，忽略航天器自身微小质量对主要天体（如地球、月球、太阳、木星等）的反作用。

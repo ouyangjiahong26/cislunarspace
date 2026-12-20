@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/endpoint-mapping/
 
 # 终点映射（Endpoint Mapping）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将控制函数映射到终端状态的非线性映射。最小时间控制的最优控制是终点映射的临界点，其梯度条件给出庞特里亚金最大原理\cite{Caillau2012}。

@@ -41,10 +41,6 @@ related:
 
 # 非支配排序遗传算法 II（NSGA-II）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 非支配排序遗传算法 II（Non-dominated Sorting Genetic Algorithm II，NSGA-II）是 Deb 等 2002 年提出的多目标进化算法。它用快速非支配排序把种群按支配关系分层，用拥挤度距离衡量同一层内解的疏密，再把父代与子代合并后按层级与拥挤度择优，一次运行给出一组分布较均匀的非支配解 \cite{debFastElitistMultiobjective2002}。相对逐个比较的朴素排序，分层复杂度由 $O(MN^3)$ 降到 $O(MN^2)$，拥挤度距离也取代了需要人工指定尺度的共享函数 \cite{debFastElitistMultiobjective2002}。

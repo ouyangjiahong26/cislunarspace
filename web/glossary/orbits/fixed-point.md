@@ -24,10 +24,6 @@ permalink: /glossary/orbits/fixed-point/
 
 # 不动点（Fixed Point）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将连续的Halo轨道离散化后得到的等价描述。把Halo轨道视为庞加莱截面上的一个点，轨道每运行一个周期回到该截面时状态完全重合，故称不动点。对不动点处的单值矩阵求特征值和特征向量，即可确定该轨道的稳定性和衍生不变流形的方向与初始扰动幅值。论文取扰动量d在30至70 km范围以满足线性近似条件 \cite{CaoPengFeiDiYueL2DianHaloGuiDaoZhiChiDeDengYueGuiDaoYouHuaSheJi2017}。

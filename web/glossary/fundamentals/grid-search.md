@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/grid-search/
 
 # 网格搜索（Grid Search）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在参数空间上均匀布点、逐一计算并评估的全局优化方法。本文对初始共态变量的三维搜索空间进行粗细两轮网格搜索，每轮包含数百万条轨迹积分\cite{oshimaGlobalSearchLowthrust2017}。简单直接但计算量大，适用于维度不高且函数求值快速的场景。

@@ -29,10 +29,6 @@ related:
 
 # 非球形引力摄动（Non-Spherical Gravity Perturbation）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 非球形引力摄动（non-spherical gravity perturbation，又称非球形摄动、aspherical gravity perturbation）是天体实际引力场偏离理想均匀球体所产生的附加引力加速度。均匀球体的引力可等效为质点引力（Newton 二体问题）。但真实天体因自转、内部质量分布不均，几何形状与质量分布都偏离球对称，由此产生的引力差异就是非球形摄动。

@@ -29,10 +29,6 @@ related:
 
 # 弹道捕获（Ballistic Capture）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义与能量判据
 
 弹道捕获指航天器相对某天体的开普勒能量 H_k 由零（或正）转负、无需推进即被其引力束缚的过程 \cite{belbrunoSunperturbedEarthtomoonTransfers1993,topputoOptimalTwoimpulseEarth2013a}（Topputo 2013 定义：相对次主天体的二体能量 H₂≤0）。捕获轨道在近月点无双曲超速 V_∞，故随后稳定化捕获所需的能量大幅下降。操作定义：自然动力学下进入月球 Hill 半径（约 60,000 km）以内并绕月至少一圈，即称被月球弹道捕获，此时一个小 ΔV 即可实现稳定捕获 \cite{rossDynamicalSystemsThreebody2022}。注意捕获对象是次主天体（地月系中为月球）。

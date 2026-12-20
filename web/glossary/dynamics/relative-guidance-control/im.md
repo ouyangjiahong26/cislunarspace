@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/relative-guidance-control/im/
 
 # 插入机动（Insertion Maneuver, IM）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 航天器沿不稳定流形飞抵连接点时施加的脉冲机动，使其转入稳定流形并被L1点Halo轨道捕获\cite{tengAutonomousOrbitDetermination2025}。

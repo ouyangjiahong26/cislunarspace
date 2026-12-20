@@ -6,7 +6,6 @@ aliases:
   - Artificial Libration Point
   - artificial libration point
   - artificial equilibrium point
-  - artificial equilibrium point
   - AEP
 author: 天疆说
 date: 2026-07-31
@@ -30,10 +29,6 @@ permalink: /en/glossary/dynamics/libration-point-orbits/artificial-libration-poi
 
 # Artificial Libration Point
 
-> Author of this article: 天疆说
->
->Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 A new equilibrium position produced when solar radiation pressure changes the force balance on a spacecraft in space. Compared with natural libration points, artificial libration points are closer to the Sun, which gives spacecraft better performance in missions such as Sun observation and deep-space communication relay\cite{HeRenGongPingDongDianFuJinHunHeTuiJinHangTianQiBianDuiHuaMoKongZhiBaoChi2023}. Its position depends on the solar sail radiation pressure factor β and can be changed by adjusting the sail parameters.
@@ -46,8 +41,8 @@ In actual cislunar missions, it is used in measurement and data processing to im
 
 ## Related Concepts
 
-- [Flight-Path Angle γ](/glossary/dynamics/foundations/flight-path-angle/)
-- [Spherical Harmonic Model](/glossary/dynamics/perturbation-models/spherical-harmonic-model/)
+- [Flight-Path Angle γ](/en/glossary/dynamics/foundations/flight-path-angle/)
+- [Spherical Harmonic Model](/en/glossary/dynamics/perturbation-models/spherical-harmonic-model/)
 - Ephemeris Model
 - Recursive Forgetting Factor Estimation
-- [Hill-Clohessy-Wiltshire Equations](/glossary/dynamics/libration-point-orbits/hill-clohessy-wiltshire-equations/)
+- [Hill-Clohessy-Wiltshire Equations](/en/glossary/dynamics/libration-point-orbits/hill-clohessy-wiltshire-equations/)

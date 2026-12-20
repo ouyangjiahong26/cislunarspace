@@ -24,11 +24,7 @@ permalink: /glossary/dynamics/foundations/null-space-vector/
 
 # 零空间向量（Null Space Vector）
 
-> 本文作者：天疆说
->
 > 本文来源：张晨, 2024, 北京航空航天大学学报
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

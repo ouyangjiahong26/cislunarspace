@@ -61,10 +61,6 @@ related:
 
 # 接近操作（Proximity Operations）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 接近操作（Proximity Operations）指追踪航天器在完成交会后，于目标航天器附近实施的近场相对运动与作业，覆盖停泊点保持、绕飞、逼近与最终平移靠拢，直至对接、捕获或撤离\cite{fehseAutomatedRendezvousDocking2003,bucchioniFullySafeRendezvous2022}。交会与接近操作合称 RPO（Rendezvous and Proximity Operations）。

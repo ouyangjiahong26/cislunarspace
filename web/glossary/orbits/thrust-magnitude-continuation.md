@@ -27,10 +27,6 @@ related:
 
 # 推力幅值延拓法（Thrust-Magnitude Continuation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 从较大推力幅值出发，利用当前解作为下一次求解的初值猜测，逐步减小推力至目标值 \cite{zhangLowthrustMinimumfuelOptimization2015}。大推力问题收敛容易、解的结构较简单，延拓法借此逐步逼近难以直接收敛的低推力解 \cite{zhangLowthrustMinimumfuelOptimization2015,caillauMinimumFuelControl2012}。

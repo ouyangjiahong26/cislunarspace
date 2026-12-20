@@ -22,10 +22,6 @@ twitter:
   image: /logo.png
 ---
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 # Astrobotic
 
 Astrobotic 是总部位于美国匹兹堡的商业月球递送公司，其技术储备源自卡内基梅隆大学的机器人研究。公司围绕月面递送与月面基础设施服务布局业务，是 NASA 商业月球有效载荷服务框架下的核心承运商之一。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/numerical-methods/tpbvp/
 
 # 两点边值问题（Two-Point Boundary Value Problem, TPBVP）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 两点边值问题（TPBVP）是一类常微分方程在积分区间 $[t_0,t_f]$ 上求解的问题，边界条件分别施加在起点和终点：

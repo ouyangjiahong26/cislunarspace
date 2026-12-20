@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/measurement-jacobian/
 
 # 测量雅可比矩阵（Measurement Jacobian）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 描述测量量对系统状态局部敏感程度的矩阵，即测量函数对状态向量的偏导数。在可观测性Gramian P(x₀) = ∫₀ᵀ Φ'(t)H'(t)H(t)Φ(t)dt 中，H即测量雅可比，与基本矩阵解 Φ 共同决定Gramian的各元素。

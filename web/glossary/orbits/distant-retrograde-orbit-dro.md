@@ -35,10 +35,6 @@ related:
 
 # 远距离逆行轨道（Distant Retrograde Orbit, DRO）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 DRO 是圆型限制性三体问题（CR3BP）中绕次主天体逆行运行的一族平面周期轨道。在地月系中即绕月球逆行，在地月旋转坐标系中俯视为顺时针 \cite{welchMissionConsiderationsTransfers2015a,renFamiliesTransfersMoon2020}。轨道关于旋转系 x 轴对称并垂直穿越 x 轴 \cite{renFamiliesTransfersMoon2020}。它最早见于 Hénon 对 Hill 型三体问题周期轨道的系统分类，属 f 族 \cite{demeyerTransferDistantRetrograde2007,minghuTransferLongTerm2014}。

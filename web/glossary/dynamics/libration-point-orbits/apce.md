@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/apce/
 
 # 自适应多项式混沌展开（Adaptive Polynomial Chaos Expansion）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种自适应多项式混沌展开代理模型，通过最小角回归等自适应系数回归方法克服维度灾难，用于高效求解不确定多圈Lambert问题\cite{duanAdaptivePolynomialChaos2025}。

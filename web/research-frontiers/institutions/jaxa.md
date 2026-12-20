@@ -22,10 +22,6 @@ twitter:
   image: /logo.png
 ---
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 # JAXA
 
 JAXA 即日本宇宙航空研究开发机构，是日本航空航天活动的核心机构，在阿尔忒弥斯计划中以 SLIM 月面精准着陆验证与 Gateway 后勤补给研究承担日方贡献，同时在轨道碎片环境评估方向保持长期积累。

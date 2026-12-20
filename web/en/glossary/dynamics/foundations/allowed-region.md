@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/foundations/allowed-region/
 
 # Allowed Region
 
-> Author of this article: 天疆说
->
->Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 Under the constraint of the Jacobi constant, the spatial region that a spacecraft can reach with sufficient kinetic energy\cite{szebehelyTheoryOrbitRestricted1967}.
@@ -38,6 +34,6 @@ Allowed regions relate to the analysis of motion characteristics and control pro
 
 ## Related Concepts
 
-- [Relativistic Correction](/glossary/fundamentals/orbital-perturbations/)
+- [Relativistic Correction](/en/glossary/fundamentals/orbital-perturbations/)
 - [Direct Fly-By Transfer (DFBT)](/en/glossary/dynamics/foundations/cislunar-transfer-design-elements/)
-- [Safe Transfer Formation](/glossary/dynamics/relative-guidance-control/spacecraft-formation-flying/)
+- [Safe Transfer Formation](/en/glossary/dynamics/relative-guidance-control/spacecraft-formation-flying/)

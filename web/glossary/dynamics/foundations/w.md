@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/w/
 
 # 面积质量比（Area-to-Mass Ratio）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 碎片横截面积与质量之比，是决定太阳辐射压摄动大小的关键参数，也是解体模型的核心输出之一。论文中碎片面积质量比分布跨越多个数量级\cite{aAnalysisAccidentalSpacecraft2023}。

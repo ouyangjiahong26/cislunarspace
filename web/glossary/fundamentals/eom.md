@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/eom/
 
 # 运动方程与状态方程（Equation of Motion / State Equation）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 运动方程（equation of motion, EOM）是描述航天器位置在指定力学模型下随时间演化的微分方程组。在圆型限制性三体问题中，运动方程写在会合（旋转）坐标系下，是三个二阶常微分方程，右端项由两个主天体的引力与旋转系带来的科氏、离心项共同构成。把任何二阶方程组改写为一阶系统，就得到状态方程，这是现代控制理论处理动力学问题的标准形式。

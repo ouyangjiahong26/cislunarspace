@@ -24,10 +24,6 @@ permalink: /glossary/orbits/tangential-intersection/
 
 # 切向交汇（Tangential Intersection）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 两条轨道在交汇点处速度方向相切且大小相近的状态。Lyapunov轨道与DRO在y=0、ẋ=0处存在切向交汇点，使在交汇点处的速度插入误差最小 \cite{oshimaUseVerticalInstability2019}。

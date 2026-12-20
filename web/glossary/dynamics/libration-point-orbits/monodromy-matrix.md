@@ -27,10 +27,6 @@ related:
 
 # 单值矩阵与Floquet稳定性分析
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 单值矩阵（monodromy matrix）是周期系数线性系统沿一个完整周期的状态转移矩阵 $M = \Phi(T, 0)$，其中 $T$ 为周期轨道的周期，$\Phi(t, 0)$ 为变分方程（variational equation）的基本解矩阵。单值矩阵的特征值称为 Floquet 乘子（Floquet multipliers），它们是判断周期轨道线性稳定性的唯一判据，见 Gómez 等 2001 年第 1 章与 Meyer 等 2017 年第 4.3 节\cite{gomezDynamicsMissionDesign2001Vol1,meyerIntroductionHamiltonianDynamical2017}。

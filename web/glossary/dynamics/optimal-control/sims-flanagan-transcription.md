@@ -27,10 +27,6 @@ aliases:
 
 # Sims-Flanagan 转录（Sims-Flanagan Transcription）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Sims-Flanagan 转录是低推力轨迹优化中常用的一种直接打靶转录方法，由 Sims 与 Flanagan 在 1999 年为行星际任务初步设计提出\cite{simsPreliminaryDesignLowThrust1999}。它把一条转移段按飞行时间等分为 $N$ 段，用每段中点处的一个瞬时速度增量近似该段内的连续推力，把连续最优控制问题转化为以各段脉冲矢量为决策变量的有限维非线性规划问题。

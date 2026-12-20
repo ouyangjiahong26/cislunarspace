@@ -14,10 +14,6 @@ permalink: /glossary/dynamics/numerical-methods/monte-carlo-trajectory-shooting/
 
 # 蒙特卡洛轨迹射击法（Monte Carlo Trajectory Shooting）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 蒙特卡洛轨迹射击法（Monte Carlo Trajectory Shooting）是一种基于统计随机抽样或高维均匀网格分布的全局轨道搜索策略。该方法在设定的初始参数域（如出发脉冲幅值、出发历元、推力方向角、太阳相位角及近月点高度）内生成海量初始条件，通过高并发正反向数值积分构建轨迹流数据库，并依据终端目标几何约束与能量判据筛选可行解。

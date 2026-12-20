@@ -27,10 +27,6 @@ related:
 
 # 约束非线性优化（Constrained Nonlinear Optimization）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在给定约束条件下寻找目标函数最优解的非线性优化方法。本文用MATLAB的fmincon优化直接转移轨迹，以DRO插入速度增量最小化为目标\cite{welchMissionConsiderationsTransfers2015a}。

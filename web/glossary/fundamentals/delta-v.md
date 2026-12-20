@@ -27,10 +27,6 @@ related:
 
 # 速度增量（Delta-v）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 两次脉冲速度变化的总和，代表转移的总成本\cite{topputoOptimalTwoimpulseEarth2013a}。

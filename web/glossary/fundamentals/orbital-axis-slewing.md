@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/orbital-axis-slewing/
 
 # 脉冲转向（Orbital Axis Slewing）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 仅改变椭圆轨道长轴方向、不改变轨道形状和大小的双脉冲机动。Lawden 证明，最优脉冲转向的转移椭圆与始末轨道在拱点处相切，且脉冲垂直于径向施加 \cite{ImpulsiveTransferElliptical1962}。推进剂消耗随转向角增大而增加，在 180 度时达到最大。

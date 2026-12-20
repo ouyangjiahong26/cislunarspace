@@ -52,10 +52,6 @@ related:
 
 # 卡罗需-库恩-塔克条件（Karush-Kuhn-Tucker Conditions）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 卡罗需-库恩-塔克条件（Karush-Kuhn-Tucker Conditions，下称 KKT 条件）是约束非线性规划的一阶必要条件，以 Karush、Kuhn、Tucker 三人命名。考虑问题

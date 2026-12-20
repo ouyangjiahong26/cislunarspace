@@ -46,10 +46,6 @@ related:
 
 # 拟周期远距离逆行轨道（Quasi-Periodic Distant Retrograde Orbit, QPDRO）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 拟周期远距离逆行轨道是环绕远距离逆行轨道（DRO）运动的二维拟周期轨道，文献缩写 quasi-DRO 或 QPDRO。它不严格闭合，相点密布在围绕某条 DRO 的二维不变环面上，与庞加莱截面相交得到一条封闭的不变曲线，而不是周期轨道的孤立点 \cite{wangFamily212024,scottTransfersStickyDistant2010}。中文文献也写作准周期远距离逆行轨道，本词条统一用拟周期。

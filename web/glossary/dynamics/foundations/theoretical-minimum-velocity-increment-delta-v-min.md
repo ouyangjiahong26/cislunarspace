@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/theoretical-minimum-velocity-increment
 
 # 理论最小速度增量
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 根据两条轨道之间的雅可比常数差计算的速度增量下限。用两轨道在近月点的速度和雅可比常数差表示，给出任意转移所需的能量下界。论文中PRM的总速度增量（365 m/s）比LFM（459.6 m/s）更接近理论最小值（279.2 m/s）\cite{kikuchiPeriluneRendezvousMethod2022}。

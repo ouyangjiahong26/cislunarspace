@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/relative-guidance-control/two-impulse-rendezvous/
 
 # 脉冲机动与交会（Impulsive Maneuvers & Rendezvous）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 脉冲机动（impulsive maneuver）是对化学推进航天器轨道机动的一种数学近似：假设发动机推力 $F \to \infty$、燃烧时间 $\Delta t \to 0$，使得冲量 $F\Delta t$ 有限且轨道速度发生瞬时阶跃变化。这一近似成立的条件是燃烧时间远小于轨道周期，对于典型的高推力化学火箭（推力数十万牛、比冲 300--400 s），这在地球低轨转移中基本成立\cite{valladoFundamentalsAstrodynamicsApplications2022}。

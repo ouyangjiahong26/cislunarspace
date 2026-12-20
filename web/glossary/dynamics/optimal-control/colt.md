@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/optimal-control/colt/
 
 # 低推力配点优化工具
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 基于直接配点法的低推力轨道设计与优化工具，集成了IPOPT优化器、网格细化策略和多种约束条件，用于求解连续最优控制问题。

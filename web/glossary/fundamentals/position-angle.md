@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/position-angle/
 
 # 位置角（Position Angle）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在会合坐标系中，航天器相对两大天体连线的角位置。三角平动点L₄的位置角为60°（λ = 60°），探测器偏离三角平动点的角度差记为Δλ。文中用位置角偏离量表征探测器的漂移程度 \cite{LiuLinDiYueXiZhongTanCeQiDingDianZaiSanJiaoPingDongDianFuJinDeWeiZhiPiaoYiJiQiKongZhiWenTi2008}。

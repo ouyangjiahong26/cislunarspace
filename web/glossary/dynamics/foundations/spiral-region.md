@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/spiral-region/
 
 # 螺旋区域（Spiral Region）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 初始协态轨迹中S>12的区域，对应多圈（10圈以上）低推力螺旋转移，推力方向近似沿轨道切向。

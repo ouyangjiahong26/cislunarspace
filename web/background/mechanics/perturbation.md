@@ -14,10 +14,6 @@ wechatShare:
 
 # 摄动理论
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 摄动理论（Perturbation Theory）是研究天体在主天体引力基础上受其他因素扰动下运动规律的理论框架。在航天器轨道动力学中，摄动理论用于分析除中心天体引力以外的各种干扰因素对轨道的影响。

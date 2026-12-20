@@ -42,10 +42,6 @@ related:
 
 # 运动学法定轨（Kinematic Orbit Determination）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 运动学法定轨（Kinematic Orbit Determination）是只依据观测几何逐历元解算航天器位置的定轨方法。解算不使用轨道动力学模型，每个有观测的历元单独估计该历元的位置，解只在有观测的历元存在，历元之间需要插值或滤波才能连成轨道。观测量是星载 GNSS 的伪距、载波相位等测距数据，按几何定位的方式解算接收机天线相位中心的位置\cite{svehla2003kinematic}。

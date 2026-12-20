@@ -47,10 +47,6 @@ related:
 
 # 姿轨耦合动力学（Coupled Attitude-Orbit Dynamics）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 姿轨耦合动力学（coupled attitude-orbit dynamics）研究航天器轨道平动与本体转动之间的双向耦合。轨道运动通过重力梯度力矩、气动力矩与太阳光压力矩改变姿态，姿态通过推力方向、气动外形指向与太阳帆法向改变轨道。对推力器固连本体的航天器，推力方向由本体相对参考系的姿态决定，轨道控制与姿态控制不能独立设计。重力梯度力矩随轨道半径与本体相对当地垂线的指向变化，姿态方程因而含有轨道状态。两条渠道同时存在时，位置、速度、姿态与角速度必须作为统一状态联合求解，这类模型称为六自由度动力学模型（6-DoF dynamics）\cite{guzzettiCoupledOrbitattitudeDynamics2014,colombiFloquetModesStability2021}。

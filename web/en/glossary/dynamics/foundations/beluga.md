@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/foundations/beluga/
 
 # beluga (beluga)
 
-> Author of this article: 天疆说
->
->Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 A Python-based open-source optimal control and trajectory optimization software package that provides sparse collocation methods for solving two-point boundary value problems. In the paper, it is used for transfer orbit optimization of cooperative agents, solving a dual-objective optimal control problem minimizing the L2-norm thrust and apparent magnitude via the indirect method\cite{klonowskiCislunarSpaceDomain2024}.
@@ -38,7 +34,7 @@ In orbit design and trajectory optimization, beluga discretizes continuous contr
 
 ## Related Concepts
 
-- [Control Parametrization](/glossary/dynamics/foundations/control-parametrization/)
+- [Control Parametrization](/en/glossary/dynamics/foundations/control-parametrization/)
 - Thruster Modulator
 - Particle Swarm Optimizer
-- [Impulse Interval](/glossary/dynamics/relative-guidance-control/two-impulse-rendezvous/)
+- [Impulse Interval](/en/glossary/dynamics/relative-guidance-control/two-impulse-rendezvous/)

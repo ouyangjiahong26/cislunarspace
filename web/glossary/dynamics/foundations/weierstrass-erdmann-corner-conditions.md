@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/weierstrass-erdmann-corner-conditions/
 
 # Weierstrass-Erdmann角点条件（Weierstrass-Erdmann Corner Conditions）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 变分学中描述最优轨迹在控制突变点（角点）处伴随变量和哈密顿函数连续性的条件。

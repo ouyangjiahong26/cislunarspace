@@ -47,10 +47,6 @@ related:
 
 # 不变流形管（Invariant Manifold Tube）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 不变流形管（invariant manifold tube）又称流管（flow tube），是圆型限制性三体问题中平动点周期轨道的稳定流形或不稳定流形在相空间中形成的管状曲面。设周期轨道为 $\Gamma$，流映射为 $\phi^t$，则稳定流形与不稳定流形分别为

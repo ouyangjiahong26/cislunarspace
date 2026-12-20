@@ -42,10 +42,6 @@ related:
 
 # 单隐层神经网络（Single-Hidden-Layer Neural Network）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 单隐层神经网络（single-hidden-layer neural network，SHLNN）是只含一个隐藏层的前馈神经网络\cite{yangAnalysisNeuralnetworkbasedAdaptive2021}。输入层只承接输入向量，不做计算，隐藏层对输入的仿射组合施加逐元素非线性激活，输出层对隐藏层输出再做一次线性组合。层数按带权重的层计算，因此 SHLNN 有两个权重矩阵，分别连接输入与隐藏层、隐藏层与输出层。

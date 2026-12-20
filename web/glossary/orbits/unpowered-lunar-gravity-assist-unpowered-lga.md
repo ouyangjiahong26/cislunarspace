@@ -24,10 +24,6 @@ permalink: /glossary/orbits/unpowered-lunar-gravity-assist-unpowered-lga/
 
 # 无动力月球引力辅助
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 航天器仅依靠月球引力场改变轨道参数的飞越方式，飞越期间不施加推力。可实现速度大小和方向的改变，包括大幅轨道面重定向，且不消耗推进剂 \cite{zhangLunargravityassistedLowenergyTransfer2023}。

@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/libration-point-orbits/arnold-diffusion/
 
 # Arnold Diffusion
 
-> Author of this article: 天疆说
->
->Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 A mechanism in high-dimensional Hamiltonian systems in which energy slowly drifts through heteroclinic connections of unstable manifolds. In conservative systems such as the three-body problem, it may lead to long-term unpredictability of orbits\cite{perozziSpaceManifoldDynamics2010,marchalThreebodyProblem1990,gomezDynamicsMissionDesign2001b}.
@@ -38,7 +34,7 @@ In actual cislunar missions, this concept can be used for orbit design and optim
 
 ## Related Concepts
 
-- [Flight-Path Angle γ](/glossary/dynamics/foundations/flight-path-angle/)
-- [Spherical Harmonic Model](/glossary/dynamics/perturbation-models/spherical-harmonic-model/)
+- [Flight-Path Angle γ](/en/glossary/dynamics/foundations/flight-path-angle/)
+- [Spherical Harmonic Model](/en/glossary/dynamics/perturbation-models/spherical-harmonic-model/)
 - Ephemeris Model
 - [Artificial Libration Point](/en/glossary/dynamics/libration-point-orbits/artificial-libration-point/)

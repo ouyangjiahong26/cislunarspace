@@ -392,6 +392,20 @@ function resolveOneLink(
   for (const candidate of candidates) {
     const file = routeTable.get(candidate);
     if (file) {
+      if (
+        sourceRelPath.startsWith('en/') &&
+        !isEnglishRoute(cleanPath) &&
+        cleanPath.startsWith('/')
+      ) {
+        const englishRoute = cleanPath === '/' ? '/en/' : `/en${cleanPath}`;
+        if (findRoute(routeTable, englishRoute)) {
+          return {
+            resolved: null,
+            status: 'broken',
+            error: 'english-route-exists',
+          };
+        }
+      }
       return {
         resolved: file,
         status: hasAnchor ? 'anchor-unchecked' : 'ok',
@@ -401,6 +415,19 @@ function resolveOneLink(
   }
 
   return { resolved: null, status: 'broken', error: 'route-not-found' };
+}
+
+function isEnglishRoute(routePath: string): boolean {
+  return routePath === '/en' || routePath.startsWith('/en/');
+}
+
+function findRoute(routeTable: Map<string, string>, routePath: string): string | null {
+  const candidates = [routePath, routePath + '/', routePath.replace(/\/$/, '')];
+  for (const candidate of candidates) {
+    const file = routeTable.get(candidate);
+    if (file) return file;
+  }
+  return null;
 }
 
 function reverseLookup(table: Map<string, string>, relPath: string): string | null {

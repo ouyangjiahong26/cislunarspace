@@ -24,11 +24,7 @@ permalink: /glossary/orbits/tangential-insertion/
 
 # 切向进入（Tangential Insertion）
 
-> 本文作者：天疆说
->
 > 术语来源：Parsay和Folta - 2022 - Transfer to distant retrograde orbits via rideshare to sun-earth L1 point
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

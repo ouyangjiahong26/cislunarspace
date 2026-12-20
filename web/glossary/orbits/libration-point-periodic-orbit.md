@@ -24,10 +24,6 @@ permalink: /glossary/orbits/libration-point-periodic-orbit/
 
 # 平动点周期轨道（Libration Point Orbit, LPO）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 平动点周期轨道是围绕平动点运行的周期轨道统称。狭义定义取三体问题中不稳定周期轨道的子集（\cite{renOptimalLowthrustTransfers2012}，其研究限于共线点平面情形）。广义统称涵盖共线平动点与三角平动点附近的全部周期轨道族（\cite{qiaoOrbitalParameterCharacterization2025,heDesignCislunarNavigation2025} 的族谱）。文献中共线平动点轨道（collinear Lagrangian point orbit）指绕 L1/L2（及 L3）的周期或准周期轨道，如李萨如、晕轨道等 \cite{bucchioniRendezvousCislunarSpace2021}。

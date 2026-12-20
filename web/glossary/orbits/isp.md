@@ -24,10 +24,6 @@ permalink: /glossary/orbits/isp/
 
 # 星际高速公路（Interplanetary Superhighway, ISP）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用太阳系各拉格朗日点的不变流形作为转移轨道，形成连接太阳系各行星的节能航路，航天器在其中几乎不需要能源动力 \cite{LiYanJunLiYongLaGeLangRiDianDeShenKongTanCeJiShu2015}。

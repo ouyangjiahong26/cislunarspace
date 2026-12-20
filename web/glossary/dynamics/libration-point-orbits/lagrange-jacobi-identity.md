@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/lagrange-jacobi-identity/
 
 # 拉格朗日-雅可比恒等式（Lagrange-Jacobi Identity）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 描述三体系统惯量矩二阶导数与势能、总能量之间关系的恒等式，是定性分析三体运动的基础\cite{marchalThreebodyProblem1990}。

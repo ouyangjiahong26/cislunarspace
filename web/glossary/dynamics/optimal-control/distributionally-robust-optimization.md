@@ -36,10 +36,6 @@ related:
 
 # 分布鲁棒优化（Distributionally Robust Optimization）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 分布鲁棒优化（distributionally robust optimization，DRO）是在随机参数的概率分布不能精确已知、只能限定在一个分布不确定集内时，对不确定集里的最坏分布求最优的优化范式。设决策变量为 $\boldsymbol{x}$，随机向量 $\boldsymbol{\xi}$ 的概率分布 $\mathbb{P}$ 属于分布不确定集 $\mathcal{P}$，目标函数为 $f$，最坏情形期望形式写作

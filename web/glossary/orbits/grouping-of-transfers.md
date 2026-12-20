@@ -24,10 +24,6 @@ permalink: /glossary/orbits/grouping-of-transfers/
 
 # 分组转移（Grouping of Transfers）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 具有相似几何结构、位于相近雅可比常数值范围内的一组转移轨道 \cite{haapalaFrameworkConstructingTransfers2016}。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/lagrange-stability/
 
 # 拉格朗日稳定性（Lagrange Stability）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨道在未来所有时间内保持有界的性质，是三体运动的基本稳定性概念\cite{marchalThreebodyProblem1990}。

@@ -28,10 +28,6 @@ permalink: /glossary/orbits/three-body-periodic-orbit/
 
 # 三体周期轨道（Three-Body Periodic Orbit）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 地月三体系统中的周期轨道统称，涵盖两类：围绕共线平动点的平动点轨道族（NRHO、Halo等），以及以月球为中心的月心周期轨道族（DRO等） \cite{CengHaoMianXiangZaiRenYueQiuTanCeDeSanTiZhouQiGuiDaoYingYongFangAnFenXi2022}。与开普勒轨道不同，三体周期轨道的形状和稳定性由两个主天体的引力共同决定，可为月球探测任务提供停泊、中继和深空转移节点。

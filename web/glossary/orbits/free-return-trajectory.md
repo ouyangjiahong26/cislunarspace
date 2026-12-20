@@ -36,10 +36,6 @@ related:
 
 # 自由返回轨道（Free-Return Trajectory）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 自由返回轨道是一类地月转移轨道，航天器从地球出发飞掠月球后，即使不实施任何轨道机动，也能在月球引力作用下自动返回地球并进入再入走廊。这一性质使其成为载人月球任务的安全保障设计：当服务舱发动机失效时，乘组仍可沿该轨道安全返回地球 \cite{BaiYuZhuZaiRenDengYueZiYouFanHuiGuiDaoYuHybridGuiDaoSheJiFangFa2010}。典型的自由返回轨道在地心段顺行、到达月球附近后相对月球逆行，见[地心顺行月心逆行](/glossary/orbits/prograde-in-perigee-and-retrograde-in-perilune/)。

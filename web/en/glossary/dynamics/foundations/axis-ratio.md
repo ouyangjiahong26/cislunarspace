@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/foundations/axis-ratio/
 
 # Axis Ratio
 
-> Author of this article: 天疆说
->
-> Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 The ratio of the semi-major axis to the semi-minor axis of an elliptic orbit near a libration point. Near a triangular libration point, the axis ratio is about 16/3 for long-period motion and about 2 for short-period motion\cite{catlinEarthmoonTriangularLibration2007}. This ratio determines formation feasibility and the degree of stretching of in-plane motion.
@@ -40,5 +36,5 @@ In orbit design and control, this concept plays an important role in understandi
 
 - Minimum Norm Solution
 - Rigid Body Dynamics
-- [Variable-Size Design Space (VSDS)](/glossary/fundamentals/variable-size-design-space/)
+- [Variable-Size Design Space (VSDS)](/en/glossary/fundamentals/variable-size-design-space/)
 - Analytical Gradient

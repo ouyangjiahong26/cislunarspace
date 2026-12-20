@@ -24,10 +24,6 @@ permalink: /glossary/orbits/central-elliptical-arc/
 
 # 中心椭圆弧（central elliptical arc）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 地月自由返回轨道接近段中位于伪球内、中心椭圆上的飞行弧段。该弧段由兰伯特问题求解得到速度，是连接接近段主椭圆弧与伪状态回归段的关键过渡 \cite{DingBaiHuiZaiRenYueQiuTanCeRenWuZhuanYiGuiDaoJiYueMianZhaoLuQuPingGuFenXi2023}。

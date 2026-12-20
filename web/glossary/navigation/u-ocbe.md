@@ -27,10 +27,6 @@ related:
 
 # 无迹最优控制估计器（Unscented OCBE, U-OCBE）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将无迹卡尔曼滤波与最优控制估计相结合的处理非线性非平稳机动的滤波器\cite{greavesAutonomousOpticalonlySpacecrafttospacecraft2023}。

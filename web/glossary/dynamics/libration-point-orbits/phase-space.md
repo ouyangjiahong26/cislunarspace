@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/phase-space/
 
 # 相空间与相空间通道（Phase Space & Phase Space Conduit）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 相空间
 
 相空间（phase space）是动力系统状态的全部可能取值集合所构成的抽象空间，对 $n$ 自由度的系统，相空间是 $2n$ 维的：$n$ 个位置坐标 + $n$ 个动量（或速度）坐标。它是分析系统演化的天然几何框架，系统在任一时刻的状态对应相空间中一个点，随时间的演化对应相空间中的一条轨迹\cite{szebehelyTheoryOrbitRestricted1967,wigginsIntroductionAppliedNonlinear2003}。

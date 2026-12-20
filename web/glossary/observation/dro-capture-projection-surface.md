@@ -24,10 +24,6 @@ permalink: /glossary/observation/dro-capture-projection-surface/
 
 # DRO捕获投影面（DRO Capture Projection Surface）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 以月球为中心、半径设为月球SOI半径5倍的投影面。用于记录DRO捕获轨迹与转移轨迹的交点，以实现轨道拼接 \cite{wangMechanismAnalysisDRO2025}。

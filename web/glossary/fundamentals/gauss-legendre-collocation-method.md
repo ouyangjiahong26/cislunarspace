@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/gauss-legendre-collocation-method/
 
 # Gauss-Legendre配点法（Gauss-Legendre Collocation Method）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种数值求解微分方程的离散化方法。以Legendre多项式根（LG点）为配点，用Lagrange插值多项式逼近解函数，在每个配点处要求微分方程成立，从而将连续问题转为有限维代数方程组。是Gauss伪谱法的核心离散化技术\cite{ZhouJingPingDongDianZhouQiGuiDaoJianXiaoTuiLiZhuanYiDeGaussWeiPuFa2020}。

@@ -22,10 +22,6 @@ twitter:
   image: /logo.png
 ---
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 # SpaceX
 
 SpaceX 是以高频次可复用发射著称的商业航天公司，其 Falcon 系列运载火箭大幅降低了进入太空的成本门槛。在地月空间方向，公司一方面以 Starship 承担 NASA 阿尔忒弥斯计划的载人月面着陆，另一方面以商业化发射服务支撑各类月球探测任务的出发段运输。

@@ -24,10 +24,6 @@ permalink: /glossary/orbits/semiminor-axis/
 
 # 短半轴（Semiminor Axis）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 DRO的特征尺寸参数，描述轨道在垂直于地月连线方向上的最大扩展。论文中DRO的短半轴范围为1.55×10⁶至30×10⁶ km，是表征DRO大小和比较不同DRO转移代价的核心参数 \cite{demeyerTransferDistantRetrograde2007}。短半轴决定了到达DRO所需的总速度增量和飞行时间。

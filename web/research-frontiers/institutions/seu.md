@@ -22,10 +22,6 @@ twitter:
   image: /logo.png
 ---
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 # 航天工程大学
 
 中国人民解放军军事航天部队航天工程大学英文名 Space Engineering University，位于北京市怀柔区，是一所具有光荣传统和深厚历史积淀的军队院校。

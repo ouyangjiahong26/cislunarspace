@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/optimal-control/optimal-maneuver-beyond-perilune/
 
 # 近月点外最优机动（Optimal Maneuver Beyond Perilune）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在多脉冲DRO往返转移中，近月空间内最优的速度脉冲机动位置并不一定在准确近月点（真近点角0°），而是在近月点附近的一定范围内。本文对217条往返转移轨迹的统计显示，仅约23%的轨迹最优机动真近点角在±10°以内，超过70%的轨迹最优机动位置偏离近月点超过10°。这一发现拓展了近月机动的设计自由度\cite{BaoYinHeXiDiYueKongJianDROHangBanHuaWangFanZhuanYiDuoMaiChongGuiJiYouHua2025}。

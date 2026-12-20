@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/richardson-third-order-analytical-solution/
 
 # Richardson三阶近似解析解
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Richardson（1980）利用Lindstedt-Poincaré方法得到的圆型限制性三体问题中Halo轨道三阶近似展开式。以面内振幅Ax、面外振幅Az和角频率ω为参数，逐阶修正线性化解的非线性项。精度远高于一阶线性解，同时避免数值积分的高计算代价，是平动点轨道解析分析和编队设计的基础工具 \cite{ZhangYunYanHaloGuiDaoDeHangTianQiBianDuiGouXingSheJi2014}。

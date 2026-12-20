@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/optimal-control/dlqr/
 
 # 离散线性二次调节器（Discrete Linear Quadratic Regulator）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 基于离散动力学模型的最优控制策略。以状态偏差和控制增量构成二次型性能指标，通过递推求解 Riccati 方程获得最优反馈增益矩阵。在驻留维持中，DLQR 的优势在于反馈增益可预先计算存储，且无穷时域形式只需当前段信息，使用灵活\cite{lianStationkeepingRealEarth2014,PerformanceAnalysisImpulsive2022}。

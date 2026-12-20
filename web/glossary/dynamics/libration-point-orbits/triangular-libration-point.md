@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/triangular-libration-point/
 
 # 三角平动点（Triangular Libration Point）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 限制性三体问题中与两天体构成等边三角形关系的平衡点，共有两个，位于两天体连线的两侧，又称L4和L5点\cite{gomezDynamicsMissionDesign2001Vol2}。

@@ -14,10 +14,6 @@ permalink: /glossary/fundamentals/uncertainty-propagation/
 
 # 误差演化（Uncertainty Propagation）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 误差演化（Uncertainty Propagation）是指在确定性或随机性动力学系统作用下，航天器初始状态测量误差、轨道机动控制执行偏差及动力学模型参数不确定度所构成的统计概率密度分布（PDF）随时间前向积分与几何形变的历史映射过程。

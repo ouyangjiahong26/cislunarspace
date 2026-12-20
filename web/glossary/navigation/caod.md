@@ -14,10 +14,6 @@ permalink: /glossary/navigation/caod/
 
 # 组合自主定轨
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 组合自主定轨（Combined Autonomous Orbit Determination, CAOD）是指在脱离地面测控站直接支持的条件下，通过将环月低轨卫星星座（如环月导航通信网）与处于特殊动力学大尺度轨道上的探测器（如地月平动点 Halo 轨道、近直线晕轨道 NRHO 或远距离逆行轨道 DRO 航天器）建立星间测距与测速链路，进行多源联合状态估计以确定全网各航天器绝对轨道参数的自主定轨体制\cite{liuApplicationTwoSpecial2014}。

@@ -52,10 +52,6 @@ related:
 
 # 预测-校正制导（Predictor-Corrector Guidance）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 预测-校正制导（predictor-corrector guidance）是一类闭环制导策略。每个制导周期以当前状态和动力学模型预报终端状态或终端偏差，再按预报值与期望值的差修正机动或控制量，使终端偏差收敛。终端目标保持不变，飞行轨迹随周期更新 \cite{huangRobustIntelligentGuidance2026}。它与轨迹跟踪制导构成两类典型策略，后者跟随预先给定的标称轨迹，前者每个周期重算轨迹 \cite{huangRobustIntelligentGuidance2026,chaiReviewAdvancedGuidance2021}。

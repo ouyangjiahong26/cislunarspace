@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/foundations/characteristic-multiplier/
 
 # Characteristic Multiplier
 
-> Author: 天疆说
->
-> Website: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 The eigenvalues of the Poincaré map, characterizing the response of periodic orbits to small perturbations. A characteristic multiplier with modulus 1 corresponds to a center mode (neutrally stable), while a modulus greater than 1 corresponds to an unstable mode. Halo orbits near collinear libration points have real characteristic multipliers lambda_5 > 1 and lambda_6 = 1/lambda_5 < 1, reflecting a saddle-type unstable structure \cite{gomezDynamicsMissionDesign2001f}. In the paper, lambda_5 is called a Floquet multiplier, and its relationship with the orbit amplitude directly affects the fuel consumption of the station-keeping strategy \cite{XuMingHaloGuiDaoWeiChiDeXianXingZhouQiKongZhiCeLue2008}.
@@ -39,6 +35,6 @@ In the design and analysis of characteristic multipliers, they can be used to op
 ## Related Concepts
 
 - [Adjoint-Control Transformation](/en/glossary/dynamics/optimal-control/adjoint-control-transformation/)
-- [Floquet Multiplier](/glossary/dynamics/libration-point-orbits/floquet-multiplier/)
-- [Lyapunov Orbit](/glossary/orbits/lyapunov-orbit/)
+- [Floquet Multiplier](/en/glossary/dynamics/libration-point-orbits/floquet-multiplier/)
+- [Lyapunov Orbit](/en/glossary/orbits/lyapunov-orbit/)
 - State Transition Matrix

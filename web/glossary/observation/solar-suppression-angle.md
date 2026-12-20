@@ -24,10 +24,6 @@ permalink: /glossary/observation/solar-suppression-angle/
 
 # 太阳光抑制角（Solar Suppression Angle）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 相机能正常工作的最小太阳偏离角，与最大观测相位角互补。当太阳位于相机视场附近时，杂散光淹没目标信号，相机不可开机。文中计算表明，在地月平动点观测GEO目标时，最大观测相位角约128°，因此太阳光抑制角需求为50°。该角是星座设计中决定卫星逆光不可工作时长的关键参数 \cite{ZhangJingPengDiYuePingDongDianGaoGuiGuanCeXiTongSheJiJiXiaoNengFenXi2025}。

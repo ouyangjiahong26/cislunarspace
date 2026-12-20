@@ -24,10 +24,6 @@ permalink: /glossary/orbits/x-value/
 
 # x₀值（x₀ Value）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 标识晕轨道的重要参数，定义为晕轨道与正z平面交点处的x坐标（在地月会聚坐标系中） \cite{parkerDirectLunarHalo2008}。同一族晕轨道中每个晕轨道可由唯一的x₀值确定，x₀值与晕轨道的z轴振幅存在对应关系。

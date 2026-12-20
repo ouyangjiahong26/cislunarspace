@@ -29,10 +29,6 @@ related:
 
 # 逃逸螺旋（Earth-Escape Spiral）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 从近地停泊轨道出发，小推力持续作用使航天器沿逐渐增大的螺旋轨道脱离地球引力束缚的飞行阶段。在旋转坐标系中表现为绕地球多圈的向外螺旋。以初始推重比3x10^-3的电推进为例，约需2.2天完成12圈螺旋逃逸 \cite{klueverOptimalLowthrustThreedimensional1995}。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/subarc/
 
 # 子弧（Subarc）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 bang-bang 最优控制中，控制量取某一固定极值（最大或最小推力）的连续时间段。无状态约束时，燃料最优动力下降的推力幅值最多含三段子弧，按最大-最小-最大排列。引入下滑坡度约束后，子弧数可超过三段\cite{You2022}。

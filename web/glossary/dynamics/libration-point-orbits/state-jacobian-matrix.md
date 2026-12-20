@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/state-jacobian-matrix/
 
 # 状态Jacobian矩阵（State Jacobian Matrix）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 非线性状态转移函数对状态向量的偏导数矩阵，用于计算状态转移矩阵，在扩展卡尔曼滤波中线性化轨道动力学。

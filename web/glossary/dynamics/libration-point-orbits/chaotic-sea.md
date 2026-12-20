@@ -24,11 +24,7 @@ permalink: /glossary/dynamics/libration-point-orbits/chaotic-sea/
 
 # 混沌海（Chaotic Sea）
 
-> 本文作者：天疆说
->
 > 术语来源：Ren 等 - 2011 - On the mechanisms of natural transport in the solar system
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

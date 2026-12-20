@@ -33,10 +33,6 @@ related:
 
 # 航天器局部轨道坐标系（RSW / LVLH / VNC / Hill / Euler-Hill Frame）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 局部轨道坐标系是原点取在航天器上、随其轨道运动而运动的直角坐标系，用于把相对运动、推力方向和测量误差分解成直观的径向/横向/法向分量。不同名称（RSW、RTN、LVLH、VNC、Hill、Euler-Hill）指同一族框架，但轴定义存在约定差异，读方程前必须确认\cite{valladoFundamentalsAstrodynamicsApplications2022}。

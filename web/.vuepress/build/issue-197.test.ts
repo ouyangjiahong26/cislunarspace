@@ -92,7 +92,8 @@ describe('issue #197: 首页术语词典分类词条数与动力学子类', () =
   });
 
   it('分类索引校验与 frontmatter 校验通过', () => {
-    const index = scanGlossaryIndex(files);
+    const zhFiles = files.filter((file) => !file.relPath.startsWith('en/'));
+    const index = scanGlossaryIndex(zhFiles);
     expect(index.findings).toEqual([]);
     expect(index.entryCount).toBe(scan.entries.length);
     const frontmatter = scanGlossaryFrontmatter(files, (rel) =>

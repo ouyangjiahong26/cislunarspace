@@ -24,10 +24,6 @@ permalink: /glossary/programs/cislunar-space-station/
 
 # 地月间空间站（Cislunar Space Station）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 运行在地月空间各类轨道上的载人空间设施，为载人登月任务提供中转停泊、人员驻留和货物转运功能。可部署于LEO、GEO、地月循环轨道、平动点等位置，将载人天地往返任务和登月任务解耦，提高任务灵活性和空间站利用率 \cite{PengKunLiYongDiYueJianKongJianZhanDeZaiRenDengYueFeiXingMoShiFenXi2018}。

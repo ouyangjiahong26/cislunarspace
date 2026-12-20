@@ -24,10 +24,6 @@ permalink: /glossary/observation/tsun/
 
 # 太阳会合周期（Solar Synodic Period）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在地月旋转坐标系中，太阳相对地月连线完成一次完整周期的时间。其与月球轨道周期之比 T_sun/T_m 约为 1.0809。使共振轨道的周期与太阳会合周期形成整数比（T = k·T_sun），可保持初始太阳相位角长期不变，从而锁定最优观测几何，是一种提升地月空间长时观测性能的策略 \cite{dingCislunarSpaceSituational2025}。

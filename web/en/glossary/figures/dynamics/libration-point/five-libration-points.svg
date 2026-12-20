@@ -1,0 +1,34 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 480" width="800" height="480" role="img" aria-labelledby="fig-title fig-desc">
+  <title id="fig-title">地月系五个平动点示意图</title>
+  <desc id="fig-desc">质心旋转坐标系中，地球与月球连线上的 L₁、L₂、L₃ 三个共线平动点，以及构成等边三角形的 L₄、L₅ 两个三角平动点。</desc>
+  <style>
+    .zh { font-family: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 15px; fill: #1f2937; }
+    .small { font-family: "Noto Sans SC", "Source Han Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif; font-size: 13px; fill: #1f2937; }
+    .math { font-family: "Times New Roman", "Noto Serif", serif; font-style: italic; font-size: 17px; fill: #1f2937; }
+    .aux { stroke: #9ca3af; stroke-width: 1.5; fill: none; stroke-dasharray: 6 5; }
+    .earth { fill: #1f2937; stroke: #1f2937; stroke-width: 1.5; }
+    .moon { fill: #9ca3af; stroke: #1f2937; stroke-width: 1.5; }
+    .lp { fill: #2563eb; stroke: #2563eb; stroke-width: 1.5; }
+  </style>
+  <rect width="800" height="480" fill="#ffffff"/>
+  <line x1="50" y1="255" x2="750" y2="255" class="aux"/>
+  <polyline points="300,255 400,81.8 500,255" class="aux"/>
+  <polyline points="300,255 400,428.2 500,255" class="aux"/>
+  <circle cx="300" cy="255" r="16" class="earth"/>
+  <circle cx="500" cy="255" r="9" class="moon"/>
+  <circle cx="99" cy="255" r="4.5" class="lp"/>
+  <circle cx="467.4" cy="255" r="4.5" class="lp"/>
+  <circle cx="531.1" cy="255" r="4.5" class="lp"/>
+  <circle cx="400" cy="81.8" r="4.5" class="lp"/>
+  <circle cx="400" cy="428.2" r="4.5" class="lp"/>
+  <text x="300" y="300" text-anchor="middle" class="zh">地球</text>
+  <text x="500" y="300" text-anchor="middle" class="zh">月球</text>
+  <text x="99" y="235" text-anchor="middle" class="math">L₃</text>
+  <text x="462" y="235" text-anchor="end" class="math">L₁</text>
+  <text x="538" y="235" class="math">L₂</text>
+  <text x="416" y="82" class="math">L₄</text>
+  <text x="416" y="438" class="math">L₅</text>
+  <text x="70" y="42" class="small">共线平动点 L₁、L₂、L₃：位于两主天体连线上</text>
+  <text x="730" y="42" text-anchor="end" class="small">三角平动点 L₄、L₅：与两主天体构成等边三角形</text>
+  <text x="400" y="462" text-anchor="middle" class="small">示意，天体大小与距离不成比例。</text>
+</svg>

@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/foundations/box-covering/
 
 # Box Covering
 
-> Author of this article: 天疆说
->
->Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 A set-covering method implemented in the GAIO software\cite{SetOrientedNumerical2002}. By refining a grid over the high-dimensional space in which the Poincaré map lives, it gradually constructs families of ever smaller rectangular boxes to approximate the target set. Only boxes intersecting the target set are retained, forming a discrete approximation of the intersections between invariant manifolds and the section. The method can systematically detect connecting points between manifolds of different restricted three-body problems and control intersection errors in configuration space to a preset accuracy\cite{zanzotteraIntersectingInvariantManifolds2012}.
@@ -38,7 +34,7 @@ Based on the definition of this term, it has important application value in cisl
 
 ## Related Concepts
 
-- [Differential Correction](/glossary/dynamics/numerical-methods/differential-correction/)
-- [Indirect Methods](/glossary/dynamics/optimal-control/indirect-methods/)
+- [Differential Correction](/en/glossary/dynamics/numerical-methods/differential-correction/)
+- [Indirect Methods](/en/glossary/dynamics/optimal-control/indirect-methods/)
 - Resonance Conditions
 - Low-Thrust Equilibrium Points

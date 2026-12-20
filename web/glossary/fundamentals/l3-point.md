@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/l3-point/
 
 # L3点（L3 Point）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 地月系统中与地球相反侧的平动点，位于月球轨道之外 \cite{haapalaTrajectorySelectionStrategy2013}。

@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/gravitational-asymmetry-at-libration-points/
 
 # 平动点引力不对称
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 地月三体系统中，平动点附近区域的引力场不具备对称性。这种不对称性使轨道具有唯一确定的尺寸、形状和绝对朝向，是LiAISON导航方法实现自主定轨的物理基础\cite{carpenterLibrationPointNavigation2004,LiShuangLinDROWeiXingBianDuiTongBoShuChaiFenXiangDuiDaoHang2023,thukralCisLunarSurveillance2025}。

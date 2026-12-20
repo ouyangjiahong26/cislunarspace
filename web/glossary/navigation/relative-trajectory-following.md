@@ -27,10 +27,6 @@ related:
 
 # 相对轨迹跟踪（Relative Trajectory Following）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种 DRO 编队轨道保持算法的思路：基于目标点法思想，在近月点处施加修正脉冲，利用状态转移矩阵预测下一目标点处的相对位置偏差，通过求解线性方程组计算速度增量，使副星在下一目标点处严格回归参考轨迹。该方法不依赖主星实时状态信息，使用方便，在参考轨迹跟踪精度方面略有优势\cite{AoHaiYueYuanJuChiNiXingGuiDaoDeJinJuChiBianDuiGuiDaoBaoChiCeLue2024}。

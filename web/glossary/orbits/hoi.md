@@ -27,10 +27,6 @@ related:
 
 # Halo轨道插入（Halo Orbit Insertion, HOI）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 航天器在Halo轨道附近执行最后一次机动、直接进入Halo轨道的入轨方式。在Genesis任务中，航天器沿转移轨道飞抵平动点区域后，通过一次速度增量脉冲与Halo轨道在预定位置和时刻匹配 \cite{serbanHaloOrbitMission2002}。与稳定流形插入相比，HOI的目标是轨道本身（一条曲线），参数空间较小，优化收敛性更好 \cite{serbanHaloOrbitMission2002}。

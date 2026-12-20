@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/jacobian-matrix/
 
 # 偏导数阵（Jacobian Matrix）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 设计目标对设计变量的偏导数矩阵，在微分改正法迭代中用于计算状态修正量。该矩阵的元素表示各设计目标对各设计变量的敏感度，是将非线性方程组线性化的核心工具。论文指出由于地月转移轨道中设计变量与目标之间没有显式函数关系，实际计算中采用单向有限差分近似公式数值求解各元素，有限差分步长取1%至2%的小偏差 \cite{LiuLeiDuoYueShuTiaoJianXiaDeDiYueZhuanYiGuiDaoSheJi2008}。

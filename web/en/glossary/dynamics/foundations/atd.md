@@ -24,9 +24,9 @@ The complex multibody dynamics of cislunar space are nonlinear, making it diffic
 
 ## Related Concepts
 
-- [Shooting Method](/glossary/navigation/differential-correction/)
-- [Orbit Continuation](/glossary/dynamics/numerical-methods/continuation/)
-- [Resonant Orbits](/glossary/orbits/resonant-orbit-family/)
+- [Shooting Method](/en/glossary/navigation/differential-correction/)
+- [Orbit Continuation](/en/glossary/dynamics/numerical-methods/continuation/)
+- [Resonant Orbits](/en/glossary/orbits/resonant-orbit-family/)
 
 ## References
 

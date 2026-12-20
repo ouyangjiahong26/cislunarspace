@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/x-z-plane-crossing-target/
 
 # x-z截面穿越目标（x-z Plane Crossing Target）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 最优延续策略中的核心约束形式。以轨道穿越x-z平面时的位置或速度分量（如x方向速度）作为目标值，引导航天器在后续1至2圈内回到期望轨道状态。约束容差通常为厘米每秒量级。该方法的优势在于无需参考轨迹，仅通过逐次穿越点的目标即可维持轨道\cite{foltaEarthMoonLibration2014}。

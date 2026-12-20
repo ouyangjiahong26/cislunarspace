@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/optimal-control/cmdp/
 
 # Constrained Markov Decision Process
 
-> Author: 天疆说
->
-> Article URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 A Markov decision process with constraints, transformed into an unconstrained MDP via Lagrangian relaxation for solution, used to optimize scheduling policies under energy constraints to minimize the average device AoI \cite{yuanAgeCislunarCommunication2024}.
@@ -38,7 +34,7 @@ This concept has application value in cislunar research and engineering practice
 
 ## Related Concepts
 
-- [Monte Carlo Trajectory Shooting (MCTS)](/glossary/dynamics/numerical-methods/mcts/)
+- [Monte Carlo Trajectory Shooting (MCTS)](/en/glossary/dynamics/numerical-methods/mcts/)
 - Powered Lunar Flyby (PLF)
-- [Planar Circular Restricted Three-Body Problem (PCRTBP)](/glossary/dynamics/libration-point-orbits/cr3bp/)
+- [Planar Circular Restricted Three-Body Problem (PCRTBP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 - Insertion Delta-V

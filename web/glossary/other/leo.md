@@ -31,10 +31,6 @@ related:
 
 # 低地球轨道（Low Earth Orbit, LEO）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 低地球轨道（Low Earth Orbit, LEO）是指轨道高度在地球表面以上 200 km 至 2000 km 之间的绕地球轨道。LEO 是人类航天活动中最常用的轨道类型，绝大多数载人航天器、对地观测卫星和空间站都运行在 LEO 上。

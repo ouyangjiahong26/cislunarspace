@@ -51,10 +51,6 @@ related:
 
 # Floquet 乘子（Floquet Multiplier）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Floquet 乘子（Floquet multiplier）是周期轨道线性稳定性分析的基本对象，指单值矩阵的特征值。设周期轨道 $\mathbf{x}^\ast(t)$ 的周期为 $T$，在其上线性化得到周期系数变分方程 $\dot{\boldsymbol\xi}=A(t)\boldsymbol\xi$，$A(t+T)=A(t)$。从 $t=0$ 积分一个周期得到单值矩阵 $M=\Phi(T,0)$，其中 $\Phi(t,0)$ 为变分方程的基本解矩阵。设 $M\mathbf{v}_i=\lambda_i\mathbf{v}_i$，则沿特征向量 $\mathbf{v}_i$ 方向的初始扰动经过一个周期后变为原来的 $\lambda_i$ 倍，乘子的模就是这个方向上一圈的放大或衰减倍数\cite{gomezDynamicsMissionDesign2001Vol1,meyerIntroductionHamiltonianDynamical2017}。

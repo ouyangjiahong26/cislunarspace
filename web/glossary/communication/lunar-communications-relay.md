@@ -27,10 +27,6 @@ related:
 
 # 月球通信中继（Lunar Communications Relay）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用平动点轨道卫星在月面设施与地球之间转发通信信号的架构。Farquhar在1967年首先提出此概念，用于解决月球背面无法直接与地球通信的问题。本文将此概念扩展到月球南极：两颗卫星之间也建立星间链路，当一颗卫星与月面站通视但被月球遮挡无法直连地球时，可通过另一颗卫星中继\cite{grebowMultibodyOrbitArchitectures2008}。

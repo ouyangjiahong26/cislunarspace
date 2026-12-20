@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/theorem-of-image-trajectories/
 
 # 图像轨迹定理（Theorem of Image Trajectories）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 若某轨迹是圆形限制性三体问题的可行轨迹，则通过时间反射和符号变换生成的三条轨迹（镜像轨迹）也是可行轨迹。该定理可用于已知一条周期轨迹时快速构造其他周期轨迹，以及从不稳定流形推导稳定流形。推论：若轨迹在x-z平面上有两点正交穿越（y=0且vx=0），则该轨迹关于x-z平面对称且周期\cite{pontaniPolyhedralRepresentationInvariant2016}。

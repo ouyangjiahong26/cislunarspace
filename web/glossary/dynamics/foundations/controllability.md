@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/controllability/
 
 # 可控性（Controllability）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 对任意两个给定状态，存在容许控制使系统从前一状态到达后一状态的性质。本文证明了三体问题在雅可比常数小于L1点对应值时在X_μ^1子流形上是可控的\cite{Caillau2012}。

@@ -27,10 +27,6 @@ related:
 
 # Lyapunov 轨道（Lyapunov Orbit）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Lyapunov 轨道是圆型限制性三体问题（CR3BP）中环绕共线平动点的平面周期轨道族，L1、L2、L3 各有一族 \cite{gomezDynamicsMissionDesign2001Vol1,parker2014low}。线性化下，共线点的中心子空间分解为两个简正振荡：面内（频率 ωp）与面外（频率 ωv），仅激发面内中心模的周期解即平面 Lyapunov 轨道 \cite{belloInvariantManifoldsLagrangian2010}。族的存在性由李雅普诺夫中心定理保证，族由此得名 \cite{alessiLeavingMoonMeans2009}，与Lyapunov 稳定性理论无关。

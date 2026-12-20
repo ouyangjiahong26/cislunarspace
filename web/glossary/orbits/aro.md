@@ -24,10 +24,6 @@ permalink: /glossary/orbits/aro/
 
 # 轴向共振轨道（Axial Resonant Orbit, ARO）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 三维共振轨道的一种，关于x轴对称，类似平动点轨道中的轴向轨道，通过分岔理论从平面共振轨道产生 \cite{vaqueroLeveragingResonantorbitManifolds2014}。

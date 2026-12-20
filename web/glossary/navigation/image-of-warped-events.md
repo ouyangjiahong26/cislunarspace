@@ -35,10 +35,6 @@ related:
 
 # 扭曲事件图像（Image of Warped Events, IWE）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 扭曲事件图像（Image of Warped Events, IWE）是[对比度最大化](/glossary/navigation/contrast-maximization/)（Contrast Maximization, CMax）框架的中间量：取一段事件集合，按候选运动参数 $\mathbf{v}$ 与已知扭曲模型 $\mathcal{W}_{\mathbf{v}}(\mathbf{e}_k,t_{\mathrm{ref}})$ 把每个事件映射到参考时刻 $t_{\mathrm{ref}}$，再聚合为一张图像\cite{fantiEventBasedLunar2026}。Gallego、Rebecq 与 Scaramuzza 提出的统一框架以该扭曲估计运动、深度与光流\cite{gallegoUnifyingContrast2018}。

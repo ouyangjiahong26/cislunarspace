@@ -7,10 +7,6 @@ keywords: 龙格-库塔法, Runge-Kutta, RK4, RK7/8, Runge-Kutta-Fehlberg, Dorma
 
 # 龙格-库塔法（Runge-Kutta Method）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Runge-Kutta 方法由 Carl Runge（1856–1927）于 1895 年提出，Wilhelm Kutta（1867–1944）于 1901 年完善，是一族求解常微分方程初值问题 $\dot{y} = f(t, y)$，$y(t_0) = y_0$ 的单步积分法。单步法的特征是：从 $y_n$ 推进到 $y_{n+1}$ 仅利用 $t_n$ 时刻的状态，绝不引用 $t_{n-1}, t_{n-2}, \dots$ 的历史值。这赋予 Runge-Kutta 法两个决定性优势：自起步（无需 boot-strap 启动）和天然支持变步长 \cite{valladoFundamentalsAstrodynamicsApplications2022}。

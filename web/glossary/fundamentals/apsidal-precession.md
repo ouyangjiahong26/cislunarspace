@@ -43,10 +43,6 @@ related:
 
 # 拱线进动（Precession of the Line of Apsides）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 拱线进动（apsidal precession，又称拱线旋转、近地点幅角进动）指轨道拱线在空间中缓慢转动的现象。拱线通过近拱点与远拱点，方向由近地点幅角 $\omega$ 给出，进动率即 $\dot\omega$。对倾角不为零的轨道，常用近地点经度 $\varpi=\omega+\Omega$ 的变率 $\dot\varpi$ 描述，它同时包含拱线在轨道面内的转动与交点退行，两者满足 $\dot\varpi=\dot\omega+\dot\Omega$。

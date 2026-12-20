@@ -14,10 +14,6 @@ wechatShare:
 
 # Symplectic Integrator
 
-> Author of this article: 天疆说
->
-> Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 A symplectic integrator (Symplectic Integrator) is a special class of numerical integration methods whose core property is preserving the geometric structure of the phase space of Hamiltonian systems, namely the symplectic form (Symplectic Form). For conservative systems in celestial mechanics (Hamiltonian systems), symplectic integrators can keep conserved quantities such as energy free of systematic drift over long-term integration.
@@ -79,7 +75,7 @@ Typical implementation: Spring integrator (physical interpretation of Störmer-V
 
 ## Related Concepts
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/glossary/dynamics/libration-point-orbits/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 - Ephemeris Model
 - [Shooting Method](/en/background/math/shooting-method/)
 

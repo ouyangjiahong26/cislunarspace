@@ -35,10 +35,6 @@ related:
 
 # 扩展卡尔曼滤波（Extended Kalman Filter）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将非线性系统的状态方程和量测方程在当前估计点处作一阶Taylor展开线性化，再套用标准卡尔曼滤波递推公式的估计算法。论文将EKF用于平动点轨道天文导航：状态方程为三体问题动力学方程，量测方程为星光角距与位置的非线性关系，一阶线性化的一步转移阵足以满足精度要求。仿真结果表明EKF在质心旋转系下可将定位误差收敛至约7.5 km（2颗导航恒星、10 s采样周期）\cite{ZhaoShuGeRiDiXiTongL2DianHaloGuiDaoZiZhuTianWenDaoHangJiJingDuFenXi2013}。

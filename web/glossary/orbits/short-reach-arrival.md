@@ -24,10 +24,6 @@ permalink: /glossary/orbits/short-reach-arrival/
 
 # 短程到达（Short-Reach Arrival）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 地月转移轨道飞行时间小于转移轨道地心轨道半个周期的到达方式，即到达月球时真近点角 f 小于等于 pi \cite{PengQiBoZaiRenDengYueDiYueZhuanYiGuiDaoFangAnZongShu2016}。短程到达在能量和时间上均优于长程到达，是载人登月霍曼转移的首选到达方式。

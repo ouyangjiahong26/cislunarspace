@@ -29,10 +29,6 @@ related:
 
 # 数值历表（Numerical Ephemeris）与完整历表模型
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 数值历表（numerical ephemeris）是把太阳系天体（日、月、行星）的运动方程作高精度数值积分、并拟合到观测数据后，得到的位置和速度数据表。事实标准由 NASA/JPL 的 DE 系列（Development Ephemeris）提供：现代任务用 DE430、DE440，老文献常见 DE405。与之相对的分析历表（analytical ephemeris）用轨道根数的三角级数或解析公式给出天体位置，计算快、不占存储，但精度有限。完整历表模型（full ephemeris model，又称高保真星历模型）则指把航天器运动方程与数值历表给出的真实天体位置联立积分所得到的力学模型，也就是 CR3BP 之外的 n 体工程化环境。

@@ -14,10 +14,6 @@ permalink: /glossary/orbits/az/
 
 # 面外振幅（Out-of-plane Amplitude, Az）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 面外振幅（Out-of-plane Amplitude, Az）指在旋转坐标系（如圆形限制性三体问题坐标系）中，三维空间周期轨道（如地月L1/L2 Halo轨道或Lissajous轨道）沿垂直于主天体公转平面方向（Z轴方向）的最大位移峰值 \cite{howellThreedimensionalPeriodicHalo1984}。

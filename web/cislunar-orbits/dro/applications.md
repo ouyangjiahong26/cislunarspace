@@ -12,12 +12,6 @@ lastUpdated: 2026-10-15
 permalink: /cislunar-orbits/dro/applications/
 ---
 
-> 本文作者：天疆说
->
-> 本文编辑来源：[CislunarSpace](https://cislunarspace.cn)
->
-> 来源：<https://cislunarspace.cn>
-
 # DRO 工程应用
 
 ## 应急返回轨道

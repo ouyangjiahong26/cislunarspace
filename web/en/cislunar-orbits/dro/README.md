@@ -57,4 +57,4 @@ Relying on its excellent dynamical properties, the DRO mainly serves the followi
 ## In-Depth Topics
 
 - Design parameters and orbit families: Read [DRO Design Parameters](/en/cislunar-orbits/dro/design-method/) to learn initial value selection and continuation procedures for planar periodic orbits.
-- Transfer and phasing control: Read [DRO Phasing via Lyapunov Orbit Transition](/glossary/dynamics/libration-point-orbits/dld/) to learn multi-spacecraft formation and low-cost phase reconfiguration methods.
+- Transfer and phasing control: Read [DRO Phasing via Lyapunov Orbit Transition](/en/glossary/dynamics/libration-point-orbits/dld/) to learn multi-spacecraft formation and low-cost phase reconfiguration methods.

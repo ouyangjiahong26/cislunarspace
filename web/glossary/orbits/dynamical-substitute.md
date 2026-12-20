@@ -37,10 +37,6 @@ related:
 
 # 动力学替代轨道（Dynamical Substitute）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 动力学替代轨道（dynamical substitute）是真实力模型或星历模型下取代平动点的拟周期轨道。在圆型限制性三体问题中，共线平动点是平衡点，探测器可以停留或绕其作周期运动。计入太阳引力与月球轨道偏心率等摄动后，共线平动点不再是平衡点，只保留几何意义。把月球运动按拟周期性处理后，几何点附近存在一族特殊的拟周期轨道，这族轨道起时变平衡点（time-varying equilibrium point）的作用，称为动力学替代轨道，简称动力学替代 \cite{houStationkeepingSmallAmplitude2011,houQuasiperiodicMotionsCollinear2011a}。

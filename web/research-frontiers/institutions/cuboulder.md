@@ -22,10 +22,6 @@ twitter:
   image: /logo.png
 ---
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 # University of Colorado Boulder
 
 University of Colorado Boulder 是美国航天动力学研究的传统强校，其 Colorado Center for Astrodynamics Research 长期深耕轨道力学与空间导航领域。在地月空间方向，学校围绕 Lagrange 点轨道自主导航、低能弹道月球转移与智能化轨迹设计，形成了从导航体制到轨迹设计方法的完整积累。

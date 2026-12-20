@@ -24,10 +24,6 @@ permalink: /glossary/orbits/p2ho2/
 
 # P2HO2 轨道（P2HO2 Orbit）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种周期轨道家族，用于作为服务 hub，具体特性与蝴蝶轨道族相关 \cite{waldeckerOnorbitServicingNetworks2025}。

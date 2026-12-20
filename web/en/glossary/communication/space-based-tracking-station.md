@@ -22,7 +22,6 @@ twitter:
 permalink: /en/glossary/communication/space-based-tracking-station/
 aliases:
   - Space-based Tracking Station
-  - Space-based Tracking Station
 related:
   - ref: communication/relay-communication
     relation: related
@@ -38,13 +37,9 @@ related:
 
 # Space-based Tracking Station
 
-> Author of this article: 天疆说
->
-> Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
-A tracking, telemetry, and command (TT&C) node deployed in orbit that provides tracking and orbit measurement, telemetry, and command transmission for other spacecraft, usually consisting of one satellite or a group of satellites. It moves TT&C equipment from the ground to a space platform, so that the TT&C link is no longer limited by Earth's curvature, atmospheric attenuation, or ground-station placement. The English name Space-based Tracking Station emphasizes the tracking and measurement function, while the Chinese term 测控 (tracking, telemetry, and command) covers both telemetry and command transmission\cite{LiYanHuaTianJiCeKongXiTongYingYongFaZhanQuShiTanTao2012}.
+A tracking, telemetry, and command (TT&C) node deployed in orbit that provides tracking and orbit measurement, telemetry, and command transmission for other spacecraft, usually consisting of one satellite or a group of satellites. It moves TT&C equipment from the ground to a space platform, so that the TT&C link is no longer limited by Earth's curvature, atmospheric attenuation, or ground-station placement. The English name Space-based Tracking Station emphasizes the tracking and measurement function, while the corresponding Chinese term covers both telemetry and command transmission\cite{LiYanHuaTianJiCeKongXiTongYingYongFaZhanQuShiTanTao2012}.
 
 ## Physical Mechanism and Engineering Value
 
@@ -62,6 +57,6 @@ Low-Earth-orbit space-based tracking stations can provide rapid orbit determinat
 
 - [Relay Communication](/en/glossary/communication/relay-communication/)
 - [L2 Point Relay Communication](/en/glossary/communication/l2-point-relay-communication/)
-- [Autonomous Orbit Determination](/glossary/navigation/aod/)
-- [Dynamics-Based Statistical Orbit Determination](/glossary/observation/dynamics-based-statistical-orbit-determination/)
+- [Autonomous Orbit Determination](/en/glossary/navigation/aod/)
+- [Dynamics-Based Statistical Orbit Determination](/en/glossary/observation/dynamics-based-statistical-orbit-determination/)
 - [Deep Space Network](/en/glossary/communication/deep-space-network/)

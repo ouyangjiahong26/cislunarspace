@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/lunar-proximity/
 
 # 月球临近（Lunar Proximity）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 航天器在接近月球的位置执行流形插入机动，此时插入代价最低，是低能量转移的关键因素\cite{gordon2008transfers}。

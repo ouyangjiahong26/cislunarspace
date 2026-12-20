@@ -27,10 +27,6 @@ related:
 
 # 大气阻力摄动（Atmospheric Drag Perturbation）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 大气阻力摄动（atmospheric drag perturbation，简称大气阻力）是航天器与稀薄大气之间动量交换引起的非保守摄动力，方向与航天器相对于大气的速度方向相反。它是典型的非保守摄动（系统能量不守恒），直接用摄动力形式建模，写出摄动加速度如下，形式见 8.6.2 节\cite{valladoFundamentalsAstrodynamicsApplications2022}：

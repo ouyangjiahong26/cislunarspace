@@ -46,10 +46,6 @@ related:
 
 # 配点法（Collocation）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 配点法（collocation method）是一类数值离散方法，共同原则是把连续微分方程化为代数方程。在时间区间内选取若干配点，用插值多项式逼近解，要求插值多项式的导数在配点上等于右端函数在该点的值。对初值问题 $\dot{\mathbf{x}}=\mathbf{f}(\mathbf{x},t)$，配点条件为

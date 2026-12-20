@@ -34,10 +34,6 @@ related:
 
 # 对比度最大化（Contrast Maximization, CMax）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 对比度最大化（Contrast Maximization, CMax）是事件相机的运动估计框架：把事件流按候选运动参数经扭曲模型映射到参考时刻并聚合成[扭曲事件图像（IWE）](/glossary/navigation/image-of-warped-events/)，运动参数正确时同一点的事件对齐，图像最锐化，因此速度估计等价于最大化扭曲图像的锐度。Gallego、Rebecq 与 Scaramuzza 提出的统一框架把它应用于运动、深度与光流估计\cite{gallegoUnifyingContrast2018,fantiEventBasedLunar2026}。

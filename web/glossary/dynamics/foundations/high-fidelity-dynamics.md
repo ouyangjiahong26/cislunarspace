@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/high-fidelity-dynamics/
 
 # 高保真动力学（High-Fidelity Dynamics）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 包含地球和月球非球形引力、日月及大行星第三体引力、太阳辐射压、月球固体潮等摄动因素的高精度轨道动力学模型，用于蒙特卡洛仿真验证导航性能。

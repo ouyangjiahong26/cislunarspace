@@ -24,11 +24,7 @@ permalink: /en/glossary/dynamics/foundations/characteristic-curve/
 
 # Characteristic Curve
 
-> Author: 天疆说
->
 > Term source: Du et al., 2023, Two trajectory configurations for the low-thrust transfer between northern and southern halo orbits
->
-> Article URL: [https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## Definition
 
@@ -41,6 +37,6 @@ Characteristic curves have application value in cislunar dynamics analysis and m
 ## Related Concepts
 
 - Multiple Segment Trajectory Design
-- [Zero-Velocity Surface](/glossary/dynamics/libration-point-orbits/zero-velocity-surface/)
-- [Null Vector](/glossary/dynamics/foundations/null-vector/)
-- [Circular Restricted Three-Body Problem](/glossary/dynamics/libration-point-orbits/cr3bp/)
+- [Zero-Velocity Surface](/en/glossary/dynamics/libration-point-orbits/zero-velocity-surface/)
+- [Null Vector](/en/glossary/dynamics/foundations/null-vector/)
+- [Circular Restricted Three-Body Problem](/en/glossary/dynamics/libration-point-orbits/cr3bp/)

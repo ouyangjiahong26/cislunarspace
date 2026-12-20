@@ -27,10 +27,6 @@ related:
 
 # 庞加莱映射（Poincaré Map / Poincaré Return Map）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 庞加莱映射（Poincaré map，又称首次回归映射 first return map）是由 [庞加莱截面](/glossary/dynamics/libration-point-orbits/poincare-section/) $\Sigma$ 上的首次回归导出的离散映射 $P:\Sigma\to\Sigma$：从 $\mathbf{x}_k\in\Sigma$ 出发，沿相流积分至下一次按规定方向穿越 $\Sigma$ 的状态 $\mathbf{x}_{k+1}$，即 $P(\mathbf{x}_k)=\mathbf{x}_{k+1}$。反复迭代 $P$ 把连续流的周期/准周期/混沌分析转化为离散动力学问题\cite{henripoincareMethodesNouvellesMecanique1892}，见 Parker 和 Chua 1989\cite{parkerPracticalNumericalAlgorithms1989}。

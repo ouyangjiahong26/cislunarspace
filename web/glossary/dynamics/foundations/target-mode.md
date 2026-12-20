@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/target-mode/
 
 # 目标模式（Target Mode）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Halo轨道维持的两种基本策略之一，由Farquhar和Breakwell提出。以跟踪标称轨道为控制目标，将探测器导引到期望位置。该方法具有一般反馈控制系统结构，设计思路简单，工程实现性好。与Floquet模式相对应，后者利用不变流形结构抑制不稳定分量\cite{farquharFiftyYearsSpace2011}。

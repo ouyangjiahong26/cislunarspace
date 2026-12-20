@@ -14,10 +14,6 @@ wechatShare:
 
 # Shooting Method
 
-> Author of this article: 天疆说
->
-> Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 The shooting method (Shooting Method) is a numerical method that transforms a two-point boundary value problem (Two-Point Boundary Value Problem, TPBVP) into an initial value problem solved iteratively. Its core idea is: guess an initial state, integrate to the terminal constraint conditions, compute the deviation, then correct the initial guess, repeating until convergence.
@@ -50,9 +46,9 @@ The shooting method usually needs to be combined with arc-length continuation (A
 
 - [Arc-length Continuation](/en/background/math/continuation/)
 - [Symplectic Integrator](/en/background/math/symplectic-integrator/)
-- [Distant Retrograde Orbit (DRO)](/glossary/orbits/distant-retrograde-orbit-dro/)
-- [Near-Rectilinear Halo Orbit (NRHO)](/glossary/orbits/nrho/)
-- [Circular Restricted Three-Body Problem (CR3BP)](/glossary/dynamics/libration-point-orbits/cr3bp/)
+- [Distant Retrograde Orbit (DRO)](/en/glossary/orbits/distant-retrograde-orbit-dro/)
+- [Near-Rectilinear Halo Orbit (NRHO)](/en/glossary/orbits/nrho/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 ## References
 

@@ -24,10 +24,6 @@ permalink: /glossary/orbits/ipo/
 
 # 初始周期轨道（Initial Periodic Orbit）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 低推力转移设计中，航天器出发时所在的近地周期轨道。本文中 IPO 是 PCR3BP 中一条周期约一天、半径接近地球同步轨道的近圆轨道，由无量纲时间参数 τ 唯一确定航天器在轨道上的点火位置 \cite{oshimaGlobalSearchLowthrust2017}。

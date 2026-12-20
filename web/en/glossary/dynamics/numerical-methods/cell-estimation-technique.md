@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/numerical-methods/cell-estimation-technique/
 
 # Cell Estimation Technique
 
-> Author of this article: 天疆说
->
->Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 An efficient search method that avoids numerical integration of manifolds trajectory by trajectory\cite{howellRepresentationsInvariantManifolds2005}. It pre-discretizes the manifold tubes of a family of Halo orbits and stores position and velocity information in phase-space cells using analytical approximate relations. When searching for transfer orbits, one only needs to determine which cell is entered to quickly estimate the required maneuver magnitude, reducing computation from trajectory-by-trajectory integration to table lookup.

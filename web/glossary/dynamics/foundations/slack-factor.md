@@ -24,11 +24,7 @@ permalink: /glossary/dynamics/foundations/slack-factor/
 
 # 松弛因子（Slack Factor）
 
-> 本文作者：天疆说
->
 > 术语来源：Wang 等 - 2025 - Mechanism analysis of the DRO low-energy transfer problem An energy perspective
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

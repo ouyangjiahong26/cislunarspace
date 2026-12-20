@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/nondimensionalization/
 
 # 无量纲化与归一化单位（Nondimensionalization / Normalized Units）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 无量纲化（nondimensionalization）是用同量纲的特征量把运动方程的物理变量加以缩放，使新变量不含单位。在限制性三体问题中，无量纲化把所有量纲常数吸收掉，方程最终只保留一个无量纲参数：质量比 $\mu = m_2/(m_1 + m_2)$。缩放后的一套变量称为归一化单位（normalized/canonical/dimensionless units）。

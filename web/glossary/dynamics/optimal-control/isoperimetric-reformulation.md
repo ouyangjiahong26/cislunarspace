@@ -38,11 +38,7 @@ related:
 
 # 等周重构（Isoperimetric Reformulation）
 
-> 本文作者：天疆说
->
 > 术语来源：Multi-Vehicle Guidance for Formation Flight on Libration Point Orbits (Shimane、Elango 和 Weiss, 2025)，Continuous-time successive convexification for constrained trajectory optimization (Elango、Luo、Kamath、Uzun、Kim 和 Açıkmeşe, 2025)
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

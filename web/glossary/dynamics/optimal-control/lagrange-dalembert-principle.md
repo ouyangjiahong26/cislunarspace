@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/optimal-control/lagrange-dalembert-principle/
 
 # 拉格朗日-达朗贝尔原理（Lagrange-d'Alembert Principle）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 描述受控机械系统变分结构的原理，是DMOC方法的理论基础\cite{ober-blobaumDiscreteMechanicsOptimal2011}。

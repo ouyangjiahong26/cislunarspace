@@ -27,10 +27,6 @@ related:
 
 # 高精度地月时空基准
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 为地月空间高精度导航定位提供统一时间和空间参考的基础框架。论文指出，构建和维持这一基准需要采用BCRS参考系，基于地月平动点的天基时空基准构建、溯源及传递是其实现路径\cite{CaoJianFengShiKongCanKaoXiDuiDiYueGuanCeJianMoYuYingYongDeYingXiang2025a}。

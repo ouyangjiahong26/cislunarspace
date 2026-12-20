@@ -24,10 +24,6 @@ permalink: /glossary/orbits/operational-orbit-library/
 
 # 运行轨道库（Operational Orbit Library）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在圆型限制性三体问题框架下系统生成并分类存储的周期轨道数据库，涵盖 DRO、Lyapunov 轨道、Halo 轨道、垂直轨道、L4/L5 平面和垂直轨道共 17 个轨道族，为星座设计提供候选轨道池 \cite{heDesignCislunarNavigation2025}。

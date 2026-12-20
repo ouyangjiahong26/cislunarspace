@@ -14,10 +14,6 @@ permalink: /glossary/orbits/perigee-geocentric-distance/
 
 # 近地点地心距（Perigee Geocentric Distance）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 近地点地心距（Perigee Geocentric Distance，记作 $r_p$）是指航天器沿地心开普勒椭圆、双曲线或地月多体转移轨道运行时，轨道上距地球质心最近点（近地点）的径向矢量模长，等于地球平均物理半径与近地点轨道高度之和 \cite{curtisOrbitalMechanicsEngineering2008}。

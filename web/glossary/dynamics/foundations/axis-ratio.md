@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/axis-ratio/
 
 # 椭圆轴比（Axis Ratio）
 
-> 本文作者：天疆说
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 平动点附近椭圆轨道的半长轴与半短轴之比。在三角平动点附近，长周期运动的轴比约为16/3，短周期运动约为2\cite{catlinEarthmoonTriangularLibration2007}。该比值决定了编队可行性和面内运动的拉伸程度。

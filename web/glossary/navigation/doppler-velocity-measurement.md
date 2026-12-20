@@ -43,10 +43,6 @@ related:
 
 # 多普勒测速（Doppler Velocity Measurement）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 多普勒测速（Doppler Velocity Measurement）是利用无线电载波在测站与航天器之间传播时产生的多普勒频移，测定两者视线方向相对速度的测量方式。测得的量是距离率，即斜距对时间的导数，不是航天器的三维速度。地面测控把测距与多普勒测速联合处理，才能同时约束视线方向的位置与速度\cite{HuangYongDiYueKongJianTanCeQiXingJianCeJuZiZhuDingGui2023a,qinOrbitTrackingData2019}。

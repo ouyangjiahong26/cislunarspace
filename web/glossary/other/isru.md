@@ -37,10 +37,6 @@ related:
 
 # 原位资源利用（In-Situ Resource Utilization, ISRU）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 原位资源利用（In-Situ Resource Utilization, ISRU）指在探测目标天体就地开采、处理、储存并使用当地物质，把原本需要从地球发射运送的推进剂、生命保障物资、结构材料改为当地生产\cite{carrioConceptLunarElectromagnetic2025}。在地月空间语境下，开采对象是月球表面的水冰、月壤、月岩，从中提取氧与金属，产物用于推进剂补加、生命保障、辐射屏蔽、设施建造。它与地球补给的区别不只是运输质量，供应链的驱动方式也从发射窗口改为当地的生产节奏。

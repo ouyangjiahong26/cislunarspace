@@ -37,10 +37,6 @@ related:
 
 # 隐式仿真轨迹优化软件（Optimal Trajectories by Implicit Simulation, OTIS）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 隐式仿真轨迹优化软件（Optimal Trajectories by Implicit Simulation, OTIS）是波音公司开发的通用轨迹优化程序。它把多阶段最优控制问题转录为非线性规划：状态与控制在各阶段网格点上的取值是决策变量，区间内用三次 Hermite 多项式插值状态，中点状态由端点状态与端点导数构造，配点处的缺陷约束使离散轨迹满足动力学方程，路径约束与性能指标在网格点上计算。转录得到的非线性规划由 NPSOL 求解\cite{vlasesOptimalTrajectoriesImplicit1990}。

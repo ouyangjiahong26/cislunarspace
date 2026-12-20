@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/divergent-solution/
 
 # 发散解（Divergent Solution）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Floquet理论中对应单位特征值广义特征向量的解。副星相对于主星沿切向持续单向漂移，径向振幅越来越大。在动力学上对应DRO附近的另一条不同周期的平面DRO，因周期不匹配导致长期漂移。

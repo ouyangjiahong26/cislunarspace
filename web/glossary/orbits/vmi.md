@@ -24,10 +24,6 @@ permalink: /glossary/orbits/vmi/
 
 # 流形插入（Manifold Insertion）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 直接晕轨道转移中的第二次脉冲机动，在流形段上某点执行切向脉冲，使航天器进入流形段并沿稳定流形渐近飞向目标晕轨道 \cite{parkerDirectLunarHalo2008,gordon2008transfers}。该机动量级通常为500-1000米/秒。

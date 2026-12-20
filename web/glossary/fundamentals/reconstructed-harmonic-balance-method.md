@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/reconstructed-harmonic-balance-method/
 
 # 重构谐波平衡法（Reconstructed Harmonic Balance Method）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种求解非线性动力系统周期轨道的数值方法，通过谐波展开和重构技术获得高精度周期解，能够生成比传统微分修正法更丰富的DRO轨道族 \cite{zhouDesignCircumlunarGlobal2024}。

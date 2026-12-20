@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/foundations/allowable-control-set/
 
 # Allowable Control Set
 
-> Author of this article: 天疆说
->
->Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 In multi-stage optimal control problems, the finite set of all feasible control decisions that satisfy the constraints of each stage. An allowable control set is constructed in advance for each stage, and then global optimization methods such as dynamic programming are used to select the optimal combination from it. The size of the set is determined by the required solution accuracy; higher accuracy requires a larger set and greater computational cost\cite{ZhaoHongQianJiYuDongTaiGuiHuaDeYueMianDingDianZhaoLuKuaiSuZhiDaoFangFa2021}.
@@ -39,4 +35,4 @@ In orbit design, analysis, and control, dynamical models are needed to predict s
 ## Related Concepts
 
 - Cluster Aggregation
-- [Pseudospectral Method](/glossary/dynamics/optimal-control/pseudospectral-method/)
+- [Pseudospectral Method](/en/glossary/dynamics/optimal-control/pseudospectral-method/)

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/collision-belt/
 
 # 碰撞带（Collision Belt）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 相空间中与月球碰撞的初始条件集合，按Jacobi常数和位置坐标分布。

@@ -24,11 +24,7 @@ permalink: /glossary/orbits/periodic-orbit-family/
 
 # 周期轨道族（Periodic Orbit Family）
 
-> 本文作者：天疆说
->
 > 术语来源：Gao 等 - 2023 - Low-thrust station-keeping control for lunar near rectilinear halo orbits
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

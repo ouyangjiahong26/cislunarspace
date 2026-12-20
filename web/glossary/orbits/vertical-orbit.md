@@ -27,10 +27,6 @@ related:
 
 # 垂直轨道（Vertical Orbit）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 垂直轨道是共线平动点附近以面外（z 方向）振荡为主的周期轨道族。线性化下，共线点的中心子空间分解为面内（ωp）、面外（ωv）两个简正振荡，仅激发面外中心模的周期解即垂直轨道（Belló 2010）\cite{belloInvariantManifoldsLagrangian2010}。文献中又称垂直 Lyapunov 轨道（vertical Lyapunov orbits），它与平面 Lyapunov 族同由李雅普诺夫中心定理保证存在，两族是同级兄弟族（Parker & Anderson 2014、Alessi 2009）\cite{parker2014low,alessiLeavingMoonMeans2009}。

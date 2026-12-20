@@ -27,10 +27,6 @@ related:
 
 # 转移族曲线（Family Curve of Transfers）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 伪弧长延拓得到的完整转移解族，描述转移轨道随能量（雅克比常数）变化的整体特征，呈现局部最小值、局部最大值和拐点 \cite{capdevilaTransferNetworkLinking2018}。

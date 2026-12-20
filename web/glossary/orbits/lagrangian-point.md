@@ -24,10 +24,6 @@ permalink: /glossary/orbits/lagrangian-point/
 
 # 平动点（Libration Point / Lagrangian Point）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 限制性三体问题中有五个平衡点：第三体（质量可忽略）在其上与两天体保持相对固定位置。三个共线平动点 L1、L2、L3 位于两天体连线上，归于 Euler。两个三角平动点 L4、L5 位于以两天体连线为底边的等边三角形顶点，归于 Lagrange \cite{meyerIntroductionHamiltonianDynamical2017,murraySolarSystemDynamics1999}。libration point是力学界称谓，工程文献常称Lagrangian point。

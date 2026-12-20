@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/control-parametrization/
 
 # 控制参数化与节流因子
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 控制参数化（control parametrization）是把无限维的连续推力控制 $\boldsymbol{u}(t)$ 表达为有限个参数的方法。设 $\boldsymbol{u}(t) = \sum_{i} c_i\,\phi_i(t)$，其中 $\{\phi_i\}$ 是选定的基函数族、$\{c_i\}$ 是待优化系数，最优控制问题就被转化为关于 $\{c_i\}$ 的非线性规划（NLP）。常用基函数族包括多项式、Fourier 级数、B 样条\cite{deboorPracticalGuideSplines1978}。节流因子/油门函数 是低推力发动机特有的标量/函数形式参数化，描述推力幅值随时间的变化\cite{colagrossiGuidanceNavigationControl2021}。

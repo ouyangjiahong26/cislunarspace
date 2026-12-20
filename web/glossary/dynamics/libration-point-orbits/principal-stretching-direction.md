@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/principal-stretching-direct
 
 # 主拉伸方向（principal stretching direction）
 
-> 本文作者：天疆说
->
-> 本文来源：[地月空间入门指南](https://cislunarspace.cn)
-
 ## 定义
 
 对 Cauchy-Green 张量作特征值分解，最大奇异值对应的特征向量即主拉伸方向。沿该方向施加脉冲，对末状态的改变最显著，可用于替代不稳定流形来设计地月低能转移轨迹\cite{PengLeiJiYuSanTiWenTiDeDiYueKongJianZhongZhuanZhanGuiDaoSheJi2024}。

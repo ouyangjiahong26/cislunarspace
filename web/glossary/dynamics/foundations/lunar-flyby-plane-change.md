@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/lunar-flyby-plane-change/
 
 # 月球飞越辅助轨道面变换（Lunar-Flyby-Assisted Plane Change）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 月球飞越辅助轨道面变换是这样一种转移策略：让近距月球飞越建立的面外速度分量起到一次独立面外变轨的作用，从而省掉专门的面外脉冲。航天器从面内的地月转移轨道出发，在飞越中（通常配合动力近月点 PLF）让月球引力把 $\vec v_\infty$ 转出一个 $z$ 方向分量，飞越后轨道面已经落到目标轨道面上，于是可以用一次单脉冲转入三维 halo 轨道的稳定流形，或在飞向 DRO 的过程中把倾角拉到所需值。

@@ -14,10 +14,6 @@ permalink: /glossary/navigation/earth-moon-barycenter-rotating-frame/
 
 # 地月质心旋转坐标系（Earth-Moon Barycenter Rotating Frame）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 地月质心旋转坐标系（Earth-Moon Barycenter Rotating Frame，亦称地月会合坐标系 Synodic Frame）是指以地球与月球两主天体的系统质心（Barycenter）为坐标原点，随着地月质心连线公转同步旋转的非惯性随动参考坐标系。其基本定义为：$X$ 轴由地球质心指向月球质心。$Z$ 轴平行于地月相对轨道角动量矢量方向。$Y$ 轴位于地月公转轨道平面内且与 $X$ 轴和 $Z$ 轴构成右手直角笛卡尔坐标系\cite{szebehelyTheoryOrbitRestricted1967}。

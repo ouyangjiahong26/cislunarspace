@@ -29,10 +29,6 @@ related:
 
 # Ballistic Capture
 
-> Author of this article: 天疆说
->
-> Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 Ballistic capture refers to the mechanism by which a spacecraft, without applying an active deceleration impulse and relying solely on the natural dynamics of the multi-body gravitational environment, is captured into the gravitationally bound region of a target body (the Moon in the context of this article)\cite{belbrunoSunperturbedEarthtomoonTransfers1993,parker2014low,belbrunoCaptureDynamicsChaotic2004}. Within the classical two-body orbit transfer framework, changing from a hyperbolic orbit to an elliptic orbit requires applying a braking impulse (lunar capture requires a $\Delta v$ of the order of 0.6--0.8 km/s). Ballistic capture instead exploits solar gravitational perturbations or the natural structure of invariant manifolds, allowing the spacecraft to enter the vicinity of the target body without consuming additional propellant.
@@ -121,27 +117,27 @@ In the numerical construction of ballistic capture, applying a small perturbatio
 
 ## Related Concepts
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/glossary/dynamics/libration-point-orbits/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [Invariant Manifold](/glossary/dynamics/libration-point-orbits/invariant-manifold/)
+- [Invariant Manifold](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 
-- [Weak Stability Boundary (WSB)](/glossary/dynamics/libration-point-orbits/wsb/)
+- [Weak Stability Boundary (WSB)](/en/glossary/dynamics/libration-point-orbits/wsb/)
 
-- [Zero-Velocity Surface](/glossary/dynamics/libration-point-orbits/zero-velocity-surface/)
+- [Zero-Velocity Surface](/en/glossary/dynamics/libration-point-orbits/zero-velocity-surface/)
 
-- [Jacobi Integral](/glossary/dynamics/libration-point-orbits/jacobi-integral/)
+- [Jacobi Integral](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 
-- [Homoclinic Connection](/glossary/dynamics/libration-point-orbits/heteroclinic-orbit-transfer/)
+- [Homoclinic Connection](/en/glossary/dynamics/libration-point-orbits/heteroclinic-orbit-transfer/)
 
-- [Poincaré Section](/glossary/dynamics/libration-point-orbits/poincare-section/)
+- [Poincaré Section](/en/glossary/dynamics/libration-point-orbits/poincare-section/)
 
-- [Libration Point](/glossary/fundamentals/libration-point/)
+- [Libration Point](/en/glossary/fundamentals/libration-point/)
 
-- [Synodic Frame](/glossary/fundamentals/synodic-frame/)
+- [Synodic Frame](/en/glossary/fundamentals/synodic-frame/)
 
-- [Halo Orbit](/glossary/orbits/halo-orbit/)
+- [Halo Orbit](/en/glossary/orbits/halo-orbit/)
 
-- [Weak Capture](/glossary/dynamics/foundations/weak-capture/)
+- [Weak Capture](/en/glossary/dynamics/foundations/weak-capture/)
 
 - [Ballistic Escape](/en/glossary/dynamics/foundations/ballistic-escape/)
 

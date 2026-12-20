@@ -42,10 +42,6 @@ related:
 
 # 轨道保持（Stationkeeping）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨道保持指为抵偿导航误差、机动执行误差与环境摄动的影响，使航天器长期驻留在标称轨道附近而周期性施加小速度增量修正的控制过程，也常称位置保持或轨道维持。地月平动点附近的周期轨道大多线性不稳定，误差沿不稳定方向指数放大，发散时间尺度短，必须定期维持，机动位置与操作窗口因此受到约束 \cite{foltaEarthMoonLibration2014}。晕轨道这类周期轨道的维持可借助线性周期控制理论设计策略，把时变动力学转化为便于综合的形式 \cite{XuMingHaloGuiDaoWeiChiDeXianXingZhouQiKongZhiCeLue2008}。

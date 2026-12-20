@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/numerical-methods/rht/
 
 # 滚动时域靶向法（Receding Horizon Targeting）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在星历模型中构造长周期标称轨道的数值方法\cite{PerformanceAnalysisImpulsive2022}。将长时间积分分解为若干短时间段，在每个时间段内进行靶向修正，逐段推进以维持轨道精度。适合处理如 NRHO 这类需要数年时长标称轨道、但直接差分修正难以收敛的情况\cite{williams2017targeting}。代价是各段之间存在微小速度不连续（每圈约 1 毫米/秒量级）。

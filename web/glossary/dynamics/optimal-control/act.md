@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/optimal-control/act/
 
 # 伴随控制变换（Adjoint Control Transformation, ACT）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将敏感情形变量映射为物理可实现参数的变换方法，用于降低间接法求解两点边值问题的初值猜测难度\cite{ozimekLowthrustTransfersEarthmoon2010}。

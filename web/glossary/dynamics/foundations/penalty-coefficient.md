@@ -29,10 +29,6 @@ related:
 
 # 罚系数（Penalty Coefficient）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 最优控制性能指标中平衡碰撞概率项和燃料消耗项的权重因子。系数越大，安全性优先级越高，需要更多燃料来降低碰撞概率。系数越小，优先节省燃料\cite{tuOptimalControlLowthrust2025}。

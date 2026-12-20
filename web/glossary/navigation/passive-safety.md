@@ -51,10 +51,6 @@ related:
 
 # 被动安全（Passive Safety）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 被动安全（Passive Safety）是交会轨迹的一种开环安全性质：航天器在任一计划机动执行后，即使后续机动因故障未能执行，其自由漂移轨迹在给定安全时间窗内也不进入目标周围的禁止集\cite{nakamuraRendezvousTrajectoryDesign2023,elangoSuccessiveConvexificationPassivelysafe2025}。判断对象是失去轨控后的自然运动，不依赖故障后的闭环控制或地面指令，因此满足该性质的轨迹也称为被动安全轨迹。

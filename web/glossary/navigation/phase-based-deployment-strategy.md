@@ -24,11 +24,7 @@ permalink: /glossary/navigation/phase-based-deployment-strategy/
 
 # 三阶段部署策略（Phase-Based Deployment Strategy）
 
-> 本文作者：天疆说
->
 > 术语来源：Xu et al., 2026, Tsinghua University Press
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

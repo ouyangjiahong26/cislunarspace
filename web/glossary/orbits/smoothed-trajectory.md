@@ -24,10 +24,6 @@ permalink: /glossary/orbits/smoothed-trajectory/
 
 # 平滑轨迹（Smoothed Trajectory）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在星历模型中，通过多段打靶法对圆型限制性三体问题中求得的最优轨迹进行修正后得到的满足高精度动力学的连续轨道 \cite{yukikayamaLowthrustTrajectoryDesign2022}。

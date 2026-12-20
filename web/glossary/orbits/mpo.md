@@ -24,10 +24,6 @@ permalink: /glossary/orbits/mpo/
 
 # 最小停泊轨道（Minimum Parking Orbit, MPO）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 L₁点Lyapunov轨道稳定流形所能到达的最大近地点半径对应的圆轨道，半径约0.20（无量纲单位，约8万千米）。它是低能量地月转移的地球段起点，稳定流形与该轨道的相交情况决定了最低飞行时间 \cite{liangClassificationCislunarTrajectories2016}。

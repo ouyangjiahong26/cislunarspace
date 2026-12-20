@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/conley-mcgehee-tube/
 
 # Conley-McGehee管（Conley-McGehee Tube）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 限制性三体问题中，Lyapunov轨道稳定流形和不稳定流形在构型空间中扩展形成的二维管状结构。Conley和McGehee证明该管作为转移轨道与非转移轨道的分界面，管内聚集所有穿行转移轨道。是分析平动点附近转移条件的重要工具\cite{liangClassificationCislunarTrajectories2016}。

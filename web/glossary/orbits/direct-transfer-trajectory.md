@@ -24,10 +24,6 @@ permalink: /glossary/orbits/direct-transfer-trajectory/
 
 # 直连转移轨迹（Direct Transfer Trajectory）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 航天器从近直线Halo轨道直接转移至低月轨道的飞行路径。转移过程需两次脉冲机动：第一次在NRHO出发点施加，使航天器脱离NRHO进入转移轨道。第二次在转移轨道的近月点施加，使航天器被月球捕获进入LLO。与多段式转移不同，直连转移轨迹只有一个转移弧段，飞行时间短，适合载人月球探测任务 \cite{luDesignAnalysisDirect2021}。

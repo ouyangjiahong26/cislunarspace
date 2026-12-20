@@ -28,10 +28,6 @@ permalink: /glossary/dynamics/libration-point-orbits/lsr/
 
 # 月球会合共振（Lunar Synodic Resonance, LSR）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 月球会合共振（Lunar Synodic Resonance, LSR）指航天器轨道周期 $T_{\text{orb}}$ 与月球会合周期 $T_{\text{syn}}$（约 29.5 天，即太阳-地球-月球几何配置重复一次的时间）满足简单整数比的共振状态：

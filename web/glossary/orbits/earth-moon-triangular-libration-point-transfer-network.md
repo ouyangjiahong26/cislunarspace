@@ -24,10 +24,6 @@ permalink: /glossary/orbits/earth-moon-triangular-libration-point-transfer-netwo
 
 # 地月三角平动点转移网络
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 以月球为中枢，连接地球、近地轨道与三角平动点（L4/L5）区域的转移轨道网络 \cite{capdevilaTransferNetworkLinking2018}。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/cross-product-control/
 
 # 叉积控制（Cross-product Control）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 令应增速度矢量与自身导数共线，利用叉积信号作为自动驾驶仪速率信号的制导控制技术，在Q系统中用于使应增速度趋近于零\cite{battinIntroductionMathematicsMethods1999}。

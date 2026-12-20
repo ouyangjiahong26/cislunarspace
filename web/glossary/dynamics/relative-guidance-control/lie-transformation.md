@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/relative-guidance-control/lie-transformation/
 
 # 李变换（Lie Transformation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 哈密顿系统中的正则变换方法，通过构造生成函数 G 将原哈密顿函数化为更简单的形式\cite{gomezDynamicsMissionDesign2001f}。论文用该方法将双曲方向与中心方向解耦\cite{qiaoOrbitalParameterCharacterization2025}。

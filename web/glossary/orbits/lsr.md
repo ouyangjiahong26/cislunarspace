@@ -14,10 +14,6 @@ permalink: /glossary/orbits/lsr/
 
 # 月球同步共振（Lunar Synodic Resonance, LSR）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 月球同步共振（Lunar Synodic Resonance, LSR）指航天器围绕地月共线拉格朗日点（L1/L2）运行的周期轨道（如近直线晕轨道NRHO）的轨道周期，与地月关于太阳的会合周期（地月朔望月，约29.53天）呈有理数比例 $p:q$（$p$ 个轨道周期等于 $q$ 个朔望月）的动力学共振状态。

@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/precomputed-variational-data/
 
 # 预计算变分数据（Precomputed Variational Data）
 
-> 本文作者：天疆说
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 围绕参考轨道预先积分变分方程并存储状态转移矩阵和张量的策略。将参考轨道的时间区间按 2^m 等分，在每个子区间上积分一阶和二阶变分方程，存储对应的 STM 和 STT。在线阶段通过 cocycle 性质拼接预计算数据，避免每次求解最优控制问题时都进行数值积分 \cite{jacksonkulikStateTransitionTensors2023}。

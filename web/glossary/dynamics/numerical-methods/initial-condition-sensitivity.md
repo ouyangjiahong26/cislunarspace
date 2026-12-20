@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/numerical-methods/initial-condition-sensitivity/
 
 # 初始条件敏感性（Initial Condition Sensitivity）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 航天器入轨精度对编队保持能力的影响程度。在三角平动点附近，大多数编队对初始速度精度要求极为苛刻（微米每秒量级），仅并行编队例外\cite{catlinEarthmoonTriangularLibration2007}。这表明不加控制的编队在三角平动点附近难以长期保持预期构型。

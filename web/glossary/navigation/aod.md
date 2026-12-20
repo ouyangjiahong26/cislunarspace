@@ -27,10 +27,6 @@ related:
 
 # 自主定轨（Autonomous Orbit Determination）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 航天器不依赖地面测控站，仅利用星间测距数据和轨道动力学模型自主确定自身轨道的技术。在围绕单一天体的系统中，仅用星间测距存在旋转对称性导致的秩亏问题，无法定轨。在三体问题中，第三体强引力摄动破坏了力场的旋转对称性，使信息矩阵恢复满秩，从而可仅凭星间测距完成定轨\cite{liuNovelAutonomousNavigation2024}\cite{HuangYongDiYueKongJianTanCeQiXingJianCeJuZiZhuDingGui2023a}。

@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/l5-point/
 
 # L5点（L5 Point）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 地月系统中与地球、月球构成等边三角形后方的平动点（三角平动点之一）\cite{haapalaTrajectorySelectionStrategy2013}。

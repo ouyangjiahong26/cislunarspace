@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/terminal-performance-index/
 
 # 终端指标函数（Terminal Performance Index）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 衡量软着陆终端状态质量的加权目标函数。论文定义Omega为各终端速度分量绝对值和各方向位置偏差绝对值的加权和（k1|VxL(tf)|+k2|VyL(tf)|+k3|VzL(tf)|+k4|xL(tf)-xLr|+k5|yL(tf)-yLr|+k6|zL(tf)-zLr|）。在扫描法求解过程中，以共轭变量初值为参数优化此函数使其极小化，从而获得满足终端约束的最优解。加权系数ki反映各项终端误差的相对重要性 \cite{ZhouJingYangYueQiuTanCeQiRuanZhaoLuJingQueJianMoJiZuiYouGuiDaoSheJi2007}。

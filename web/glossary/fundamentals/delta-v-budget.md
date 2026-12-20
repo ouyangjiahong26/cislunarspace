@@ -27,10 +27,6 @@ related:
 
 # 速度增量预算（Delta-V Budget）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 任务各飞行阶段所需速度增量的汇总表，用于评估任务的燃料需求和可行性。本文中NRHO登月模式全程速度增量约5289 m/s，Halo约5267 m/s，DRO约5244 m/s，三者地月往返总燃耗相当，主要差异在环月段转移时间\cite{CengHaoMianXiangZaiRenYueQiuTanCeDeSanTiZhouQiGuiDaoYingYongFangAnFenXi2022}。

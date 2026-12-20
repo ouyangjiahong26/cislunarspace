@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/perturbation-models/solar-sail-propulsion/
 
 # 太阳帆推进（Solar Sail Propulsion）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用太阳光子撞击大尺寸薄膜帆面与航天器产生动量交换，从而获得连续推力的推进方式。能量来源全部为太阳，无需携带推进剂，适合长期深空任务。核心参数为光压因子β，与帆面面积、质量和反射特性有关。主要局限是帆面法向量仅有两个姿态角（俯仰角和偏航角），控制自由度不足，容易出现欠驱动问题。

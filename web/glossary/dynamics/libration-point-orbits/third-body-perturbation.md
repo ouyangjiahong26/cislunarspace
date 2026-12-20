@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/third-body-perturbation/
 
 # 第三体摄动（Third-Body Perturbation）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 除中心天体和航天器之外的第三个天体（如太阳、月球）引力对航天器轨道产生的摄动。文中停泊轨道段考虑太阳和月球的第三体摄动，地月段同样计入其影响，是精密轨道计算的必要项\cite{GaoYuDongDiYueKongJianFeiXingGuiDaoFenCengSouSuoSheJi2006}。

@@ -39,11 +39,7 @@ related:
 
 # 强跟踪滤波（Strong Tracking Filter）
 
-> 本文作者：天疆说
->
 > 术语来源：Strong Tracking Filtering of Nonlinear Time-Varying Stochastic Systems with Coloured Noise: Application to Parameter Estimation and Empirical Robustness Analysis (Zhou and Frank, 1996)
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

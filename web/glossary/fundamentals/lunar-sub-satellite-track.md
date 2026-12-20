@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/lunar-sub-satellite-track/
 
 # 月面星下点轨迹（Lunar Sub-Satellite Track）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 航天器或天体在月面上的垂直投影点随时间移动形成的轨迹。论文中，月球探测器在近月点附近的月面星下点轨迹几乎与月球星下点轨迹重合，因此可以用月球位置近似代替探测器位置来分析测控约束。太阳的月面星下点轨迹在一个朔望月内可近似为等月理纬度圈，运动方向自西向东，周期约一个月 \cite{LiuLeiDuoYueShuTiaoJianXiaDeDiYueZhuanYiGuiDaoSheJi2008}。

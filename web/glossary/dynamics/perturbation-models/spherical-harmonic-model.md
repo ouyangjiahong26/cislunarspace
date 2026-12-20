@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/perturbation-models/spherical-harmonic-model/
 
 # 球谐函数模型（Spherical Harmonic Model）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 用球谐函数展开表示天体引力位的数学模型，可描述非球形天体的引力场\cite{vepaSpaceVehicleManeuvering2024}。

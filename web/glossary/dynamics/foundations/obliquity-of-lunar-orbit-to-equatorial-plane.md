@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/obliquity-of-lunar-orbit-to-equatorial
 
 # 白赤交角
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 月球轨道面（白道面）与地球赤道面之间的夹角，波动范围为18.5°到28.5°。该角的季节性变化导致平动点卫星相对于赤道面的高度位置不同，从而影响俯仰向视场需求。在白赤交角最大（28.5°）时，俯仰向视场角需求最大，为10.5°\cite{ZhangJingPengDiYuePingDongDianGaoGuiGuanCeXiTongSheJiJiXiaoNengFenXi2025}。

@@ -36,10 +36,6 @@ related:
 
 # 强制滑行（Forced Coast）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 强制滑行（Forced Coast）是低推力轨迹推力中断分析中的建模手段：在参考轨迹的指定历元，把原本计划的推力替换为一段固定时长的滑行，用这次人为设定的关机模拟一次推力中断事件\cite{karnMissedThrustFramework2026,mccartyMissedThrustAnalysis2021}。中断历元与中断时长是分析的输入，滑行段内发动机不工作，航天器只受引力作用。

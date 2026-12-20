@@ -24,10 +24,6 @@ permalink: /glossary/orbits/nominal-orbit/
 
 # 标称轨道（Nominal Orbit）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 设计的参考轨道状态，如标称Halo轨道，是实际流形偏离和优化的基准 \cite{gomezDynamicsMissionDesign2001Vol1}。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/horseshoe-map/
 
 # 马蹄映射（Horseshoe Map）
 
-> 本文作者：天疆说
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种产生混沌动力学行为的离散映射，轨道在两个水平条和垂直条之间反复拉伸折叠\cite{rossDynamicalSystemsThreebody2022}。

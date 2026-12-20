@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/libration-point-orbits/a-modified-invariant-man
 
 # Perturbed Manifold
 
-> Author of this article: 天疆说
->
->Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 A modified manifold formed by applying a small velocity-increment adjustment to the natural invariant manifold. The perilune distance of the natural invariant manifold usually does not equal the radius of the target lunar orbit; by adding an impulsive maneuver at the halo orbit injection point, the manifold's perilune can satisfy the selenocentric distance constraint. The perturbed manifold is the basis of two-impulse transfer orbit design, relaxing the rigidity of the natural manifold into an elastic one and expanding the range of transferable phases\cite{PengKunJiYuBuBianLiuXingDeDiYueL2DianHaloGuiDaoZhuanYiGuiDaoSheJi2016}.
@@ -39,5 +35,5 @@ This concept has important application value in cislunar research and mission de
 ## Related Concepts
 
 - Nonlinear Programming
-- [Zero-Velocity Curve](/glossary/dynamics/libration-point-orbits/jacobi-integral/)
-- [Shape-Based Method](/glossary/dynamics/optimal-control/shape-based-method/)
+- [Zero-Velocity Curve](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)
+- [Shape-Based Method](/en/glossary/dynamics/optimal-control/shape-based-method/)

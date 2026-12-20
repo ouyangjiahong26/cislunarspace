@@ -24,10 +24,6 @@ permalink: /glossary/orbits/axial-orbit/
 
 # 轴向轨道（Axial Orbit）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轴向轨道是平动点轨道（LPO）的一类三维周期轨道族。共线点处，轴向族与晕轨道族分别从平面 Lyapunov 族的不同位置分岔产生。轴向族关于 x 轴对称，并因此分为 axial-1、axial-2 两支 \cite{heReviewCislunarConstellation2026}。三角点处，L4/L5 的轴向族从垂直 Lyapunov 族分岔，且不再具有对称性 \cite{heReviewCislunarConstellation2026}。在周期轨道目录体系中，轴向族与 Lyapunov、垂直、晕族并列为标准 LPO 族 \cite{foltaEarthMoonSystem2015,guzzettiRapidTrajectoryDesign2016}。

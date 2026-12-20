@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/optimal-control/lagrange-relaxation/
 
 # 拉格朗日松弛（Lagrange Relaxation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将CMDP约束优化问题通过引入拉格朗日乘子转化为无约束MDP问题求解的方法。

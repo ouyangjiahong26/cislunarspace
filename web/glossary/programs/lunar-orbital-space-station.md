@@ -24,10 +24,6 @@ permalink: /glossary/programs/lunar-orbital-space-station/
 
 # 月球轨道空间站（Lunar Orbital Space Station）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 部署在近月空间周期轨道上的载人空间站，作为登月任务的中转枢纽。典型部署位置包括NRHO、L2点Halo和DRO轨道。其功能包括物资中转、航天员换乘、对月测控通信和深空任务拓展。NASA的门户计划是其典型代表 \cite{CengHaoMianXiangZaiRenYueQiuTanCeDeSanTiZhouQiGuiDaoYingYongFangAnFenXi2022}。

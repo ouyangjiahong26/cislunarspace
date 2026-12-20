@@ -24,10 +24,6 @@ permalink: /glossary/observation/lunar-impact/
 
 # 月球碰撞（Lunar Impact）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 碎片撞击月球表面的事件。论文分析了不同轨道（NRHO、Halo、DRO）上发生的解体事件产生的月球碰撞特征，包括碰撞速度、角度和位置分布。结果表明NRHO近月点事件产生的月球碰撞比例最高（约37%在30天内），但对月球南极的影响概率相对较低 \cite{aAnalysisAccidentalSpacecraft2023}。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/heterospace-system/
 
 # 异系统（Heterospace System）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 指由不同主天体构成的三体系统，如日地系统和地月系统，两者可分别独立描述但可借助流形拼接实现轨道关联\cite{LiChenShuoJiYuRuoWenDingBianJieLiLunDeDiNengDiYueZhuanYiGuiDaoSheJi2024}。

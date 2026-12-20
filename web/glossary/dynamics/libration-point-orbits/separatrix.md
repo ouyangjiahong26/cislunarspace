@@ -27,10 +27,6 @@ related:
 
 # 分界线（Separatrix）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在圆型限制性三体问题的二维相空间中，流形管将运动划分为两类：穿越轨道（穿过管内、连接平动点两侧区域）和非穿越轨道（留在管外、无法穿越）。这条管面就是分界线，是理解平动点附近相空间拓扑结构的关键\cite{koonResonanceCaptureJupiter2001}。

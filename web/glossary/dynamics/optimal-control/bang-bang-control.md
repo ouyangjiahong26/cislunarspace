@@ -33,10 +33,6 @@ related:
 
 # Bang-bang 控制（Bang-bang Control）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Bang-bang 控制是燃耗最优控制问题中推力幅值的标准形式：控制量仅在允许范围的两个极值间切换：推力要么取最大值 $F = F_{\max}$（开），要么为零 $F = 0$（关），不存在中间推力值的持续燃烧\cite{brysonAppliedOptimalControl1975}。bang-bang 一词源于继电器开关切换时发出的砰声。

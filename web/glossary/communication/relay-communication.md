@@ -27,10 +27,6 @@ related:
 
 # 中继通信（Relay Communication）
 
-> 本文作者：天疆说
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 通过中继卫星转发信号，实现两个无法直接通信的节点之间的信息传递。在月球背面任务中，由于月球遮挡，背面探测器无法与地球直接通信，必须借助部署在地月L2点附近的中继卫星进行信号转发，实现对着陆器和巡视器的遥控指令上传和科学数据下传。嫦娥4号中继星采用再生转发模式，对地采用S频段统一载波体制，对月前向链路采用X频段统一载波体制，返向链路采用S频段BPSK抑制载波体制\cite{WuWeiRenChangE4HaoYueQiuBeiMianRuanZhaoLuRenWuSheJi2017}。

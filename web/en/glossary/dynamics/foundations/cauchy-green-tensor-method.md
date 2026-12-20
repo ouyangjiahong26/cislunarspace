@@ -27,13 +27,9 @@ related:
 
 # Cauchy-Green Tensor Method
 
-> Author of this article: 天疆说
->
-> Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
-The Cauchy-Green tensor method constructs the finite-time Cauchy-Green strain tensor (CGST) from the deformation gradient of a dynamical system's flow map, namely the [state transition matrix](/glossary/fundamentals/stm/) (STM) $\Phi(t_f,t_0)$:
+The Cauchy-Green tensor method constructs the finite-time Cauchy-Green strain tensor (CGST) from the deformation gradient of a dynamical system's flow map, namely the [state transition matrix](/en/glossary/fundamentals/stm/) (STM) $\Phi(t_f,t_0)$:
 
 $$
 C(t_0,t_f) = \Phi(t_f,t_0)^{\!\top}\Phi(t_f,t_0),
@@ -67,7 +63,7 @@ Standard steps for constructing an FTLE map on a CR3BP section $\Sigma$\cite{can
 4. Compute $\sigma_i=(1/\Delta t)\ln\sqrt{\lambda_1}$.
 5. Display $\sigma_i$ on the grid as a color field or contour lines; the ridges are the LCS.
 
-Forward-time integration yields repelling LCS, whose ridges approximate stable manifolds. Backward-time integration yields attracting LCS, whose ridges approximate unstable manifolds. Both approximations require a sufficiently long integration time\cite{shaddenDefinitionPropertiesLagrangian2005,farazmandErratumAddendumVariational2012,karraschAttractionBasedComputation2015}. Their intersection points often correspond to the neck geometry in the neighborhood of [libration points](/glossary/fundamentals/libration-point/) $L_1/L_2$.
+Forward-time integration yields repelling LCS, whose ridges approximate stable manifolds. Backward-time integration yields attracting LCS, whose ridges approximate unstable manifolds. Both approximations require a sufficiently long integration time\cite{shaddenDefinitionPropertiesLagrangian2005,farazmandErratumAddendumVariational2012,karraschAttractionBasedComputation2015}. Their intersection points often correspond to the neck geometry in the neighborhood of [libration points](/en/glossary/fundamentals/libration-point/) $L_1/L_2$.
 
 ## Engineering Notes
 
@@ -78,17 +74,17 @@ Forward-time integration yields repelling LCS, whose ridges approximate stable m
 
 ## Application Scenarios
 
-- Cislunar transport analysis: in the neighborhood of $L_1/L_2$, LCS identify low-energy transfer corridors, supporting [invariant manifold](/glossary/dynamics/libration-point-orbits/invariant-manifold/) stitching strategies. The 2014 work of Short and Howell applied it to stationkeeping evaluation for the ARTEMIS mission.
+- Cislunar transport analysis: in the neighborhood of $L_1/L_2$, LCS identify low-energy transfer corridors, supporting [invariant manifold](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/) stitching strategies. The 2014 work of Short and Howell applied it to stationkeeping evaluation for the ARTEMIS mission.
 - Jovian and Saturnian system exploration: Canales and Howell\cite{canalesUnderstandingFlowPlanetary2024} used FTLE maps to characterize the gateway geometry in the neighborhoods of Ganymede and Europa, providing decisions for endgame design.
 - Asteroid neighborhoods: under rubble-pile gravity fields, FTLE maps reveal stable rings, impact zones, and escape zones, supporting attitude dynamics assessment.
 - Debris cloud evolution: in long-term debris evolution analysis, FTLE maps are used to identify capture belts and re-impact belts.
 
 ## Related Concepts
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/glossary/dynamics/libration-point-orbits/cr3bp/)
-- [State Transition Matrix](/glossary/fundamentals/stm/)
-- [Monodromy Matrix](/glossary/dynamics/libration-point-orbits/monodromy-matrix/)
-- [Invariant Manifold](/glossary/dynamics/libration-point-orbits/invariant-manifold/)
-- [Finite-Time Lyapunov Exponent](/glossary/dynamics/libration-point-orbits/finite-time-lyapunov-exponent/)
-- [Poincaré Section](/glossary/dynamics/libration-point-orbits/poincare-section/)
-- [Libration Point](/glossary/fundamentals/libration-point/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
+- [State Transition Matrix](/en/glossary/fundamentals/stm/)
+- [Monodromy Matrix](/en/glossary/dynamics/libration-point-orbits/monodromy-matrix/)
+- [Invariant Manifold](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/)
+- [Finite-Time Lyapunov Exponent](/en/glossary/dynamics/libration-point-orbits/finite-time-lyapunov-exponent/)
+- [Poincaré Section](/en/glossary/dynamics/libration-point-orbits/poincare-section/)
+- [Libration Point](/en/glossary/fundamentals/libration-point/)

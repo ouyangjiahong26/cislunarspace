@@ -37,10 +37,6 @@ related:
 
 # 相位重调（Rephasing）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 相位重调（rephasing）指近圆轨道交会与相对运动重配置中，以调整追踪器沿目标轨道的前后位置为主要目的的机动\cite{costigliolaSimplifiedManeuveringStrategies2023}。被改变的量是相对平均经度 $\delta\lambda$，也就是追踪器与目标在沿航迹方向上的角度差。与调整相对偏心率、相对倾角的机动相比，它不改变相对轨道的形状与相对轨道面的朝向，只改变追踪器在目标轨道上的位置。

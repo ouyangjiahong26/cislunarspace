@@ -24,10 +24,6 @@ permalink: /glossary/observation/kordylewski-clouds/
 
 # Kordylewski云（Kordylewski Clouds）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 1961年Kordylewski报告的在L5点附近发现的暗淡云状卫星，后续地面观测未能确认 \cite{gomezDynamicsMissionDesign2001Vol1}。

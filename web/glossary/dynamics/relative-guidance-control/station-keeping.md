@@ -27,10 +27,6 @@ related:
 
 # 轨道维持（Station-Keeping / Orbit Maintenance）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨道维持（station-keeping，也称驻留维持、轨道保持）是指对航天器施加推力机动，以抵消摄动引起的漂移，将其实际轨迹控制在标称轨道规定的偏差范围内。在二体问题下，轨道维持主要用于克服大气阻力等耗散力。在地月三体空间中，轨道维持面对的是一类动力学上全新的问题：许多标称轨道本身是不稳定的（如共线平动点 halo 轨道），即使无摄动，初始偏差也会以时间常数短至数天的 e 指数增长而放大，加之太阳引力、太阳辐射压（Solar Radiation Pressure, SRP）和月球非球形引力等摄动的长期累积，航天器持续偏离设计轨道是不可避免的\cite{foltaEarthMoonLibration2014}，相关评估见 Zhang 等 2022。

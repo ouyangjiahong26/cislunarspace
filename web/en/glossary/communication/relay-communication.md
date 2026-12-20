@@ -27,10 +27,6 @@ related:
 
 # Relay Communication
 
-> Author: 天疆说
->
-> Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 Information transfer between two nodes that cannot communicate directly by forwarding signals through a relay satellite. In far-side lunar missions, because the Moon blocks the line of sight, far-side probes cannot communicate directly with Earth and must use relay satellites deployed near Earth-Moon L2 to forward signals, enabling remote command uplink and scientific data downlink for landers and rovers. The Chang'e-4 relay satellite uses regenerative forwarding; it uses an S-band unified carrier system for the Earth link, an X-band unified carrier system for the lunar forward link, and an S-band BPSK suppressed-carrier system for the return link \cite{WuWeiRenChangE4HaoYueQiuBeiMianRuanZhaoLuRenWuSheJi2017}.

@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/libration-point-orbits/c-m/
 
 # C-M Tube (Conley-McGehee Tube)
 
-> Author of this article: 天疆说
->
-> Article address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 A two-dimensional hypersurface formed by the stable and unstable invariant manifolds of a periodic orbit, proposed by Conley and McGehee, which divides transfer orbits into two classes: crossing and non-crossing\cite{xuConstructionLowenergyCislunar2013}.
@@ -38,7 +34,7 @@ This concept has application value in cislunar research and engineering practice
 
 ## Related Concepts
 
-- [Monte Carlo Trajectory Shooting (MCTS)](/glossary/dynamics/numerical-methods/mcts/)
+- [Monte Carlo Trajectory Shooting (MCTS)](/en/glossary/dynamics/numerical-methods/mcts/)
 - Powered Lunar Flyby (PLF)
-- [Planar Circular Restricted Three-Body Problem (PCRTBP)](/glossary/dynamics/libration-point-orbits/cr3bp/)
+- [Planar Circular Restricted Three-Body Problem (PCRTBP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 - Insertion Delta-V

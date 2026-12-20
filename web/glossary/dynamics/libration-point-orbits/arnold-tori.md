@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/arnold-tori/
 
 # 阿诺德环面（Arnold Tori）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 近可积哈密顿系统中由不变环面组成的相空间结构，KAM定理保证了在非共振条件下部分环面的持久性\cite{marchalThreebodyProblem1990}。

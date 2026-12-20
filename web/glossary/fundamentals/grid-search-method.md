@@ -14,10 +14,6 @@ permalink: /glossary/fundamentals/grid-search-method/
 
 # 网格搜索法（Grid Search Method）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 网格搜索法（Grid Search Method）是一种通过在轨道动力学与控制参数空间中建立确定性等间隔或自适应离散网格，遍历评估所有网格节点轨迹响应以获取可行解集或全局最优解初值的确定性全局数值搜索算法。

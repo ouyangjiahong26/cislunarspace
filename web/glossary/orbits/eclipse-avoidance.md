@@ -24,10 +24,6 @@ permalink: /glossary/orbits/eclipse-avoidance/
 
 # 凌日回避（Eclipse Avoidance）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 平动点轨道任务中为避免日、地、月遮挡而进行的轨道机动 \cite{perozziSpaceManifoldDynamics2010,zimovan-spreenEclipseAvoidanceDynamical2021}。Lissajous轨道比Halo轨道更适合长任务周期的凌日回避 \cite{perozziSpaceManifoldDynamics2010}。

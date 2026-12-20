@@ -29,10 +29,6 @@ related:
 
 # 弹道捕获（Ballistic Capture）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 弹道捕获（ballistic capture）是指航天器不施加主动减速脉冲、仅依靠多体引力环境的自然动力学，被目标天体（在本文语境下为月球）捕获进入其引力束缚区域的机制\cite{belbrunoSunperturbedEarthtomoonTransfers1993,parker2014low,belbrunoCaptureDynamicsChaotic2004}。在经典二体轨道转移框架下，从双曲线轨道变为椭圆轨道必须施加制动脉冲（月球捕获需约 0.6--0.8 km/s 量级的 $\Delta v$）。弹道捕获则利用太阳引力摄动或不变流形的自然结构，使航天器在不消耗额外推进剂的情况下进入目标天体附近。

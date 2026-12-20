@@ -24,10 +24,6 @@ permalink: /glossary/navigation/libration-point-navigation-constellation/
 
 # 平动点导航星座（Libration Point Navigation Constellation）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将多颗导航卫星部署在地月平动点轨道（如L3、L4、L5的Lyapunov或Vertical轨道）和DRO上，利用星间链路测距和引力不对称性实现自主定轨，以少量卫星覆盖整个地月空间的导航系统\cite{liuNovelAutonomousNavigation2024}。

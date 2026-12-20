@@ -36,10 +36,6 @@ related:
 
 # 接近椭球（Approach Ellipsoid, AE）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 接近椭球（Approach Ellipsoid, AE）是以目标航天器质心为中心的椭球形区域，用作交会运行阶段的边界：飞行器在椭球之外属转移段，进入椭球内即为接近段，撤离时以退出椭球为界。进出该椭球因此标志接近阶段的起止\cite{drewienAlwaysNeverSafety2020,internationalRendezvousSystemInteroperability2019}。

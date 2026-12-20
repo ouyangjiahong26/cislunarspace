@@ -24,11 +24,7 @@ permalink: /glossary/fundamentals/richardson-third-order-expansion/
 
 # Richardson三阶展开式（Richardson Third-Order Expansion）
 
-> 本文作者：天疆说
->
 > 本文来源：徐明和徐世杰 - 2008 - Halo轨道维持的线性周期控制策略
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

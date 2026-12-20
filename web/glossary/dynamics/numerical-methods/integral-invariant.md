@@ -27,11 +27,7 @@ related:
 
 # 积分不变量（Integral Invariant）
 
-> 本文作者：天疆说
->
 > 术语来源：Marchal - 1990 - The three-body problem
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

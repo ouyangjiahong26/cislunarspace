@@ -339,6 +339,45 @@ describe('scanGlossaryIndex', () => {
     expect(result.findings).toEqual([]);
   });
 
+  it('校验英文词条的索引页与首页计数', () => {
+    const enEntry = (relPath: string, permalink: string): MarkdownFile => ({
+      absPath: `/web/en/${relPath}`,
+      relPath: `en/${relPath}`,
+      content: `---\ntitle: Entry\npermalink: ${permalink}\n---\n\n# Entry\n`,
+    });
+    const enFiles = (count: string, total: string): MarkdownFile[] => [
+      enEntry('glossary/fundamentals/stm.md', '/en/glossary/fundamentals/stm/'),
+      {
+        absPath: '/web/en/glossary/fundamentals/README.md',
+        relPath: 'en/glossary/fundamentals/README.md',
+        content:
+          '---\npermalink: /en/glossary/fundamentals/\n---\n\n- [STM](/en/glossary/fundamentals/stm/)\n',
+      },
+      {
+        absPath: '/web/en/glossary/README.md',
+        relPath: 'en/glossary/README.md',
+        content: `---\npermalink: /en/glossary/\n---\n\n| Category | Entries |\n| :--- | ---: |\n| [Fundamentals](/en/glossary/fundamentals/) | ${count} |\n\nThe 1 category above contains ${total} entries in total.\n`,
+      },
+    ];
+
+    expect(scanGlossaryIndex(enFiles('1', '1'), topLevelCategories).findings).toEqual([]);
+    const findings = scanGlossaryIndex(enFiles('2', '2'), topLevelCategories).findings;
+    expect(findings.map((f) => f.kind).sort()).toEqual(['count-mismatch', 'total-mismatch']);
+  });
+
+  it('报出英文分类缺少索引页', () => {
+    const files: MarkdownFile[] = [
+      {
+        absPath: '/web/en/glossary/fundamentals/stm.md',
+        relPath: 'en/glossary/fundamentals/stm.md',
+        content: '---\npermalink: /en/glossary/fundamentals/stm/\n---\nBody\n',
+      },
+    ];
+    const result = scanGlossaryIndex(files, topLevelCategories);
+    expect(result.findings.some((f) => f.kind === 'missing-index')).toBe(true);
+    expect(result.findings.some((f) => f.kind === 'missing-homepage')).toBe(true);
+  });
+
   it('当前仓库的词条与索引页一致', () => {
     const result = scanGlossaryIndex(walkSiteMarkdown(webRoot));
     expect(result.findings).toEqual([]);

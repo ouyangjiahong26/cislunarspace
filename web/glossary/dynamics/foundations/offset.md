@@ -27,10 +27,6 @@ related:
 
 # 偏移量（Offset）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 描述扰动DRO相对于理想DRO偏离程度的参数。在给定任务寿命内，通过比较两种轨道与坐标轴的截集之差的平方和来计算，用于确定长期DRO的发射窗口\cite{minghuTransferLongTerm2014}。

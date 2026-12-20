@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/numerical-methods/backward-integration-method/
 
 # Backward Integration Method
 
-> Author of this article: 天疆说
->
-> Source of this article: [Cislunar Space Beginner's Guide](https://cislunarspace.cn)
-
 ## Definition
 
 A trajectory computation method that integrates backward in time from the terminal state of a known optimal solution to shrink the radius of the departure orbit. Exploiting the property that the optimal control solution approximates tangential thrust control during the escape phase, backward integration makes the orbit radius spiral down\cite{duNovelCalculationMethod2024}. Combined with intermediate circular-orbit velocity corrections, the departure orbit is progressively reduced from a large circular orbit to geosynchronous orbit.
@@ -39,6 +35,6 @@ The backward integration method solves trajectory problems by integrating from t
 ## Related Concepts
 
 - Asymptotic Solution
-- [Perilune Database](/glossary/dynamics/foundations/perilune-database/)
-- [Libration Point Orbit Cataloging](/glossary/orbits/libration-point-periodic-orbit/)
-- [Floquet Modal Method](/glossary/dynamics/libration-point-orbits/floquet-modal-method/)
+- [Perilune Database](/en/glossary/dynamics/foundations/perilune-database/)
+- [Libration Point Orbit Cataloging](/en/glossary/orbits/libration-point-periodic-orbit/)
+- [Floquet Modal Method](/en/glossary/dynamics/libration-point-orbits/floquet-modal-method/)

@@ -24,10 +24,6 @@ permalink: /en/glossary/communication/far-side-communication/
 
 # Far Side Communication
 
-> Author: 天疆说
->
-> Site address: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 Direct communication between the lunar far side and Earth achieved through an Earth-Moon L2 halo-orbit relay satellite.

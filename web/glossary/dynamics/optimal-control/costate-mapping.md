@@ -49,11 +49,7 @@ related:
 
 # 协态映射（Costate Mapping）
 
-> 本文作者：天疆说
->
 > 术语来源：Costate mapping for indirect trajectory optimization (Taheri、Arya 和 Junkins, 2021)，The Zero Initial Guess Algorithm for Low-Thrust Trajectory Optimization with Its Application in Cislunar Space (Zhang、Zhang 和 Zhang, 2025)
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

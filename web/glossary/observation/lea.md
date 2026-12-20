@@ -24,10 +24,6 @@ permalink: /glossary/observation/lea/
 
 # 月球排除角（Lunar Exclusion Angle）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 传感器对月球方向的最小回避角。当目标与月球中心（或月光前缘）的角距小于该阈值时，月球杂散光淹没目标信号，传感器停止观测。LEA是影响地月目标光学跟踪时长的最显著设计参数：从5度减至1度，L2 Halo目标的跟踪时长可从接近零提升至会合周期的约50% \cite{darrenthorntonDimCislunarTarget2022}。论文主张以月光前缘（而非月心）为测量基准，对小角度LEA的影响尤为显著 \cite{darrenthorntonDimCislunarTarget2022}。

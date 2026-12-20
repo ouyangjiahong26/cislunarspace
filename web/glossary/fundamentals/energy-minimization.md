@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/energy-minimization/
 
 # 能量最小化（Energy Minimization）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 以控制量的L2范数（即控制能量）为代价函数的最优控制问题。相比最小燃料问题（L1范数），能量最小化问题的哈密顿量严格凹且光滑，控制律连续，射方程易求解。因此常作为同伦延拓的起点，逐步过渡到最小燃料问题\cite{caillauMinimumFuelControl2012}。

@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/long-period-motion/
 
 # 三角平动点附近的长周期、短周期与双周期运动
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在三角平动点（$L_4$ 或 $L_5$）附近对 CR3BP 方程作线性化，得到两个面内振荡模态加一个面外简谐运动\cite{szebehelyTheoryOrbitRestricted1967}。两个面内模态分别称为长周期模态与短周期模态。两者并存的情形称为双周期运动。沿用 Catlin 与 McLaughlin 的记号\cite{catlinEarthmoonTriangularLibration2007}，面内频率为

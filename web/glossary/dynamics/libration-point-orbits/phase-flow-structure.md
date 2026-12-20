@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/phase-flow-structure/
 
 # 相流结构（Phase Flow Structure）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 限制性三体问题相空间中轨道的整体分布和运动规律，通过庞加莱截面等方法揭示相空间内的周期轨道、不变流形和混沌区域\cite{LiYanJunLiYongLaGeLangRiDianDeShenKongTanCeJiShu2015}。

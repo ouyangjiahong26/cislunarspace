@@ -24,11 +24,7 @@ permalink: /glossary/fundamentals/l4-point/
 
 # L4点（L4 Point）
 
-> 本文作者：天疆说
->
 > 本文来源：Trajectory selection strategy for tours in the Earth-moon system
->
-> 站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

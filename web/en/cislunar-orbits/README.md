@@ -64,4 +64,4 @@ When deriving orbit computation methods in depth, you can read the background th
 
 ## Next Steps
 
-After mastering the typical orbit families, you can proceed to [Research Frontiers](/research-frontiers/) to review research progress on these orbits in low-energy transfers, space situational awareness, formation flying, and space governance; when encountering unfamiliar terms, you can directly use the site search or consult the [Glossary](/glossary/).
+After mastering the typical orbit families, you can proceed to [Research Frontiers](/en/research-frontiers/) to review research progress on these orbits in low-energy transfers, space situational awareness, formation flying, and space governance; when encountering unfamiliar terms, you can directly use the site search or consult the [Glossary](/en/glossary/).

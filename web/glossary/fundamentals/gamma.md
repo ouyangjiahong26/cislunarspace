@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/gamma/
 
 # 后牛顿参数（Post-Newtonian Parameter, gamma）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 后牛顿近似中表征空间弯曲程度的无量纲参数，广义相对论预测其值为1。出现在GCRS与BCRS坐标转换公式中，是确定引力场对坐标变换影响的关键参数\cite{CaoJianFengShiKongCanKaoXiDuiDiYueGuanCeJianMoYuYingYongDeYingXiang2025a}。

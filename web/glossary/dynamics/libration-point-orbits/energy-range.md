@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/energy-range/
 
 # 能量范围（Energy Range）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 根据 Jacobi 能量划分的地月转移可行区域，case a、b、c、d 四个范围\cite{topputoOptimalTwoimpulseEarth2013a}。

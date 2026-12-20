@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/variational-equation/
 
 # 变分方程（Variational Equation）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 沿参考极值曲线将哈密顿系统线性化后得到的微分方程，描述状态-协态扰动的传播规律。其解即为雅可比场，用于计算共轭点和验证二阶最优性条件。变分方程的系数矩阵即为哈密顿系统的Jacobian矩阵在参考轨迹上的取值 \cite{caillauMinimumFuelControl2012}。

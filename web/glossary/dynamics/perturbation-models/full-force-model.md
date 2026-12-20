@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/perturbation-models/full-force-model/
 
 # 完整力模型（Full Force Model）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 考虑所有主要摄动源的航天器运动方程，包括中心天体引力、非球形引力摄动、太阳及主要行星的第三体引力摄动、太阳辐射压等。与简化的CR3BP模型相比，完整力模型能更真实地反映轨道演化，但计算复杂度显著增加\cite{liuNovelAutonomousNavigation2024}。

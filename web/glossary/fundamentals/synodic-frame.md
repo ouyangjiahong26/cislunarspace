@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/synodic-frame/
 
 # 会合坐标系（Synodic Frame / Rotating Frame）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 会合坐标系（synodic frame，又称旋转坐标系 rotating frame、会合参考系）是圆型限制性三体问题（CR3BP）的标准参考系。原点取在两个主天体的公共质心（barycenter），x 轴沿两主天体连线，z 轴沿系统角动量方向（垂直于主天体轨道面），三者构成右手系，整个坐标系以两主天体的公转角速度（即次天体绕主天体的平均运动 $n$）同步旋转 \cite{valladoFundamentalsAstrodynamicsApplications2022} \cite{szebehelyTheoryOrbitRestricted1967}。

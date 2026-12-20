@@ -49,10 +49,6 @@ related:
 
 # 低月球轨道（Low Lunar Orbit, LLO）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 低月球轨道（Low Lunar Orbit, LLO）是环绕月球运行、高度在数十至数百千米量级的近圆轨道，任务设计中典型停泊高度取距月面约 100 km \cite{ZhengYueJiYuDaFuZhiLyapunovGuiDaoWenDingLiuXingDeDiYueZhuanYiFangFa2023}。它在二体问题框架下描述，轨道要素由月球引力常数与半长轴决定，不属于圆型限制性三体问题中 Hénon f、g、g′ 三族的周期轨道 \cite{heReviewCislunarConstellation2026}。工程上 LLO 承担着陆任务的中转、月面与环月设施之间的交会、环月观测与中继等角色 \cite{parkerSurveyingBallisticTransfers2013,trofimovTransfersNearrectilinearHalo2020a}。

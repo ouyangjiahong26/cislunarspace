@@ -27,10 +27,6 @@ related:
 
 # 正交穿平面条件（Orthogonal Plane-Crossing Condition）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 光环轨道设计中的周期性条件，要求轨道在x-z平面内两次正交穿越（t=0和t=T/2时刻）。正交性通过速度分量的特定值保证 \cite{neelakantanTwoimpulseTransferMultirevolution2022}。

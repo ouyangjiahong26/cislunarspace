@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/sticky-region/
 
 # 黏附区（Sticky Region）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 DRO稳定区与P3DRO黏附区共同构成的稳定屏障，阻止航天器偏离或进入DRO。黏附区寿命更长，使航天器在附近长期停留\cite{wangMechanismAnalysisDRO2025}。

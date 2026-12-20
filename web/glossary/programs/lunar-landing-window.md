@@ -29,10 +29,6 @@ related:
 
 # 登月窗口（Lunar Landing Window）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 允许执行登月任务的时间窗口，由地面[发射窗口（Launch Window）](/glossary/fundamentals/launch-window/)、转移轨道设计约束和环月交会条件共同确定。对于部署在三体周期轨道上的空间站，由于会合坐标系下空间站位置固定且三体系统为自治系统，基于月球借力的转移地面发射窗口具有任意性 \cite{CengHaoMianXiangZaiRenYueQiuTanCeDeSanTiZhouQiGuiDaoYingYongFangAnFenXi2022}。

@@ -24,11 +24,7 @@ permalink: /en/glossary/dynamics/foundations/asymptotic-tracking/
 
 # Asymptotic Tracking
 
-> Author of this article: 天疆说
->
 > Term source: Howell K C, Pernicka J. Stationkeeping method for libration point trajectories[J]. JGCD, 1993, 16(1): 151-159
->
-> Article URL: [https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## Definition
 
@@ -41,6 +37,6 @@ Asymptotic tracking has application value in cislunar dynamics analysis and miss
 ## Related Concepts
 
 - Multiple Segment Trajectory Design
-- [Zero-Velocity Surface](/glossary/dynamics/libration-point-orbits/zero-velocity-surface/)
-- [Null Vector](/glossary/dynamics/foundations/null-vector/)
-- [Circular Restricted Three-Body Problem](/glossary/dynamics/libration-point-orbits/cr3bp/)
+- [Zero-Velocity Surface](/en/glossary/dynamics/libration-point-orbits/zero-velocity-surface/)
+- [Null Vector](/en/glossary/dynamics/foundations/null-vector/)
+- [Circular Restricted Three-Body Problem](/en/glossary/dynamics/libration-point-orbits/cr3bp/)

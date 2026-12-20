@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/control-regularization/
 
 # 控制正则化（Control Regularization）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将不连续的最优控制（如 bang-off-bang）替换为光滑的参数化函数，消除控制的间断性，使优化问题可微可解。是平滑技术的另一种说法\cite{zhangSmoothingTechniqueIndirect2025}。

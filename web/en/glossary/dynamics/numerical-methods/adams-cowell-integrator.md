@@ -7,10 +7,6 @@ keywords: multistep integrator, Adams-Bashforth, Adams-Moulton, Gauss-Jackson, S
 
 # Multistep Integrator
 
-> Author of this article: 天疆说
->
-> Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 Multistep integrators use the state at the current time plus the history of function values already computed at several previous steps (back values) to advance the solution from $t_n$ to $t_{n+1}$\cite{shampineComputerSolutionOrdinary1975,mauryCowellTypeNumerical1969}. This differs from single-step methods (such as Runge-Kutta) that use only the state at $t_n$. Multistep methods usually work as predictor-corrector pairs: the predictor formula gives an initial estimate $y_{n+1}^p$, and the corrector formula refines the solution using the function value at the predicted state; for the derivation see Sections 8.5–8.6\cite{valladoFundamentalsAstrodynamicsApplications2022,herrickAstrodynamicsVol21972}.
@@ -84,13 +80,13 @@ For highly eccentric orbits, regularization removes the $1/r$ singularity and au
 
 ## Related Concepts
 
-- [Runge-Kutta](/glossary/fundamentals/rk/)
+- [Runge-Kutta](/en/glossary/fundamentals/rk/)
 
-- [Direct Collocation and Numerical Methods for Optimal Control](/glossary/dynamics/optimal-control/hermite-simpson-method/)
+- [Direct Collocation and Numerical Methods for Optimal Control](/en/glossary/dynamics/optimal-control/hermite-simpson-method/)
 
-- [Differential Correction](/glossary/dynamics/numerical-methods/differential-correction/)
+- [Differential Correction](/en/glossary/dynamics/numerical-methods/differential-correction/)
 
-- [Circular Restricted Three-Body Problem (CR3BP)](/glossary/dynamics/libration-point-orbits/cr3bp/)
+- [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 ## References
 

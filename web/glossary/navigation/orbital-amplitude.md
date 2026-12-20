@@ -27,10 +27,6 @@ related:
 
 # 轨道振幅（Orbital Amplitude）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 周期轨道在轨道平面法向上的最大偏移量，记作Az。NRHO和Halo轨道的振幅决定其离月远近及对高纬度区域的覆盖能力。振幅越大，极区可见性越好\cite{JinShouCongJiYuNRHODeYueQiuQuanQiuDingWeiXiTongXingZuoYanJiu2025}。

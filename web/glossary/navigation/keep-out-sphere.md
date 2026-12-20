@@ -42,10 +42,6 @@ related:
 
 # 安全球（Keep-Out Sphere, KOS）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 安全球（Keep-Out Sphere, KOS）是交会对接互操作标准（IRSIS）在目标航天器周围定义的禁入安全区：以目标器质心为球心的球，基线半径 200 m。追踪航天器只能在获得推进许可（authority to proceed, ATP）后经接近走廊进入安全球，安全球内的绕飞同样沿事先分析并授权的预定义走廊进行\cite{internationalRendezvousSystemInteroperability2019}。

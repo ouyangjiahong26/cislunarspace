@@ -24,10 +24,6 @@ permalink: /glossary/orbits/manifold-connection/
 
 # 流形连接（Manifold Connection）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 利用不变流形实现的轨道之间的自然转移路径 \cite{spreenTrajectoryDesignTargeting2021}。

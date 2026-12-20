@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/qualitative-analysis-method/
 
 # 定性分析方法（Qualitative Analysis Method）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 通过相图、稳定性分析等手段研究微分方程解的性质而不追求精确解的方法，是庞加莱开创的天体力学研究重要方向\cite{ZhangHongBoHangTianQiGuiDaoLiXueLiLunYuFangFa2015}。

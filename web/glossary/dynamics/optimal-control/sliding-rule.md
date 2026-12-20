@@ -14,10 +14,6 @@ permalink: /glossary/dynamics/optimal-control/sliding-rule/
 
 # 滑动规则（Sliding Rule）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 滑动规则（Sliding Rule）是一种在轨道交会与多脉冲转移设计中，利用速度增量 $\Delta v$ 等值线图（Contour Map），通过几何投影与特征直线滑动快速确定追踪航天器在初始轨道和目标轨道上最优滑行时间（Coasting Time）的全局参数优化法则。

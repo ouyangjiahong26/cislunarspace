@@ -14,10 +14,6 @@ permalink: /glossary/orbits/tangential/
 
 # 相切（Tangential）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 相切（Tangential）指两条空间轨道或流形轨迹在特定交汇点处，其空间位置矢量严格一致且切向速度单位矢量方向完全平行的几何关系。在轨道控制领域，亦指推力矢量方向严格沿航天器瞬时速度切线方向的切向机动策略。

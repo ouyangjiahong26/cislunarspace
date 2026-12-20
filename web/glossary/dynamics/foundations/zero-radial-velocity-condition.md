@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/zero-radial-velocity-condition/
 
 # 零径向速度条件（Zero Radial Velocity Condition）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨迹与庞加莱截面交点处满足dr/dt = 0的条件，是弱稳定边界点位于稳定流形上的几何特征之一\cite{belbrunoWeakStabilityBoundary2010}。

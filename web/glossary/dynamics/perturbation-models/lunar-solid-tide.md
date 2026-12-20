@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/perturbation-models/lunar-solid-tide/
 
 # 月球固体潮（Lunar Solid Tide）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 地球对月球引力导致的月球固体表面弹性形变，对月球附近轨道产生附加引力摄动，在高精度定轨中不可忽略。

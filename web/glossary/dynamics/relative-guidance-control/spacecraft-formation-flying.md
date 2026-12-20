@@ -40,10 +40,6 @@ related:
 ---
 # 航天器编队飞行（Spacecraft Formation Flying）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 航天器编队飞行（spacecraft formation flying）指多颗航天器以预设的相对几何构型（固定或时变的距离与方位）协同飞行，共同完成单一科学/工程目标（干涉测量、深空成像、通信中继等）的任务模式。

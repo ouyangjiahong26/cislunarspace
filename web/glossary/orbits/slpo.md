@@ -24,10 +24,6 @@ permalink: /glossary/orbits/slpo/
 
 # 特殊长周期轨道（Special Long-Period Orbit, SLPO）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 基于平动点不变流形拼接形成的三体动力学轨道，由两条L1点Halo轨道及其低能转移轨道拼接而成，周期约79天，覆盖整个地月空间 \cite{tengAutonomousOrbitDetermination2025}。

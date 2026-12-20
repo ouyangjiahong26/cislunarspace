@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/dissipative-system/
 
 # 耗散系统（Dissipative System）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 相空间体积随时间收缩或膨胀的动力系统。若雅可比矩阵迹小于零则体积收缩，系统趋向吸引子\cite{cellettiStabilityChaosCelestial2010}。

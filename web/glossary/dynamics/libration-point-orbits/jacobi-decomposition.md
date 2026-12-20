@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/jacobi-decomposition/
 
 # 雅可比分解（Jacobi Decomposition）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将三体问题分解为内轨道（两体约化质量运动）和外轨道（第三体相对质心运动）的分析方法，在质量比或距离比有利时，可近似为两个受摄开普勒运动\cite{marchalThreebodyProblem1990}。

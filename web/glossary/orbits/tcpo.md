@@ -24,10 +24,6 @@ permalink: /glossary/orbits/tcpo/
 
 # touring地月定期轨道（Touring Cislunar Periodic Orbit, TCPO）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一类穿越地月系统广阔空间的定期轨道，能够周期性访问地球、月球和多个拉格朗日点，适合需要覆盖大范围地月空间的物流任务 \cite{wilmerPreliminaryInvestigationProposal2025}。

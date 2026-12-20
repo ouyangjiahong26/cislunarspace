@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/numerical-methods/numerical-integration-orbit-prop
 
 # 数值积分（轨道）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 用数值方法逐步推进求解航天器运动微分方程，得到离散时刻的状态矢量。常用方法包括Runge-Kutta法和Gauss-Jackson法。

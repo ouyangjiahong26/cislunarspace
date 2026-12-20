@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/relaxation-method/
 
 # 松弛法（Relaxation Method）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 直接法求解最优控制问题的一种策略，将非凸动力学或操作约束松弛为凸约束，从而将原问题转化为可高效求解的凸优化问题。典型应用包括火星着陆动力下降制导中的二阶锥规划松弛\cite{You2022}。

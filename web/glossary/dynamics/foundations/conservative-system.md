@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/conservative-system/
 
 # 保守系统（Conservative System）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 相空间体积保持不变的动力系统。判定条件为雅可比矩阵行列式绝对值等于1。保守系统不可引入耗散项\cite{cellettiStabilityChaosCelestial2010}。

@@ -24,10 +24,6 @@ permalink: /glossary/orbits/the-location-on-a-halo-orbit-where-the-spacecraft-tr
 
 # 入轨点
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Halo轨道上航天器从转移轨道进入周期轨道的位置。入轨点的相位角决定了所需的入轨速度增量大小 \cite{PengKunJiYuBuBianLiuXingDeDiYueL2DianHaloGuiDaoZhuanYiGuiDaoSheJi2016}。零消耗转移轨道的入轨点处速度增量为零，而受摄转移轨道的入轨点通常需要小速度增量（论文中为0到8 m/s）。文中将Halo轨道按时间等分为360个节点，每个节点都可作为潜在入轨点。

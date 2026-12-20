@@ -50,10 +50,6 @@ related:
 
 # 直接打靶（Direct Shooting）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 直接打靶（direct shooting）是轨迹优化直接法中最简单的一类转录方法。它把控制历史 $\mathbf{u}(t)$ 参数化为有限维向量 $\mathbf{p}$，在给定初始状态 $\mathbf{x}(t_0)$ 与终端时间 $t_f$ 后，用初值问题积分器从 $t_0$ 前向积分原动力学，得到整条状态轨迹与终端状态 $\mathbf{x}(t_f;\mathbf{p})$，再把终端约束与性能指标交给非线性规划（NLP）求解器，由后者调整 $\mathbf{p}$，必要时同时调整自由的初始状态与终端时间\cite{bettsSurveyNumericalMethods1998,bettsPracticalMethodsOptimal2010,conwaySpacecraftTrajectoryOptimization2010}。

@@ -24,10 +24,6 @@ permalink: /en/glossary/dynamics/foundations/averaging-method/
 
 # Averaging Method
 
-> Author of this article: 天疆说
->
-> Site URL: [https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## Definition
 
 When the control amplitude is very small (low thrust), the averaging method uses the true anomaly or longitude as a new time parameter to average a rapidly oscillating system for analyzing the behavior of extremal trajectories. It can transform the optimal control problem of an elliptic orbit into a problem with a hyperelliptic integral as the cost function\cite{Caillau2012}.
@@ -44,4 +40,4 @@ In mission design, the analysis of the averaging method helps to understand the 
 - Differential Algebra (DA)
 - Plume Impingement
 - Momentum Integral (MI)
-- [Hansen Coefficients](/glossary/fundamentals/hansen-coefficients/)
+- [Hansen Coefficients](/en/glossary/fundamentals/hansen-coefficients/)

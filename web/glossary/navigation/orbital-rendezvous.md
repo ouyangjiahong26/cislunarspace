@@ -25,10 +25,6 @@ related:
 
 # 轨道交会（Orbital Rendezvous）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 轨道交会（Orbital Rendezvous）是指追踪航天器通过实施一系列自主或地面导引的轨道机动，改变自身轨道几何参数与沿轨相位，最终在预定时刻与目标航天器汇合于同一空间轨道位置并消除两者相对运动速度矢量的完整受控动力学飞行过程\cite{fehseAutomatedRendezvousDocking2003}。

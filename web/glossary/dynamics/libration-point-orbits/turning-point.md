@@ -24,11 +24,7 @@ permalink: /glossary/dynamics/libration-point-orbits/turning-point/
 
 # 转折点（Turning Point）
 
-> 本文作者：天疆说
->
 > 术语来源：Caillau and Daoud 2012, SIAM J. Control Optim. 50(6)
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

@@ -24,10 +24,6 @@ permalink: /glossary/orbits/circular-orbit-boundary-conditions/
 
 # 圆形轨道边界条件（Circular Orbit Boundary Conditions）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 以圆形轨道位置和速度作为边值问题起点和终点的条件设置，是连续推力转移分析的基本假设 \cite{thorneOptimalContinuousthrustOrbit1996}。

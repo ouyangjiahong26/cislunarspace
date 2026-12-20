@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/3-1-3-euler-angle-sequence/
 
 # 3-1-3 欧拉角序列（3-1-3 Euler Angle Sequence）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 将日地旋转坐标系变换到地月旋转坐标系的三步旋转序列\cite{howellTransfersEarthMoon2006}。第一角 α 描述月球升交点相对日地 X 轴的位置，第二角 i 为轨道倾角（模型中固定为 5°），第三角 β 确定月球在轨道上相对升交点的位置。该角序列将限制性三体问题中的几何信息转换为历表模型中的时间信息，是系统间转移设计的核心参数。

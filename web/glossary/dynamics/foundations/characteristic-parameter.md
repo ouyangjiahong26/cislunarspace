@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/characteristic-parameter/
 
 # 特征参数（Characteristic Parameter）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 描述共线平动点轨道特征的六个参数 [q₁, p₁, I₂, θ₂, I₃, θ₃]，其中 q₁ 和 p₁ 表征双曲不变流形运动，I₂ 和 θ₂ 表征XY平面内的中心流形运动，I₃ 和 θ₃ 表征Z方向的中心流形运动。

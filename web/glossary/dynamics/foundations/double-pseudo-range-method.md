@@ -27,10 +27,6 @@ related:
 
 # 双伪距法（Double Pseudo-Range Method）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种初轨确定方法。假定已知首尾两个观测时刻目标到测站的伪距，即可由测角数据确定目标在这两个时刻的位置矢量。再用首末位置矢量求解转移弧段（兰伯特问题），计算中间时刻的理论观测角。以理论值与实测值的残差最小为目标，迭代修正伪距从而完成定轨\cite{HouXiYunDiYueKongJianMuBiaoDeShuangWeiJuFaDingChuGuiYanJiu2025}。

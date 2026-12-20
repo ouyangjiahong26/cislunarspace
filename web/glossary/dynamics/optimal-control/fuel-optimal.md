@@ -27,10 +27,6 @@ related:
 
 # 燃料最优控制（Fuel-optimal Control）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 燃料最优控制是一类以推进剂消耗最少为目标的最优控制问题。在火箭方程假设下，等价于最大化终端质量或最小化速度增量总和。与 能量最优控制（minimize $\int\|\mathbf{u}\|^2 dt$）和 时间最优控制（minimize $t_f-t_0$）并列为航天器轨迹优化的三大主流性能指标，三者在 [庞特里亚金极值原理](/glossary/dynamics/optimal-control/pontryagins-maximum-principle/) 框架下导出不同结构的最优控制律\cite{bettsSurveyNumericalMethods1998,conwaySpacecraftTrajectoryOptimization2010}，Bryson 与 Ho 1975 年对此有系统对比\cite{brysonAppliedOptimalControl1975}。

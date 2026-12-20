@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/tof/
 
 # 飞行时间（Time of Flight, ToF）与转移时间方程
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 飞行时间（time of flight, ToF）是航天器在两个指定状态之间飞行所用的时间，通常是两个位置向量、初始停泊轨道与目标轨道、或流形上两点之间的时间。在 Lambert 问题中，ToF 与两个位置向量共同构成三重边界条件，唯一确定一条圆锥曲线。在 CR3BP 中，ToF 由所选不变流形轨迹的几何本身决定。转移时间方程与飞行时间方程特指 Lambert 类解中把 ToF 写成轨道参数显函数的关系。剩余飞行时间（time-to-go, $t_\text{go}$）是当前状态到终端条件的剩余 ToF，作为显式制导律的参数。弹道捕获驻留时间则指弹道捕获轨道从首次近月点到逃出月球影响球的时间长度。

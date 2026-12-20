@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/nonlinear-tuning/
 
 # 非线性调优（Nonlinear Tuning）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 通过调节Lindstedt-Poincaré展开中的参数使面内与垂向频率相等，从而获得真正的周期轨道\cite{gomezDynamicsMissionDesign2001f}。

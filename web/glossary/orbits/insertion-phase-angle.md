@@ -27,10 +27,6 @@ related:
 
 # 入轨相位角（Insertion Phase Angle）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在旋转坐标系中，从y轴正方向到目标DRO位置向量的夹角，用于确定入轨点在DRO上的具体位置 \cite{renFamiliesTransfersMoon2020}。

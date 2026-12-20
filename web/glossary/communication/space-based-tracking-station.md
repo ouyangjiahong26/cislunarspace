@@ -38,10 +38,6 @@ related:
 
 # 天基测控站（Space-based Tracking Station）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 部署在轨道上、为其他航天器提供跟踪测轨、遥测与指令传输的测控节点，通常由一颗卫星或一组卫星构成。它把测控设备从地面搬到空间平台，使测控链路不再受地球曲率、大气衰减与地面站布站位置的限制。英文名称 Space-based Tracking Station 强调跟踪测量职能，中文名称中的测控同时涵盖遥测与指令传输\cite{LiYanHuaTianJiCeKongXiTongYingYongFaZhanQuShiTanTao2012}。

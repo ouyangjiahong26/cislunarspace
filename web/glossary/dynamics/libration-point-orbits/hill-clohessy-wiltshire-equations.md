@@ -51,10 +51,6 @@ related:
 
 # 希尔-克洛塞-威尔特希尔方程（Clohessy-Wiltshire Equations）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 希尔-克洛塞-威尔特希尔方程（Clohessy-Wiltshire Equations）描述目标航天器位于圆参考轨道时，追踪航天器相对目标的运动，由 Clohessy 与 Wiltshire 于 1960 年在卫星交会末制导研究中提出\cite{clohessy1960terminal}。文献中也称希尔方程（Hill's equations）或 Hill-Clohessy-Wiltshire（HCW）方程\cite{arnotOrbitPeriodModulation2018}。

@@ -14,10 +14,6 @@ permalink: /glossary/dynamics/foundations/hyperelliptic-curve/
 
 # 超椭圆曲线（Hyperelliptic Curve）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 超椭圆曲线（Hyperelliptic Curve）是代数几何中一类形式为 $y^2 = f(x)$ 的非奇异代数曲线，其中 $f(x)$ 为次数大于4且无重根的多项式。其亏格（Genus）满足 $g = \lfloor(n-1)/2\rfloor \ge 2$（$n$ 为多项式次数），是椭圆曲线向高维积分情形的严格推广\cite{arnoldMathematicalMethodsClassical1989}。

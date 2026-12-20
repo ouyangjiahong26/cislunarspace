@@ -22,10 +22,6 @@ twitter:
   image: /logo.png
 ---
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 # CNES
 
 CNES，全称 Centre national d'études spatiales，是法国 1961 年成立的国家航天机构，总部位于巴黎，主要技术中心设在图卢兹，承担法国国家航天计划的研制与运行，并代表法国参与 ESA 与多边国际合作。在月球与地月空间方向，CNES 以科学载荷研制、通信导航技术与双边合作为主要切入方式，是法国参与国际月球活动的组织枢纽。

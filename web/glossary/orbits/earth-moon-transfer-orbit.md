@@ -51,10 +51,6 @@ related:
 
 # 地月转移轨道（Earth-Moon Transfer Orbit）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 地月转移轨道（Earth-Moon Transfer Orbit, LTO）是航天器从地球附近飞向月球附近目标轨道的转移弧段。出发端通常是近地停泊轨道，航天器在近地点附近施加[月转移入射（Trans-Lunar Injection, TLI）](/glossary/orbits/trans-lunar-injection/)进入该轨道。到达端在月球附近，以近月制动、目标轨道直接入轨或弹道捕获结束 \cite{PengQiBoZaiRenDengYueDiYueZhuanYiGuiDaoFangAnZongShu2016}。

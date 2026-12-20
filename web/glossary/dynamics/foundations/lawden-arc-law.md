@@ -35,10 +35,6 @@ related:
 
 # Lawden 弧定律（Lawden's Arc Law）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Lawden 1963 年的著作《Optimal Trajectories for Space Navigation》把连续推力最优轨迹按推力幅值特征划成三类弧段（arc），判据是切换函数 $S = \partial H/\partial F$ 的符号\cite{lawdenOptimalTrajectoriesSpace1963}。这一分类至今仍是推力优化理论的基础术语。

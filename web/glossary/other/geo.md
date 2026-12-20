@@ -45,10 +45,6 @@ related:
 
 # 地球静止轨道（Geostationary Orbit, GEO）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 地球静止轨道（Geostationary Orbit, GEO）是位于地球赤道面内、轨道周期等于地球自转恒星日的顺行圆轨道。卫星在该轨道上的角速度与地球自转角速度相同，从地面看始终停留在同一经度，因此称为静止轨道\cite{valladoFundamentalsAstrodynamicsApplications2022}。

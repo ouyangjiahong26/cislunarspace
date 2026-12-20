@@ -24,10 +24,6 @@ permalink: /glossary/orbits/baseline-trajectory/
 
 # 基准轨道（Baseline Trajectory）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 由非线性最优控制器生成的最优参考轨道，作为追踪航天器的预定飞行路线 \cite{bucchioniRendezvousCislunarHalo2023}。

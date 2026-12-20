@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/lawdens-necessary-conditions/
 
 # Lawden 必要条件（Lawden's Necessary Conditions）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Lawden 于 1963 年提出的判断脉冲转移轨道燃料最优性的四条必要条件：（1）主矢量及其时间导数在转移过程中连续。（2）主矢量模长不超过 1，仅在脉冲施加时刻等于 1。（3）脉冲方向与主矢量方向一致。（4）上述条件对所有内点脉冲成立。

@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/right-ascension-deviation/
 
 # 赤经偏差（Right Ascension Deviation）
 
-> 本文作者：天疆说
->
-> 本文来源：[地月空间入门指南](https://cislunarspace.cn)
-
 ## 定义
 
 航天器与目标天体在地心赤道惯性坐标系中赤经之差。分层搜索第一层用赤经偏差和赤纬偏差接近零作为相遇条件，确保地月转移轨道瞄准月球方向 \cite{GaoYuDongDiYueKongJianFeiXingGuiDaoFenCengSouSuoSheJi2006}。

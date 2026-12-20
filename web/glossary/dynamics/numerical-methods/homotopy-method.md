@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/numerical-methods/homotopy-method/
 
 # 同伦方法（Homotopy Method）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 同伦方法（homotopy method，又称同伦延拓 homotopy continuation）是求解非线性方程组 $\mathbf{F}(\mathbf{y})=\mathbf{0}$ 的一类数值方法。其思路是：构造一个含参数 $\kappa\in[0,1]$ 的同伦函数 $\mathbf{H}(\mathbf{y},\kappa)$，使

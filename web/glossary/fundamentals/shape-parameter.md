@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/shape-parameter/
 
 # 形状参数（Shape Parameter）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在轨迹设计的形状基方法（shape-based method）中，形状参数是定义轨迹几何曲线的自由参数。不对应于特定的物理量，而是通过假设轨迹具有某种解析形状（如指数正弦曲线、多项式曲线等）来参数化航天器的运动路径。推力剖面、飞行时间和各段燃料消耗由形状参数通过逆动力学反推得到 \cite{izzoLambertsProblemExponential2006}。

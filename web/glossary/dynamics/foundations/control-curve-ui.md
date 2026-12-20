@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/control-curve-ui/
 
 # 控制曲线（Control Curve, U_i）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 描述低推力弧上低推力哈密顿量随推力角α变化范围的曲线，H_lt = H_nat,i - a_lt(x_i cosα + y_i sinα)\cite{coxTransitCapturePlanar2021}。

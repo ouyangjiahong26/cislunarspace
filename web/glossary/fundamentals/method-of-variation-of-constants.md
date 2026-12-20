@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/method-of-variation-of-constants/
 
 # 常数变易法（Method of Variation of Constants）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 一种将微分方程中常数参数替换为待定函数的求解技术。在本文中，将平动点附近周期轨道一阶近似解的振幅和相位视为时变函数，通过多项式拟合转移轨道的螺旋特性，由此构造适用于Gauss伪谱法的形状函数 \cite{ZhouJingPingDongDianZhouQiGuiDaoJianXiaoTuiLiZhuanYiDeGaussWeiPuFa2020}。

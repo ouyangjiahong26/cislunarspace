@@ -24,10 +24,6 @@ permalink: /glossary/navigation/starlight-angle/
 
 # 星光角距（Starlight Angle）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 从探测器测量近天体（如地球或太阳）与远天体（导航恒星）之间的夹角，作为天文导航的观测量。星光角距将探测器的位置信息编码到几何角度中：探测器位置变化会引起角距变化，通过滤波算法即可反推位置。与二体问题下的天文导航不同，平动点附近探测器可选择两个主天体（太阳和地球），从而获得更丰富的观测信息。论文发现主天体为地球时，因探测器距地球仅约150万公里，角距张角远大于以太阳为主天体的模式，导航精度高一个量级\cite{zhaoAutonomousCelestialNavigation2013}。

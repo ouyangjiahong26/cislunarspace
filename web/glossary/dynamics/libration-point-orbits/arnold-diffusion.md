@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/libration-point-orbits/arnold-diffusion/
 
 # 阿诺德扩散（Arnold Diffusion）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 高维哈密顿系统中通过不稳定流形的异宿连接实现能量缓慢漂移的机制。在三体问题等保守系统中可能导致轨道长期不可预测性\cite{perozziSpaceManifoldDynamics2010,marchalThreebodyProblem1990,gomezDynamicsMissionDesign2001b}。

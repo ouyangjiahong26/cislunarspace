@@ -24,11 +24,7 @@ permalink: /glossary/dynamics/foundations/deviation/
 
 # 偏离量（Deviation）
 
-> 本文作者：天疆说
->
 > 本文来源：学术论文与专业资料整理
->
-> 站长地址：[https://cislunarspace.cn](https://cislunarspace.cn)
 
 ## 定义
 

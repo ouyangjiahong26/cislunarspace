@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/averaging-method/
 
 # 平均化方法（Averaging Method）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 当控制幅值很小（低推力）时，以真近点角或经度为新的时间参数，对快速振荡系统进行平均以分析极值轨线行为的摄动方法。可将椭圆轨道的最优控制问题转化为以超椭圆积分为代价函数的问题\cite{Caillau2012}。

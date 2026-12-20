@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/linearization/
 
 # 线性化（Linearization）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在非线性系统的平衡点附近，将非线性项展开为泰勒级数并舍弃高阶小量，得到近似线性方程的方法。本文对 CRTBP 下的相对运动方程在线性化时，假设两航天器相对距离远小于各自到主天体的距离，对引力势函数的一阶项做泰勒展开。线性化是控制器设计的前提，但仅在小相对距离时有效 \cite{WangYuYuanDiYueKongJianHangTianQiRaoFeiJieJinGenZongKongZhi2018}。

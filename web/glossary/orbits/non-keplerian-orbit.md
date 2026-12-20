@@ -24,10 +24,6 @@ permalink: /glossary/orbits/non-keplerian-orbit/
 
 # 非开普勒轨道（Non-Keplerian Orbit）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 不遵循二体开普勒定律的轨道，在地月空间中普遍存在。区别于近地空间的圆形或椭圆平面轨道，地月空间轨迹多为非圆锥曲线，无固定轨道平面，CR3BP 中仅存在雅可比常数，无法用传统轨道根数描述 \cite{SunCongDiYueKongJianTaiShiGanZhiJiShuYanJiuXianZhuangYuFaZhan2025a}。

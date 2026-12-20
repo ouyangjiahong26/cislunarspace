@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/numerical-methods/forward-pass-and-backward-sweep/
 
 # 前向传播与后向扫描（Forward Pass and Backward Sweep）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 DDP 算法的两个核心计算步骤。前向传播从初始状态出发，按当前控制序列逐阶段积分运动方程，得到名义状态轨迹并评估目标函数值。后向扫描从末阶段反向递推，利用目标函数和约束的梯度、海森矩阵信息，逐级求解最优控制更新量 δu 和参数更新量 δw\cite{mayneSecondorderGradientMethod1966}。一次前向传播+后向扫描构成一次完整迭代，直至满足最优性条件\cite{lantoineHybridDifferentialDynamic2012a}。

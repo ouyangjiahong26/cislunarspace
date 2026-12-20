@@ -37,10 +37,6 @@ related:
 
 # 零速度面（Zero-Velocity Surface）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 零速度面是圆型限制性三体问题中由雅可比常数确定的曲面族。给定雅可比常数，质点的运动被限制在有效势能满足一定条件的许可区域内，零速度面即该许可区域的边界，边界上质点速度为零。由于雅可比常数在圆型限制性三体问题中守恒，航天器不可能穿越零速度面进入禁区，因此零速度面给出了转移可行域的严格几何边界 \cite{szebehelyTheoryOrbitRestricted1967}。零速度面也称为希尔曲面或希尔限制面，Lundberg 等对三体问题零速度面的拓扑与解析性质作了系统研究 \cite{lundbergSurfacesZeroVelocity1985}。

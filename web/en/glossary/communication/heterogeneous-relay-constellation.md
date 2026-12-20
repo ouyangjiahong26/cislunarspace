@@ -25,8 +25,8 @@ A single orbit configuration struggles to balance high full-lunar-surface revisi
 ## Related Concepts
 
 - [Hybrid Communication-Navigation Constellation](/en/glossary/communication/hybrid-communication-navigation-constellation/)
-- [Distant Retrograde Orbit](/glossary/orbits/distant-retrograde-orbit-dro/)
-- [Near-Rectilinear Halo Orbit](/glossary/orbits/nrho/)
+- [Distant Retrograde Orbit](/en/glossary/orbits/distant-retrograde-orbit-dro/)
+- [Near-Rectilinear Halo Orbit](/en/glossary/orbits/nrho/)
 
 ## References
 

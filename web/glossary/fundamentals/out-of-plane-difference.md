@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/out-of-plane-difference/
 
 # 异面差（Out-of-Plane Difference）
 
-> 本文作者：天疆说
->
-> 本文地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 两个轨道平面之间的夹角。在三脉冲机动轨道中，指大椭圆过渡轨道（ETO）与目标月球极地轨道（LPO）的轨道面之间的夹角。异面差越大，改变轨道面所需的速度增量越大。当异面差较小时，本文方法相比传统霍曼转移方案的速度增量节省优势更加明显 \cite{LuLinZaiRenYueQiuJiDiTanCeDiYueZhuanYiGuiDaoSheJi2021}。

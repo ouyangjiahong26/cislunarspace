@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/trajectory-splicing-database/
 
 # 轨迹拼接数据库（Trajectory Splicing Database）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 预先计算并存储各类典型轨迹段（如地球出发轨迹、月球引力辅助轨迹、不变流形轨迹、入轨轨迹等）的数据库。在任务设计时，通过拼接数据库中的轨迹段快速生成可行转移方案，避免从头优化，提高设计效率\cite{shiDatabaseDrivenDesign2025}。

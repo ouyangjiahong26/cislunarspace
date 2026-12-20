@@ -24,10 +24,6 @@ permalink: /glossary/orbits/non-transit-orbit/
 
 # 非转移轨道（Non-Transit Orbit）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 在限制性三体问题中，质点接近共线平动点区域但无法穿过该区域、最终折返回来时方向的轨道类型。非转移轨道位于不变流形管的外部，与允许穿越平动点区域的转移轨道形成对比。两类轨道的分界由不变流形管的边界决定 \cite{conleyLowEnergyTransit1968}。

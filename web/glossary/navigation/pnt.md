@@ -46,10 +46,6 @@ related:
 
 # 定位导航授时（PNT）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 定位导航授时（Positioning, Navigation and Timing, PNT）是定位、导航、授时三类服务的统称，指为用户提供统一时空基准下的位置、速度、时间信息的能力。全球导航卫星系统是提供 PNT 服务的基础设施，导航卫星播发测距信号与星历，用户端据此完成位置解算与时间传递\cite{GuanMeiQianDiYueKongJianZongHePNTXingZuoSheJiJiDaoHangDingWeiXingNengFenXi2023}。三类服务共享同一套参考系、时标、信号体制，回答的问题不同：定位给出用户当前的位置与速度，导航给出从当前状态到目标状态的航路与制导指令，授时给出时间基准及其传递精度。综合 PNT 的思路是以 GNSS 为核心，引入星间链路、天文观测、脉冲星计时等异构信息源，提升服务的可靠性与稳健性\cite{liAllSourcePositioning2020,tengAutonomousTimeSynchronization2025}。

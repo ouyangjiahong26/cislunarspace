@@ -24,10 +24,6 @@ permalink: /glossary/fundamentals/line-of-nodes-of-the-lunar-orbit/
 
 # 月球轨道交线（Line of Nodes of the Lunar Orbit）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 月球轨道平面与黄道面的交线，分为升交点和降交点。在倾斜面拼接三体方法中，拼接点通常取在交线上，以确保地月段和日地段轨道在空间中可行接。交线方向由角度 γ表示，相对惯性系有 18.6 年的进动周期 \cite{sousa-silvaFastEarthMoon2018}。

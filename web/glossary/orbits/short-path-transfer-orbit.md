@@ -24,10 +24,6 @@ permalink: /glossary/orbits/short-path-transfer-orbit/
 
 # 短路径转移轨道（Short-Path Transfer Orbit）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 Lambert问题中两类解之一。沿该轨道从起点到终点所经过的角度小于180度，两个焦点位于弦的同一侧。同一半长轴下，短路径轨道飞行时间较短。在辅助转移问题中，使速度增量最小的半长轴对应的最优轨道始终是短路径轨道 \cite{shenOptimalTwoimpulseRendezvous2003}。在定时定端点转移中，短路径解通常是更优的候选。

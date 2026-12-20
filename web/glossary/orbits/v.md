@@ -24,10 +24,6 @@ permalink: /glossary/orbits/v/
 
 # 月球DRO插入速度增量（Lunar DRO Insertion Delta-V）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 转移轨道末端进入月球DRO时所需的速度增量，是LEO到DRO转移的主要燃料消耗 \cite{capdevilaTransferNetworkLinking2018}。

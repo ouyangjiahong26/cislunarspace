@@ -29,10 +29,6 @@ related:
 
 # 地月转移轨道设计要素（Cislunar Transfer Design Elements）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 地月转移轨道设计要素是指在地月空间中规划航天器从一个轨道转移到另一个轨道时，需要考虑的分类体系、代价度量、机动方式、辅助借力策略及相位调整方法等工程概念的总和。这些要素构成了地月转移任务设计的工具箱。与专注于不变流形自然动力学的[低能转移](/glossary/dynamics/libration-point-orbits/low-energy-transfer/)不同，设计要素涵盖从脉冲化学推进到飞越借力等多种转移模式的工程实现。

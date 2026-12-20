@@ -42,10 +42,6 @@ related:
 
 # 中地球轨道（Medium Earth Orbit, MEO）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 中地球轨道（Medium Earth Orbit, MEO）是轨道高度介于低地球轨道（LEO）与地球静止轨道（GEO）之间的绕地球轨道，通常取地面高度 2000 km 至 35786 km。高度下界取 LEO 的上界，上界取 GEO 的轨道高度，因此中地球轨道没有唯一的圆轨道，而是一段连续的轨道高度带\cite{valladoFundamentalsAstrodynamicsApplications2022}。

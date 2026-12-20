@@ -27,10 +27,6 @@ related:
 
 # 柯西-格林张量方法（Cauchy-Green Tensor Method）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 柯西-格林张量方法通过动力系统流映射的变形梯度，即 [状态转移矩阵](/glossary/fundamentals/stm/)（STM）$\Phi(t_f,t_0)$，构造有限时间柯西-格林应变张量（Cauchy-Green strain tensor, CGST）

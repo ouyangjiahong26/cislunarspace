@@ -26,10 +26,6 @@ related:
 
 # SPICE 星历工具包（Spacecraft Planet Instrument C-matrix Events）
 
-> 本文作者：天疆说
->
-> 本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 SPICE 星历工具包（Spacecraft、Planet、Instrument、C-matrix、Events，SPICE）是由美国国家航空航天局（NASA）喷气推进实验室（JPL）的导航与辅助信息设施（Navigation and Ancillary Information Facility, NAIF）开发并维护的空间科学任务几何观测信息系统\cite{actonLookFutureHandling2018}。它由三部分组成：可移植的软件库、称为内核的数据文件、配套文档。官方定位是空间科学任务的观测几何系统（Observation Geometry System for Space Science Missions）。

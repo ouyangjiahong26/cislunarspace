@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/perturbation-models/tidal-capture/
 
 # 潮汐捕获（Tidal Capture）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 第三天体进入主天体的引力影响范围并被其引力束缚的过程。在限制性三体问题中可通过势垒穿透实现\cite{szebehelyTheoryOrbitRestricted1967}。

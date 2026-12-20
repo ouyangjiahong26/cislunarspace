@@ -24,10 +24,6 @@ permalink: /glossary/dynamics/foundations/focal-distance/
 
 # 焦点距（Focal Distance）
 
-> 本文作者：天疆说
->
->本站地址：[https://cislunarspace.cn](https://cislunarspace.cn)
-
 ## 定义
 
 描述共线平动点附近轨道几何的参数\cite{rossDynamicalSystemsThreebody2022}。
