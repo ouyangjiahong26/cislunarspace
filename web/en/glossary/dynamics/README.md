@@ -4,7 +4,7 @@ description: Multibody dynamics, libration point orbits, optimal control, numeri
 keywords: glossary, dynamics
 author: 天疆说
 date: 2026-12-20
-lastUpdated: 2026-12-20
+lastUpdated: 2026-12-21
 permalink: /en/glossary/dynamics/
 wechatShare:
   title: "Cislunar Space Glossary: Dynamics and Mathematics"

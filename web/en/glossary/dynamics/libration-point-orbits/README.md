@@ -4,7 +4,7 @@ description: Entries on three-body dynamics and libration points, covering the r
 keywords: glossary, dynamics, libration-point-orbits
 author: 天疆说
 date: 2026-12-20
-lastUpdated: 2026-12-20
+lastUpdated: 2026-12-21
 permalink: /en/glossary/dynamics/libration-point-orbits/
 wechatShare:
   title: "Cislunar Space Glossary: Libration Point and Three-Body Dynamics"

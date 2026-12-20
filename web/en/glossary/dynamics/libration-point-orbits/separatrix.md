@@ -4,7 +4,7 @@ description: 'In the two-dimensional phase space of the circular restricted thre
 keywords: separatrix, Separatrix, orbital dynamics, control theory, numerical simulation
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-12
+lastUpdated: 2026-12-21
 wechatShare:
   title: Separatrix
   desc: One-stop learning for cislunar research frontiers, term definitions, and tool resources.
@@ -22,6 +22,8 @@ twitter:
 permalink: /en/glossary/dynamics/libration-point-orbits/separatrix/
 related:
   - ref: dynamics/libration-point-orbits/finite-time-lyapunov-exponent
+    relation: related
+  - ref: dynamics/libration-point-orbits/second-fundamental-model-for-resonance
     relation: related
 ---
 
@@ -41,3 +43,4 @@ The separatrix involves motion characteristics analysis and control problems of 
 - [Direct Fly-By Transfer (DFBT)](/en/glossary/dynamics/foundations/cislunar-transfer-design-elements/)
 - [Safe Transfer Formation](/en/glossary/dynamics/relative-guidance-control/spacecraft-formation-flying/)
 - [Finite-Time Lyapunov Exponent](/en/glossary/dynamics/libration-point-orbits/finite-time-lyapunov-exponent/)
+- [Second Fundamental Model for Resonance](/en/glossary/dynamics/libration-point-orbits/second-fundamental-model-for-resonance/)

@@ -4,7 +4,7 @@ description: 'Orbital resonance (mean-motion resonance): a dynamical state in wh
 keywords: orbital resonance, mean motion resonance, Mean-Motion Resonance, MMR, p:q resonance, interior resonance, exterior resonance, triangular libration point, Trojan body, CR3BP, cislunar space, resonant orbit
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-14
+lastUpdated: 2026-12-21
 wechatShare:
   title: Orbital Resonance
   desc: 'The p:q definition, classification, CR3BP periodic orbits, and cislunar applications of mean-motion resonance.'

@@ -4,7 +4,7 @@ description: 在圆型限制性三体问题的二维相空间中，流形管将�
 keywords: 分界线, Separatrix, 轨道动力学, 控制理论, 数值仿真
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-12
+lastUpdated: 2026-12-21
 wechatShare:
   title: 分界线（Separatrix）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -22,6 +22,8 @@ twitter:
 permalink: /glossary/dynamics/libration-point-orbits/separatrix/
 related:
   - ref: dynamics/libration-point-orbits/finite-time-lyapunov-exponent
+    relation: related
+  - ref: dynamics/libration-point-orbits/second-fundamental-model-for-resonance
     relation: related
 ---
 
@@ -41,3 +43,4 @@ related:
 - [直接飞越转移（Direct Fly-By Transfer, DFBT）](/glossary/dynamics/foundations/cislunar-transfer-design-elements/)
 - [安全转移编队（Safe Transfer Formation）](/glossary/dynamics/relative-guidance-control/spacecraft-formation-flying/)
 - [有限时间李雅普诺夫指数（Finite-Time Lyapunov Exponent）](/glossary/dynamics/libration-point-orbits/finite-time-lyapunov-exponent/)
+- [第二基本共振模型（Second Fundamental Model for Resonance）](/glossary/dynamics/libration-point-orbits/second-fundamental-model-for-resonance/)

@@ -4,7 +4,7 @@ description: 三体动力学与平动点相关词条，覆盖限制性三体问�
 keywords: 术语词典, 动力学与数学基础, dynamics, 平动点与三体动力学
 author: 天疆说
 date: 2026-12-20
-lastUpdated: 2026-12-20
+lastUpdated: 2026-12-21
 permalink: /glossary/dynamics/libration-point-orbits/
 wechatShare:
   title: 地月空间术语词典：平动点与三体动力学
