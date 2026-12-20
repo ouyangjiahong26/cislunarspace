@@ -22,7 +22,7 @@
     </div>
 
     <div class="portal-grid">
-      <section v-for="band in bands" :key="band.id" class="portal-box">
+      <article v-for="band in bands" :key="band.id" class="portal-box">
         <h2 class="portal-bar">
           <a :href="band.path">{{ band.label }}</a>
           <a class="portal-more" :href="band.path">{{ t('更多', 'More') }}</a>
@@ -31,23 +31,27 @@
           <a v-if="band.image" class="portal-image" :href="band.path">
             <img :src="band.image" :alt="band.label" />
           </a>
-          <ul class="portal-links">
-            <li v-for="entry in band.entries" :key="entry.path">
-              <a :href="entry.path">{{ entry.label }}</a>
-              <span v-if="entry.description" class="portal-desc">{{ entry.description }}</span>
-              <span v-if="entry.sub.length" class="portal-sub">
-                <template v-for="(child, index) in entry.sub" :key="child.path">
-                  <span v-if="index > 0" aria-hidden="true">·</span>
-                  <a :href="child.path">{{ child.label }}</a>
-                </template>
-                <span v-if="entry.more" aria-hidden="true">…</span>
-              </span>
-            </li>
-          </ul>
+          <div class="portal-content">
+            <p v-if="band.description" class="portal-intro">{{ band.description }}</p>
+            <p class="portal-stats">
+              {{ t(`共 ${band.pageCount} 个页面`, `${band.pageCount} pages`) }}
+            </p>
+            <ul class="portal-links">
+              <li v-for="entry in band.entries" :key="entry.path" class="portal-entry">
+                <a :href="entry.path">{{ entry.label }}</a>
+                <span v-if="entry.subTotal > 0" class="portal-total">
+                  {{ t(`共 ${entry.subTotal} 项`, `${entry.subTotal} items`) }}
+                </span>
+              </li>
+            </ul>
+            <p v-if="band.hasMoreEntries" class="portal-total-line">
+              {{ t(`共 ${band.entryCount} 个入口`, `${band.entryCount} entries`) }}
+            </p>
+          </div>
         </div>
-      </section>
+      </article>
 
-      <section class="portal-box">
+      <article class="portal-box">
         <h2 class="portal-bar">
           <a :href="path('/glossary/')">{{ t('术语词典', 'Glossary') }}</a>
           <a class="portal-more" :href="path('/glossary/')">{{ t('更多', 'More') }}</a>
@@ -62,9 +66,9 @@
             </li>
           </ul>
         </div>
-      </section>
+      </article>
 
-      <section class="portal-box">
+      <article class="portal-box">
         <h2 class="portal-bar">{{ t('工具箱', 'Toolbox') }}</h2>
         <div class="portal-body">
           <ul class="portal-links is-compact">
@@ -76,9 +80,9 @@
             </li>
           </ul>
         </div>
-      </section>
+      </article>
 
-      <section class="portal-box">
+      <article class="portal-box">
         <h2 class="portal-bar">{{ t('参与贡献', 'Contribute') }}</h2>
         <div class="portal-body">
           <p v-if="locale === 'zh'">
@@ -107,7 +111,7 @@
             when labeling AI-generated content.
           </p>
         </div>
-      </section>
+      </article>
     </div>
   </div>
 </template>
@@ -115,15 +119,15 @@
 <script setup lang="ts">
 import { computed } from 'vue';
 import { GLOSSARY_ROOT_ID, taxonomy } from '../../taxonomy/index';
-import type { TaxonomyNode } from '../../taxonomy/types';
 import {
   SITE_SECTION_ORDER,
+  buildPortalCards,
   buildPortalGlossaryLinks,
-  isPortalCardSection,
   parseGlossaryCategoryCounts,
+  type PortalCard,
 } from '../navigation/page-navigation';
 import glossaryIndexSource from '../../../glossary/README.md?raw';
-import { localizedLabel, localizePath, type SiteLocale } from '../../utils/locale';
+import { localizedLabel, localizePath } from '../../utils/locale';
 import { useSiteI18n } from '../i18n';
 
 interface PortalLink {
@@ -132,18 +136,8 @@ interface PortalLink {
   count?: number;
 }
 
-interface PortalEntry extends PortalLink {
-  description?: string;
-  sub: PortalLink[];
-  more: boolean;
-}
-
-interface PortalBand {
-  id: string;
-  label: string;
-  path: string;
+interface PortalBand extends PortalCard {
   image?: string;
-  entries: PortalEntry[];
 }
 
 const SECTION_IMAGES: Record<string, string> = {
@@ -151,28 +145,7 @@ const SECTION_IMAGES: Record<string, string> = {
   'cislunar-orbits': '/地月空间示意图.png',
 };
 
-const SUB_LIMIT = 4;
-
 const { locale, t, path, routeExists } = useSiteI18n();
-
-function entryOf(node: TaxonomyNode, loc: SiteLocale): PortalEntry | null {
-  if (!node.path) return null;
-  const description = node.meta?.description;
-  const children = taxonomy
-    .children(node.id)
-    .filter((child) => child.path && !(child.kind === 'index' && child.path === node.path))
-    .map((child) => ({
-      label: localizedLabel(child, loc),
-      path: localizePath(child.path as string, loc, routeExists),
-    }));
-  return {
-    label: localizedLabel(node, loc),
-    path: localizePath(node.path, loc, routeExists),
-    description: typeof description === 'string' ? description : undefined,
-    sub: children.slice(0, SUB_LIMIT),
-    more: children.length > SUB_LIMIT,
-  };
-}
 
 const sections = computed(() =>
   taxonomy
@@ -187,18 +160,10 @@ const sections = computed(() =>
 );
 
 const bands = computed<PortalBand[]>(() =>
-  sections.value
-    .filter((section) => isPortalCardSection(section.id))
-    .map((section) => ({
-      id: section.id,
-      label: section.label,
-      path: section.path,
-      image: SECTION_IMAGES[section.id],
-      entries: taxonomy
-        .children(section.id)
-        .map((node) => entryOf(node, locale.value))
-        .filter(Boolean) as PortalEntry[],
-    })),
+  buildPortalCards(taxonomy, locale.value, routeExists).map((card) => ({
+    ...card,
+    image: SECTION_IMAGES[card.id],
+  })),
 );
 
 const glossaryCategoryCounts = parseGlossaryCategoryCounts(glossaryIndexSource);

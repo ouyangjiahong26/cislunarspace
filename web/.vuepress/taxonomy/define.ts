@@ -69,6 +69,18 @@ function entryId(parentId: NodeId, entry: SidebarEntry): NodeId {
   );
 }
 
+function entryMeta(entry: {
+  collapsible?: boolean;
+  description?: string;
+  descriptionEn?: string;
+}): Record<string, unknown> | undefined {
+  const meta: Record<string, unknown> = {};
+  if (entry.collapsible !== undefined) meta.collapsible = entry.collapsible;
+  if (entry.description) meta.description = entry.description;
+  if (entry.descriptionEn) meta.descriptionEn = entry.descriptionEn;
+  return Object.keys(meta).length > 0 ? meta : undefined;
+}
+
 function flattenEntry(
   entry: SidebarEntry,
   parentId: NodeId,
@@ -84,6 +96,7 @@ function flattenEntry(
     );
   }
   const path = pathFor(parentPath, entry.slug);
+  const meta = entryMeta(entry);
 
   ctx.nodes.push({
     id,
@@ -93,7 +106,7 @@ function flattenEntry(
     path,
     order,
     parentId,
-    ...(entry.collapsible !== undefined ? { meta: { collapsible: entry.collapsible } } : {}),
+    ...(meta ? { meta } : {}),
   });
 
   if (entry.children && entry.children.length > 0) {
@@ -111,6 +124,7 @@ function flattenEntry(
 function flattenSection(section: SidebarSection, order: number, ctx: FlattenContext): void {
   const id = section.slug;
   const parentPath = `/${section.slug}/`;
+  const meta = entryMeta(section);
 
   ctx.nodes.push({
     id,
@@ -120,6 +134,7 @@ function flattenSection(section: SidebarSection, order: number, ctx: FlattenCont
     path: parentPath,
     order,
     parentId: null,
+    ...(meta ? { meta } : {}),
   });
 
   let childOrder = 10;
