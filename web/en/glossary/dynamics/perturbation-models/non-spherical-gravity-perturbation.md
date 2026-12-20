@@ -56,11 +56,11 @@ By the combination of $(\ell, m)$, spherical harmonic terms fall into three cate
 $J_2$ (Earth oblateness, $J_2 \approx 1.0826 \times 10^{-3}$) is the largest term in the non-spherical gravity field and describes Earth's equatorial bulge (polar radius about 21 km shorter than equatorial radius). It produces two key secular effects on near-Earth orbits:
 
 $$
-\dot{\Omega} = -\frac{3}{2} J_2 \frac{R_e^2}{a^2(1-e^2)^2} n \cos i \quad \text{（升交点赤经进动，即"回归"）}
+\dot{\Omega} = -\frac{3}{2} J_2 \frac{R_e^2}{a^2(1-e^2)^2} n \cos i \quad \text{(RAAN precession, i.e. regression)}
 $$
 
 $$
-\dot{\omega} = \frac{3}{2} J_2 \frac{R_e^2}{a^2(1-e^2)^2} n \left(2 - \frac{5}{2}\sin^2 i\right) \quad \text{（近地点幅角进动）}
+\dot{\omega} = \frac{3}{2} J_2 \frac{R_e^2}{a^2(1-e^2)^2} n \left(2 - \frac{5}{2}\sin^2 i\right) \quad \text{(argument of perigee precession)}
 $$
 
 Engineering applications:

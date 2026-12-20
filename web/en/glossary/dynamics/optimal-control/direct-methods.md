@@ -37,7 +37,7 @@ In contrast to [indirect methods](/en/glossary/dynamics/optimal-control/indirect
 
 Consider the continuous optimal control problem in Bolza form
 
-$$\min_{\mathbf{x},\mathbf{u},t_f} J = \underbrace{E(\mathbf{x}(t_0),\mathbf{x}(t_f),t_f)}_{\text{Mayer 项}} + \int_{t_0}^{t_f} L(\mathbf{x}(t),\mathbf{u}(t),t)\,\mathrm{d}t$$
+$$\min_{\mathbf{x},\mathbf{u},t_f} J = \underbrace{E(\mathbf{x}(t_0),\mathbf{x}(t_f),t_f)}_{\text{Mayer term}} + \int_{t_0}^{t_f} L(\mathbf{x}(t),\mathbf{u}(t),t)\,\mathrm{d}t$$
 
 s.t. $\dot{\mathbf{x}}=\mathbf{f}(\mathbf{x},\mathbf{u},t)$ (dynamics), boundary conditions $\boldsymbol{\psi}_0\leq\boldsymbol{\psi}(\mathbf{x}(t_0),\mathbf{x}(t_f))\leq\boldsymbol{\psi}_f$, path constraints $\mathbf{g}_l\leq\mathbf{g}(\mathbf{x},\mathbf{u},t)\leq\mathbf{g}_u$, and box bounds.
 

@@ -49,7 +49,7 @@ These properties make SCP suitable for real-time/on-board applications, which is
 
 Consider the nonconvex OCP
 
-$$\min_{\mathbf{x},\mathbf{u}} J,\ \ \dot{\mathbf{x}}=\mathbf{f}(\mathbf{x},\mathbf{u}),\ \ \mathbf{x}(t_0)=\mathbf{x}_0,\ \ \text{边界/路径约束}.$$
+$$\min_{\mathbf{x},\mathbf{u}} J,\ \ \dot{\mathbf{x}}=\mathbf{f}(\mathbf{x},\mathbf{u}),\ \ \mathbf{x}(t_0)=\mathbf{x}_0,\ \ \text{boundary/path constraints}.$$
 
 At iteration $n$, SCP linearizes the dynamics at the reference solution $\mathbf{x}^{(n-1)}(t)$:
 

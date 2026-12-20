@@ -124,34 +124,34 @@ import numpy as np
 from astropy.time import Time
 import jplephem
 
-# 加载DE405星历
+# Load the DE405 ephemeris
 eph = jplephem.Ephemeris('de405.bsp')
 
-# 计算地月位置
-jd = Time('2025-01-01').jd  # 儒略日
+# Compute Earth and Moon positions
+jd = Time('2025-01-01').jd  # Julian date
 
-# 地球位置（相对于太阳系质心）
+# Earth position relative to the solar system barycenter
 earth_pos = eph.position('earth', jd)
 
-# 月球位置（相对于地球）
+# Moon position relative to Earth
 moon_pos = eph.position('moon', jd)
 
-print(f"地球位置: {earth_pos} km")
-print(f"月球位置: {moon_pos} km")
+print(f"Earth position: {earth_pos} km")
+print(f"Moon position: {moon_pos} km")
 ```
 
 #### Reading DE Ephemerides in MATLAB
 
 ```matlab
-% 使用MATLAB Aerospace Toolbox
+% Use the MATLAB Aerospace Toolbox
 jd = juliandate(datetime(2025,1,1));
 
-% 读取行星位置
+% Read planetary positions
 [earth_pos, earth_vel] = planetEphemeris(jd, 'Sun', 'Earth', '405');
 [moon_pos, moon_vel] = planetEphemeris(jd, 'Earth', 'Moon', '405');
 
-disp(['地球位置: ', num2str(earth_pos), ' km']);
-disp(['月球位置: ', num2str(moon_pos), ' km']);
+disp(['Earth position: ', num2str(earth_pos), ' km']);
+disp(['Moon position: ', num2str(moon_pos), ' km']);
 ```
 
 ## Lunar Gravity Field Models
@@ -213,7 +213,7 @@ Background_model     = "LP165P"
 Data_span_start      = 2012-03-01
 Data_span_end        = 2012-12-31
 
-# 系数数据
+# Coefficient data
 degree order C_nm S_nm sigma_C sigma_S
 2      0     -0.000909927 0.0 1.2e-10 0.0
 2      1     0.000209148 0.000199979 2.3e-10 2.3e-10
@@ -228,22 +228,22 @@ degree order C_nm S_nm sigma_C sigma_S
 import numpy as np
 import pyshtools
 
-# 加载重力场模型
+# Load the gravity field model
 clm, slm = pyshtools.shio.read_shcoeffs('GRGM900C.gfc')
 
-# 计算某点的重力加速度
-lat = 0.0    # 纬度 (度)
-lon = 0.0    # 经度 (度)
-r = 1738.0   # 半径 (km)
+# Compute gravitational acceleration at a point
+lat = 0.0    # latitude (degrees)
+lon = 0.0    # longitude (degrees)
+r = 1738.0   # radius (km)
 
-# 计算引力势
+# Compute gravitational potential
 potential = pyshtools.expand.MakeGridPoint(clm, slm, lat, lon, r)
 
-# 计算重力加速度
+# Compute gravitational acceleration
 g_lat, g_lon, g_r = pyshtools.expand.MakeGradientGridPoint(clm, slm, lat, lon, r)
 
-print(f"引力势: {potential} m²/s²")
-print(f"重力加速度: [{g_lat}, {g_lon}, {g_r}] m/s²")
+print(f"Gravitational potential: {potential} m²/s²")
+print(f"Gravitational acceleration: [{g_lat}, {g_lon}, {g_r}] m/s²")
 ```
 
 ## Space Environment Parameters
@@ -323,22 +323,22 @@ import numpy as np
 from spaceweather import sw_download
 import msise00
 
-# 下载空间天气数据
+# Download space weather data
 sw_download.download_sw()
 
-# 设置参数
-alt = 400  # 高度 (km)
-lat = 30   # 纬度 (度)
-lon = 120  # 经度 (度)
+# Set parameters
+alt = 400  # altitude (km)
+lat = 30   # latitude (degrees)
+lon = 120  # longitude (degrees)
 year = 2025
-doy = 1    # 年积日
-sec = 0    # 秒
+doy = 1    # day of year
+sec = 0    # seconds
 
-# 计算大气密度
+# Compute atmospheric density
 density = msise00.run(year, doy, sec, alt, lat, lon, 0, 0, 
                       f107=150, f107a=150, ap=4)
 
-print(f"大气密度: {density['Total']} kg/m³")
+print(f"Atmospheric density: {density['Total']} kg/m³")
 ```
 
 ## Data Usage Guide
@@ -348,7 +348,7 @@ print(f"大气密度: {density['Total']} kg/m³")
 #### Format Conversion
 
 ```python
-# 将ASCII星历转换为二进制
+# Convert an ASCII ephemeris to binary
 from jplephem import ascii2bin
 
 ascii2bin.convert('de405.asc', 'de405.bsp')
@@ -357,7 +357,7 @@ ascii2bin.convert('de405.asc', 'de405.bsp')
 #### Data Verification
 
 ```python
-# 检查数据完整性
+# Check data integrity
 import hashlib
 
 def verify_file(filepath, expected_md5):
@@ -365,10 +365,10 @@ def verify_file(filepath, expected_md5):
         file_hash = hashlib.md5(f.read()).hexdigest()
     
     if file_hash == expected_md5:
-        print("文件验证通过")
+        print("File verification passed")
         return True
     else:
-        print(f"文件验证失败: {file_hash} != {expected_md5}")
+        print(f"File verification failed: {file_hash} != {expected_md5}")
         return False
 ```
 
@@ -383,10 +383,10 @@ def verify_file(filepath, expected_md5):
 #### Performance Optimization
 
 ```python
-# 使用内存映射提高大文件读取性能
+# Use memory mapping to improve large-file read performance
 import numpy as np
 
-# 内存映射读取
+# Memory-mapped read
 data = np.memmap('large_data.bin', dtype='float64', mode='r')
 ```
 
@@ -397,17 +397,17 @@ data = np.memmap('large_data.bin', dtype='float64', mode='r')
 ```python
 def handle_missing_data(data, method='interpolate'):
     """
-    处理缺失数据
+    Handle missing data
     """
     if method == 'interpolate':
-        # 线性插值
+        # Linear interpolation
         return np.interp(
             np.arange(len(data)),
             np.where(~np.isnan(data))[0],
             data[~np.isnan(data)]
         )
     elif method == 'forward_fill':
-        # 前向填充
+        # Forward fill
         mask = np.isnan(data)
         idx = np.where(~mask, np.arange(len(data)), 0)
         np.maximum.accumulate(idx, out=idx)
@@ -417,11 +417,11 @@ def handle_missing_data(data, method='interpolate'):
 #### Data Update Strategy
 
 ```bash
-# 自动更新脚本示例
+# Automatic update script example
 #!/bin/bash
-# 每周更新空间天气数据
+# Update space weather data weekly
 wget -q -O f107.txt https://omniweb.gsfc.nasa.gov/cgi/nx1.cgi
-# 处理并存储数据
+# Process and store the data
 python process_spaceweather.py f107.txt
 ```
 

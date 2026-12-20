@@ -66,7 +66,7 @@ $$
 Minimizing $H$ gives the optimal thrust direction $\boldsymbol{\alpha}^{*}=\mathbf{p}/\|\mathbf{p}\|$, and the optimal throttle is\cite{caillauMinimumFuelControl2012,ZhuZhengFanKongJianXiaoTuiLiGuiDaoZuiYouBangBangKongZhiDeLiangLeiYanTuoJieFaZongShu2017}:
 
 $$
-u^{*}=\begin{cases}0,&\rho>0\\1,&\rho<0\\\text{不定},&\rho=0\end{cases}
+u^{*}=\begin{cases}0,&\rho>0\\1,&\rho<0\\\text{indeterminate},&\rho=0\end{cases}
 $$
 
 $\rho=0$ corresponds to a singular arc: first-order extremum conditions are insufficient to determine $u$, and the Legendre-Clebsch second-order condition must be used. Singular arcs rarely occur in standard fuel-optimal problems; most solutions exhibit a Bang-off-Bang structure, alternating between MT arcs ($u=1$) and NT arcs ($u=0$) with no intermediate-thrust segment in between, see Lawden 1963\cite{lawdenOptimalTrajectoriesSpace1963}. See [Bang-bang Control](/en/glossary/dynamics/optimal-control/bang-bang-control/) for details.

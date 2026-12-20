@@ -42,12 +42,12 @@ Taking a fuel-optimal transfer as an example, the Hamiltonian canonical equation
 
 $$
 \begin{aligned}
-\dot{\mathbf{r}} &= \frac{\partial H}{\partial\boldsymbol{\lambda}_r} &\quad& \text{(位置)}\\
-\dot{\mathbf{v}} &= \frac{\partial H}{\partial\boldsymbol{\lambda}_v} &\quad& \text{(速度)}\\
-\dot{m} &= \frac{\partial H}{\partial\lambda_m} &\quad& \text{(质量)}\\
-\dot{\boldsymbol{\lambda}}_r &= -\frac{\partial H}{\partial\mathbf{r}} &\quad& \text{(位置协态)}\\
-\dot{\boldsymbol{\lambda}}_v &= -\frac{\partial H}{\partial\mathbf{v}} &\quad& \text{(速度协态)}\\
-\dot{\lambda}_m &= -\frac{\partial H}{\partial m} &\quad& \text{(质量协态)}
+\dot{\mathbf{r}} &= \frac{\partial H}{\partial\boldsymbol{\lambda}_r} &\quad& \text{(position)}\\
+\dot{\mathbf{v}} &= \frac{\partial H}{\partial\boldsymbol{\lambda}_v} &\quad& \text{(velocity)}\\
+\dot{m} &= \frac{\partial H}{\partial\lambda_m} &\quad& \text{(mass)}\\
+\dot{\boldsymbol{\lambda}}_r &= -\frac{\partial H}{\partial\mathbf{r}} &\quad& \text{(position costate)}\\
+\dot{\boldsymbol{\lambda}}_v &= -\frac{\partial H}{\partial\mathbf{v}} &\quad& \text{(velocity costate)}\\
+\dot{\lambda}_m &= -\frac{\partial H}{\partial m} &\quad& \text{(mass costate)}
 \end{aligned}
 $$
 

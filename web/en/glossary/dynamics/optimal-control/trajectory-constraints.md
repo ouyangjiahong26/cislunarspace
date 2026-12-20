@@ -50,11 +50,11 @@ subject to
 
 $$\dot{\boldsymbol{x}} = \boldsymbol{f}(\boldsymbol{x},\boldsymbol{u},t),$$
 
-$$\boldsymbol{\psi}[\boldsymbol{x}(t_0),\boldsymbol{x}(t_f),t_f] = \boldsymbol{0} \quad \text{（终端/边界）},$$
+$$\boldsymbol{\psi}[\boldsymbol{x}(t_0),\boldsymbol{x}(t_f),t_f] = \boldsymbol{0} \quad \text{(terminal/boundary)},$$
 
-$$\boldsymbol{g}_l \leq \boldsymbol{g}[\boldsymbol{x}(t),\boldsymbol{u}(t),t] \leq \boldsymbol{g}_u \quad \text{（路径）},$$
+$$\boldsymbol{g}_l \leq \boldsymbol{g}[\boldsymbol{x}(t),\boldsymbol{u}(t),t] \leq \boldsymbol{g}_u \quad \text{(path)},$$
 
-$$\boldsymbol{x}_l \leq \boldsymbol{x}(t) \leq \boldsymbol{x}_u \quad \text{（状态量简单上下界）}.$$
+$$\boldsymbol{x}_l \leq \boldsymbol{x}(t) \leq \boldsymbol{x}_u \quad \text{(simple state bounds)}.$$
 
 Setting $g_l = g_u$ for a component degenerates it into an equality constraint. Betts also distinguishes *integral functions* $\int q\,\mathrm{d}t$, used to constrain accumulated quantities (such as cumulative eclipse duration).
 

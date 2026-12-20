@@ -42,14 +42,14 @@ Its reciprocal $\omega_\text{syn} = 2\pi/S$ is called the synodic frequency (ang
 The sidereal period of the Moon (one revolution relative to the stars) is 27.3217 days. During this period, Earth itself moves about $27°$ around the Sun, so the Moon must travel another $27°$ to return to the same Sun-Earth-Moon angle. This yields the lunar synodic period, the duration of one lunar phase cycle (one synodic month):
 
 $$
-\frac{1}{S_\text{月}} = \frac{1}{27.3217} - \frac{1}{365.256} \;\Longrightarrow\; S_\text{月} \approx 29.5306\ \text{天}.
+\frac{1}{S_\text{Moon}} = \frac{1}{27.3217} - \frac{1}{365.256} \;\Longrightarrow\; S_\text{Moon} \approx 29.5306\ \text{days}.
 $$
 
-This is the natural cadence for any phenomenon driven by the Sun-Earth-Moon angle: tides, lunar phase illumination, solar avoidance windows in sensor coverage, and the design of resonant DROs. For example, the orbital period of a 2:1 resonant DRO is $S_\text{月}/2 \approx 14.77$ days \cite{welchMissionConsiderationsTransfers2015a}. Cislunar space situational awareness simulations usually cover an integer number of synodic periods to ensure representative statistics of solar avoidance windows \cite{vendlCislunarPeriodicOrbit2021}.
+This is the natural cadence for any phenomenon driven by the Sun-Earth-Moon angle: tides, lunar phase illumination, solar avoidance windows in sensor coverage, and the design of resonant DROs. For example, the orbital period of a 2:1 resonant DRO is $S_\text{Moon}/2 \approx 14.77$ days \cite{welchMissionConsiderationsTransfers2015a}. Cislunar space situational awareness simulations usually cover an integer number of synodic periods to ensure representative statistics of solar avoidance windows \cite{vendlCislunarPeriodicOrbit2021}.
 
 ## Solar Synodic Frequency in the Earth-Moon Rotating Frame
 
-In the Earth-Moon synodic rotating frame (angular velocity $n_\text{EM} = 2\pi/S_\text{月}$), the Sun is not stationary: it completes one revolution per year (one Earth sidereal year) in the rotating frame. The solar synodic frequency of the Earth-Moon binary system, that is, the angular velocity of the solar direction in the rotating frame, is denoted $\omega_\odot$. In the bicircular and quasi-bicircular models of the Sun-Earth-Moon system, $\omega_\odot$ is the primary external perturbation frequency. It modulates the otherwise autonomous Earth-Moon dynamics and is the dominant factor governing long-term stability near $L_4/L_5$ and ballistic capture transfer behavior (Gómez et al. 2001, vol. II).
+In the Earth-Moon synodic rotating frame (angular velocity $n_\text{EM} = 2\pi/S_\text{Moon}$), the Sun is not stationary: it completes one revolution per year (one Earth sidereal year) in the rotating frame. The solar synodic frequency of the Earth-Moon binary system, that is, the angular velocity of the solar direction in the rotating frame, is denoted $\omega_\odot$. In the bicircular and quasi-bicircular models of the Sun-Earth-Moon system, $\omega_\odot$ is the primary external perturbation frequency. It modulates the otherwise autonomous Earth-Moon dynamics and is the dominant factor governing long-term stability near $L_4/L_5$ and ballistic capture transfer behavior (Gómez et al. 2001, vol. II).
 
 ## Synodic Period in Satellite Rendezvous
 

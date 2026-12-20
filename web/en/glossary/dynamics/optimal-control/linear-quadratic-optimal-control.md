@@ -42,7 +42,7 @@ is minimized. Here $\boldsymbol{Q}\succeq 0$ is the state deviation weight, $\bo
 Differential Riccati equation (finite-horizon LQR). Let $\boldsymbol{P}(t)$ be a symmetric matrix satisfying the terminal condition $\boldsymbol{P}(t_f) = \boldsymbol{S}_f$, and integrate backward in time
 
 $$
--\dot{\boldsymbol{P}} = \boldsymbol{P}\boldsymbol{A} + \boldsymbol{A}^T\boldsymbol{P} - \boldsymbol{P}\boldsymbol{B}\boldsymbol{R}^{-1}\boldsymbol{B}^T\boldsymbol{P} + \boldsymbol{Q}。
+-\dot{\boldsymbol{P}} = \boldsymbol{P}\boldsymbol{A} + \boldsymbol{A}^T\boldsymbol{P} - \boldsymbol{P}\boldsymbol{B}\boldsymbol{R}^{-1}\boldsymbol{B}^T\boldsymbol{P} + \boldsymbol{Q}.
 $$
 
 Then the optimal control is $\boldsymbol{u}^*(t) = -\boldsymbol{R}^{-1}\boldsymbol{B}^T\boldsymbol{P}(t)\boldsymbol{x}(t)$. The gain $\boldsymbol{K}(t) = \boldsymbol{R}^{-1}\boldsymbol{B}^T\boldsymbol{P}(t)$ generally depends explicitly on time; in engineering implementations it is often solved offline on the nominal trajectory and looked up online (for example, Floquet modal decomposition of a libration-point periodic orbit followed by LQR).
@@ -50,7 +50,7 @@ Then the optimal control is $\boldsymbol{u}^*(t) = -\boldsymbol{R}^{-1}\boldsymb
 Algebraic Riccati equation (infinite-horizon LQR). When $(\boldsymbol{A},\boldsymbol{B})$ is stabilizable and $(\boldsymbol{Q}^{1/2},\boldsymbol{A})$ is detectable, let $t_f\to\infty$ and $\boldsymbol{Q},\boldsymbol{R}$ be constant matrices; $\boldsymbol{P}(t)$ converges to the steady-state solution $\boldsymbol{P}_\infty\succ 0$, satisfying
 
 $$
-\boldsymbol{P}\boldsymbol{A} + \boldsymbol{A}^T\boldsymbol{P} - \boldsymbol{P}\boldsymbol{B}\boldsymbol{R}^{-1}\boldsymbol{B}^T\boldsymbol{P} + \boldsymbol{Q} = \boldsymbol{0}，
+\boldsymbol{P}\boldsymbol{A} + \boldsymbol{A}^T\boldsymbol{P} - \boldsymbol{P}\boldsymbol{B}\boldsymbol{R}^{-1}\boldsymbol{B}^T\boldsymbol{P} + \boldsymbol{Q} = \boldsymbol{0},
 $$
 
 The gain $\boldsymbol{K} = \boldsymbol{R}^{-1}\boldsymbol{B}^T\boldsymbol{P}_\infty$ is a constant matrix, and the closed loop $\boldsymbol{A}-\boldsymbol{B}\boldsymbol{K}$ is asymptotically stable. This is the most commonly used form in attitude control and orbit stationkeeping.
@@ -76,7 +76,7 @@ Nonlinear output regulation (Francis-Byrnes-Isidori equation). When both the ref
 Zero-Effort-Miss (ZEM) and Zero-Effort-Velocity (ZEV) guidance are the closed form of LQR for second-order systems. Consider the double-integrator dynamics $\ddot{\boldsymbol{r}} = \boldsymbol{u} + \boldsymbol{g}(\boldsymbol{r})$ and remaining flight time $t_{go}=t_f-t$, and define
 
 $$
-\boldsymbol{r}_{ZEM}(t) = \boldsymbol{r}(t) + \boldsymbol{v}(t)t_{go} + \int_{t}^{t_f}\!(t_f-\tau)\boldsymbol{g}(\boldsymbol{r}(\tau))\,d\tau,\quad \boldsymbol{v}_{ZEV}(t) = \boldsymbol{v}(t) + \int_{t}^{t_f}\!\boldsymbol{g}(\boldsymbol{r}(\tau))\,d\tau。
+\boldsymbol{r}_{ZEM}(t) = \boldsymbol{r}(t) + \boldsymbol{v}(t)t_{go} + \int_{t}^{t_f}\!(t_f-\tau)\boldsymbol{g}(\boldsymbol{r}(\tau))\,d\tau,\quad \boldsymbol{v}_{ZEV}(t) = \boldsymbol{v}(t) + \int_{t}^{t_f}\!\boldsymbol{g}(\boldsymbol{r}(\tau))\,d\tau.
 $$
 
 For a uniform gravitational field $\boldsymbol{g}$, the closed-form LQR solution minimizing $\int\!\|\boldsymbol{u}\|^2 dt$ gives the classical gain $\boldsymbol{u}^* = \frac{6}{t_{go}^2}(\boldsymbol{r}_{ZEM}) - \frac{2}{t_{go}}(\boldsymbol{v}_{ZEV})$, that is, $K_R=6$, $K_V=-2$. The generalized ZEM/ZEV algorithm replaces these two constant gains with time-varying gains $K_R(t), K_V(t)$ so as to remain near-optimal in non-uniform gravitational fields (such as lunar powered descent and CR3BP transfers)\cite{scorsoglioRelativeMotionGuidance2023}, see also Ebrahimi et al. 2008\cite{ebrahimiOptimalSlidingmodeGuidance2008}. ZEM/ZEV is widely used for lunar powered descent and NRHO rendezvous.

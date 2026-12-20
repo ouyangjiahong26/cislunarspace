@@ -4,7 +4,7 @@ description: Instructions for using the cislunar space glossary as a public data
 keywords: glossary, data API, MCP, JSON, search, Claude Desktop, Cursor
 author: 天疆说
 date: 2026-10-22
-lastUpdated: 2026-12-14
+lastUpdated: 2026-12-20
 wechatShare:
   title: Glossary Data API and MCP Access
   desc: Connect the site glossary to your own toolchain via HTTP or MCP.
@@ -28,7 +28,7 @@ The site glossary is a public data file that you can fetch directly over HTTP or
 
 ## Data File
 
-The URL is `https://cislunarspace.cn/glossary-dictionary.json`, about 520 KB, currently with 741 entries in 8 categories. It is generated from entry markdown at build time and published with the site. No authentication is required, and cross-origin reads are allowed.
+The URL is `https://cislunarspace.cn/glossary-dictionary-en.json`, about 770 KB, currently with 826 entries in 13 categories (with the six Dynamics and Mathematics subcategories listed as separate categories). It is generated from English entry markdown at build time and published with the site. No authentication is required, and cross-origin reads are allowed.
 
 The top level is grouped by category:
 
@@ -37,7 +37,7 @@ The top level is grouped by category:
   "categories": [
     {
       "slug": "orbits",
-      "label": "任务轨道",
+      "label": "Mission Orbits",
       "entries": []
     }
   ]
@@ -49,15 +49,15 @@ Fields of each entry in `entries`:
 | Field | Type | Description |
 | ------------ | ---------------- | ------------------------------------------ |
 | `slug` | string | Entry identifier, unique within the same category |
-| `title` | string | Chinese name, with parenthetical title text split out |
-| `otherTitle` | string or null | English name in the title parentheses |
+| `title` | string | English entry title |
+| `otherTitle` | string or null | Reserved alternate title, always `null` for English entries |
 | `definition` | string | Definition text with citation markers and math delimiters removed |
-| `url` | string | Entry page path, for example `/glossary/orbits/aro/` |
-| `keywords` | string array | Search keywords including abbreviations and aliases |
+| `url` | string | English entry page path, for example `/en/glossary/orbits/aro/` |
+| `keywords` | string array | English search keywords including abbreviations and aliases |
 | `aliases` | string array or absent | Present only when declared by the entry |
 | `citations` | string array or absent | Citation keys mapped to bibliography entries |
 
-The identity of an entry is the category slug plus the entry slug. Entries with the same name exist in different categories; for example, `vsi` appears in both `fundamentals` and `dynamics` with different content, so do not index by `slug` alone.
+The identity of an entry is the category slug plus the entry slug. Entries with the same name exist in different categories; for example, `vsi` appears in both `fundamentals` and `dynamics/foundations` with different content, so do not index by `slug` alone.
 
 ## Citation Keys and Bibliography
 
@@ -72,11 +72,11 @@ Fields are only added, never changed, and there are no versioned paths. New fiel
 Fetch once on the command line and filter locally by keyword:
 
 ```bash
-curl -s https://cislunarspace.cn/glossary-dictionary.json -o glossary.json
-jq -r '.categories[].entries[] | select(.keywords[]? | test("NRHO")) | .title + "\t" + .url' glossary.json
+curl -s https://cislunarspace.cn/glossary-dictionary-en.json -o glossary-en.json
+jq -r '.categories[].entries[] | select(.keywords[]? | test("NRHO")) | .title + "\t" + .url' glossary-en.json
 ```
 
-When using it in a browser or other tool, note two points. The data is about 320 KB, so fetching once and caching locally is cheaper than downloading every time. The server returns `ETag` and `Last-Modified`; send `If-None-Match` on repeated requests, and an unchanged resource returns 304.
+When using it in a browser or other tool, note two points. The data is about 770 KB, so fetching once and caching locally is cheaper than downloading every time. The server returns `ETag` and `Last-Modified`; send `If-None-Match` on repeated requests, and an unchanged resource returns 304.
 
 ## MCP Access
 
@@ -134,7 +134,7 @@ After configuration, ask in the client "what is an axial resonant orbit" and the
 
 ## How Search Works
 
-Search is performed locally; the site does not provide a keyword query interface. The server reads the data into memory and scores it with layered weights. An exact match of the Chinese name before the title parenthesis scores highest, followed by an exact match of keywords or split English names, then title containment, and finally definition containment. All query terms must match. This strategy works well for exact terminology queries but has limited recall for typos and paraphrases.
+Search is performed locally; the site does not provide a keyword query interface. The server reads the data into memory and scores it with layered weights. An exact match of the entry title scores highest, followed by an exact match of keywords or aliases, then title containment, and finally definition containment. All query terms must match. This strategy works well for exact terminology queries but has limited recall for typos and paraphrases.
 
 ## Usage Advice
 

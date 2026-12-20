@@ -28,7 +28,7 @@ permalink: /en/glossary/fundamentals/conjugate-point/
 
 Pontryagin's extremum principle yields first-order necessary conditions. Whether a candidate extremal is truly locally optimal must be decided by second-order conditions centered on conjugate points. Along a reference extremal, the *Jacobi field* $\mathbf{z}(t)$ satisfies the variational equation
 
-$$\dot{\mathbf{z}}=A(t)\mathbf{z},\quad A(t)=\frac{\partial \mathbf{F}}{\partial (\mathbf{x},\boldsymbol{\lambda})}\bigg|_{\text{极值曲线}},$$
+$$\dot{\mathbf{z}}=A(t)\mathbf{z},\quad A(t)=\frac{\partial \mathbf{F}}{\partial (\mathbf{x},\boldsymbol{\lambda})}\bigg|_{\text{extremal curve}},$$
 
 If there exists $t_c>t_0$ such that a nontrivial Jacobi field with $\mathbf{z}(t_0)=0$ again reaches $\mathbf{z}(t_c)=0$, then $t_c$ is called the conjugate time and the corresponding state point is a conjugate point. If there is no conjugate point before $t_f$, then the extremal is weakly locally optimal in the $C^0$ topology\cite{Caillau2012}.
 

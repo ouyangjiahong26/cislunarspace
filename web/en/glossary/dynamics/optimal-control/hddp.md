@@ -35,7 +35,7 @@ Representative implementations in cislunar missions include HDDP (Hybrid DDP, La
 Discretize the trajectory into $M$ stages, with state transition $\boldsymbol{x}_{k+1}=\boldsymbol{f}(\boldsymbol{x}_k,\boldsymbol{u}_k)$ at each stage, and objective
 
 $$
-J = \sum_{k=0}^{N-1} L(\boldsymbol{x}_k,\boldsymbol{u}_k) + \varphi(\boldsymbol{x}_N)。
+J = \sum_{k=0}^{N-1} L(\boldsymbol{x}_k,\boldsymbol{u}_k) + \varphi(\boldsymbol{x}_N).
 $$
 
 Forward pass: numerically integrate the dynamics with the current control guess $\bar{\boldsymbol{u}}$ to obtain $\bar{\boldsymbol{x}}_{k}$ and accumulate the cost.
@@ -55,7 +55,7 @@ Convergence criteria: feasibility (constraint residual $\|\boldsymbol{\psi}\|<\v
 Standard DDP handles only unconstrained fixed-endpoint problems. HDDP (Lantoine & Russell) applies both a Lagrange multiplier term and a quadratic penalty term to the terminal constraint $\boldsymbol{\psi}(\boldsymbol{x}_N)=\boldsymbol{0}$, constructing the augmented Lagrangian
 
 $$
-\tilde\varphi = \varphi + \boldsymbol{\lambda}^T\boldsymbol{\psi} + \boldsymbol{\psi}^T\boldsymbol{\Sigma}\boldsymbol{\psi}，
+\tilde\varphi = \varphi + \boldsymbol{\lambda}^T\boldsymbol{\psi} + \boldsymbol{\psi}^T\boldsymbol{\Sigma}\boldsymbol{\psi},
 $$
 
 where $\boldsymbol{\Sigma}$ is the penalty matrix\cite{lantoineHybridDifferentialDynamic2012a}. The multiplier is updated in the outer loop as $\boldsymbol{\lambda}\leftarrow\boldsymbol{\lambda}+\delta\boldsymbol{\lambda}$, while $\boldsymbol{\Sigma}$ remains constant (unlike the traditional practice of continuously increasing the penalty coefficient) and is manually tuned by the designer while observing iteration progress.

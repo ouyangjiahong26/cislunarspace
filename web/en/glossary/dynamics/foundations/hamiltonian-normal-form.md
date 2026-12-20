@@ -46,7 +46,7 @@ Canonical transformations can be encoded by generating functions. In the Lie ser
 
 Consider a Hamiltonian near an equilibrium point (such as a collinear libration point) $H=H_2+\sum_{k\geq 3}H_k$, where $H_k$ is a homogeneous polynomial of degree $k$. The normal form seeks, through the time-one map of the generating Hamiltonian $G=\sum_{k\geq 3}G_k$, a canonical transformation $\boldsymbol{\zeta}\mapsto\mathbf{Z}(\boldsymbol{\zeta})$, such that unwanted terms vanish order by order in the new variables\cite{gomezDynamicsMissionDesign2001Vol3}. The determining equation at order $k$ is the homological equation
 
-$$\widetilde H_k = H_k + \{G_k,H_2\} + (\text{低阶已知项}),$$
+$$\widetilde H_k = H_k + \{G_k,H_2\} + (\text{lower-order known terms}),$$
 
 where the unknowns are $G_k$ and the new coefficient polynomial $\widetilde H_k$. For each monomial of $H_k$, solving for $G_k$ produces denominators of the form $\mathbf{k}\cdot\boldsymbol{\omega}$ (frequency dot product). If $\mathbf{k}\cdot\boldsymbol{\omega}$ is small but nonzero, the coefficients of $G_k$ are extremely large (the small-divisor problem), and the formal series may diverge. The hyperbolic frequency $\lambda$ at collinear libration points provides a lower bound for the denominators of nonresonant terms, so the finite-order simplification is well defined\cite{cellettiDynamicsCollinearPoints2024}.
 

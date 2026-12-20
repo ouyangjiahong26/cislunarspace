@@ -59,7 +59,7 @@ $$
 The direction angles are defined in the radial-transverse-normal (RSW) frame, and conversion to the synodic frame is
 
 $$
-\begin{bmatrix}T_r\\T_s\\T_w\end{bmatrix} = \begin{bmatrix} T\sin\alpha\cos\beta\\T\cos\alpha\cos\beta\\T\sin\beta\end{bmatrix},\qquad \boldsymbol{T}_{syn} = [\hat{\boldsymbol{r}}_2\ \hat{\boldsymbol{s}}\ \hat{\boldsymbol{w}}]\boldsymbol{T}_{RSW}。
+\begin{bmatrix}T_r\\T_s\\T_w\end{bmatrix} = \begin{bmatrix} T\sin\alpha\cos\beta\\T\cos\alpha\cos\beta\\T\sin\beta\end{bmatrix},\qquad \boldsymbol{T}_{syn} = [\hat{\boldsymbol{r}}_2\ \hat{\boldsymbol{s}}\ \hat{\boldsymbol{w}}]\boldsymbol{T}_{RSW}.
 $$
 
 Advantages: magnitude and direction are decoupled, the magnitude constraint $0\le T\le T_{\max}$ is simple, and trust-region scaling can be set independently for magnitude (normalized by $T_{\max}$) and angles (allowing larger steps).
