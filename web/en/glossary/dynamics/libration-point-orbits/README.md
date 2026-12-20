@@ -21,6 +21,7 @@ Entries on three-body dynamics and libration points, covering the restricted thr
 - [Arnold Diffusion](/en/glossary/dynamics/libration-point-orbits/arnold-diffusion/)
 - [Arnold Tori](/en/glossary/dynamics/libration-point-orbits/arnold-tori/)
 - [Artificial Libration Point](/en/glossary/dynamics/libration-point-orbits/artificial-libration-point/)
+- [Asymmetric Libration](/en/glossary/dynamics/libration-point-orbits/asymmetric-libration/)
 - [Bicircular Restricted Four-Body Problem](/en/glossary/dynamics/libration-point-orbits/bcr4bp/)
 - [C-M Tube (Conley-McGehee Tube)](/en/glossary/dynamics/libration-point-orbits/c-m/)
 - [Center Manifold & NHIM](/en/glossary/dynamics/libration-point-orbits/center-manifold/)
