@@ -19,7 +19,7 @@ wechatShare:
 本分类分为 6 个子类：
 
 - [动力学基础](/glossary/dynamics/foundations/)（168 条）
-- [平动点与三体动力学](/glossary/dynamics/libration-point-orbits/)（97 条）
+- [平动点与三体动力学](/glossary/dynamics/libration-point-orbits/)（98 条）
 - [最优控制与轨迹优化](/glossary/dynamics/optimal-control/)（54 条）
 - [数值方法与轨道确定](/glossary/dynamics/numerical-methods/)（26 条）
 - [摄动与力模型](/glossary/dynamics/perturbation-models/)（26 条）

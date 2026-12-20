@@ -87,6 +87,7 @@ wechatShare:
 - [第三体摄动](/glossary/dynamics/libration-point-orbits/third-body-perturbation/)
 - [等效平动点](/glossary/dynamics/libration-point-orbits/equivalent-libration-point/)
 - [等边三角形平动点](/glossary/dynamics/libration-point-orbits/equilateral-triangle-libration-point/)
+- [第二基本共振模型（Second Fundamental Model for Resonance）](/glossary/dynamics/libration-point-orbits/second-fundamental-model-for-resonance/)
 - [管状结构](/glossary/dynamics/libration-point-orbits/tube-structure/)
 - [管道拓扑](/glossary/dynamics/libration-point-orbits/tube-topology/)
 - [能量水平](/glossary/dynamics/libration-point-orbits/energy-level/)
