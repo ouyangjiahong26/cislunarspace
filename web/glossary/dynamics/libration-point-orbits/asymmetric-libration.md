@@ -1,6 +1,6 @@
 ---
 title: 非对称天平动（Asymmetric Libration）
-description: 平均运动共振中临界角 θ=(p+q)λ₁−pλ−qϖ 的驻定值既不等于 0 也不等于 π 的共振天平动。在平面圆型限制性三体问题的外共振中，1/2 与 1/3 共振存在稳定的非对称天平动，而 2/3 与 3/4 共振只有轴向对称天平动。
+description: 平均运动共振中临界角 σ=(qλ−pλ₁)/(q−p)−ϖ 的驻定值既不等于 0 也不等于 π 的共振天平动。在平面圆型限制性三体问题的外共振中，1/2 与 1/3 共振存在稳定的非对称天平动，而 2/3 与 3/4 共振只有轴向对称天平动。
 keywords: asymmetric libration, Asymmetric Libration, 非对称天平动, 不对称天平动, 平均运动共振, 外共振, 临界角, 共振天平动, Andoyer 哈密顿量, 二次基本共振模型, SFMR, 二次谐波, 非轴向不动点, 1:2 共振, 1:3 共振, 地月空间
 aliases:
   - Asymmetric Libration
@@ -48,11 +48,11 @@ related:
 
 ## 定义
 
-非对称天平动（asymmetric libration，又称不对称天平动）指平均运动共振中临界角的驻定值既不等于 $0$ 也不等于 $\pi$ 的共振天平动\cite{beauge1994asymmetric}。对公称满足 $(p+q)/p$ 的外平均运动共振，取共振角
+非对称天平动（asymmetric libration，又称不对称天平动）指平均运动共振中临界角的驻定值既不等于 $0$ 也不等于 $\pi$ 的共振天平动\cite{beauge1994asymmetric}。考虑外平均运动共振，受摄天体与摄动天体的平均运动比满足 $n/n_1=p/q<1$，其中 $p$、$q$ 为正整数且 $p<q$。取共振临界角
 
-$$\sigma = \left(1+\frac{p}{q}\right)\lambda_1 - \frac{p}{q}\lambda - \varpi, \qquad \theta = q\sigma = (p+q)\lambda_1 - p\lambda - q\varpi,$$
+$$\sigma = \frac{q\lambda - p\lambda_1}{q-p} - \varpi,$$
 
-其中 $\lambda$ 与 $\varpi$ 是受摄小天体的平黄经与近心点黄经，$\lambda_1$ 是摄动天体的平黄经，$p$ 与 $q$ 是共振整数参数。临界角 $\theta$ 在 $0$ 或 $\pi$ 附近的天平动称为对称天平动，其稳定平衡点位于近拱线轴上。稳定平衡点偏离近拱线轴、$\theta$ 的驻定值不等于 $0$ 或 $\pi$ 时，称为非对称天平动。在正则变量 $(K,H)=\sqrt{2J}(\cos\sigma,\sin\sigma)$ 的相平面上，对称天平动对应 $H=0$ 的轴向不动点，非对称天平动对应 $H \ne 0$ 的非轴向不动点\cite{beauge1994asymmetric}。
+其中 $\lambda$ 与 $\varpi$ 是受摄小天体的平黄经与近心点黄经，$\lambda_1$ 是摄动天体的平黄经。由驻定条件 $\dot\sigma=0$ 得 $qn-pn_1=0$，即 $n/n_1=p/q$。例如 1/2 外共振取 $p=1$、$q=2$，1/3 外共振取 $p=1$、$q=3$，2/3 外共振取 $p=2$、$q=3$，3/4 外共振取 $p=3$、$q=4$。临界角 $\sigma$ 在 $0$ 或 $\pi$ 附近的天平动称为对称天平动，其稳定平衡点位于近拱线轴上。稳定平衡点偏离近拱线轴、$\sigma$ 的驻定值不等于 $0$ 或 $\pi$ 时，称为非对称天平动。在正则变量 $(K,H)=\sqrt{2J}(\cos\sigma,\sin\sigma)$ 的相平面上，对称天平动对应 $H=0$ 的轴向不动点，非对称天平动对应 $H \ne 0$ 的非轴向不动点\cite{beauge1994asymmetric}。
 
 ## 低偏心率模型与判据
 

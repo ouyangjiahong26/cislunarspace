@@ -1,6 +1,6 @@
 ---
 title: Asymmetric Libration
-description: 'A resonant libration in which the stationary value of the critical angle θ=(p+q)λ₁−pλ−qϖ is neither 0 nor π. In the planar circular restricted three-body problem, exterior 1:2 and 1:3 resonances exhibit stable asymmetric librations while 2:3 and 3:4 resonances have only axial symmetric librations.'
+description: 'A resonant libration in which the stationary value of the critical angle σ=(qλ−pλ₁)/(q−p)−ϖ is neither 0 nor π. In the planar circular restricted three-body problem, exterior 1:2 and 1:3 resonances exhibit stable asymmetric librations while 2:3 and 3:4 resonances have only axial symmetric librations.'
 keywords: asymmetric libration, Asymmetric Libration, mean-motion resonance, exterior resonance, critical angle, resonant libration, Andoyer Hamiltonian, Second Fundamental Model for Resonance, SFMR, second harmonic, off-axis fixed point, 1:2 resonance, 1:3 resonance, cislunar space
 aliases:
   - Asymmetric Libration
@@ -48,11 +48,11 @@ related:
 
 ## Definition
 
-An asymmetric libration is a resonant libration in which the stationary value of the critical angle is neither $0$ nor $\pi$\cite{beauge1994asymmetric}. For a nominal exterior mean-motion resonance $(p+q)/p$, define the resonant angle
+An asymmetric libration is a resonant libration in which the stationary value of the critical angle is neither $0$ nor $\pi$\cite{beauge1994asymmetric}. For an exterior mean-motion resonance, the mean-motion ratio of the perturbed particle to the perturber satisfies $n/n_1=p/q<1$, where $p$ and $q$ are positive integers with $p<q$. Define the resonant critical angle
 
-$$\sigma = \left(1+\frac{p}{q}\right)\lambda_1 - \frac{p}{q}\lambda - \varpi, \qquad \theta = q\sigma = (p+q)\lambda_1 - p\lambda - q\varpi,$$
+$$\sigma = \frac{q\lambda - p\lambda_1}{q-p} - \varpi,$$
 
-where $\lambda$ and $\varpi$ are the mean longitude and longitude of pericentre of the perturbed particle, $\lambda_1$ is the mean longitude of the perturber, and $p$ and $q$ are the resonant integer parameters. A libration of the critical angle $\theta$ around $0$ or $\pi$ is a symmetric libration, with its stable equilibrium point on the apsidal axis. When the stable equilibrium point lies off the apsidal axis and the stationary value of $\theta$ is neither $0$ nor $\pi$, the motion is an asymmetric libration. In the regular canonical variables $(K,H)=\sqrt{2J}(\cos\sigma,\sin\sigma)$, symmetric librations correspond to axial fixed points with $H=0$ and asymmetric librations correspond to off-axis fixed points with $H \ne 0$\cite{beauge1994asymmetric}.
+where $\lambda$ and $\varpi$ are the mean longitude and longitude of pericentre of the perturbed particle, and $\lambda_1$ is the mean longitude of the perturber. The stationary condition $\dot\sigma=0$ gives $qn-pn_1=0$, that is $n/n_1=p/q$. For example, the 1/2 exterior resonance has $p=1$, $q=2$; the 1/3 exterior resonance has $p=1$, $q=3$; the 2/3 exterior resonance has $p=2$, $q=3$; and the 3/4 exterior resonance has $p=3$, $q=4$. A libration of the critical angle $\sigma$ around $0$ or $\pi$ is a symmetric libration, with its stable equilibrium point on the apsidal axis. When the stable equilibrium point lies off the apsidal axis and the stationary value of $\sigma$ is neither $0$ nor $\pi$, the motion is an asymmetric libration. In the regular canonical variables $(K,H)=\sqrt{2J}(\cos\sigma,\sin\sigma)$, symmetric librations correspond to axial fixed points with $H=0$ and asymmetric librations correspond to off-axis fixed points with $H \ne 0$\cite{beauge1994asymmetric}.
 
 ## Low-Eccentricity Model and Criterion
 
