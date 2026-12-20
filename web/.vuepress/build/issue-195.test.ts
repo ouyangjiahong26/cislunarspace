@@ -6,11 +6,7 @@ import { fileURLToPath } from 'node:url';
 import * as sass from 'sass-embedded';
 import { describe, expect, it } from 'vitest';
 import { taxonomy } from '../taxonomy/index';
-import {
-  buildPortalCards,
-  PORTAL_ENTRY_LIMIT,
-  PORTAL_SUB_LIMIT,
-} from '../theme/navigation/page-navigation';
+import { buildPortalCards, PORTAL_ENTRY_LIMIT } from '../theme/navigation/page-navigation';
 
 const __filename = fileURLToPath(import.meta.url);
 const __dirname = path.dirname(__filename);
@@ -73,13 +69,15 @@ describe('issue #195: 首页栏目卡片信息结构', () => {
 
     const directions = research.entries.find((entry) => entry.label === '研究方向')!;
     expect(directions.subTotal).toBe(5);
-    expect(directions.sub).toHaveLength(PORTAL_SUB_LIMIT);
-    expect(directions.hasMoreSub).toBe(true);
-
     const institutions = research.entries.find((entry) => entry.label === '核心研究机构')!;
     expect(institutions.subTotal).toBe(25);
-    expect(institutions.sub).toHaveLength(PORTAL_SUB_LIMIT);
-    expect(institutions.hasMoreSub).toBe(true);
+
+    const orbits = cards.find((card) => card.id === 'cislunar-orbits')!;
+    expect(orbits.entries.map((entry) => [entry.label, entry.subTotal])).toEqual([
+      ['NRHO 近直线晕轨道', 6],
+      ['DRO 远距离逆行轨道', 4],
+      ['地月转移轨道', 4],
+    ]);
   });
 
   it('英文站点返回英文导语并在无对应页面时回退中文路径', () => {

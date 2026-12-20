@@ -39,14 +39,8 @@
             <ul class="portal-links">
               <li v-for="entry in band.entries" :key="entry.path" class="portal-entry">
                 <a :href="entry.path">{{ entry.label }}</a>
-                <span v-if="entry.sub.length" class="portal-sub">
-                  <template v-for="(child, index) in entry.sub" :key="child.path">
-                    <span v-if="index > 0" aria-hidden="true">·</span>
-                    <a :href="child.path">{{ child.label }}</a>
-                  </template>
-                  <span v-if="entry.hasMoreSub" class="portal-total">
-                    {{ t(`共 ${entry.subTotal} 项`, `${entry.subTotal} items`) }}
-                  </span>
+                <span v-if="entry.subTotal > 0" class="portal-total">
+                  {{ t(`共 ${entry.subTotal} 项`, `${entry.subTotal} items`) }}
                 </span>
               </li>
             </ul>

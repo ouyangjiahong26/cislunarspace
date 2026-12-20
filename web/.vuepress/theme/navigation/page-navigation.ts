@@ -501,15 +501,11 @@ export interface PortalGlossaryLink extends PortalLink {
 /** 首页栏目卡片一级入口上限。 */
 export const PORTAL_ENTRY_LIMIT = 4;
 
-/** 入口第二层子项展示上限。 */
-export const PORTAL_SUB_LIMIT = 4;
-
 export interface PortalCardEntry {
   label: string;
   path: string;
-  sub: PortalLink[];
+  /** 第二层子项总数，零表示叶入口。 */
   subTotal: number;
-  hasMoreSub: boolean;
 }
 
 export interface PortalCard {
@@ -592,20 +588,11 @@ export function buildPortalCards(
     .filter((section) => isPortalCardSection(section.id))
     .map((section) => {
       const children = contentChildren(section, taxonomy);
-      const entries = children.slice(0, PORTAL_ENTRY_LIMIT).map((node) => {
-        const subNodes = contentChildren(node, taxonomy);
-        const sub = subNodes.slice(0, PORTAL_SUB_LIMIT).map((child) => ({
-          label: localizedLabel(child, locale),
-          path: localizePath(child.path as string, locale, routeExists),
-        }));
-        return {
-          label: localizedLabel(node, locale),
-          path: localizePath(node.path as string, locale, routeExists),
-          sub,
-          subTotal: subNodes.length,
-          hasMoreSub: subNodes.length > PORTAL_SUB_LIMIT,
-        };
-      });
+      const entries = children.slice(0, PORTAL_ENTRY_LIMIT).map((node) => ({
+        label: localizedLabel(node, locale),
+        path: localizePath(node.path as string, locale, routeExists),
+        subTotal: contentChildren(node, taxonomy).length,
+      }));
       const description = localizedDescription(section, locale);
       return {
         id: section.id,

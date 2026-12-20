@@ -1459,11 +1459,14 @@ a.stat:hover {
 }
 
 [vp-content] .portal-entry {
+  display: flex;
+  align-items: baseline;
+  justify-content: space-between;
+  gap: 8px;
   line-height: 1.6;
 }
 
-.portal-entry > a,
-.portal-sub a {
+.portal-entry > a {
   white-space: nowrap;
 }
 
@@ -1483,24 +1486,11 @@ a.stat:hover {
   font-size: 12px;
 }
 
-.portal-sub {
-  margin-inline-start: 8px;
-  color: var(--vp-c-text-subtle);
-  font-size: 13px;
-}
-
-.portal-sub span[aria-hidden] {
-  margin: 0 6px;
-}
-
 .portal-total,
 .portal-total-line {
+  white-space: nowrap;
   color: var(--vp-c-text-subtle);
   font-size: 12px;
-}
-
-.portal-total {
-  margin-inline-start: 6px;
 }
 
 [vp-content] .portal-body p {
