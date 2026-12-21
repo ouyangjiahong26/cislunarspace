@@ -11,23 +11,22 @@
             'Site content is licensed under Apache 2.0. Code and content are hosted on',
           )
         }}
-        <a :href="github.href" target="_blank" rel="noopener noreferrer">{{ github.label }}</a
-        >{{ locale === 'en' ? '.' : '。' }}
+        <a :href="github.href" target="_blank" rel="noopener noreferrer">{{ github.label }}</a>{{
+          locale === 'en' ? '.' : '。'
+        }}
       </li>
       <li>
         {{ t('贡献流程见', 'See') }}
         <a :href="contribute.workflow.href" target="_blank" rel="noopener noreferrer">{{
           contribute.workflow.label
-        }}</a
-        >{{
+        }}</a>{{
           locale === 'en'
             ? ' for the contribution workflow, and follow '
             : '，使用 AI 生成内容时按 '
         }}
         <a :href="contribute.aiLabel.href" target="_blank" rel="noopener noreferrer">{{
           contribute.aiLabel.label
-        }}</a
-        >{{ locale === 'en' ? ' when labeling AI-generated content.' : ' 的要求添加标识。' }}
+        }}</a>{{ locale === 'en' ? ' when labeling AI-generated content.' : ' 的要求添加标识。' }}
       </li>
     </ul>
     <ul class="footer-places">
