@@ -67,7 +67,8 @@ describe('issue #220: 术语表收录 Andoyer Hamiltonian 词条', () => {
 
   it('定义覆盖二阶作用量展开与第 k 阶谐波项，且无残留引用标记', () => {
     expect(entry?.definition).toContain('Andoyer');
-    expect(entry?.definition).toContain('谐波');
+    expect(entry?.definition).toContain('二阶展开');
+    expect(entry?.definition).toContain('谐波项');
     expect(entry?.definition).not.toContain('\\cite{');
   });
 

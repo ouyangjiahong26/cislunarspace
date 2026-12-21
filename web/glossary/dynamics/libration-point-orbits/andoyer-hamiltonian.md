@@ -1,6 +1,6 @@
 ---
 title: Andoyer 哈密顿量（Andoyer Hamiltonian）
-description: 单自由度共振哈密顿量族，将未受摄哈密顿量在共振附近展开到作用量二阶，并保留扰动函数的第 k 阶谐波项。覆盖标准形式、与第二基本共振模型的关系、k=1 到 k=4 的相空间结构、外共振二次谐波应用与原始文献。
+description: 单自由度共振哈密顿量族，将未受摄哈密顿量在共振附近展开到作用量二阶，并保留扰动函数的第 k 阶谐波项。覆盖标准形式、第二基本共振模型对照、k=1 到 k=4 的相空间结构、外共振二次谐波应用、原始文献。
 keywords: Andoyer Hamiltonian, Andoyer Hamiltonian model, Andoyer 哈密顿量, 共振哈密顿量, 第二基本共振模型, SFMR, 平均运动共振, 一阶平均运动共振, 高阶共振, 谐波展开, 二次谐波, 非对称天平动, 相空间, 地月空间
 aliases:
   - Andoyer Hamiltonian
@@ -56,17 +56,17 @@ $$H_k = aJ + bJ^2 + \varepsilon\tau (2J)^{k/2}\cos(k\sigma), \quad k=1,2,3,4,$$
 
 ## 构造与模型含义
 
-在平均运动共振附近，把原哈密顿量变换到共振正则变量，再对快变量平均并消去非共振项，留下的慢动力学可以约化为 Andoyer 哈密顿量。未受摄部分保留到作用量二阶，描述共振位置附近频率随作用量的线性变化。扰动部分保留与临界角对应的第 $k$ 阶谐波，振幅随作用量平方根的 $k$ 次幂变化。两项合在一起形成只有一个自由度的可积模型，相空间由 $H_k$ 的等值线给出，可以通过平衡点方程与 Hessian 符号判断平动中心、鞍点、分界线与平动区宽度。
+在平均运动共振附近，把原哈密顿量变换到共振正则变量，再对快变量平均并消去非共振项，留下的慢动力学可以约化为 Andoyer 哈密顿量。未受摄部分保留到作用量二阶，描述共振位置附近频率随作用量的线性变化。扰动部分保留与临界角对应的第 $k$ 阶谐波，振幅随作用量平方根的 $k$ 次幂变化。两项合在一起形成只有一个自由度的可积模型，相空间由 $H_k$ 的等值线给出，可以通过平衡点方程与 Hessian 符号判断平动中心、鞍点、分界线、平动区宽度。
 
 $k=1$ 时余弦项振幅正比于 $\sqrt{2J}$，对应第一阶平均运动共振。该情形在文献中称为第二基本共振模型，Henrard 与 Lemaitre 于 1983 年给出完整分析\cite{henrardSecondFundamentalModel1983}，Lei 与 Li 于 2020 年给出多谐波推广\cite{leiMultiharmonicHamiltonianModels2020}。$k=2$ 时保留二阶谐波，哈密顿量中的 $\cos 2\sigma$ 项改变相空间拓扑，使平衡点可以出现在 $\sigma=0$ 与 $\sigma=\pi$ 之外。Beaugé 1994 在研究 1/2 与 1/3 外平均运动共振时，用包含一阶与二阶谐波的模型指出一阶谐波的第二基本共振模型无法产生非对称天平动中心，保留二阶谐波才能得到正确的相空间拓扑\cite{beauge1994asymmetric}。$k=3$ 与 $k=4$ 用于三阶与四阶共振，相空间分岔与平动区宽度随 $k$ 变化\cite{ferrazMelloCanonicalPerturbationTheories2007}。
 
 ## 历史与文献脉络
 
-这类哈密顿量的重要性最早由 Poincaré 与 Andoyer 认识到。Poincaré 指出 $k=1$ 情形存在两个稳定解，但没有注意到它们分别位于 $\sigma=0$ 与 $\sigma=\pi$。Andoyer 于 1903 年首次完整分析了 $k=1$ 与 $k=2$ 组合的哈密顿量，研究平均运动约为木星两倍的小行星运动，并指出 $\cos\sigma$ 项主导时可以出现围绕 $\sigma=0$ 与 $\sigma=\pi$ 的振荡\cite{andoyerContributionTheoriePetites1903}。现代文献中，Sessin 1981 引入 $k=1$ 情形，Gerasimov 1982 讨论 $k=1$ 与 $k=2$ 的组合，Lemaitre 1984 将其推广到更高阶共振\cite{ferrazMelloCanonicalPerturbationTheories2007}。Ferraz-Mello 2007 给出 $k=1$ 情形的完整解析解，包括相空间分岔、平衡点、分界线、平动区宽度与椭圆函数形式的解，并系统比较了 $k=1$ 到 $k=4$ 的相空间结构\cite{ferrazMelloCanonicalPerturbationTheories2007}。
+这类哈密顿量的重要性最早由 Poincaré 与 Andoyer 认识到。Poincaré 指出 $k=1$ 情形存在两个稳定解，但没有注意到它们分别位于 $\sigma=0$ 与 $\sigma=\pi$。Andoyer 于 1903 年首次完整分析了 $k=1$ 与 $k=2$ 组合的哈密顿量，研究平均运动约为木星两倍的小行星运动，并指出 $\cos\sigma$ 项主导时可以出现围绕 $\sigma=0$ 与 $\sigma=\pi$ 的振荡\cite{andoyerContributionTheoriePetites1903}。现代文献中，Sessin 1981 引入 $k=1$ 情形，Gerasimov 1982 讨论 $k=1$ 与 $k=2$ 的组合，Lemaitre 1984 将其推广到更高阶共振\cite{ferrazMelloCanonicalPerturbationTheories2007}。Ferraz-Mello 2007 给出 $k=1$ 情形的完整解析解，包括相空间分岔、平衡点、分界线、平动区宽度、椭圆函数形式的解，并系统比较了 $k=1$ 到 $k=4$ 的相空间结构\cite{ferrazMelloCanonicalPerturbationTheories2007}。
 
 ## 与相邻概念的关系
 
-Andoyer 哈密顿量描述的是[轨道共振](/glossary/dynamics/libration-point-orbits/orbital-resonance/)中的平均运动共振在共振位置附近的低阶解析近似。$k=1$ 情形就是[第二基本共振模型（Second Fundamental Model for Resonance）](/glossary/dynamics/libration-point-orbits/second-fundamental-model-for-resonance/)，而保留二阶谐波的扩展用于解释[非对称天平动（Asymmetric Libration）](/glossary/dynamics/libration-point-orbits/asymmetric-libration/)。模型本身是平均化后的近似，不对应具体任务轨道。分析共振捕获、[共振跃迁](/glossary/dynamics/libration-point-orbits/resonance-transition/)与相空间拓扑时，可用它给出解析图像，再与包含更高阶谐波的模型或数值平均化结果对照。
+Andoyer 哈密顿量描述的是[轨道共振](/glossary/dynamics/libration-point-orbits/orbital-resonance/)中的平均运动共振在共振位置附近的低阶解析近似。$k=1$ 情形就是[第二基本共振模型（Second Fundamental Model for Resonance）](/glossary/dynamics/libration-point-orbits/second-fundamental-model-for-resonance/)，而保留二阶谐波的扩展用于解释[非对称天平动（Asymmetric Libration）](/glossary/dynamics/libration-point-orbits/asymmetric-libration/)。模型本身是平均化后的近似，不对应具体任务轨道。分析共振捕获、[共振跃迁](/glossary/dynamics/libration-point-orbits/resonance-transition/)、相空间拓扑时，可用它给出解析图像，再与包含更高阶谐波的模型或数值平均化结果对照。
 
 ## 相关概念
 
