@@ -4,19 +4,15 @@
 
 ## 中文词条
 
-共 819 条，中位数 225 字，低于 150 字的 159 条，低于 200 字的 341 条，低于 100 字的 1 条。
+共 816 条，中位数 226 字，低于 150 字的 155 条，低于 200 字的 337 条，低于 100 字的 1 条。
 
 低于 150 字的词条按篇幅升序：
 
 | 篇幅 | 词条 | 小节数 |
 | ---: | --- | ---: |
 | 97 | `web/glossary/orbits/fmr-2.md` | 3 |
-| 101 | `web/glossary/dynamics/foundations/third-order-richardson-expansion.md` | 3 |
 | 101 | `web/glossary/dynamics/optimal-control/colt.md` | 4 |
 | 101 | `web/glossary/orbits/p2ho2.md` | 3 |
-| 103 | `web/glossary/dynamics/foundations/connection.md` | 3 |
-| 103 | `web/glossary/dynamics/optimal-control/lagrange-relaxation.md` | 4 |
-| 103 | `web/glossary/dynamics/optimal-control/lm.md` | 3 |
 | 105 | `web/glossary/dynamics/foundations/de.md` | 3 |
 | 105 | `web/glossary/dynamics/libration-point-orbits/quasi-random-process-for-periodic-orbit-generation.md` | 3 |
 | 105 | `web/glossary/navigation/ocbe.md` | 3 |
@@ -172,14 +168,13 @@
 
 ## 英文词条
 
-共 819 条，中位数 148 词，低于 150 词的 416 条，低于 200 词的 507 条，低于 100 词的 176 条。
+共 816 条，中位数 149 词，低于 150 词的 412 条，低于 200 词的 503 条，低于 100 词的 172 条。
 
 低于 150 词的词条按篇幅升序：
 
 | 篇幅 | 词条 | 小节数 |
 | ---: | --- | ---: |
 | 55 | `web/en/glossary/dynamics/optimal-control/colt.md` | 4 |
-| 56 | `web/en/glossary/dynamics/foundations/connection.md` | 3 |
 | 60 | `web/en/glossary/dynamics/foundations/de.md` | 3 |
 | 60 | `web/en/glossary/navigation/ocbe.md` | 3 |
 | 61 | `web/en/glossary/dynamics/relative-guidance-control/elliptic-linearized-equations-of-relative-motion.md` | 4 |
@@ -187,13 +182,10 @@
 | 62 | `web/en/glossary/orbits/fmr-2.md` | 3 |
 | 63 | `web/en/glossary/communication/lunar-relay-communication-satellite-architecture.md` | 3 |
 | 63 | `web/en/glossary/dynamics/foundations/matching-conditions.md` | 3 |
-| 63 | `web/en/glossary/dynamics/optimal-control/lagrange-relaxation.md` | 4 |
 | 64 | `web/en/glossary/orbits/circular-orbit-boundary-conditions.md` | 3 |
 | 66 | `web/en/glossary/dynamics/foundations/focal-distance.md` | 3 |
-| 66 | `web/en/glossary/dynamics/foundations/third-order-richardson-expansion.md` | 3 |
 | 66 | `web/en/glossary/dynamics/libration-point-orbits/quasi-random-process-for-periodic-orbit-generation.md` | 3 |
 | 67 | `web/en/glossary/dynamics/optimal-control/cmdp.md` | 3 |
-| 67 | `web/en/glossary/dynamics/optimal-control/lm.md` | 3 |
 | 67 | `web/en/glossary/dynamics/optimal-control/opt-mi.md` | 3 |
 | 67 | `web/en/glossary/orbits/smoothed-trajectory.md` | 3 |
 | 68 | `web/en/glossary/dynamics/relative-guidance-control/lie-transformation.md` | 3 |

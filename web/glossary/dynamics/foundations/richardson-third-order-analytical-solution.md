@@ -20,6 +20,9 @@ twitter:
   description: Richardson于1980年发展的平动点附近周期轨道近似方法。将运动方程在平动点处展开至三阶，用Lindstedt-Poincare摄动法消除长期项，得到Halo轨道在面内和面外分量的三阶解析解，为后续数值微分修正提供初值。
   image: /logo.png
 permalink: /glossary/dynamics/foundations/richardson-third-order-analytical-solution/
+aliases:
+  - Third-Order Richardson Expansion
+  - 三阶Richardson展开
 ---
 
 # Richardson三阶解析解

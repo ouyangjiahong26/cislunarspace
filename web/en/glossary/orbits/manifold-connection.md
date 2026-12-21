@@ -20,11 +20,16 @@ twitter:
   description: The zero-fuel transfer path formed where the unstable manifold of one periodic orbit intersects the stable manifold of another, including heteroclinic and homoclinic connections.
   image: /logo.png
 permalink: /en/glossary/orbits/manifold-connection/
+aliases:
+  - Connection
+  - 轨道连接
 ---
 
 ## Definition
 
 A manifold connection arises when the unstable manifold of one periodic orbit intersects the stable manifold of another in state space. The spacecraft leaves the departure orbit along the unstable manifold and enters the target orbit along the stable manifold with no maneuver in between. A connection between two different orbits is heteroclinic; one that leaves and returns to the same orbit is homoclinic. A connection exists only if the two manifolds overlap on a chosen Poincare section and the Jacobi constants at the two ends are compatible \cite{koonHeteroclinicConnectionsPeriodic2000}.
+
+The term connection refers to the same object: in Earth-Moon transfer design it denotes the zero-velocity-increment channel between two orbits joined through invariant manifolds \cite{haapalaTrajectorySelectionStrategy2013}.
 
 ## Physical Mechanism and Engineering Value
 
