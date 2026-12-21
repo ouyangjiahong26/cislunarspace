@@ -31,8 +31,6 @@ A manifold connection arises when the unstable manifold of one periodic orbit in
 
 The term connection refers to the same object: in Earth-Moon transfer design it denotes the zero-velocity-increment channel between two orbits joined through invariant manifolds \cite{haapalaTrajectorySelectionStrategy2013}.
 
-The term connection refers to the same object: in Earth-Moon transfer design it denotes the zero-velocity-increment channel between two orbits joined through invariant manifolds \cite{haapalaTrajectorySelectionStrategy2013}.
-
 ## Physical Mechanism and Engineering Value
 
 Connection availability depends on energy and phase. In the circular restricted three-body problem the Jacobi constant is conserved along manifolds, so the two orbits must share the same value. In four-body or ephemeris models solar perturbations change the energy slowly, and the connection is closed with a small impulse or a small time offset by differential correction. Typical cislunar connections run from Sun-Earth L1 or L2 halo orbits to the Earth-Moon system, between Earth-Moon L2 halo orbits, and between near-rectilinear halo orbits and distant retrograde orbits. Transfer times are usually tens of days to more than a hundred days, and velocity increments can fall to the meter-per-second level, which makes manifold connections the backbone of low-energy transfer design \cite{spreenTrajectoryDesignTargeting2021}.
