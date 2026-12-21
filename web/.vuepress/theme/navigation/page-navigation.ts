@@ -498,8 +498,20 @@ export interface PortalGlossaryLink extends PortalLink {
   count?: number;
 }
 
-/** 首页栏目卡片一级入口上限。 */
+/** 通用卡片一级入口上限。 */
 export const PORTAL_ENTRY_LIMIT = 4;
+
+const RESEARCH_FRONTIERS_ID = 'research-frontiers';
+const RESEARCH_INSTITUTIONS_ID = 'research-frontiers/institutions';
+const RESEARCH_INSTITUTIONS_ENTRY_LIMIT = 6;
+const RESEARCH_REPRESENTATIVE_INSTITUTIONS = [
+  'research-frontiers/institutions/npu',
+  'research-frontiers/institutions/hit',
+  'research-frontiers/institutions/thu',
+  'research-frontiers/institutions/nudt',
+  'research-frontiers/institutions/nasa',
+  'research-frontiers/institutions/purdue',
+];
 
 export interface PortalCardEntry {
   label: string;
@@ -518,6 +530,8 @@ export interface PortalCard {
   pageCount: number;
   entries: PortalCardEntry[];
   hasMoreEntries: boolean;
+  /** 入口总数的完整提示，缺省时按“共 N 个入口”渲染。 */
+  entryTotalLabel?: string;
 }
 
 const GLOSSARY_COUNT_ROW = /^\|\s*\[[^\]]*\]\(\/glossary\/([^)]+?)\/?\)\s*\|\s*(\d+)\s*\|/;
@@ -579,35 +593,109 @@ function contentChildren(node: TaxonomyNode, taxonomy: TaxonomyModule): Taxonomy
     );
 }
 
+function portalEntries(
+  nodes: readonly TaxonomyNode[],
+  limit: number,
+  taxonomy: TaxonomyModule,
+  locale: SiteLocale,
+  routeExists?: RouteExists,
+): PortalCardEntry[] {
+  return nodes.slice(0, limit).map((node) => {
+    const description = localizedDescription(node, locale);
+    return {
+      label: localizedLabel(node, locale),
+      path: localizePath(node.path as string, locale, routeExists),
+      ...(description ? { description } : {}),
+      subTotal: contentChildren(node, taxonomy).length,
+    };
+  });
+}
+
+function buildSectionCard(
+  section: TaxonomyNode,
+  taxonomy: TaxonomyModule,
+  locale: SiteLocale,
+  routeExists?: RouteExists,
+): PortalCard {
+  const children = contentChildren(section, taxonomy);
+  const description = localizedDescription(section, locale);
+  return {
+    id: section.id,
+    label: localizedLabel(section, locale),
+    path: localizePath(section.path as string, locale, routeExists),
+    ...(description ? { description } : {}),
+    entryCount: children.length,
+    pageCount: countSubtreePages(section, taxonomy),
+    entries: portalEntries(children, PORTAL_ENTRY_LIMIT, taxonomy, locale, routeExists),
+    hasMoreEntries: children.length > PORTAL_ENTRY_LIMIT,
+  };
+}
+
+/** 研究前沿拆成研究方向与核心研究机构两张卡片，前者承载其余四个入口。 */
+function buildResearchFrontierCards(
+  section: TaxonomyNode,
+  taxonomy: TaxonomyModule,
+  locale: SiteLocale,
+  routeExists?: RouteExists,
+): PortalCard[] {
+  const children = contentChildren(section, taxonomy);
+  const institutions = children.find((child) => child.id === RESEARCH_INSTITUTIONS_ID);
+  if (!institutions) return [buildSectionCard(section, taxonomy, locale, routeExists)];
+
+  const researchChildren = children.filter((child) => child.id !== RESEARCH_INSTITUTIONS_ID);
+  const researchDescription = localizedDescription(section, locale);
+  const researchCard: PortalCard = {
+    id: section.id,
+    label: localizedLabel(section, locale),
+    path: localizePath(section.path as string, locale, routeExists),
+    ...(researchDescription ? { description: researchDescription } : {}),
+    entryCount: researchChildren.length,
+    pageCount: countSubtreePages(section, taxonomy) - countSubtreePages(institutions, taxonomy),
+    entries: portalEntries(researchChildren, PORTAL_ENTRY_LIMIT, taxonomy, locale, routeExists),
+    hasMoreEntries: researchChildren.length > PORTAL_ENTRY_LIMIT,
+  };
+
+  const institutionChildren = contentChildren(institutions, taxonomy);
+  const featured = RESEARCH_REPRESENTATIVE_INSTITUTIONS.map((id) =>
+    institutionChildren.find((child) => child.id === id),
+  ).filter((node): node is TaxonomyNode => Boolean(node));
+  const institutionDescription = localizedDescription(institutions, locale);
+  const institutionCard: PortalCard = {
+    id: 'research-institutions',
+    label: localizedLabel(institutions, locale),
+    path: localizePath(institutions.path as string, locale, routeExists),
+    ...(institutionDescription ? { description: institutionDescription } : {}),
+    entryCount: institutionChildren.length,
+    pageCount: countSubtreePages(institutions, taxonomy),
+    entries: portalEntries(
+      featured,
+      RESEARCH_INSTITUTIONS_ENTRY_LIMIT,
+      taxonomy,
+      locale,
+      routeExists,
+    ),
+    hasMoreEntries: institutionChildren.length > featured.length,
+    entryTotalLabel:
+      locale === 'en'
+        ? `${institutionChildren.length} institutions`
+        : `共 ${institutionChildren.length} 家`,
+  };
+  return [researchCard, institutionCard];
+}
+
 /** 首页知识栏目卡片：导语、页面规模、入口截断与第二层总数提示。 */
 export function buildPortalCards(
   taxonomy: TaxonomyModule = defaultTaxonomy,
   locale: SiteLocale = 'zh',
   routeExists?: RouteExists,
 ): PortalCard[] {
-  return orderedSections(taxonomy)
-    .filter((section) => isPortalCardSection(section.id))
-    .map((section) => {
-      const children = contentChildren(section, taxonomy);
-      const entries = children.slice(0, PORTAL_ENTRY_LIMIT).map((node) => {
-        const description = localizedDescription(node, locale);
-        return {
-          label: localizedLabel(node, locale),
-          path: localizePath(node.path as string, locale, routeExists),
-          ...(description ? { description } : {}),
-          subTotal: contentChildren(node, taxonomy).length,
-        };
-      });
-      const description = localizedDescription(section, locale);
-      return {
-        id: section.id,
-        label: localizedLabel(section, locale),
-        path: localizePath(section.path as string, locale, routeExists),
-        ...(description ? { description } : {}),
-        entryCount: children.length,
-        pageCount: countSubtreePages(section, taxonomy),
-        entries,
-        hasMoreEntries: children.length > PORTAL_ENTRY_LIMIT,
-      };
-    });
+  const cards: PortalCard[] = [];
+  for (const section of orderedSections(taxonomy).filter((node) => isPortalCardSection(node.id))) {
+    if (section.id === RESEARCH_FRONTIERS_ID) {
+      cards.push(...buildResearchFrontierCards(section, taxonomy, locale, routeExists));
+    } else {
+      cards.push(buildSectionCard(section, taxonomy, locale, routeExists));
+    }
+  }
+  return cards;
 }

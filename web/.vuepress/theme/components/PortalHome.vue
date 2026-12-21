@@ -48,7 +48,10 @@
               </li>
             </ul>
             <p v-if="band.hasMoreEntries" class="portal-total-line">
-              {{ t(`共 ${band.entryCount} 个入口`, `${band.entryCount} entries`) }}
+              {{
+                band.entryTotalLabel ??
+                t(`共 ${band.entryCount} 个入口`, `${band.entryCount} entries`)
+              }}
             </p>
           </div>
         </div>

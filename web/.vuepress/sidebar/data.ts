@@ -154,9 +154,9 @@ export const sidebarSections: SidebarSection[] = [
     slug: 'research-frontiers',
     label: '研究前沿',
     labelEn: 'Research Frontiers',
-    description: '地月空间前沿研究方向、核心科研机构、学术期刊会议、重大工程项目索引。',
+    description: '地月空间前沿研究方向、主流学术期刊与会议、文献发表看板与重大工程项目索引。',
     descriptionEn:
-      'Index of cislunar space research directions, core research institutions, academic journals and conferences, and major engineering projects.',
+      'Index of cislunar space research directions, major academic journals and conferences, publication dashboard, and major engineering programs.',
     children: [
       {
         slug: 'directions',

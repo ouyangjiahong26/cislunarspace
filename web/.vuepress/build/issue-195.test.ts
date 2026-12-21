@@ -37,40 +37,45 @@ describe('issue #195: 首页栏目卡片信息结构', () => {
     }
   });
 
-  it('四张知识栏目卡片都有导语、规模统计和至少三个入口', () => {
+  it('五张知识栏目卡片都有导语、规模统计和至少三个入口', () => {
     const cards = buildPortalCards(taxonomy, 'zh', () => true);
     expect(cards.map((card) => card.id)).toEqual([
       'what-is-cislunarspace',
       'cislunar-orbits',
       'research-frontiers',
+      'research-institutions',
       'resources-tools',
     ]);
     expect(cards.map((card) => [card.id, card.pageCount])).toEqual([
       ['what-is-cislunarspace', 5],
       ['cislunar-orbits', 18],
-      ['research-frontiers', 42],
+      ['research-frontiers', 16],
+      ['research-institutions', 26],
       ['resources-tools', 4],
     ]);
     for (const card of cards) {
       expect(card.description, `${card.id} 缺栏目导语`).toBeTruthy();
       expect(card.pageCount, `${card.id} 缺页面规模`).toBeGreaterThanOrEqual(3);
       expect(card.entries.length, `${card.id} 入口少于三个`).toBeGreaterThanOrEqual(3);
-      expect(card.entries.length).toBeLessThanOrEqual(PORTAL_ENTRY_LIMIT);
+      expect(card.entries.length).toBeLessThanOrEqual(
+        card.id === 'research-institutions' ? 6 : PORTAL_ENTRY_LIMIT,
+      );
       expect(card.entryCount).toBeGreaterThanOrEqual(card.entries.length);
     }
   });
 
-  it('入口超过上限时保留前四个并标记总数', () => {
+  it('研究前沿入口拆到两张卡片并保留研究方向与机构总数', () => {
     const cards = buildPortalCards(taxonomy, 'zh', () => true);
     const research = cards.find((card) => card.id === 'research-frontiers')!;
-    expect(research.entryCount).toBe(5);
-    expect(research.entries).toHaveLength(PORTAL_ENTRY_LIMIT);
-    expect(research.hasMoreEntries).toBe(true);
+    expect(research.entryCount).toBe(4);
+    expect(research.entries).toHaveLength(4);
+    expect(research.hasMoreEntries).toBe(false);
 
     const directions = research.entries.find((entry) => entry.label === '研究方向')!;
     expect(directions.subTotal).toBe(5);
-    const institutions = research.entries.find((entry) => entry.label === '核心研究机构')!;
-    expect(institutions.subTotal).toBe(25);
+    const institutions = cards.find((card) => card.id === 'research-institutions')!;
+    expect(institutions.entryCount).toBe(25);
+    expect(institutions.hasMoreEntries).toBe(true);
 
     const orbits = cards.find((card) => card.id === 'cislunar-orbits')!;
     expect(orbits.entries.map((entry) => [entry.label, entry.subTotal])).toEqual([
