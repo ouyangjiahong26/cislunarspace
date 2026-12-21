@@ -504,6 +504,7 @@ export const PORTAL_ENTRY_LIMIT = 4;
 export interface PortalCardEntry {
   label: string;
   path: string;
+  description?: string;
   /** 第二层子项总数，零表示叶入口。 */
   subTotal: number;
 }
@@ -588,11 +589,15 @@ export function buildPortalCards(
     .filter((section) => isPortalCardSection(section.id))
     .map((section) => {
       const children = contentChildren(section, taxonomy);
-      const entries = children.slice(0, PORTAL_ENTRY_LIMIT).map((node) => ({
-        label: localizedLabel(node, locale),
-        path: localizePath(node.path as string, locale, routeExists),
-        subTotal: contentChildren(node, taxonomy).length,
-      }));
+      const entries = children.slice(0, PORTAL_ENTRY_LIMIT).map((node) => {
+        const description = localizedDescription(node, locale);
+        return {
+          label: localizedLabel(node, locale),
+          path: localizePath(node.path as string, locale, routeExists),
+          ...(description ? { description } : {}),
+          subTotal: contentChildren(node, taxonomy).length,
+        };
+      });
       const description = localizedDescription(section, locale);
       return {
         id: section.id,

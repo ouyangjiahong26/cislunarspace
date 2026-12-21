@@ -42,6 +42,9 @@
                 <span v-if="entry.subTotal > 0" class="portal-total">
                   {{ t(`共 ${entry.subTotal} 项`, `${entry.subTotal} items`) }}
                 </span>
+                <span v-if="entry.description" class="portal-entry-desc">{{
+                  entry.description
+                }}</span>
               </li>
             </ul>
             <p v-if="band.hasMoreEntries" class="portal-total-line">
@@ -65,51 +68,6 @@
               >
             </li>
           </ul>
-        </div>
-      </article>
-
-      <article class="portal-box">
-        <h2 class="portal-bar">{{ t('工具箱', 'Toolbox') }}</h2>
-        <div class="portal-body">
-          <ul class="portal-links is-compact">
-            <li v-for="entry in toolEntries" :key="entry.path">
-              <a :href="entry.path">{{ entry.label }}</a>
-            </li>
-            <li>
-              <a :href="path('/ai-chat')">{{ t('AI 领域助手', 'AI Assistant') }}</a>
-            </li>
-          </ul>
-        </div>
-      </article>
-
-      <article class="portal-box">
-        <h2 class="portal-bar">{{ t('参与贡献', 'Contribute') }}</h2>
-        <div class="portal-body">
-          <p v-if="locale === 'zh'">
-            本站以开源项目维护，代码与内容托管在
-            <a href="https://github.com/ouyangjiahong26/cislunarspace">GitHub</a>，采用 Apache 2.0
-            许可。贡献流程见
-            <a href="https://github.com/ouyangjiahong26/cislunarspace/blob/master/CONTRIBUTING.md"
-              >CONTRIBUTING.md</a
-            >，使用 AI 生成内容时按
-            <a href="https://github.com/ouyangjiahong26/cislunarspace/blob/master/AGENTS.md"
-              >AGENTS.md</a
-            >
-            的要求添加标识。
-          </p>
-          <p v-else>
-            This site is maintained as an open-source project. Code and content are hosted on
-            <a href="https://github.com/ouyangjiahong26/cislunarspace">GitHub</a> under the Apache
-            2.0 License. See
-            <a href="https://github.com/ouyangjiahong26/cislunarspace/blob/master/CONTRIBUTING.md"
-              >CONTRIBUTING.md</a
-            >
-            for the contribution workflow, and follow
-            <a href="https://github.com/ouyangjiahong26/cislunarspace/blob/master/AGENTS.md"
-              >AGENTS.md</a
-            >
-            when labeling AI-generated content.
-          </p>
         </div>
       </article>
     </div>
@@ -175,20 +133,5 @@ const glossaryCategories = computed<PortalLink[]>(() =>
     routeExists,
     glossaryCategoryCounts,
   ),
-);
-
-const toolEntries = computed<PortalLink[]>(
-  () =>
-    taxonomy
-      .children('resources-tools')
-      .map((node) =>
-        node.path
-          ? {
-              label: localizedLabel(node, locale.value),
-              path: localizePath(node.path, locale.value, routeExists),
-            }
-          : null,
-      )
-      .filter(Boolean) as PortalLink[],
 );
 </script>

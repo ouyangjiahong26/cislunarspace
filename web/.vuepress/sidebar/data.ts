@@ -382,9 +382,29 @@ export const sidebarSections: SidebarSection[] = [
     descriptionEn:
       'Index of simulation software, core algorithm libraries, data resources, and computing platforms.',
     children: [
-      { slug: 'datasets', label: '空间数据集', labelEn: 'Space Datasets' },
-      { slug: 'e2m2e', label: 'E2M2E 地月空间工具集', labelEn: 'E2M2E Cislunar Toolkit' },
-      { slug: 'glossary-api', label: '词典数据接口', labelEn: 'Glossary Data API' },
+      {
+        slug: 'datasets',
+        label: '空间数据集',
+        labelEn: 'Space Datasets',
+        description: 'JPL 星历、轨道数据、月球地形与空间环境模型下载。',
+        descriptionEn:
+          'Downloads for JPL ephemerides, orbit data, lunar terrain, and space environment models.',
+      },
+      {
+        slug: 'e2m2e',
+        label: 'E2M2E 地月空间工具集',
+        labelEn: 'E2M2E Cislunar Toolkit',
+        description: 'Python 接口与 Rust 内核的地月空间工具集，覆盖轨道设计与传播。',
+        descriptionEn:
+          'Cislunar toolkit with a Python interface and Rust core for orbit design and propagation.',
+      },
+      {
+        slug: 'glossary-api',
+        label: '词典数据接口',
+        labelEn: 'Glossary Data API',
+        description: '术语词典的公开 JSON 数据与 MCP 接入说明。',
+        descriptionEn: 'Public JSON glossary data and MCP integration notes.',
+      },
     ],
   },
 ];

@@ -28,6 +28,16 @@ export default {
       ],
     },
   ],
+  contribute: {
+    workflow: {
+      label: 'CONTRIBUTING.md',
+      href: `${SITE_REPO_URL}/blob/master/CONTRIBUTING.md`,
+    },
+    aiLabel: {
+      label: 'AGENTS.md',
+      href: `${SITE_REPO_URL}/blob/master/AGENTS.md`,
+    },
+  },
   social: [{ label: 'GitHub', href: SITE_REPO_URL, icon: 'github' }],
   friendLinks: [
     {
