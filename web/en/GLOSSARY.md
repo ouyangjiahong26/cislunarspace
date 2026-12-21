@@ -83,11 +83,12 @@ Two content types:
 
 ### Checks
 
-`npm run check` has three checkers:
+`npm run check` has four checkers:
 
 - `check-links.ts`: validates internal links, images, and `\cite` citation keys
 - `check-glossary-frontmatter.ts`: validates the aliases / related fields of glossary entry frontmatter
 - `check-glossary-index.ts`: validates glossary taxonomy index pages and home page category entry counts
+- `check-glossary-depth.ts`: audits glossary entry body length, lists thin entries, and writes `docs/audits/glossary-depth-report.md`; informational by default, `--fail-under` sets a threshold
 
 ### Deployment
 
