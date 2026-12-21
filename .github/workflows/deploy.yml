@@ -16,7 +16,9 @@ jobs:
     uses: ./.github/workflows/lint.yml
   deploy:
     needs: [lint]
-    runs-on: ubuntu-24.04
+    # 部署作业跑在维护者工作站的 self-hosted runner 上，到源站链路稳定。lint 仍用 GitHub 托管机。
+    # runner 以标签 cislunarspace-deploy 注册，不对 pull_request 触发的作业开放。
+    runs-on: [self-hosted, linux, X64, cislunarspace-deploy]
     environment:
       name: production
       url: https://cislunarspace.cn
@@ -36,11 +38,15 @@ jobs:
           DEPLOY_SSH_PRIVATE_KEY: ${{ secrets.DEPLOY_SSH_PRIVATE_KEY }}
           DEPLOY_SSH_KNOWN_HOSTS: ${{ secrets.DEPLOY_SSH_KNOWN_HOSTS }}
         run: |
-          install -d -m 700 "$HOME/.ssh"
-          printf '%s\n' "$DEPLOY_SSH_PRIVATE_KEY" > "$HOME/.ssh/id_ed25519"
-          chmod 600 "$HOME/.ssh/id_ed25519"
-          printf '%s\n' "$DEPLOY_SSH_KNOWN_HOSTS" > "$HOME/.ssh/known_hosts"
-          chmod 644 "$HOME/.ssh/known_hosts"
+          # 密钥写进作业专属的临时 HOME，只有发布步骤把 HOME 指到这里，
+          # ssh 与 rsync 从这里取密钥，npm 缓存与 runner 所在用户的 ~/.ssh 都不受影响。
+          DEPLOY_HOME="$RUNNER_TEMP/deploy-home"
+          rm -rf "$DEPLOY_HOME"
+          install -d -m 700 "$DEPLOY_HOME/.ssh"
+          printf '%s\n' "$DEPLOY_SSH_PRIVATE_KEY" > "$DEPLOY_HOME/.ssh/id_ed25519"
+          chmod 600 "$DEPLOY_HOME/.ssh/id_ed25519"
+          printf '%s\n' "$DEPLOY_SSH_KNOWN_HOSTS" > "$DEPLOY_HOME/.ssh/known_hosts"
+          chmod 644 "$DEPLOY_HOME/.ssh/known_hosts"
       - name: 安装依赖
         run: npm ci
         working-directory: web
@@ -48,4 +54,6 @@ jobs:
         run: npm run build
         working-directory: web
       - name: 发布到 jump 主机
+        env:
+          HOME: ${{ runner.temp }}/deploy-home
         run: scripts/deploy.sh --no-build

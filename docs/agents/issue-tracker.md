@@ -127,7 +127,7 @@ squash 合并后本地分支的提交不在 base 历史中，清理本地分支�
 
 ## CI 与 Release
 
-流水线在 `.github/workflows/` 定义。`lint.yml` 跑 markdownlint、prettier、eslint 与 release 清理脚本的测试，由 pull request 事件直接触发，也可被调用。`deploy.yml` 在 master 推送后先调用 `lint.yml`，通过后构建站点并调用 `scripts/deploy.sh` 发布到 jump 主机，站点 cislunarspace.cn 由该主机的静态文件服务提供。
+流水线在 `.github/workflows/` 定义。`lint.yml` 跑 markdownlint、prettier、eslint 与 release 清理脚本的测试，由 pull request 事件直接触发，也可被调用，跑在 GitHub 托管机上。`deploy.yml` 在 master 推送后先调用 `lint.yml`，通过后在维护者工作站的 self-hosted runner（标签 `cislunarspace-deploy`）上构建站点并调用 `scripts/deploy.sh` 发布到 jump 主机，站点 cislunarspace.cn 由该主机的静态文件服务提供。self-hosted runner 只接 master 推送的部署作业，不要把 `pull_request` 触发的作业交给它。
 
 常用命令：`gh run list`、`gh run view <run-id> --log`、`gh pr checks <n>`。分支保护已把 lint 设为必需检查，合并前必须通过。
 
