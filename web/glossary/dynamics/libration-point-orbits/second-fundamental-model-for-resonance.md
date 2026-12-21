@@ -35,6 +35,8 @@ related:
     relation: related
   - ref: dynamics/libration-point-orbits/resonance-transition
     relation: related
+  - ref: dynamics/libration-point-orbits/andoyer-hamiltonian
+    relation: related
 ---
 
 # 第二基本共振模型（Second Fundamental Model for Resonance）
@@ -77,3 +79,4 @@ SFMR 描述的对象是[轨道共振](/glossary/dynamics/libration-point-orbits/
 - [分界线（Separatrix）](/glossary/dynamics/libration-point-orbits/separatrix/)
 - [共振跃迁（Resonance Transition）](/glossary/dynamics/libration-point-orbits/resonance-transition/)
 - [近共振定理（Near Resonance Theorem）](/glossary/dynamics/libration-point-orbits/near-resonance-theorem/)
+- [Andoyer 哈密顿量（Andoyer Hamiltonian）](/glossary/dynamics/libration-point-orbits/andoyer-hamiltonian/)

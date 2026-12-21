@@ -40,6 +40,8 @@ related:
     relation: related
   - ref: dynamics/libration-point-orbits/second-fundamental-model-for-resonance
     relation: related
+  - ref: dynamics/libration-point-orbits/andoyer-hamiltonian
+    relation: related
 ---
 
 # 非对称天平动（Asymmetric Libration）
@@ -93,6 +95,7 @@ Beaugé 1994 用不展开扰动函数的精确平均哈密顿量逐点计算相�
 - [共振轨道族（Resonant Orbit Family）](/glossary/orbits/resonant-orbit-family/)
 - [蝌蚪轨道（Tadpole Orbit）](/glossary/orbits/tadpole-orbit/)
 - [马蹄轨道（Horseshoe Orbit）](/glossary/orbits/horseshoe-orbit/)
+- [Andoyer 哈密顿量（Andoyer Hamiltonian）](/glossary/dynamics/libration-point-orbits/andoyer-hamiltonian/)
 
 ## 参考文献
 

@@ -115,3 +115,4 @@ wechatShare:
 - [希尔-克洛塞-威尔特希尔方程（Clohessy-Wiltshire Equations）](/glossary/dynamics/libration-point-orbits/hill-clohessy-wiltshire-equations/)
 - [相位重调（Rephasing）](/glossary/dynamics/libration-point-orbits/rephasing/)
 - [非对称天平动（Asymmetric Libration）](/glossary/dynamics/libration-point-orbits/asymmetric-libration/)
+- [Andoyer 哈密顿量（Andoyer Hamiltonian）](/glossary/dynamics/libration-point-orbits/andoyer-hamiltonian/)

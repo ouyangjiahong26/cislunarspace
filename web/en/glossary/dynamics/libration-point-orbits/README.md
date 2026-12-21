@@ -18,6 +18,7 @@ Entries on three-body dynamics and libration points, covering the restricted thr
 
 - [Adaptive Polynomial Chaos Expansion](/en/glossary/dynamics/libration-point-orbits/apce/)
 - [Amplitude Condition & Effective Phase](/en/glossary/dynamics/libration-point-orbits/amplitude-condition/)
+- [Andoyer Hamiltonian](/en/glossary/dynamics/libration-point-orbits/andoyer-hamiltonian/)
 - [Arnold Diffusion](/en/glossary/dynamics/libration-point-orbits/arnold-diffusion/)
 - [Arnold Tori](/en/glossary/dynamics/libration-point-orbits/arnold-tori/)
 - [Artificial Libration Point](/en/glossary/dynamics/libration-point-orbits/artificial-libration-point/)
