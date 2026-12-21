@@ -31,7 +31,7 @@
     "eslint-plugin-vue": "^10.10.0",
     "globals": "^17.7.0",
     "happy-dom": "^18.0.1",
-    "katex": "^0.16.33",
+    "katex": "^0.18.2",
     "markdownlint-cli2": "^0.23.1",
     "prettier": "^3.9.6",
     "sass-embedded": "^1.100.0",
