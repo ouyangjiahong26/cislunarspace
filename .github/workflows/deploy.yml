@@ -27,6 +27,11 @@ jobs:
     steps:
       - name: 检出仓库
         uses: actions/checkout@v7
+      - name: 指定 npm 缓存目录
+        # npm 缓存指到作业临时目录，setup-node 的缓存保存只打包本次安装的依赖，
+        # 不把 self-hosted runner 所在用户数 GB 的 ~/.npm 上传到 Actions 缓存。
+        # 写进 GITHUB_ENV 后对后续步骤与 setup-node 的缓存保存步骤都生效。
+        run: echo "npm_config_cache=$RUNNER_TEMP/npm-cache" >> "$GITHUB_ENV"
       - name: 配置 Node
         uses: actions/setup-node@v7
         with:
