@@ -38,7 +38,7 @@
     "tsx": "^4.19.4",
     "typescript-eslint": "^8.65.0",
     "vitest": "^3.1.4",
-    "vue": "^3.5.0",
+    "vue": "^3.5.48",
     "vuepress": "2.0.0-rc.30"
   },
   "dependencies": {
