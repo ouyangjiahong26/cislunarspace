@@ -34,7 +34,7 @@ Issue 分五类，各有一套模板，按要提交的内容选择：
 
 建分支，改动完成后在 `web/` 下本地跑 `npm run lint` 与 `npm test`。涉及站点内容或结构的改动再跑 `npm run check`（链接、引用键、词条 frontmatter、分类索引与首页计数校验）。然后在 GitHub 开 PR 指向 `master`，外部贡献者先 fork，本仓协作者直接建分支。PR 标题带意图标签（见上方标题约定）并回应 Issue 标题，`Closes #NN` 置顶（合并即自动关闭 Issue，终态换牌见推进看板一节），正文按模板内联的问题集与[正文写作约定](#正文写作约定)完整填写。与 Issue 方案不一致的落法单独一段交代原因，说不清对账的，Closes 改 Refs。一个 PR 只做一件事。正文过关再等合并：评审按写作约定核对正文是否回答完整、行文是否可读，缺项的 PR 由作者在合并前补正。
 
-面向 `master` 的 PR 由 cislunarspace-bot 自动审查，lint 检查通过是合并门槛，合并方式 squash（合并参数见 `docs/agents/issue-tracker.md`）。提交后除等待 lint 检查外还要等待 bot 审查，结论为可合并时继续等待 lint 检查，结论为需要修改时先修改再重新推送，不必等 lint 检查。
+面向 `master` 的 PR 由 cislunarspace-bot 自动审查，lint 检查通过是合并门槛，合并方式 squash（合并参数见 `docs/agents/issue-tracker.md`）。提交后除等待 lint 检查外还要等待 bot 审查，结论为可合并时继续等待 lint 检查，结论为需要修改时先修改再重新推送，不必等 lint 检查，结论为需要维护者决定时等维护者拍板后重新评审，不必重新推送。
 
 ## 翻译
 
