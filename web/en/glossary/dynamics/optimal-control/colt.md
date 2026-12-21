@@ -1,28 +1,28 @@
 ---
-title: Collocation with Optimization for Low-Thrust (COLT)
+title: Low-Thrust Collocation Optimization Tool (COLT)
 description: A low-thrust orbit design and optimization tool based on direct collocation, integrating the IPOPT optimizer, mesh refinement strategies, and multiple constraints to solve continuous optimal control problems.
 keywords: COLT, dynamics
 author: 天疆说
 date: 2026-07-31
 lastUpdated: 2026-12-22
 wechatShare:
-  title: Collocation with Optimization for Low-Thrust (COLT)
+  title: Low-Thrust Collocation Optimization Tool (COLT)
   desc: A one-stop learning resource for cislunar research frontiers, term definitions, and tools.
   image: /logo.png
 og:
-  title: Collocation with Optimization for Low-Thrust (COLT) Explained | Term Definition
+  title: Low-Thrust Collocation Optimization Tool (COLT) Explained | Term Definition
   description: A low-thrust orbit design and optimization tool based on direct collocation, integrating the IPOPT optimizer, mesh refinement strategies, and multiple constraints to solve continuous optimal control problems.
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
-  title: Collocation with Optimization for Low-Thrust (COLT) Explained | Term Definition
+  title: Low-Thrust Collocation Optimization Tool (COLT) Explained | Term Definition
   description: A low-thrust orbit design and optimization tool based on direct collocation, integrating the IPOPT optimizer, mesh refinement strategies, and multiple constraints to solve continuous optimal control problems.
   image: /logo.png
 permalink: /en/glossary/dynamics/optimal-control/colt/
 ---
 
-# Collocation with Optimization for Low-Thrust (COLT)
+# Low-Thrust Collocation Optimization Tool (COLT)
 
 ## Definition
 

@@ -23,7 +23,7 @@ Entries on optimal control and trajectory optimization, covering indirect method
 - [Bang-bang Control](/en/glossary/dynamics/optimal-control/bang-bang-control/)
 - [Chance Constraint](/en/glossary/dynamics/optimal-control/chance-constraint/)
 - [Collocation](/en/glossary/dynamics/optimal-control/collocation/)
-- [Collocation with Optimization for Low-Thrust (COLT)](/en/glossary/dynamics/optimal-control/colt/)
+- [Low-Thrust Collocation Optimization Tool (COLT)](/en/glossary/dynamics/optimal-control/colt/)
 - [Compound Particle Swarm Optimization](/en/glossary/dynamics/optimal-control/cpso/)
 - [Constrained Functional](/en/glossary/dynamics/optimal-control/constrained-functional/)
 - [Constrained Markov Decision Process](/en/glossary/dynamics/optimal-control/cmdp/)
