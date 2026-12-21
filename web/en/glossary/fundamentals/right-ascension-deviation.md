@@ -36,5 +36,5 @@ Right ascension deviation is the difference in right ascension between the actua
 
 - [Differential Correction Method](/en/glossary/dynamics/numerical-methods/differential-correction/)
 - Laval Nozzle
-- [Lagrange Point](/en/glossary/fundamentals/libration-point/)
+- [Lagrange Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)
 - Orbital Elements

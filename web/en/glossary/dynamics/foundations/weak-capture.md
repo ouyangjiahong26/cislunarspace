@@ -27,7 +27,7 @@ related:
     relation: related
   - ref: dynamics/libration-point-orbits/resonance-transition
     relation: related
-  - ref: orbits/ballistic-capture
+  - ref: dynamics/foundations/ballistic-capture
     relation: related
   - ref: dynamics/libration-point-orbits/survival-map
     relation: related
@@ -71,7 +71,7 @@ Cislunar low-energy transfer design treats weak capture as the arrival-end state
 
 ## Related Concepts
 
-- [Ballistic Capture](/en/glossary/orbits/ballistic-capture/)
+- [Ballistic Capture](/en/glossary/dynamics/foundations/ballistic-capture/)
 - [Weak Stability Boundary (WSB)](/en/glossary/dynamics/libration-point-orbits/wsb/)
 - [Resonance Transition](/en/glossary/dynamics/libration-point-orbits/resonance-transition/)
 - [Survival Map](/en/glossary/dynamics/libration-point-orbits/survival-map/)

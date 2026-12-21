@@ -103,6 +103,6 @@ In orbit determination, $C_R$ is a routinely estimated parameter, but when the w
 
 - [Atmospheric Drag Perturbation](/en/glossary/dynamics/perturbation-models/atmospheric-drag/)
 
-- [Libration Point](/en/glossary/fundamentals/libration-point/)
+- [Libration Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)

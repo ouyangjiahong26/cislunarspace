@@ -29,7 +29,7 @@ aliases:
 related:
   - ref: dynamics/libration-point-orbits/invariant-manifold
     relation: related
-  - ref: dynamics/libration-point-orbits/low-energy-transfer
+  - ref: orbits/low-energy-transfer
     relation: related
   - ref: dynamics/libration-point-orbits/center-manifold
     relation: related
@@ -53,7 +53,7 @@ SMD 的分析对象是圆形限制性三体问题（[CR3BP](/glossary/dynamics/l
 
 ## 与相邻概念的分工
 
-SMD 是方法论层面的统称，不替代具体的数学对象与转移类型。[不变流形](/glossary/dynamics/libration-point-orbits/invariant-manifold/)是它使用的基本几何对象，[中心流形](/glossary/dynamics/libration-point-orbits/center-manifold/)与法向双曲不变流形是约化平动点动力学的工具，[低能转移](/glossary/dynamics/libration-point-orbits/low-energy-transfer/)描述一类以极小燃料为目标的转移结果，[异宿轨道转移](/glossary/dynamics/libration-point-orbits/heteroclinic-orbit-transfer/)描述跨两个周期轨道的具体连接方式。读者需要流形计算细节时应查阅不变流形词条，需要任务级转移设计时应查阅低能转移词条。
+SMD 是方法论层面的统称，不替代具体的数学对象与转移类型。[不变流形](/glossary/dynamics/libration-point-orbits/invariant-manifold/)是它使用的基本几何对象，[中心流形](/glossary/dynamics/libration-point-orbits/center-manifold/)与法向双曲不变流形是约化平动点动力学的工具，[低能转移](/glossary/orbits/low-energy-transfer/)描述一类以极小燃料为目标的转移结果，[异宿轨道转移](/glossary/dynamics/libration-point-orbits/heteroclinic-orbit-transfer/)描述跨两个周期轨道的具体连接方式。读者需要流形计算细节时应查阅不变流形词条，需要任务级转移设计时应查阅低能转移词条。
 
 ## 适用边界
 
@@ -62,7 +62,7 @@ SMD 的适用前提是引力多体结构在任务时间尺度内可近似为自�
 ## 相关概念
 
 - [不变流形（Invariant Manifold）](/glossary/dynamics/libration-point-orbits/invariant-manifold/)
-- [低能转移（Low-Energy Transfer）](/glossary/dynamics/libration-point-orbits/low-energy-transfer/)
+- [低能转移（Low-Energy Transfer）](/glossary/orbits/low-energy-transfer/)
 - [中心流形与法向双曲不变流形（Center Manifold & NHIM）](/glossary/dynamics/libration-point-orbits/center-manifold/)
 - [异宿轨道转移（Heteroclinic Orbit Transfer）](/glossary/dynamics/libration-point-orbits/heteroclinic-orbit-transfer/)
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)

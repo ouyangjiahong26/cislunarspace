@@ -40,5 +40,4 @@ Entries on numerical methods and orbit determination, covering numerical integra
 - [Targeting Threshold](/en/glossary/dynamics/numerical-methods/targeting-threshold/)
 - [Two-Level Differential Correction](/en/glossary/dynamics/numerical-methods/two-level-differential-correction/)
 - [Two-Point Boundary Value Problem (TPBVP)](/en/glossary/dynamics/numerical-methods/tpbvp/)
-- [Unscented Kalman Filter](/en/glossary/dynamics/numerical-methods/ukf/)
 - [Variational Equations](/en/glossary/dynamics/numerical-methods/variational-equations/)

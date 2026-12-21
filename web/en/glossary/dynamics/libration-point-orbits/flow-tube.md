@@ -28,7 +28,7 @@ aliases:
 related:
   - ref: dynamics/libration-point-orbits/invariant-manifold
     relation: broader
-  - ref: dynamics/libration-point-orbits/low-energy-transfer
+  - ref: orbits/low-energy-transfer
     relation: related
   - ref: dynamics/libration-point-orbits/conley-mcgehee-tube
     relation: related
@@ -119,7 +119,7 @@ Under a real ephemeris model, natural manifold tubes deform. In engineering prac
 
 - [Invariant Manifold](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 
-- [Low-Energy Transfer](/en/glossary/dynamics/libration-point-orbits/low-energy-transfer/)
+- [Low-Energy Transfer](/en/glossary/orbits/low-energy-transfer/)
 
 - [Conley-McGehee Tube](/en/glossary/dynamics/libration-point-orbits/conley-mcgehee-tube/)
 

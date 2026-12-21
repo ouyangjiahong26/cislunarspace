@@ -63,7 +63,7 @@ Standard steps for constructing an FTLE map on a CR3BP section $\Sigma$\cite{can
 4. Compute $\sigma_i=(1/\Delta t)\ln\sqrt{\lambda_1}$.
 5. Display $\sigma_i$ on the grid as a color field or contour lines; the ridges are the LCS.
 
-Forward-time integration yields repelling LCS, whose ridges approximate stable manifolds. Backward-time integration yields attracting LCS, whose ridges approximate unstable manifolds. Both approximations require a sufficiently long integration time\cite{shaddenDefinitionPropertiesLagrangian2005,farazmandErratumAddendumVariational2012,karraschAttractionBasedComputation2015}. Their intersection points often correspond to the neck geometry in the neighborhood of [libration points](/en/glossary/fundamentals/libration-point/) $L_1/L_2$.
+Forward-time integration yields repelling LCS, whose ridges approximate stable manifolds. Backward-time integration yields attracting LCS, whose ridges approximate unstable manifolds. Both approximations require a sufficiently long integration time\cite{shaddenDefinitionPropertiesLagrangian2005,farazmandErratumAddendumVariational2012,karraschAttractionBasedComputation2015}. Their intersection points often correspond to the neck geometry in the neighborhood of [libration points](/en/glossary/dynamics/libration-point-orbits/libration-point/) $L_1/L_2$.
 
 ## Engineering Notes
 
@@ -87,4 +87,4 @@ Forward-time integration yields repelling LCS, whose ridges approximate stable m
 - [Invariant Manifold](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 - [Finite-Time Lyapunov Exponent](/en/glossary/dynamics/libration-point-orbits/finite-time-lyapunov-exponent/)
 - [Poincaré Section](/en/glossary/dynamics/libration-point-orbits/poincare-section/)
-- [Libration Point](/en/glossary/fundamentals/libration-point/)
+- [Libration Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)

@@ -105,7 +105,7 @@ Conley（1968）的平衡区域（equilibrium region）理论揭示了共线平�
 
 - [状态转移矩阵（STM）](/glossary/fundamentals/stm/)
 
-- [平动点（Libration Point）](/glossary/fundamentals/libration-point/)
+- [平动点（Libration Point）](/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [稳定流形（Stable Manifold）](/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 

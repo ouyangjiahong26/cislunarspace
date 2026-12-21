@@ -133,7 +133,7 @@ Hill 问题作为 CR3BP 的 $\mu\to 0$ 极限，对地月系（$\mu\approx 0.012
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 - [会合坐标系（Synodic Frame）](/glossary/fundamentals/synodic-frame/)
 - [雅可比积分（Jacobi Integral）](/glossary/dynamics/libration-point-orbits/jacobi-integral/)
-- [天平动点（Libration Point）](/glossary/fundamentals/libration-point/)
+- [天平动点（Libration Point）](/glossary/dynamics/libration-point-orbits/libration-point/)
 - [航天器编队飞行（Spacecraft Formation Flying）](/glossary/dynamics/relative-guidance-control/spacecraft-formation-flying/)
 - [远距逆行轨道（DRO）](/glossary/orbits/distant-retrograde-orbit-dro/)
 - [希尔-克洛塞-威尔特希尔方程（Clohessy-Wiltshire Equations）](/glossary/dynamics/libration-point-orbits/hill-clohessy-wiltshire-equations/)

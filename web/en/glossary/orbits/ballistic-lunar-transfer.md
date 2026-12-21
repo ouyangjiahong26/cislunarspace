@@ -31,7 +31,7 @@ related:
     relation: broader
   - ref: orbits/weak-stability-boundary-transfer-trajectory
     relation: related
-  - ref: orbits/ballistic-capture
+  - ref: dynamics/foundations/ballistic-capture
     relation: related
   - ref: orbits/nrho
     relation: related
@@ -55,7 +55,7 @@ A ballistic lunar transfer (BLT) is a class of transfer schemes that uses solar 
 
 BLTs are usually constructed in a Sun-Earth-Moon four-body model or a patched-conic model. Solar gravity continuously changes the spacecraft's geocentric orbital energy, extending the transfer arc beyond the Earth-Moon distance and lowering the multi-body energy relative to the Moon on the return leg \cite{scheuerleConstructionBallisticLunar2021a,parkerModelingLowenergyBallistic2008}. Lunar gravity assists can further change the energy and direction of the geocentric orbit and are often used to shape the geometry of the departure or arrival segment \cite{parkerLowenergyBallisticLunar2007}.
 
-The arrival end usually relies on ballistic capture. As the spacecraft approaches the Moon, its two-body energy relative to the Moon changes from positive to negative; there is no need to remove the entire hyperbolic excess speed at perilune, and only a small orbit insertion maneuver is required to stabilize into the target orbit \cite{belbrunoSunperturbedEarthtomoonTransfers1993,topputoOptimalTwoimpulseEarth2013a}. Ballistic capture is an arrival mechanism, not a synonym for the whole transfer; see [Ballistic Capture](/en/glossary/orbits/ballistic-capture/).
+The arrival end usually relies on ballistic capture. As the spacecraft approaches the Moon, its two-body energy relative to the Moon changes from positive to negative; there is no need to remove the entire hyperbolic excess speed at perilune, and only a small orbit insertion maneuver is required to stabilize into the target orbit \cite{belbrunoSunperturbedEarthtomoonTransfers1993,topputoOptimalTwoimpulseEarth2013a}. Ballistic capture is an arrival mechanism, not a synonym for the whole transfer; see [Ballistic Capture](/en/glossary/dynamics/foundations/ballistic-capture/).
 
 Design methods use dynamical systems theory. A common approach is to construct manifold stitching and periodic orbit connections in the circular restricted three-body problem or the bicircular restricted four-body problem, then use differential correction to patch the stitching points into a continuous trajectory \cite{parkerModelingLowenergyBallistic2008,scheuerleConstructionBallisticLunar2021a}. Unlike invariant manifold transfers purely within the Earth-Moon system, the key to a BLT is treating solar perturbation as a design variable rather than as an error \cite{scheuerleConstructionBallisticLunar2021a}.
 
@@ -77,7 +77,7 @@ The survey by Parrish et al. organizes the design space of BLTs to NRHO \cite{pa
 
 - [Low-Energy Transfer](/en/glossary/orbits/low-energy-transfer/)
 - [Weak Stability Boundary Transfer Trajectory](/en/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
-- [Ballistic Capture](/en/glossary/orbits/ballistic-capture/)
+- [Ballistic Capture](/en/glossary/dynamics/foundations/ballistic-capture/)
 - [Near Rectilinear Halo Orbit](/en/glossary/orbits/nrho/)
 - [CAPSTONE Mission](/en/glossary/orbits/capstone/)
 - [Trajectory Correction Maneuver](/en/glossary/orbits/tcm/)

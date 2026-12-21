@@ -18,7 +18,6 @@ wechatShare:
 
 - [Edelbaum公式](/glossary/dynamics/foundations/edelbaums-equation/)
 - [Lawden 必要条件](/glossary/dynamics/foundations/lawdens-necessary-conditions/)
-- [Lawden必要条件](/glossary/dynamics/foundations/lnc/)
 - [Lawden 弧定律](/glossary/dynamics/foundations/lawden-arc-law/)
 - [Richardson方法](/glossary/dynamics/foundations/richardsons-method/)
 - [航迹角](/glossary/dynamics/foundations/the-angle-between-the-spacecraft-velocity-vector-and-the-local-horizontal-plane-a-flight-path-angle-/)
@@ -74,7 +73,6 @@ wechatShare:
 - [双角色网络](/glossary/dynamics/foundations/dual-actor-network/)
 - [反馈线性化](/glossary/dynamics/foundations/feedback-linearization/)
 - [发散解](/glossary/dynamics/foundations/divergent-solution/)
-- [变比冲发动机](/glossary/dynamics/foundations/vsi/)
 - [可控性](/glossary/dynamics/foundations/controllability/)
 - [哈密顿函数](/glossary/dynamics/foundations/hamiltonian/)
 - [图像轨迹定理](/glossary/dynamics/foundations/theorem-of-image-trajectories/)

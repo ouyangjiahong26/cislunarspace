@@ -172,7 +172,7 @@ $$
 
 - [变参数法（VOP）](/glossary/fundamentals/method-of-variation-of-constants/)
 
-- [平动点](/glossary/fundamentals/libration-point/)
+- [平动点](/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [会合坐标系](/glossary/fundamentals/synodic-frame/)
 

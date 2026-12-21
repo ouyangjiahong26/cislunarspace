@@ -4,7 +4,7 @@ description: 航天器在不施加减速脉冲的情况下被目标天体引力�
 keywords: 弹道捕获, 临时捕获, 永久捕获, 弱稳定边界, 低能捕获, Ballistic Capture, Temporary Capture, Permanent Capture, WSB, Weak Stability Boundary, Belbruno, 地月捕获, 月球捕获能量, 不变流形
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-07
+lastUpdated: 2026-12-21
 wechatShare:
   title: 弹道捕获（Ballistic Capture）
   desc: 无需减速脉冲即可被月球引力捕获的动力学机制
@@ -89,6 +89,8 @@ Giancotti 等\cite{giancottiLunarCaptureTrajectories2012} 利用圆柱同构映�
 
 - 推力辅助永久捕获：先利用弹道机制将航天器送入月球区域（此时 $C_2 < C < C_1$），再以小推力逐步降低能量、增大 $C$，最终关闭颈部，如 Liang 等\cite{liangClassificationCislunarTrajectories2016} 提出的 GEO 卫星寿命末期月球处置方案。
 
+按相对次主天体的二体能量 H₂ 判定，暂时弹道捕获指某时间区间内 H₂≤0 而区间外为正，永久捕获指某有限时刻之后一直 H₂≤0 \cite{topputoOptimalTwoimpulseEarth2013a}。在圆型限制性三体模型内地月转移只能发生暂时弹道捕获，把弹道捕获稳定为永久捕获的代价明显小于 Hohmann 变轨 \cite{XuMingDiYueDiNengZhuanYiDeFaShengTiaoJianJiGuiJiGouZao2010}。
+
 ### 弹道捕获驻留时间
 
 临时捕获的驻留时间（time of permanence in ballistic capture）是衡量捕获深度的核心指标。通过 Poincaré 截面网格扫描，可将初始条件按捕获行为分为五类\cite{sousa-silvaFastEarthMoon2018}：
@@ -105,6 +107,8 @@ Giancotti 等\cite{giancottiLunarCaptureTrajectories2012} 利用圆柱同构映�
 
 捕获能量（capture $\Delta v$）定义为将航天器从未被捕获的轨迹拉入捕获状态所需的最小速度增量。不同引力模型给出的月面捕获 $\Delta v$ 差异显著：二体模型约 695.7 m/s、Hill 模型约 656.8 m/s、CR3BP 约 649.2 m/s、空间双圆模型（SBCM）约 642.9 m/s\cite{XuMingDiYueDiNengZhuanYiDeFaShengTiaoJianJiGuiJiGouZao2010}。多体模型估值偏低，因为它们计入了第三体引力辅助效应。
 
+经 LL2-Halo 穿越的 WSB 转移，其捕获/逃逸窗口由太阳相位角 β 与 Halo 轨道相位 τ 共同决定，且可用集合很小 \cite{XuMingDiYueDiNengZhuanYiDeFaShengTiaoJianJiGuiJiGouZao2010}。
+
 ## 逃逸方向与非逃逸方向
 
 共线平动点附近的线性动力学由四个特征方向刻画\cite{renk2010exploration}：
@@ -115,8 +119,34 @@ Giancotti 等\cite{giancottiLunarCaptureTrajectories2012} 利用圆柱同构映�
 
 在弹道捕获的数值构造中，从平动点轨道出发沿逃逸方向 $\mathbf{u}$ 给一个小扰动即得到不稳定流形的初始条件。沿反方向给扰动得到稳定流形。这两个方向是构造捕获/逃逸通道的数学基础。
 
+## 谱系与任务
+
+- 月面弹道谱系 \cite{andersonSurveyBallisticTransfers2012}：地到月面的弹道轨迹构成连续谱，飞行时间从 Apollo 式直接转移的 3.4 天到低能转移的 101 天。太阳摄动使直到雅可比常数 C≈3.16 仍存在源自地球的轨迹，无太阳时 C=2.8 以上即无，月面大部分区域物理可达。
+- 任务：Hiten（1991，首个弹道捕获转移）。GRAIL（2011，双星先后从低能转移直接插入月球轨道）。ARTEMIS（2010，近弹道转移，含一系列升轨机动、月球借力与修正机动，非严格无推力 \cite{foltaApplicationsMultibodyDynamical2012}）。
+
+## 非弹道对照
+
+- 小推力螺旋捕获 \cite{klueverOptimalLowthrustThreedimensional1995}：LEO 到 LLO 最优低推力转移的末段，连续小推力制动并沿逐渐缩小的螺旋进入目标近月轨道，属于小推力捕获，不是弹道捕获。
+- 非弹道捕获 \cite{wangMechanismCharacteristicsAnalysis2025}：DRO 捕获轨迹中二体能量大于零的捕获方式，雅可比能量较低时轨迹在最终捕获前于 DRO 外停留一段时间，以非弹道方式进入。
+
+## 术语变体对照
+
+| 术语 | 含义 | 出处 |
+|------|------|------|
+| 弹道捕获转移 | 以弹道捕获收尾的地月转移 | \cite{belbrunoSunperturbedEarthtomoonTransfers1993} |
+| 捕获轨道（capture orbit） | Conley 长期行为分类中的一类 | \cite{conleyLowEnergyTransit1968} |
+| 暂时 / 永久弹道捕获 | H₂≤0 的时间区间有限 / 无限 | \cite{topputoOptimalTwoimpulseEarth2013a} |
+| 捕获弧 / 逃逸弧 | 沿 L2 稳定流形进入 / 沿 L1 不稳定流形离开的弧段 | \cite{pergolaThreebodyInvariantManifold2010} |
+| 月面弹道轨迹 | 地到月面的弹道轨迹谱系（3.4~101 天） | \cite{andersonSurveyBallisticTransfers2012} |
+| 月球捕获窗口 | 由太阳相位与 Halo 相位决定的捕获时机集合 | \cite{XuMingDiYueDiNengZhuanYiDeFaShengTiaoJianJiGuiJiGouZao2010} |
+| 非弹道捕获 | 二体能量大于零的 DRO 捕获方式 | \cite{wangMechanismCharacteristicsAnalysis2025} |
+
 ## 相关概念
 
+- [低能转移（Low-Energy Transfer）](/glossary/orbits/low-energy-transfer/)
+- [弱稳定边界转移轨道（Weak Stability Boundary Transfer Trajectory）](/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
+- [Lyapunov 轨道（Lyapunov Orbit）](/glossary/orbits/lyapunov-orbit/)
+- [弹道月球转移（Ballistic Lunar Transfer）](/glossary/orbits/ballistic-lunar-transfer/)
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 - [不变流形（Invariant Manifold）](/glossary/dynamics/libration-point-orbits/invariant-manifold/)
@@ -131,7 +161,7 @@ Giancotti 等\cite{giancottiLunarCaptureTrajectories2012} 利用圆柱同构映�
 
 - [庞加莱截面（Poincaré Section）](/glossary/dynamics/libration-point-orbits/poincare-section/)
 
-- [平动点（Libration Point）](/glossary/fundamentals/libration-point/)
+- [平动点（Libration Point）](/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [会合坐标系（Synodic Frame）](/glossary/fundamentals/synodic-frame/)
 

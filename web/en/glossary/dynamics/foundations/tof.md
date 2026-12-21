@@ -92,7 +92,7 @@ Ballistic capture orbits can be temporarily captured by the Moon without an orbi
 
 - [Ballistic Capture](/en/glossary/dynamics/foundations/ballistic-capture/)
 
-- [Low-Energy Transfer](/en/glossary/dynamics/libration-point-orbits/low-energy-transfer/)
+- [Low-Energy Transfer](/en/glossary/orbits/low-energy-transfer/)
 
 - [Jacobi Constant](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 

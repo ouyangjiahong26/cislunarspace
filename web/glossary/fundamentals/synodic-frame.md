@@ -63,7 +63,7 @@ x 轴方向在不同文献里并不统一，读图、读方程前应先确认该
 
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 - [雅可比常数（Jacobi Constant）](/glossary/dynamics/libration-point-orbits/jacobi-integral/)
-- [平动点（Libration Point）](/glossary/fundamentals/libration-point/)
+- [平动点（Libration Point）](/glossary/dynamics/libration-point-orbits/libration-point/)
 
 ## 参考文献
 

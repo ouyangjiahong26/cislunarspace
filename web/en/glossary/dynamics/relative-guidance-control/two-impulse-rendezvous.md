@@ -130,7 +130,7 @@ See the [Electric Propulsion (EP)](/en/glossary/fundamentals/ep/) and [Bang-bang
 
 - [Zero-Velocity Surface](/en/glossary/dynamics/libration-point-orbits/zero-velocity-surface/): boundary of the reachable region determined by the Jacobi constant, geometric background of the impulse application rules
 
-- [Libration Point](/en/glossary/fundamentals/libration-point/): reference target for impulsive libration point orbit transfers
+- [Libration Point](/en/glossary/dynamics/libration-point-orbits/libration-point/): reference target for impulsive libration point orbit transfers
 
 - [Halo Orbit](/en/glossary/orbits/halo-orbit/): typical target orbit family for two-impulse and multi-impulse transfers
 

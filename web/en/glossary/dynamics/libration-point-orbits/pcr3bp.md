@@ -34,7 +34,7 @@ related:
     relation: related
   - ref: dynamics/libration-point-orbits/zero-velocity-surface
     relation: related
-  - ref: dynamics/libration-point-orbits/low-energy-transfer
+  - ref: orbits/low-energy-transfer
     relation: related
 ---
 
@@ -104,5 +104,5 @@ The value of PCR3BP lies in retaining the core topology of the three-body gravit
 - [Poincaré Map](/en/glossary/dynamics/libration-point-orbits/poincare-map/)
 - [Zero-Velocity Surface](/en/glossary/dynamics/libration-point-orbits/zero-velocity-surface/)
 - [Libration Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)
-- [Low-Energy Transfer](/en/glossary/dynamics/libration-point-orbits/low-energy-transfer/)
+- [Low-Energy Transfer](/en/glossary/orbits/low-energy-transfer/)
 - [Invariant Manifold](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/)

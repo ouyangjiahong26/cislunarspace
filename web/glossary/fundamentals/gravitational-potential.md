@@ -93,7 +93,7 @@ $$U = V + T$$
 
 - [CR3BP](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [平动点（Libration Point）](/glossary/fundamentals/libration-point/)
+- [平动点（Libration Point）](/glossary/dynamics/libration-point-orbits/libration-point/)
 
 ## 参考文献
 

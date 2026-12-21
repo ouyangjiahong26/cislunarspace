@@ -113,7 +113,7 @@ Transfers between the Sun-Earth and Earth-Moon CR3BP systems are geometrically l
 - [Augmented Lagrangian Method](/en/glossary/dynamics/optimal-control/augmented-lagrangian-method/)
 - [Poincaré Section](/en/glossary/dynamics/libration-point-orbits/poincare-section/)
 - [Invariant Manifold](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/)
-- [Low-Energy Transfer](/en/glossary/dynamics/libration-point-orbits/low-energy-transfer/)
+- [Low-Energy Transfer](/en/glossary/orbits/low-energy-transfer/)
 - [Three-Body Lambert Problem](/en/glossary/dynamics/libration-point-orbits/three-body-lambert-problem/)
 - [Station-Keeping](/en/glossary/dynamics/relative-guidance-control/station-keeping/)
 - [Chance Constraint](/en/glossary/dynamics/optimal-control/chance-constraint/)

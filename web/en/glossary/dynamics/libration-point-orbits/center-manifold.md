@@ -53,7 +53,7 @@ The two pairs of center frequencies in the center manifold approximate the chara
 
 - [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [Libration Point](/en/glossary/fundamentals/libration-point/)
+- [Libration Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [Invariant Manifold](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 

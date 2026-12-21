@@ -83,7 +83,7 @@ This workflow is robust, but known limitations exist: the Lindstedt-Poincaré co
 
 - [Synodic Frame](/en/glossary/fundamentals/synodic-frame/)
 
-- [Libration Point](/en/glossary/fundamentals/libration-point/)
+- [Libration Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [Differential Correction](/en/glossary/dynamics/numerical-methods/differential-correction/)
 

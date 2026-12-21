@@ -70,7 +70,7 @@ $$
 
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [低能转移门户（LEGT）](/glossary/dynamics/libration-point-orbits/low-energy-transfer/)
+- [低能转移门户（LEGT）](/glossary/orbits/low-energy-transfer/)
 
 - [远距离逆行轨道（DRO）](/glossary/programs/dro/)
 

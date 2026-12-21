@@ -40,8 +40,6 @@ wechatShare:
 - [主天体](/glossary/dynamics/libration-point-orbits/primaries/)
 - [主拉伸方向](/glossary/dynamics/libration-point-orbits/principal-stretching-direction/)
 - [人工平动点](/glossary/dynamics/libration-point-orbits/artificial-libration-point/)
-- [低能转移](/glossary/dynamics/libration-point-orbits/low-energy-transfer/)
-- [光环轨道插入](/glossary/dynamics/libration-point-orbits/hoi/)
 - [共振定理](/glossary/dynamics/libration-point-orbits/near-resonance-theorem/)
 - [共振跃迁](/glossary/dynamics/libration-point-orbits/resonance-transition/)
 - [共线奇异性](/glossary/dynamics/libration-point-orbits/collinear-singularity/)

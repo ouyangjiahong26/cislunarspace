@@ -29,7 +29,7 @@ aliases:
 related:
   - ref: dynamics/libration-point-orbits/invariant-manifold
     relation: related
-  - ref: dynamics/libration-point-orbits/low-energy-transfer
+  - ref: orbits/low-energy-transfer
     relation: related
   - ref: dynamics/libration-point-orbits/center-manifold
     relation: related
@@ -53,7 +53,7 @@ This method chain has three levels. Computation and continuation of periodic orb
 
 ## Division of Labor with Adjacent Concepts
 
-SMD is a collective term at the methodology level and does not replace specific mathematical objects or transfer types. An [invariant manifold](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/) is the basic geometric object it uses, the [center manifold](/en/glossary/dynamics/libration-point-orbits/center-manifold/) and normally hyperbolic invariant manifolds are tools for reducing libration point dynamics, [low-energy transfer](/en/glossary/dynamics/libration-point-orbits/low-energy-transfer/) describes a class of transfer results targeting minimal fuel, and [heteroclinic orbit transfer](/en/glossary/dynamics/libration-point-orbits/heteroclinic-orbit-transfer/) describes a specific connection mode across two periodic orbits. Readers who need manifold computation details should consult the invariant manifold entry, and those who need mission-level transfer design should consult the low-energy transfer entry.
+SMD is a collective term at the methodology level and does not replace specific mathematical objects or transfer types. An [invariant manifold](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/) is the basic geometric object it uses, the [center manifold](/en/glossary/dynamics/libration-point-orbits/center-manifold/) and normally hyperbolic invariant manifolds are tools for reducing libration point dynamics, [low-energy transfer](/en/glossary/orbits/low-energy-transfer/) describes a class of transfer results targeting minimal fuel, and [heteroclinic orbit transfer](/en/glossary/dynamics/libration-point-orbits/heteroclinic-orbit-transfer/) describes a specific connection mode across two periodic orbits. Readers who need manifold computation details should consult the invariant manifold entry, and those who need mission-level transfer design should consult the low-energy transfer entry.
 
 ## Applicability Boundaries
 
@@ -62,7 +62,7 @@ The premise for applying SMD is that the multibody gravitational structure can b
 ## Related Concepts
 
 - [Invariant Manifold](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/)
-- [Low-Energy Transfer](/en/glossary/dynamics/libration-point-orbits/low-energy-transfer/)
+- [Low-Energy Transfer](/en/glossary/orbits/low-energy-transfer/)
 - [Center Manifold & NHIM](/en/glossary/dynamics/libration-point-orbits/center-manifold/)
 - [Heteroclinic Orbit Transfer](/en/glossary/dynamics/libration-point-orbits/heteroclinic-orbit-transfer/)
 - [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)

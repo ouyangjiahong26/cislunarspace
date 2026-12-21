@@ -4,7 +4,7 @@ description: "Four necessary conditions proposed by Lawden in 1963 for judging t
 keywords: "Lawden's necessary conditions, Lawden's Necessary Conditions, orbital dynamics, control theory, optimal control"
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-07-31
+lastUpdated: 2026-12-21
 wechatShare:
   title: "Lawden's Necessary Conditions"
   desc: One-stop learning for cislunar research frontiers, term definitions, and tool resources.
@@ -26,7 +26,7 @@ permalink: /en/glossary/dynamics/foundations/lawdens-necessary-conditions/
 
 ## Definition
 
-Four necessary conditions proposed by Lawden in 1963 for judging the fuel optimality of impulsive transfer orbits: (1) the primer vector and its time derivative are continuous during the transfer. (2) The magnitude of the primer vector does not exceed 1 and equals 1 only at impulse times. (3) The impulse direction is aligned with the primer vector. (4) The above conditions hold for all interior impulses.
+Four necessary conditions proposed by Lawden in 1963 for judging the fuel optimality of impulsive transfer orbits: (1) the primer vector and its time derivative are continuous during the transfer. (2) The magnitude of the primer vector does not exceed 1 and equals 1 only at impulse times. (3) The impulse direction is aligned with the primer vector. (4) The above conditions hold for all interior impulses\cite{grossiOptimalThreeimpulseEarth2024}. The primer vector is also called the adjoint vector in some Chinese literature.
 
 ## Application Value
 
@@ -38,6 +38,8 @@ In orbit design and trajectory optimization, Lawden's necessary conditions are u
 - Thruster Modulator
 - Particle Swarm Optimizer
 - [Impulse Interval](/en/glossary/dynamics/relative-guidance-control/two-impulse-rendezvous/)
+- [Monte Carlo Trajectory Shooting (MCTS)](/en/glossary/dynamics/numerical-methods/mcts/)
+- [Planar Circular Restricted Three-Body Problem (PCRTBP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 ## References
 

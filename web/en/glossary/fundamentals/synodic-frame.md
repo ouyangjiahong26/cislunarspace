@@ -63,7 +63,7 @@ The same set of definitions applies to different pairs of primaries. In engineer
 
 - [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 - [Jacobi Constant](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)
-- [Libration Point](/en/glossary/fundamentals/libration-point/)
+- [Libration Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)
 
 ## References
 

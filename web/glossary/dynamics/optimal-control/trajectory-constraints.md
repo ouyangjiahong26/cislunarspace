@@ -113,7 +113,7 @@ $$\boldsymbol{\Delta}_{\text{prop}} = \frac{T_{\max}}{m}\,\delta\,\bar{\delta}_e
 - [增广拉格朗日法](/glossary/dynamics/optimal-control/augmented-lagrangian-method/)
 - [庞加莱截面](/glossary/dynamics/libration-point-orbits/poincare-section/)
 - [不变流形](/glossary/dynamics/libration-point-orbits/invariant-manifold/)
-- [低能转移](/glossary/dynamics/libration-point-orbits/low-energy-transfer/)
+- [低能转移](/glossary/orbits/low-energy-transfer/)
 - [三体 Lambert 问题](/glossary/dynamics/libration-point-orbits/three-body-lambert-problem/)
 - [轨道保持（Station-Keeping）](/glossary/dynamics/relative-guidance-control/station-keeping/)
 - [机会约束（Chance Constraint）](/glossary/dynamics/optimal-control/chance-constraint/)

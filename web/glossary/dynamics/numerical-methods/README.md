@@ -31,7 +31,6 @@ wechatShare:
 - [两级微分修正](/glossary/dynamics/numerical-methods/two-level-differential-correction/)
 - [数值延拓](/glossary/dynamics/numerical-methods/continuation/)
 - [数值积分（轨道）](/glossary/dynamics/numerical-methods/numerical-integration-orbit-propagation/)
-- [无迹卡尔曼滤波器](/glossary/dynamics/numerical-methods/ukf/)
 - [滚动时域靶向法](/glossary/dynamics/numerical-methods/rht/)
 - [牛顿拉夫森法](/glossary/dynamics/numerical-methods/newton-raphson-method/)
 - [状态转移张量](/glossary/dynamics/numerical-methods/stt/)

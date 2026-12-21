@@ -31,7 +31,7 @@ related:
     relation: broader
   - ref: orbits/weak-stability-boundary-transfer-trajectory
     relation: related
-  - ref: orbits/ballistic-capture
+  - ref: dynamics/foundations/ballistic-capture
     relation: related
   - ref: orbits/nrho
     relation: related
@@ -55,7 +55,7 @@ related:
 
 BLT 的构造通常在日地月四体模型或分段拼接模型中进行。太阳引力持续改变航天器的地心轨道能量，使转移弧段扩展到地月距离以外，并在回程中降低相对月球的多体能量 \cite{scheuerleConstructionBallisticLunar2021a,parkerModelingLowenergyBallistic2008}。月球借力可以进一步改变地心轨道的能量和方向，常用来塑造出发段或到达段的几何 \cite{parkerLowenergyBallisticLunar2007}。
 
-到达端通常依靠弹道捕获。航天器接近月球时，相对月球的二体能量由正转负，近月点无需消除全部双曲超速，只需较小的入轨机动即可稳定到目标轨道 \cite{belbrunoSunperturbedEarthtomoonTransfers1993,topputoOptimalTwoimpulseEarth2013a}。弹道捕获是到达机制，不是整条转移的同义词，见[弹道捕获](/glossary/orbits/ballistic-capture/)。
+到达端通常依靠弹道捕获。航天器接近月球时，相对月球的二体能量由正转负，近月点无需消除全部双曲超速，只需较小的入轨机动即可稳定到目标轨道 \cite{belbrunoSunperturbedEarthtomoonTransfers1993,topputoOptimalTwoimpulseEarth2013a}。弹道捕获是到达机制，不是整条转移的同义词，见[弹道捕获](/glossary/dynamics/foundations/ballistic-capture/)。
 
 设计方法用动力系统理论。常见做法是在圆型限制性三体问题或双圆限制性四体问题中构造流形拼接与周期轨道连接，再用微分修正把拼接点拼成连续轨迹 \cite{parkerModelingLowenergyBallistic2008,scheuerleConstructionBallisticLunar2021a}。与纯地月系内的不变流形转移相比，BLT 的关键是把太阳摄动当作设计变量，而不是当作误差 \cite{scheuerleConstructionBallisticLunar2021a}。
 
@@ -77,7 +77,7 @@ Parrish 等的综述整理了 BLT 到 NRHO 的设计空间 \cite{parrishSurveyBa
 
 - [低能转移（Low-Energy Transfer）](/glossary/orbits/low-energy-transfer/)
 - [弱稳定边界转移轨道（Weak Stability Boundary Transfer Trajectory）](/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
-- [弹道捕获（Ballistic Capture）](/glossary/orbits/ballistic-capture/)
+- [弹道捕获（Ballistic Capture）](/glossary/dynamics/foundations/ballistic-capture/)
 - [近直线晕轨道（Near Rectilinear Halo Orbit）](/glossary/orbits/nrho/)
 - [CAPSTONE 任务（CAPSTONE Mission）](/glossary/orbits/capstone/)
 - [轨迹修正机动（Trajectory Correction Maneuver）](/glossary/orbits/tcm/)

@@ -105,7 +105,7 @@ Conley's (1968) equilibrium region theory reveals an important geometric fact ne
 
 - [State Transition Matrix (STM)](/en/glossary/fundamentals/stm/)
 
-- [Libration Point](/en/glossary/fundamentals/libration-point/)
+- [Libration Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [Stable Manifold](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 

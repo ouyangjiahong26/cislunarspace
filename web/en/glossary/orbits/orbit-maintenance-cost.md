@@ -32,7 +32,7 @@ The complex dynamical perturbation environment in cislunar space causes the main
 ## Related Concepts
 
 - [Reference Orbit](/en/glossary/navigation/reference-orbit/)
-- [Lunar Synodic Resonance (LSR)](/en/glossary/orbits/lsr/)
+- [Lunar Synodic Resonance (LSR)](/en/glossary/dynamics/libration-point-orbits/lsr/)
 - [GRAIL Gravity Field Model](/en/glossary/observation/grgm660prim/)
 - [Tangential](/en/glossary/orbits/tangential/)
 - [Low Lunar Orbit (LLO)](/en/glossary/orbits/llo/)

@@ -130,7 +130,7 @@ Fossa 等进一步研究了 NRHO 上的两脉冲与三脉冲调相策略\cite{fo
 
 - [零速度面](/glossary/dynamics/libration-point-orbits/zero-velocity-surface/)：雅可比常数决定的可达区域边界，脉冲施加法则的几何背景
 
-- [平动点（Libration Point）](/glossary/fundamentals/libration-point/)：平动点轨道脉冲转移的基准目标
+- [平动点（Libration Point）](/glossary/dynamics/libration-point-orbits/libration-point/)：平动点轨道脉冲转移的基准目标
 
 - [Halo 轨道](/glossary/orbits/halo-orbit/)：双脉冲与多脉冲转移的典型目标轨道族
 

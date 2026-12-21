@@ -31,7 +31,7 @@ related:
 
 ## Definition
 
-Cislunar transfer design elements refer to the sum of engineering concepts that must be considered when planning a spacecraft's transfer from one orbit to another in cislunar space, including classification systems, cost metrics, maneuver methods, auxiliary gravity-assist strategies, and phase adjustment methods. These elements constitute the toolbox for cislunar transfer mission design. Unlike [low-energy transfer](/en/glossary/dynamics/libration-point-orbits/low-energy-transfer/), which focuses on the natural dynamics of invariant manifolds, the design elements cover the engineering implementation of various transfer modes from impulsive chemical propulsion to flyby gravity assists.
+Cislunar transfer design elements refer to the sum of engineering concepts that must be considered when planning a spacecraft's transfer from one orbit to another in cislunar space, including classification systems, cost metrics, maneuver methods, auxiliary gravity-assist strategies, and phase adjustment methods. These elements constitute the toolbox for cislunar transfer mission design. Unlike [low-energy transfer](/en/glossary/orbits/low-energy-transfer/), which focuses on the natural dynamics of invariant manifolds, the design elements cover the engineering implementation of various transfer modes from impulsive chemical propulsion to flyby gravity assists.
 
 ## Classification System of Cislunar Transfers
 
@@ -117,7 +117,7 @@ Energy-dissipation L1 transfer: a strategy for sending an end-of-life GEO satell
 
 - [Ballistic Capture](/en/glossary/dynamics/foundations/ballistic-capture/)
 
-- [Low-Energy Transfer](/en/glossary/dynamics/libration-point-orbits/low-energy-transfer/)
+- [Low-Energy Transfer](/en/glossary/orbits/low-energy-transfer/)
 
 - [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
