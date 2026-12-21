@@ -10,7 +10,7 @@
     "dev": "tsx server.js"
   },
   "dependencies": {
-    "@vitejs/plugin-vue": "^5.2.4",
+    "@vitejs/plugin-vue": "^6.1.2",
     "express": "^4.21.2",
     "naive-ui": "^2.44.1",
     "vite": "^6.3.5",
