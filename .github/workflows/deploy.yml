@@ -24,7 +24,7 @@ jobs:
       CISLUNSPACE_SSH_TARGET: ${{ secrets.CISLUNSPACE_SSH_TARGET }}
     steps:
       - name: 检出仓库
-        uses: actions/checkout@v4
+        uses: actions/checkout@v7
       - name: 配置 Node
         uses: actions/setup-node@v7
         with:
