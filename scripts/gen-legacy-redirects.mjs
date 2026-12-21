@@ -50,6 +50,12 @@ function listSubcategoryEntries(prefix) {
 }
 
 const manual = JSON.parse(fs.readFileSync(manualPath, "utf8"));
+const liveSources = Object.keys(manual).filter((route) => pageExists(route));
+if (liveSources.length > 0) {
+  throw new Error(
+    `手工映射的源路径仍是现役页面，启用后会被 301 走：${liveSources.join("，")}。先合并或删除这些页面再生成映射。`,
+  );
+}
 const redirects = new Map(Object.entries(manual));
 let derived = 0;
 for (const prefix of ["glossary/dynamics/", "en/glossary/dynamics/"]) {
@@ -68,6 +74,19 @@ for (const prefix of ["glossary/dynamics/", "en/glossary/dynamics/"]) {
       derived += 1;
     }
   }
+}
+
+// 目标本身也是旧地址时沿着映射链走到最终页面，避免两跳重定向。
+function resolveTarget(route, seen = new Set()) {
+  if (seen.has(route))
+    throw new Error(`映射成环：${[...seen, route].join(" -> ")}`);
+  seen.add(route);
+  const next = redirects.get(route);
+  return next ? resolveTarget(next, seen) : route;
+}
+for (const [from] of redirects) {
+  const final = resolveTarget(from);
+  if (final !== redirects.get(from)) redirects.set(from, final);
 }
 
 const sorted = [...redirects.entries()].sort(([a], [b]) =>
