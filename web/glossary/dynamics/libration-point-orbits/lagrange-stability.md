@@ -1,6 +1,6 @@
 ---
 title: 拉格朗日稳定性（Lagrange Stability）
-description: 轨道在全部未来时间内保持有界的性质，比李雅普诺夫稳定更强，是三体运动的基本稳定性概念。
+description: 轨道在全部未来时间内保持有界的性质，只要求有界而不要求邻近轨道彼此靠近，与李雅普诺夫稳定性不同，是三体运动的基本稳定性概念。
 keywords: 拉格朗日稳定性, Lagrange Stability, 轨道, 动力学, 控制
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: 拉格朗日稳定性详解 | 术语定义
-  description: 轨道在全部未来时间内保持有界的性质，比李雅普诺夫稳定更强，是三体运动的基本稳定性概念。
+  description: 轨道在全部未来时间内保持有界的性质，只要求有界而不要求邻近轨道彼此靠近，与李雅普诺夫稳定性不同，是三体运动的基本稳定性概念。
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: 拉格朗日稳定性详解 | 术语定义
-  description: 轨道在全部未来时间内保持有界的性质，比李雅普诺夫稳定更强，是三体运动的基本稳定性概念。
+  description: 轨道在全部未来时间内保持有界的性质，只要求有界而不要求邻近轨道彼此靠近，与李雅普诺夫稳定性不同，是三体运动的基本稳定性概念。
   image: /logo.png
 permalink: /glossary/dynamics/libration-point-orbits/lagrange-stability/
 ---

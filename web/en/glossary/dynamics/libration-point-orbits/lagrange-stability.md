@@ -1,6 +1,6 @@
 ---
 title: Lagrange Stability
-description: The property that an orbit remains bounded for all future time, stronger than Lyapunov stability in the sense of boundedness rather than closeness.
+description: The property that an orbit remains bounded for all future time; it requires boundedness only, not that neighboring orbits stay close, and is distinct from Lyapunov stability.
 keywords: Lagrange Stability, Lagrange stability, orbit, dynamics, control
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: Lagrange Stability Explained | Term Definition
-  description: The property that an orbit remains bounded for all future time, stronger than Lyapunov stability in the sense of boundedness rather than closeness.
+  description: The property that an orbit remains bounded for all future time; it requires boundedness only, not that neighboring orbits stay close, and is distinct from Lyapunov stability.
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: Lagrange Stability Explained | Term Definition
-  description: The property that an orbit remains bounded for all future time, stronger than Lyapunov stability in the sense of boundedness rather than closeness.
+  description: The property that an orbit remains bounded for all future time; it requires boundedness only, not that neighboring orbits stay close, and is distinct from Lyapunov stability.
   image: /logo.png
 permalink: /en/glossary/dynamics/libration-point-orbits/lagrange-stability/
 ---

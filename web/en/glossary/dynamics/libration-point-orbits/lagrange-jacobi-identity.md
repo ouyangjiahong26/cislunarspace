@@ -24,11 +24,11 @@ permalink: /en/glossary/dynamics/libration-point-orbits/lagrange-jacobi-identity
 
 ## Definition
 
-The Lagrange-Jacobi identity relates the moment of inertia $I=\sum m_i r_i^2$ of a three-body system to its kinetic energy $T$ and potential energy $V$: $\ddot{I}=2T+V=2E-V$, where $E=T+V$ is the total energy and $V$ is negative. The identity follows by differentiating the moment of inertia twice using Newton's equations and is a foundational result of the qualitative theory of the three-body problem \cite{marchalThreebodyProblem1990}.
+The Lagrange-Jacobi identity relates the moment of inertia $I=\tfrac{1}{2}\sum m_i r_i^2$ of a three-body system, with $r_i$ measured from the center of mass, to its kinetic energy $T$ and potential energy $V$: $\ddot{I}=2T+V=2E-V$, where $E=T+V$ is the total energy and $V$ is negative. If the moment of inertia is defined as $\sum m_i r_i^2$, the right-hand side becomes $4T+2V$. The identity follows by differentiating the moment of inertia twice using Newton's equations and is a foundational result of the qualitative theory of the three-body problem \cite{marchalThreebodyProblem1990}.
 
 ## Physical Mechanism and Engineering Value
 
-Two corollaries follow. When the total energy $E<0$, $\ddot{I}<0$ cannot hold indefinitely, so the moment of inertia cannot shrink without bound, the system cannot collapse, and the motion is bounded in the long run; when $E>0$ the moment of inertia can grow without limit and the system may disrupt. The second derivative also gives the averaged virial theorem $2\langle T\rangle=-\langle V\rangle$. In Earth-Moon dynamics the identity is used to judge the long-term behavior of three-body configurations, to derive Sundman's inequality, and to provide a conserved quantity for consistency checks of numerical integration.
+Two corollaries follow. When the total energy $E<0$ the system cannot disperse: if $I$ grew without bound the mutual distances would tend to infinity and $V$ to zero, so the identity would force $T$ toward $E<0$, contradicting $T\ge 0$; hence $I$ is bounded above and the motion stays in a bounded region. When $E>0$ the moment of inertia can grow without limit and the system may disrupt. The second derivative also gives the averaged virial theorem $2\langle T\rangle=-\langle V\rangle$. In Earth-Moon dynamics the identity is used to judge the long-term behavior of three-body configurations, to derive Sundman's inequality, and to provide a conserved quantity for consistency checks of numerical integration.
 
 ## Related Concepts
 

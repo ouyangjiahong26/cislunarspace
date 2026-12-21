@@ -24,7 +24,7 @@ permalink: /en/glossary/dynamics/libration-point-orbits/c-m/
 
 ## Definition
 
-The Conley-McGehee tube is the tubular invariant manifold introduced by Conley and McGehee in the study of dynamics near collinear libration points: on the three-dimensional energy surface the stable and unstable manifolds of a periodic orbit each form a tube, and orbits inside the tube can transit through the neck on the energy surface, orbits outside are reflected back, and orbits on the tube wall approach the periodic orbit asymptotically \cite{xuConstructionLowenergyCislunar2013}. In the planar problem the energy surface is three-dimensional and the tubes reduce to two-dimensional surfaces.
+The Conley-McGehee tube is the tubular invariant manifold introduced by Conley and McGehee in the study of dynamics near collinear libration points. The phase space of the planar circular restricted three-body problem is four-dimensional and the Jacobi integral reduces the energy surface to three dimensions; a periodic orbit is one-dimensional, and its stable and unstable manifolds are each two-dimensional tubular surfaces. Orbits inside the surface transit through the neck, orbits outside are reflected back, and orbits on the surface approach the periodic orbit asymptotically \cite{xuConstructionLowenergyCislunar2013}. In the spatial problem the phase space is six-dimensional, the energy surface five-dimensional, the center manifold of the periodic orbit three-dimensional, and its stable and unstable manifolds are each four-dimensional tubular regions, with the same transit versus non-transit partition.
 
 ## Physical Mechanism and Engineering Value
 
