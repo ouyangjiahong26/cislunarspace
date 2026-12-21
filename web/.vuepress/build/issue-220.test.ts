@@ -160,10 +160,10 @@ describe('issue #220: 术语表收录 Andoyer Hamiltonian 词条', () => {
       const readme = fs.readFileSync(readmePath, 'utf-8');
       if (locale === 'zh') {
         expect(readme).toContain(`以上 8 个分类共 ${total} 条词条`);
-        expect(readme).toContain(`| [动力学与数学基础](/glossary/dynamics/) | 397 |`);
+        expect(readme).toContain(`| [动力学与数学基础](/glossary/dynamics/) | 394 |`);
       } else {
         expect(readme).toContain(`The 8 categories above contain ${total} entries in total`);
-        expect(readme).toContain(`| [Dynamics and Mathematics](/en/glossary/dynamics/) | 397 |`);
+        expect(readme).toContain(`| [Dynamics and Mathematics](/en/glossary/dynamics/) | 394 |`);
       }
     }
   });

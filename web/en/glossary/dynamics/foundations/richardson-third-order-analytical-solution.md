@@ -20,6 +20,9 @@ twitter:
   description: An approximate method for periodic orbits near libration points developed by Richardson in 1980. The equations of motion are expanded to third order about the libration point, and the Lindstedt-Poincaré perturbation method eliminates secular terms to yield a third-order analytical solution for the in-plane and out-of-plane components of a Halo orbit, providing initial values for subsequent numerical differential correction.
   image: /logo.png
 permalink: /en/glossary/dynamics/foundations/richardson-third-order-analytical-solution/
+aliases:
+  - Third-Order Richardson Expansion
+  - 三阶Richardson展开
 ---
 
 # Richardson Third-Order Analytical Solution
