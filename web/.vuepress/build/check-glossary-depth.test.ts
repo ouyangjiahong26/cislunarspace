@@ -1,3 +1,5 @@
+import fs from 'node:fs';
+import path from 'node:path';
 import { describe, expect, it } from 'vitest';
 import {
   formatDepthReport,
@@ -118,5 +120,14 @@ describe('formatDepthReport', () => {
     expect(report).toContain('| 12 | `web/glossary/orbits/short.md` | 3 |');
     expect(report).not.toContain('web/glossary/orbits/long.md');
     expect(report).toContain('| 20 | `web/en/glossary/orbits/short.md` | 3 |');
+  });
+});
+
+describe('npm run check 接入深度阻断', () => {
+  it('check 脚本以 --fail-under 150 运行深度审计，中文词条低于 150 字时检查失败', async () => {
+    const pkg = JSON.parse(
+      await fs.promises.readFile(path.join(__dirname, '..', '..', 'package.json'), 'utf8'),
+    ) as { scripts: Record<string, string> };
+    expect(pkg.scripts.check).toContain('check-glossary-depth.ts --fail-under 150');
   });
 });
