@@ -44,7 +44,7 @@
 
 ### 引用键（\cite 键）
 
-正文中 `\cite{key}` 引用的 key，指向 `web/.vuepress/ref.bib` 的 BibTeX 条目。渲染为指向 `/references#key` 的编号链接。`check-links` 对其做存在性校验。手写参考文献表已废弃：正文引用即数据，编号与题录由 bibliography 生成器从 ref.bib 派生。
+正文中 `\cite{key}` 引用的 key，指向 `web/.vuepress/ref.bib` 的 BibTeX 条目。渲染为指向 `/references/#key` 的编号链接。`check-links` 对其做存在性校验。手写参考文献表已废弃：正文引用即数据，编号与题录由 bibliography 生成器从 ref.bib 派生。
 
 ### 文献发表看板（Publication board）
 
@@ -154,7 +154,7 @@ kind 为 `glossary-category` 的 `TaxonomyNode`（今日：`glossary-meta.ts` �
 - 讨论 AI 检索时不加限定地说 Path：指 Router 选出、用于连接路由行与上下文记录的键时，要说 AI retrieval path。
 - 把 ChatIndexCategory 当普通 category：它是 AI 专用分组键，不是 glossary-category、编辑标签或文章属性。
 - 把 AI 生成工件描述为 Adapters 或 Intakes：adapter 从分类法派生站点表面输出。intake 采集构建期数据。`/ai-chat-index.json` 与 `/ai-chat-context.json` 是生成的 AI 问答工件。
-- 把全局 AI 助手叫成 AI 问答：AI 问答是 `/ai-chat` 的全页表面，全局 AI 助手是内容页上的浮窗表面，两者共享引擎与历史但是两个表面。
+- 把全局 AI 助手叫成 AI 问答：AI 问答是 `/ai-chat/` 的全页表面，全局 AI 助手是内容页上的浮窗表面，两者共享引擎与历史但是两个表面。
 - 用 hand-written reference list（手写参考文献表）指词条尾部的文献列表：该形态已由引用键取代，题录一律由 ref.bib 派生。
 
 ## 相关文档

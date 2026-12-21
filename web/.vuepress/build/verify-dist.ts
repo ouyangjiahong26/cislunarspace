@@ -325,12 +325,20 @@ function checkLocalRefs(html: string, file: string, distRoot: string): string[] 
   return issues;
 }
 
+const NON_ARTICLE_PAGES = new Set([
+  'glossary/index.html',
+  'GLOSSARY/index.html',
+  'ai-chat/index.html',
+  'en/GLOSSARY/index.html',
+  'en/ai-chat/index.html',
+]);
+
 export function selectAssetSamples(relPages: string[], distRoot: string): string[] {
-  // "Article" pages live in a subdirectory; the glossary landing page is a
-  // section cover, not an article. Dictionary order keeps the sample stable.
-  const glossaryLanding = path.join('glossary', 'index.html');
+  // "Article" pages live in a subdirectory; section covers and special pages
+  // are not articles. Dictionary order keeps the sample stable.
   const articles = relPages
-    .filter((rel) => rel.includes(path.sep) && rel !== glossaryLanding)
+    .map((rel) => rel.split(path.sep).join('/'))
+    .filter((rel) => rel.includes('/') && !NON_ARTICLE_PAGES.has(rel))
     .sort()
     .slice(0, 2);
   return ['index.html', ...articles].map((rel) => path.join(distRoot, rel));

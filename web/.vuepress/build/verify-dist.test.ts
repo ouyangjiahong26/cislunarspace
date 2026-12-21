@@ -16,7 +16,7 @@ describe('selectAssetSamples', () => {
       [
         'glossary/dro/index.html',
         'index.html',
-        'ai-chat.html',
+        'ai-chat/index.html',
         'about/index.html',
         'zeta/index.html',
       ],
@@ -42,8 +42,16 @@ describe('selectAssetSamples', () => {
   });
 
   it('falls back to the homepage only when no article pages exist', () => {
-    const samples = selectAssetSamples(['index.html', 'ai-chat.html'], distRoot);
+    const samples = selectAssetSamples(['index.html', 'ai-chat/index.html'], distRoot);
     expect(samples).toEqual(['/dist/index.html']);
+  });
+
+  it('excludes special pages moved to subdirectories from article sampling', () => {
+    const samples = selectAssetSamples(
+      ['index.html', 'GLOSSARY/index.html', 'ai-chat/index.html', 'background/index.html'],
+      distRoot,
+    );
+    expect(samples).toEqual(['/dist/index.html', '/dist/background/index.html']);
   });
 });
 
