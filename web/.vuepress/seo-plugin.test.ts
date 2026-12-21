@@ -168,6 +168,10 @@ describe('buildSeoHead', () => {
     );
     expect(term.inLanguage).toBe('en-US');
     expect(term.inDefinedTermSet.url).toBe(`${SITE_BASE_URL}/en/glossary/`);
+    expect(term.isPartOf).toMatchObject({
+      '@id': `${SITE_BASE_URL}/en/#website`,
+      url: `${SITE_BASE_URL}/en/`,
+    });
   });
 
   test('首页输出 WebSite 结构', () => {
@@ -185,9 +189,99 @@ describe('buildSeoHead', () => {
     const jsonLd = findJsonLd(head);
     expect(jsonLd).toMatchObject({
       '@type': 'WebSite',
+      '@id': `${SITE_BASE_URL}/#website`,
+      url: `${SITE_BASE_URL}/`,
       name: '地月空间入门指南',
       inLanguage: 'zh-CN',
     });
+  });
+
+  test('英文首页输出指向 /en/ 的 WebSite 结构', () => {
+    const head = buildSeoHead(
+      {
+        path: '/en/',
+        title: 'Cislunar Space Guide',
+        frontmatter: {
+          title: 'Cislunar Space Guide',
+          description: 'A systematic guide to cislunar space.',
+        },
+      },
+      ALL_PATHS,
+    );
+    const jsonLd = findJsonLd(head);
+    expect(jsonLd).toMatchObject({
+      '@type': 'WebSite',
+      '@id': `${SITE_BASE_URL}/en/#website`,
+      url: `${SITE_BASE_URL}/en/`,
+      name: 'Cislunar Space Guide',
+      inLanguage: 'en-US',
+    });
+  });
+
+  test('缺少 keywords 时回退到站点默认关键词', () => {
+    const zhHead = buildSeoHead(
+      {
+        path: '/ai-chat.html',
+        title: 'AI问答',
+        frontmatter: {
+          title: 'AI问答',
+          description: '使用 AI 助手了解地月空间知识。',
+        },
+      },
+      ALL_PATHS,
+    );
+    expect(findMeta(zhHead, 'name', 'keywords')[0]?.[1].content).toBe(
+      '地月空间, 轨道力学, 平动点轨道, NRHO, 探月工程, 术语词典',
+    );
+
+    const enHead = buildSeoHead(
+      {
+        path: '/en/GLOSSARY.html',
+        title: 'Glossary',
+        frontmatter: {
+          title: 'Glossary',
+          description: 'Engineering glossary for the site.',
+        },
+      },
+      ALL_PATHS,
+    );
+    expect(findMeta(enHead, 'name', 'keywords')[0]?.[1].content).toBe(
+      'cislunar space, orbital mechanics, libration point orbits, NRHO, lunar exploration, glossary',
+    );
+  });
+
+  test('非文章的普通页面输出 WebPage 与 BreadcrumbList 结构', () => {
+    const head = buildSeoHead(
+      {
+        path: '/ai-chat.html',
+        title: 'AI问答',
+        frontmatter: {
+          title: 'AI问答',
+          description: '使用 AI 助手了解地月空间知识。',
+          keywords: 'AI问答, 地月空间',
+        },
+      },
+      ALL_PATHS,
+    );
+    const jsonLd = findJsonLd(head);
+    const page = jsonLd['@graph'].find(
+      (node: Record<string, unknown>) => node['@type'] === 'WebPage',
+    );
+    expect(page).toMatchObject({
+      '@type': 'WebPage',
+      name: 'AI问答',
+      url: `${SITE_BASE_URL}/ai-chat.html`,
+      inLanguage: 'zh-CN',
+    });
+    expect(page.isPartOf).toMatchObject({
+      '@id': `${SITE_BASE_URL}/#website`,
+      url: `${SITE_BASE_URL}/`,
+    });
+    const breadcrumb = jsonLd['@graph'].find(
+      (node: Record<string, unknown>) => node['@type'] === 'BreadcrumbList',
+    );
+    expect(breadcrumb).toBeDefined();
+    expect(breadcrumb.itemListElement.length).toBeGreaterThanOrEqual(2);
   });
 
   test('404 页面只输出 noindex', () => {

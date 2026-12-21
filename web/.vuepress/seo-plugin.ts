@@ -145,19 +145,21 @@ export function buildJsonLd(
   const route = stripLocalePrefix(page.path);
   const title = toText(page.title) || toText(fm.title) || meta.siteName;
   const description = toText(fm.description) || meta.siteDescription;
+  const siteRoot = `${SITE_BASE_URL}${locale === 'en' ? '/en/' : '/'}`;
+  const websiteId = `${siteRoot}#website`;
   const websiteRef = {
     '@type': 'WebSite',
-    '@id': `${SITE_BASE_URL}/#website`,
+    '@id': websiteId,
     name: meta.siteName,
-    url: `${SITE_BASE_URL}/`,
+    url: siteRoot,
   };
 
   if (route === '/') {
     return {
       '@context': 'https://schema.org',
       '@type': 'WebSite',
-      '@id': `${SITE_BASE_URL}/#website`,
-      url: `${SITE_BASE_URL}/`,
+      '@id': websiteId,
+      url: siteRoot,
       name: meta.siteName,
       description,
       inLanguage: meta.lang,
