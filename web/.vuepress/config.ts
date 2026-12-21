@@ -87,7 +87,7 @@ export default defineUserConfig({
     ],
     [
       'link',
-      { rel: 'stylesheet', href: 'https://cdn.jsdelivr.net/npm/katex@0.16.44/dist/katex.min.css' },
+      { rel: 'stylesheet', href: 'https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css' },
     ],
     ...headScripts,
   ],

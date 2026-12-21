@@ -603,20 +603,16 @@ function onResize() {
             <section class="hud-section">
               <h3 class="hud-section__title">{{ ui.hudSat }}</h3>
               <div class="hrow">
-                <span class="hk">{{ ui.lon }}</span
-                ><span class="hv">{{ hud.lon }}</span>
+                <span class="hk">{{ ui.lon }}</span><span class="hv">{{ hud.lon }}</span>
               </div>
               <div class="hrow">
-                <span class="hk">{{ ui.lat }}</span
-                ><span class="hv">{{ hud.lat }}</span>
+                <span class="hk">{{ ui.lat }}</span><span class="hv">{{ hud.lat }}</span>
               </div>
               <div class="hrow">
-                <span class="hk">{{ ui.alt }}</span
-                ><span class="hv">{{ hud.alt }}</span>
+                <span class="hk">{{ ui.alt }}</span><span class="hv">{{ hud.alt }}</span>
               </div>
               <div class="hrow">
-                <span class="hk">{{ ui.angVel }}</span
-                ><span class="hv">{{ hud.spd }}</span>
+                <span class="hk">{{ ui.angVel }}</span><span class="hv">{{ hud.spd }}</span>
               </div>
             </section>
             <div class="hud-divider" role="presentation" />
@@ -636,20 +632,16 @@ function onResize() {
             <section class="hud-section">
               <h3 class="hud-section__title">{{ ui.hudOrb }}</h3>
               <div class="hrow">
-                <span class="hk">{{ ui.type }}</span
-                ><span class="hv">{{ hud.type }}</span>
+                <span class="hk">{{ ui.type }}</span><span class="hv">{{ hud.type }}</span>
               </div>
               <div class="hrow">
-                <span class="hk">{{ ui.period }}</span
-                ><span class="hv">{{ hud.inc }}</span>
+                <span class="hk">{{ ui.period }}</span><span class="hv">{{ hud.inc }}</span>
               </div>
               <div class="hrow">
-                <span class="hk">{{ ui.nu }}</span
-                ><span class="hv">{{ hud.nu }}</span>
+                <span class="hk">{{ ui.nu }}</span><span class="hv">{{ hud.nu }}</span>
               </div>
               <div class="hrow">
-                <span class="hk">{{ ui.epoch }}</span
-                ><span class="hv">{{ hud.ep }}</span>
+                <span class="hk">{{ ui.epoch }}</span><span class="hv">{{ hud.ep }}</span>
               </div>
             </section>
           </div>

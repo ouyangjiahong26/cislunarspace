@@ -156,7 +156,7 @@ onBeforeUnmount(() => {
   overflow-y: hidden;
 }
 
-.katex-display .base {
+.katex-display .katex-base {
   flex-wrap: nowrap;
 }
 </style>
