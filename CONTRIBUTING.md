@@ -1,94 +1,100 @@
-# 贡献指南
+English | [简体中文](CONTRIBUTING.zh-CN.md)
 
-感谢关注地月空间入门指南（cislunarspace）。本仓库接受贡献：报告 Bug、提出功能建议、补充与订正知识内容（章节长文、术语词条、参考文献）、改进文档与测试、提交代码，都欢迎。
+# Contributing Guide
 
-本仓库遵循提案先行：动手写代码之前先发 Issue 提案，得到维护者回应再动手。小改动（错别字、明显 bug 且修法唯一）可以直接提 PR。Issue 与 PR 的正文写法以本文的[正文写作约定](#正文写作约定)一节为唯一规则源。提案先行、待决定、创建与看板、评论规范等流程条款见仓库 [AGENTS.md](AGENTS.md) 的「issue / PR / 评论的格式」一节。Issue 分类、标签体系与推进看板在本文。
+Thank you for your interest in the Cislunar Space Guide (cislunarspace). Contributions are welcome: reporting bugs, proposing features, adding or correcting knowledge content (long-form chapters, glossary entries, references), improving documentation and tests, and submitting code.
 
-技术讨论就事论事，对事不对人。提交即表示你同意以 Apache 2.0 许可（与仓库一致）授权你的贡献。AI 生成的 issue 与 PR：标题最前面加 `[AI Generated]` 标记（位于类型标签之前），正文首行注明工具。未正确标记的，不予受理，不开展进一步工作和实施。
+This repository follows a proposal-first workflow: open an Issue proposal before writing code, and wait for a maintainer response before starting. Small changes (typos, obvious bugs with a single clear fix) may be submitted directly as a PR. The [Body Writing Conventions](#body-writing-conventions) section below is the single source of truth for the prose of Issue and PR bodies. Workflow rules such as proposal-first, pending decisions, issue creation and the board, and comment conventions are in the `issue / PR / 评论的格式` section of [AGENTS.md](AGENTS.md). Issue categories, the label system, and the progress board are in this document.
 
-## 提 Issue
+Technical discussions focus on the matter at hand, not the person. By submitting, you agree to license your contribution under Apache 2.0, consistent with the repository. For AI-generated issues and PRs: prefix the title with the `[AI Generated]` marker (before the type tag) and state the tool on the first line of the body. Submissions without the correct marker are not accepted, and no further work or implementation is carried out on them.
 
-发帖前先检索站点文档、README 与既有 Issue / PR。搜得到的，评论到既有帖子里，不发新帖。
+## Opening an Issue
 
-Issue 分五类，各有一套模板，按要提交的内容选择：
+Before posting, search the site documentation, README, and existing Issues / PRs. If you find an existing thread, comment there instead of opening a new one.
 
-| 类型 | 用途 |
-|---|---|
-| Bug | 记录现有预期行为的失效 |
-| Feature | 新增或有意改变可观察行为 |
-| Idea | 尚未承诺实施、但具有行动可能的想法 |
-| Research | 形成结论、证据或决策 |
-| Task | 明确的非 Feature、非 Bug 工作 |
+Issues fall into five types. Each has its own template; choose one according to what you want to submit:
 
-标题以类型标签开头，后接说清对象和目的的一句话，不写方案。Issue 用 `[FEAT]` / `[BUG]` / `[IDEA]` / `[RESEARCH]` / `[TASK]`（与所选模板对应，模板已预填）。PR 用意图标签 `[FEAT]` / `[FIX]` / `[DOC]` / `[TEST]` / `[CLEANUP]` / `[DEP]`（与 kind 对应）。优先级、状态等其余元信息不进标题，由看板标签承载。
+| Type | Purpose |
+| --- | --- |
+| Bug | Record a failure of existing expected behavior |
+| Feature | Add or intentionally change observable behavior |
+| Idea | An idea not yet committed to implementation but with potential for action |
+| Research | Form a conclusion, evidence, or decision |
+| Task | Clearly defined work that is neither Feature nor Bug |
 
-标题同时承担一眼可读的职责：扫读清单的人只看标题就该知道这条工单要做什么。
+Titles start with the type tag, followed by one sentence that states the object and purpose without describing a solution. Issues use `[FEAT]` / `[BUG]` / `[IDEA]` / `[RESEARCH]` / `[TASK]` (matching the chosen template; the template is prefilled). PRs use intent tags `[FEAT]` / `[FIX]` / `[DOC]` / `[TEST]` / `[CLEANUP]` / `[DEP]` (matching the kind). Priority, status, and other metadata do not go in the title; they are carried by board labels.
 
-正文完整叙述，写给不了解这条改动来龙去脉的协作者，按开单模板内联的问题集逐段回答，细节不收进折叠区。问题集与行文约束见下文[正文写作约定](#正文写作约定)一节。
+A title should also be readable at a glance: someone scanning a list should know what the ticket is about from the title alone.
 
-使用问题、想法探讨与一般性讨论也走 Issue（选 Idea 或 Research 模板），不另设讨论区。需要维护者决定的点在正文单独列出（待决定）。后来在 PR 里落地的，合并前回 Issue 评论决定结果（决策记在 Issue，不记在 PR 描述里）。
+Write the body as a complete narrative for collaborators who do not know the background of this change. Answer the question set embedded in the issue template paragraph by paragraph, and do not put details in collapsed sections. See [Body Writing Conventions](#body-writing-conventions) below for the question set and prose rules.
 
-## 提 Pull Request
+Questions about usage, exploratory ideas, and general discussion also go through Issues (choose the Idea or Research template); there is no separate discussion area. Points that require a maintainer decision should be listed separately in the body (pending decision). If they are later resolved in a PR, comment the decision on the Issue before merging (decisions are recorded on the Issue, not in the PR description).
 
-建分支，改动完成后在 `web/` 下本地跑 `npm run lint` 与 `npm test`。涉及站点内容或结构的改动再跑 `npm run check`（链接、引用键、词条 frontmatter、分类索引与首页计数校验）。然后在 GitHub 开 PR 指向 `master`，外部贡献者先 fork，本仓协作者直接建分支。PR 标题带意图标签（见上方标题约定）并回应 Issue 标题，`Closes #NN` 置顶（合并即自动关闭 Issue，终态换牌见推进看板一节），正文按模板内联的问题集与[正文写作约定](#正文写作约定)完整填写。与 Issue 方案不一致的落法单独一段交代原因，说不清对账的，Closes 改 Refs。一个 PR 只做一件事。正文过关再等合并：评审按写作约定核对正文是否回答完整、行文是否可读，缺项的 PR 由作者在合并前补正。
+## Opening a Pull Request
 
-面向 `master` 的 PR 由维护者按 CODEOWNERS 审查并批准，lint 检查通过是合并门槛，合并方式 squash（合并参数见 `docs/agents/issue-tracker.md`）。仓库没有自动审查 bot，批准只能来自人工评审。
+Create a branch. When your changes are ready, run `npm run lint` and `npm test` locally under `web/`. For changes involving site content or structure, also run `npm run check` (link, citation key, glossary entry frontmatter, category index, and home page count checks). Then open a PR on GitHub targeting `master`. External contributors should fork first, while repository collaborators create a branch directly. The PR title carries an intent tag (see the title conventions above) and responds to the Issue title, with `Closes #NN` at the top (merging closes the Issue automatically; for terminal status changes see the progress board section). Fill in the body completely according to the question set embedded in the template and to [Body Writing Conventions](#body-writing-conventions). If the implementation differs from the Issue proposal, explain the reason in a separate paragraph. If the discrepancy cannot be reconciled, change Closes to Refs. One PR handles one thing. The body must pass before waiting for merge: reviewers check whether the body answers all questions and reads well, and authors fix missing parts before merge.
 
-## 推进看板
+PRs targeting `master` are reviewed and approved by maintainers according to CODEOWNERS. Passing the lint check is a merge gate, and merging uses squash (merge parameters are in `docs/agents/issue-tracker.md`). The repository has no automated review bot, so approval can only come from human review.
 
-本仓库的 issue 推进用 `status::*` 标签承载，看板是 GitHub 上按标签过滤的 issue 视图，列序如下：
+## Translations
 
-| 状态标签 | 含义 |
-|---|---|
-| `status::inbox` | 新到，待分诊 |
-| `status::backlog` | 已确认，未排期 |
-| `status::ready` | 已排期，可开工 |
-| `status::in-progress` | 实现中 |
-| `status::in-review` | 等评审 |
-| `status::done` | 完成（Issue 正常关闭） |
-| `status::no-action` | 不处理（Issue 关闭且不再跟进） |
+README and CONTRIBUTING are maintained in English and Simplified Chinese. The English files are the main files, `README.md` and `CONTRIBUTING.md`, and their Chinese versions are `README.zh-CN.md` and `CONTRIBUTING.zh-CN.md`. The repository maintains only these two languages over the long term. Users are welcome to translate these documents into other languages and submit a PR. Name translation files `README.<locale>.md` and `CONTRIBUTING.<locale>.md` with a BCP 47 locale code, such as `README.ja.md`, and add links in the language list at the top of the main files. Maintainers decide whether to merge each translation and do not promise to keep community translations synchronized with the English and Chinese versions. The website provides only Chinese and English versions; translations of the site into other languages are left to users themselves.
 
-issue 打上状态标签即进对应视图，换标签即推进。GitHub 不自动移除同 scope 的旧标签，换牌要在同一次编辑里移除旧值并加上新值，漏掉会出现两个状态标签，按标签过滤的视图随之失准。`status::done` 与 `status::no-action` 是终态，分别对应正常关闭与不处理关闭（GitHub 没有关闭原因字段，由状态标签承担）。重开的 Issue 换回 `status::inbox`。换牌动作（关闭前换终态、重开回 inbox、提 PR 换 in-review）由维护者执行，平台不自动联动。优先级用 `priority::p0` 到 `priority::p3` 标签，可不设。视图地址形如 `https://github.com/ouyangjiahong26/cislunarspace/issues?q=is%3Aissue+is%3Aopen+label%3A%22status%3A%3Ainbox%22`，换掉标签名即切列。
+## Progress Board
 
-姊妹仓 [e2m2e](https://github.com/ouyangjiahong26/e2m2e) 与 [transfer-orbit-design](https://github.com/cislunarspace/transfer-orbit-design) 同样在 GitHub，各自按标签推进。ADR 0007 的共用 Project 面板不恢复（见 [ADR 0012](docs/adr/0012-migrate-back-to-github.md)），跨仓工作按各仓的标签视图看。
+Issue progress in this repository is tracked with `status::*` labels. The board is a GitHub issue view filtered by label, with columns in the following order:
 
-## 正文写作约定
+| Status label | Meaning |
+| --- | --- |
+| `status::inbox` | New, awaiting triage |
+| `status::backlog` | Confirmed, not scheduled |
+| `status::ready` | Scheduled, ready to start |
+| `status::in-progress` | In implementation |
+| `status::in-review` | Awaiting review |
+| `status::done` | Done (Issue closed normally) |
+| `status::no-action` | No action (Issue closed and no longer followed up) |
 
-Issue、PR、评论和 commit message 都是写给协作者读的，不是写给程序或作者自己读的。默认读者了解本仓库所在的领域，但不了解这条改动的来龙去脉：他应该只读正文就能明白发生了什么、为什么、自己接下来能做什么。
+Applying a status label to an Issue puts it in the matching view, and changing labels advances it. GitHub does not automatically remove old labels in the same scope, so changing status requires removing the old value and adding the new value in the same edit. Otherwise two status labels remain and label-filtered views become inaccurate. `status::done` and `status::no-action` are terminal states, corresponding to normal closure and no-action closure respectively (GitHub has no close reason field, so the status label carries it). A reopened Issue is switched back to `status::inbox`. Status changes (switching to a terminal state before closing, switching back to inbox on reopen, and switching to in-review when opening a PR) are performed by maintainers; the platform does not update labels automatically. Priority uses `priority::p0` through `priority::p3` labels and is optional. View URLs have the form `https://github.com/ouyangjiahong26/cislunarspace/issues?q=is%3Aissue+is%3Aopen+label%3A%22status%3A%3Ainbox%22`; replace the label name to switch columns.
 
-正文要回答一组固定的问题，而不是堆砌参数和决策名。PR 正文回答：这个改动解决什么问题，为什么值得做。为什么采用这个方案，否决过哪些替代做法。实际改了什么，按协作者阅读代码的顺序讲清楚来龙去脉。怎么验证的，跑了哪些命令和测试，结果是什么。协作者从哪里继续读，关键文件和后续工作在哪。Issue 正文回答：现状是什么，期望是什么，为什么重要，已经做过哪些排查或有过哪些想法。模板以提问的形式给出了这组问题，逐段回答即可，不必把问题本身抄进正文。
+Sister repositories [e2m2e](https://github.com/ouyangjiahong26/e2m2e) and [transfer-orbit-design](https://github.com/cislunarspace/transfer-orbit-design) are also on GitHub and each advances through its own labels. The shared Project board from ADR 0007 is not restored (see [ADR 0012](docs/adr/0012-migrate-back-to-github.md)); cross-repository work is tracked through each repository's label views.
 
-行文用平实的中文陈述句，一段话说完一个完整的意思，段落之间按逻辑承接。能写成连贯段落的就不要拆成小标题加短句。小标题连篇而每段只有一两句话，读者得到的是碎片而不是理解。内容本身就短时直说其事，不要在开头预告要说什么，也不要在结尾总结说过什么。
+## Body Writing Conventions
 
-少用特殊符号。反引号只用于需要逐字精确的东西，比如符号名、命令、文件路径和代码片段。不用加粗或引号做叙述性强调。括号只保留真正插入语的一处，不连续嵌套，需要展开的意思写成从句。术语第一次出现时用一句话解释，不靠引号或加粗标注。
+Issues, PRs, comments, and commit messages are written for collaborators to read, not for programs or the author alone. Assume the default reader knows the domain of this repository but not the background of this change: they should be able to understand what happened, why, and what they can do next from the body alone.
 
-细节不收进折叠区。人写的文字全部放在正文可见区。折叠区只用于原始机器输出，比如长日志、命令输出和大段数据表。
+The body should answer a fixed set of questions instead of piling up parameters and decision names. A PR body answers: what problem does this change solve, and why is it worth doing; why was this approach chosen, and which alternatives were rejected; what actually changed, explaining the thread of changes in the order a collaborator would read the code; how it was verified, including the commands and tests run and their results; and where the collaborator can continue reading, including key files and follow-up work. An Issue body answers: what is the current state; what is expected; why it matters; and what investigation or ideas already exist. Templates present these questions in interrogative form. Answer them paragraph by paragraph without copying the questions into the body.
 
-commit message 标题保持中文 conventional commits 的单行格式。标题之外写 body 时，body 必须是完整段落，讲清楚做了什么和为什么，不用条目罗列。改动很小时可以只有标题。
+Write in plain Chinese declarative sentences, with each paragraph completing one whole idea and paragraphs connected logically. Where a coherent paragraph works, do not split it into subheadings and short sentences. Chains of subheadings with only one or two sentences each give readers fragments instead of understanding. When the content itself is short, state it directly. Do not announce at the start what you will say, and do not summarize at the end what you said.
 
-符号与标点的细则以 [AGENTS.md](AGENTS.md) 的写作要求及其执行口径为准（禁加粗、禁破折号、禁分号、禁箭头，全角标点与弯引号），本节不重复。
+Use special symbols sparingly. Use backticks only for things that need to be reproduced exactly, such as symbol names, commands, file paths, and code snippets. Do not use bold or quotation marks for narrative emphasis. Keep parentheses for genuine asides only, without nesting, and express ideas that need expansion as clauses. Explain a term in one sentence when it first appears instead of marking it with quotes or bold.
 
-AI 生成的评论遵守同样的行文约束。篇幅按内容需要，短事短说。完整性指的是逻辑完整，不是字数。
+Do not put details in collapsed sections. All human-written text goes in the visible body. Collapsed sections are only for raw machine output, such as long logs, command output, and large data tables.
 
-这些约定由评审把关：评审者按问题集核对 PR 正文是否回答完整，按行文约束提出修改意见。存量的 open PR 与 issue 不因本约定回改，但 open PR 在合并前由作者补正。写作约定没有机器检查。标题标签、关联 Issue 等原有硬性规则仍按原方式执行。
+Keep the commit message title in the single-line Chinese conventional commits format. When writing a body beyond the title, use complete paragraphs that explain what was changed and why, without bullet lists. Small changes may have only a title.
 
-## 标签体系
+For symbol and punctuation details, follow the writing requirements and implementation notes in [AGENTS.md](AGENTS.md) (no bold, no em dashes, no semicolons, no arrows, full-width punctuation, and curly quotes); this section does not repeat them.
 
-标签回答两个独立的问题：改动是什么意图（`kind/*`），实质影响哪个领域（`area/*`）。打标是维护者的职责，贡献者不必操心。
+AI-generated comments follow the same prose rules. Length follows the content: keep short matters short. Completeness means logical completeness, not word count.
 
-`kind/*` 标签 PR 恰好一个，记录主导意图：
+Reviewers enforce these conventions: they check whether the PR body answers all questions and raise wording issues under the prose rules. Existing open PRs and issues are not retroactively edited for this convention, but open PR authors fix their bodies before merge. The writing conventions have no automated check. Existing hard rules such as title tags and linked Issues continue as before.
 
-| 标签 | 含义 |
-|---|---|
-| `kind/feature` | 新增或有意改变行为 |
-| `kind/bug-fix` | 修正错误行为 |
-| `kind/doc` | 文档为主要意图 |
-| `kind/testing` | 只动测试或测试基建 |
-| `kind/cleanup` | 不改行为地维护或简化（含重构） |
-| `kind/dependency` | 更新依赖，无其他主导意图 |
+## Label System
 
-`area/*` 标签 PR 至少一个，命名实质影响的持久领域：`area/content`（知识库章节长文与教程）、`area/glossary`（术语词典词条）、`area/references`（ref.bib 与引用键体系）、`area/web`（VuePress 站点、主题与构建管线）、`area/ai-chat`（AI 问答表面）、`area/docs`（工程文档：ADR、GLOSSARY、agent 约定）、`area/infra`（CI、部署与脚本）。
+Labels answer two independent questions: what is the intent of the change (`kind/*`) and which domain is substantively affected (`area/*`). Labeling is the maintainer's responsibility; contributors do not need to handle it.
 
-领域清单是开放的：现有描述确实盖不住新的持久领域时，维护者新建 `area/<kebab-case>`。不为单个 PR、临时事项或个人建域。
+A PR has exactly one `kind/*` label, recording the dominant intent:
 
-Issue 不用 kind 标签，分类由模板创建时自动打的标签承担（`type/*` 五种，与上表五类对应）。`area/*` 对 Issue 可选。`ready-for-agent`、`ready-for-human`、`needs-triage`、`needs-info` 是分诊标签，记录一项工作交给谁、卡在谁那里，与两轴标签正交。
+| Label | Meaning |
+| --- | --- |
+| `kind/feature` | Add or intentionally change behavior |
+| `kind/bug-fix` | Fix incorrect behavior |
+| `kind/doc` | Documentation is the main intent |
+| `kind/testing` | Only tests or test infrastructure are touched |
+| `kind/cleanup` | Maintain or simplify without changing behavior (including refactoring) |
+| `kind/dependency` | Update dependencies with no other dominant intent |
+
+A PR has at least one `area/*` label, naming the persistent domain substantively affected: `area/content` (knowledge base chapters and tutorials), `area/glossary` (glossary entries), `area/references` (ref.bib and the citation key system), `area/web` (VuePress site, theme, and build pipeline), `area/ai-chat` (AI Q&A surfaces), `area/docs` (engineering documentation: ADR, GLOSSARY, agent conventions), `area/infra` (CI, deployment, and scripts).
+
+The domain list is open: when existing descriptions truly cannot cover a new persistent domain, maintainers create `area/<kebab-case>`. Do not create a domain for a single PR, temporary matter, or individual.
+
+Issues do not use kind labels; their category is carried by the label automatically applied by the template at creation (`type/*`, five types matching the five categories above). `area/*` is optional for Issues. `ready-for-agent`, `ready-for-human`, `needs-triage`, and `needs-info` are triage labels that record who a piece of work is assigned to and who is blocking it; they are orthogonal to the two label axes.

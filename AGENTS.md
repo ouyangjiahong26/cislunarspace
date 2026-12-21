@@ -26,6 +26,7 @@
 - 元数据与题录保留既有标点。frontmatter 的 keywords、tags、categories 等列表字段的逗号是字段分隔符，不是行文标点。参考文献著录行（作者, 篇名, 刊名, 年, 卷(期): 页）保留文献著录惯例。title、description 等句子字段按正文处理。ADR 头部元数据（状态、日期、取代、被取代）字段名照正文去加粗，空值占位写“无”。
 - 引文摘录保真。直接摘录自论文或报告的段落（含其原始标点、字间距、OCR 痕迹）保留原样，不按本仓标点改写。引用括号内的年份、卷期、页码同理。
 - 外部技能逐字副本保真。`.claude/skills/` 下从上游引入的技能副本文件（如 modern-web-guidance 的 SKILL.md）保持与上游逐字一致，其中的加粗、破折号与英文行文标点按上游原样保留，不做本仓改写。
+- 英文主文件例外。README.md 与 CONTRIBUTING.md 是面向国际读者的英文主文件，其英文行文不受“语言统一中文”约束。对应的中文版本 README.zh-CN.md 与 CONTRIBUTING.zh-CN.md 按本仓中文写作要求行文。其他文档仍以中文为准，社区其他语言译文按 CONTRIBUTING.zh-CN.md 的翻译一节提交。
 - 公式、行内代码、路径、URL、比例记号（如 9:2、p:q）里的标点原样保留，公式外的中文行文半角标点改全角。
 - 表格与数据行里的箭头改文字（例如 LEO 与 MEO 之间的区间写作 LEO 到 MEO），顺序与对应关系用文字表达。
 - 历史归档与调研笔记不回溯清理。docs/audits 与 docs/research 下的一次性审计与调研笔记保持原样，只改事实错误、单位、表情符号这类硬伤。回溯重排标点淹没改动历史，不产生读者价值。
@@ -33,7 +34,7 @@
 
 ## issue / PR / 评论的格式
 
-写作要求管文字质量，本节管流程。正文写法（回答哪些问题、怎么行文）以 [CONTRIBUTING.md](CONTRIBUTING.md) 的[正文写作约定](CONTRIBUTING.md#正文写作约定)一节为唯一规则源，开单模板以提问的形式内联了问题集。分类、标签与推进看板同样见 [CONTRIBUTING.md](CONTRIBUTING.md)，本文不重复。
+写作要求管文字质量，本节管流程。正文写法（回答哪些问题、怎么行文）以 [CONTRIBUTING.zh-CN.md](CONTRIBUTING.zh-CN.md) 的[正文写作约定](CONTRIBUTING.zh-CN.md#正文写作约定)一节为唯一规则源，开单模板以提问的形式内联了问题集。分类、标签与推进看板同样见 [CONTRIBUTING.zh-CN.md](CONTRIBUTING.zh-CN.md)，本文不重复。
 
 ### 流程：提案先行
 
@@ -42,19 +43,19 @@
 
 ### issue
 
-标题说清对象和目的，不写方案。正文按模板内联的问题集写成完整叙述，回答现状是什么、期望是什么、为什么重要、已有过哪些排查或想法。行文约束见 CONTRIBUTING.md 的正文写作约定。
+标题说清对象和目的，不写方案。正文按模板内联的问题集写成完整叙述，回答现状是什么、期望是什么、为什么重要、已有过哪些排查或想法。行文约束见 CONTRIBUTING.zh-CN.md 的正文写作约定。
 
 需要维护者决定的点单独列出（待决定），没写就视为没有。待决定项后来在 PR 里落地的，合并前回 issue 评论决定结果（决策记在 issue，不记在 PR 描述里，PR 会沉底）。
 
 创建与看板：
 
 - 创建走 `.github/ISSUE_TEMPLATE/` 的五类模板（Bug / Feature / Idea / Research / Task），标题前缀写在 title 字段里，type 标签与 `status::inbox` 由 labels 字段预填。
-- 新建 issue 自动带 status::inbox，不用手动进视图。之后的状态流转（status::backlog 到 status::in-review）、终态（status::done 或 status::no-action）与 priority 标签由维护者手动维护，换牌时显式移除旧状态标签（状态语义与看板视图见 CONTRIBUTING.md 的推进看板一节）。
+- 新建 issue 自动带 status::inbox，不用手动进视图。之后的状态流转（status::backlog 到 status::in-review）、终态（status::done 或 status::no-action）与 priority 标签由维护者手动维护，换牌时显式移除旧状态标签（状态语义与看板视图见 CONTRIBUTING.zh-CN.md 的推进看板一节）。
 
 ### PR
 
 - 标题回应 issue 标题：解决哪个 issue，就用 issue 的那套词说同一件事，不许另起炉灶用实现手段重新命名。
-- Closes 置顶，正文按模板内联的问题集写成完整叙述，行文约束见 CONTRIBUTING.md 的正文写作约定：
+- Closes 置顶，正文按模板内联的问题集写成完整叙述，行文约束见 CONTRIBUTING.zh-CN.md 的正文写作约定：
   - 解决什么问题：现状与影响，为什么值得做。
   - 为什么这样做：方案取舍与为什么安全（不变量没动、逃生路径、边界情况），否决过哪些替代做法。
   - 做了什么：按协作者阅读代码的顺序讲清楚改动脉络。

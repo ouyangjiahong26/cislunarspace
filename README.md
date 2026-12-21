@@ -1,59 +1,63 @@
+English | [简体中文](README.zh-CN.md)
+
 <div align="center">
 
-# 地月空间入门指南
+# Cislunar Space Guide
 
-一个系统梳理地月空间核心概念、轨道力学与工程实践的中文知识库
+A knowledge base covering the core concepts, orbital mechanics, and engineering practice of cislunar space
 
-[在线阅读](https://cislunarspace.cn/) | [源代码](https://github.com/ouyangjiahong26/cislunarspace) | [报告问题](https://github.com/ouyangjiahong26/cislunarspace/issues)
+[Read online](https://cislunarspace.cn/en/) | [Source code](https://github.com/ouyangjiahong26/cislunarspace) | [Report an issue](https://github.com/ouyangjiahong26/cislunarspace/issues)
 
 </div>
 
-## 项目定位
+## About the Project
 
-地月空间通常指地球静止轨道以外、直至月球表面的空间，包括远地空间、地月转移空间与月球空间。与近地轨道不同，这里的航天器同时受到地球、月球与太阳引力的作用，轨道无法只用二体开普勒模型描述。平动点、共振轨道与低能转移通道由此成为任务设计的核心对象。理解这一力学环境，是探月工程、载人登月与深空物资中转的基础。
+Cislunar space generally refers to the space beyond geostationary orbit out to the lunar surface, including far-Earth space, the Earth-Moon transfer region, and lunar space. Unlike low Earth orbit, spacecraft in this region are simultaneously affected by the gravity of the Earth, the Moon, and the Sun, so their orbits cannot be described by the two-body Kepler model alone. Libration points, resonant orbits, and low-energy transfer corridors are therefore central objects of mission design. Understanding this dynamical environment is the foundation of lunar exploration programs, crewed lunar landing, and deep-space logistics.
 
-本站面向希望系统了解该领域的学生、研究人员与工程人员。内容从空间范围与环境特征讲起，逐步进入轨道族、转移设计与工程实践，并提供术语、数据与算法工具供查阅。
+The site is aimed at students, researchers, and engineers who want a systematic understanding of the field. It starts with spatial scope and environmental characteristics, then moves progressively into orbit families, transfer design, and engineering practice, and provides terminology, data, and algorithm tools for reference.
 
-本项目以开源仓库维护 cislunarspace.cn 主站，知识库内容与站点代码都在这个仓库。
+This project maintains the cislunarspace.cn main site as an open-source repository. Both the knowledge base content and the site code live in this repository.
 
-## 内容组织
+## Content Organization
 
-建议学习顺序按由浅入深展开：
+The recommended study order progresses from introductory to advanced material:
 
-| 板块 | 内容 | 入口 |
+| Section | Content | Entry |
 | --- | --- | --- |
-| 什么是地月空间 | 空间范围、环境特征与战略价值 | [阅读](https://cislunarspace.cn/what-is-cislunarspace/) |
-| 背景知识 | 力学、数学与最优控制的基础推导 | [阅读](https://cislunarspace.cn/background/) |
-| 地月空间轨道 | 三体动力学、NRHO、DRO、Halo 轨道与转移通道 | [阅读](https://cislunarspace.cn/cislunar-orbits/) |
-| 科学前沿与工程 | 研究方向、学术机构、期刊会议与重大任务 | [阅读](https://cislunarspace.cn/research-frontiers/) |
+| What Is Cislunar Space | Spatial scope, environmental characteristics, and strategic value | [Read](https://cislunarspace.cn/en/what-is-cislunarspace/) |
+| Background | Fundamental derivations in mechanics, mathematics, and optimal control | [Read](https://cislunarspace.cn/en/background/) |
+| Cislunar Orbits | Three-body dynamics, NRHO, DRO, Halo orbits, and transfer corridors | [Read](https://cislunarspace.cn/en/cislunar-orbits/) |
+| Research Frontiers and Engineering | Research directions, academic institutions, journals and conferences, and major missions | [Read](https://cislunarspace.cn/en/research-frontiers/) |
 
-主线之外，站点还提供两类查阅入口：
+Beyond the main track, the site provides two reference entry points:
 
-- 术语词典：覆盖动力学、轨道、导航等类别的中英对照词条，内容在 [`web/glossary/`](web/glossary/)。
-- 资源与工具：星历、重力场模型、数据集与算法库索引，见[资源与工具](https://cislunarspace.cn/resources-tools/)。
+- Glossary: Chinese-English entries covering dynamics, orbits, navigation, and other categories, located in [`web/glossary/`](web/glossary/) and [`web/en/glossary/`](web/en/glossary/).
+- Resources and Tools: an index of ephemerides, gravity field models, datasets, and algorithm libraries, see [Resources and Tools](https://cislunarspace.cn/en/resources-tools/).
 
-站点另有一个基于全站知识库的 AI 问答入口，见 [AI 领域助手](https://cislunarspace.cn/ai-chat)。
+The site also provides an AI Q&A entry based on the full knowledge base, see [AI Assistant](https://cislunarspace.cn/en/ai-chat).
 
-## 仓库结构
+## Repository Structure
 
-| 路径 | 用途 |
+| Path | Purpose |
 | --- | --- |
-| [`web/`](web/) | VuePress 站点、主题、构建脚本与知识库内容 |
-| [`.github/`](.github/) | issue 与 PR 模板、GitHub Actions 流水线 |
-| [`admin/`](admin/) | 本地内容管理器 |
-| [`docs/`](docs/) | 架构决策、内部协作约定与审计记录 |
-| [`scripts/`](scripts/) | 内容校验与维护脚本 |
+| [`web/`](web/) | VuePress site, theme, build scripts, and knowledge base content |
+| [`.github/`](.github/) | Issue and PR templates, GitHub Actions workflows |
+| [`admin/`](admin/) | Local content manager |
+| [`docs/`](docs/) | Architecture decisions, internal collaboration conventions, and audit records |
+| [`scripts/`](scripts/) | Content validation and maintenance scripts |
 
-本地开发与检查命令见[开发指南](docs/internal/develop.md)。领域词汇与分类法约定见 [`GLOSSARY.md`](GLOSSARY.md)，架构决策见 [`docs/adr/`](docs/adr/)。
+For local development and check commands, see the [development guide](docs/internal/develop.md). For domain vocabulary and taxonomy conventions, see [`GLOSSARY.md`](GLOSSARY.md). For architecture decisions, see [`docs/adr/`](docs/adr/).
 
-## 参与贡献
+## Contributing
 
-欢迎通过 Issue 与 Pull Request 参与贡献。本仓库采用提案先行：动手写代码之前先发 Issue 提案，得到维护者回应再动手。小改动，例如错别字或修法唯一的明显 bug，可以直接提 PR。
+Contributions through Issues and Pull Requests are welcome. This repository follows a proposal-first workflow: open an Issue proposal before writing code, and wait for a maintainer response before starting. Small changes, such as typos or obvious bugs with a single clear fix, may be submitted directly as a PR.
 
-贡献流程、模板、标签与推进看板见 [CONTRIBUTING.md](CONTRIBUTING.md)。使用 AI 生成 Issue 或 PR 时，按 [`AGENTS.md`](AGENTS.md) 的要求添加标识。正文与提交信息的行文约定见 `CONTRIBUTING.md` 的正文写作约定一节。
+For the contribution process, templates, labels, and progress board, see [CONTRIBUTING.md](CONTRIBUTING.md). When using AI to generate an Issue or PR, add the marker required by [`AGENTS.md`](AGENTS.md). For body and commit message conventions, see the Body Writing Conventions section of `CONTRIBUTING.md`.
 
-站点为中文单语，英文版本已移除，见 [ADR-0006](docs/adr/0006-remove-english-site.md)。
+README and CONTRIBUTING are maintained in English and Simplified Chinese. Translations into other languages are welcome as PRs, and the maintainers only keep the English and Chinese versions in sync.
 
-## 许可证
+The site provides Chinese and English versions, with Chinese at the root path and English under `/en/`. The repository does not maintain translations of the site into other languages; users who want them can translate on their own.
 
-本项目基于 [Apache License 2.0](LICENSE) 开源。
+## License
+
+This project is open source under the [Apache License 2.0](LICENSE).

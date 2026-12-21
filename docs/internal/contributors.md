@@ -16,7 +16,7 @@
 
 ## 参与方式
 
-请阅读 [CONTRIBUTING.md](../../CONTRIBUTING.md) 了解提案、提交与评审流程。
+请阅读 [CONTRIBUTING.zh-CN.md](../../CONTRIBUTING.zh-CN.md) 了解提案、提交与评审流程。
 
 ## 致谢
 
