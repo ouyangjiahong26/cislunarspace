@@ -34,7 +34,7 @@ related:
     relation: related
   - ref: dynamics/libration-point-orbits/zero-velocity-surface
     relation: related
-  - ref: dynamics/libration-point-orbits/low-energy-transfer
+  - ref: orbits/low-energy-transfer
     relation: related
 ---
 
@@ -104,5 +104,5 @@ PCR3BP 的价值在于以最低维数保留三体引力场的核心拓扑：平�
 - [庞加莱映射](/glossary/dynamics/libration-point-orbits/poincare-map/)
 - [零速度曲面](/glossary/dynamics/libration-point-orbits/zero-velocity-surface/)
 - [平动点](/glossary/dynamics/libration-point-orbits/libration-point/)
-- [低能转移](/glossary/dynamics/libration-point-orbits/low-energy-transfer/)
+- [低能转移](/glossary/orbits/low-energy-transfer/)
 - [不变流形](/glossary/dynamics/libration-point-orbits/invariant-manifold/)

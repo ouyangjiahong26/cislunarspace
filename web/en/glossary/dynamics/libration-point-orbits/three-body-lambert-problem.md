@@ -85,7 +85,7 @@ For [Halo orbit computation](/en/glossary/dynamics/libration-point-orbits/halo-o
 
 - [Jacobi Constant](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 
-- [Libration Point](/en/glossary/fundamentals/libration-point/)
+- [Libration Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [Halo Orbit Computation](/en/glossary/dynamics/libration-point-orbits/halo-orbit-computation/)
 

@@ -4,7 +4,7 @@ description: 航天器在Halo轨道附近执行最后一次机动、直接进入
 keywords: Halo轨道插入, Halo Orbit Insertion, HOI, HOI, orbits
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-05
+lastUpdated: 2026-12-21
 wechatShare:
   title: Halo轨道插入（Halo Orbit Insertion, HOI）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
@@ -35,6 +35,10 @@ related:
 
 该术语在地月空间任务规划与执行中具有重要应用价值。
 
+## 物理机制与工程价值
+
+Halo 轨道属于三体引力场中的不稳定周期轨道，其相空间鞍点结构决定了航天器若偏离轨道将迅速沿不稳定流形发散漂离。光环轨道插入的时刻与速度增量矢量必须精密计算，通常选择轨道速度极小点或与不变流形相切点作为点火位置，以最小化插入燃料消耗并确保进入闭合周期。
+
 ## 相关概念
 
 - 平动点轨道（Libration Point Orbit, LPO）
@@ -42,3 +46,6 @@ related:
 - [超地球同步转移轨道（Super-Geostationary Transfer Orbit, sGTO）](/glossary/orbits/sgto/)
 - 部署轨迹（Deployment Trajectory）
 - [轨迹修正机动](/glossary/orbits/tcm/)
+- [晕轨道](/glossary/orbits/halo-orbit/)
+- [不变流形](/glossary/dynamics/libration-point-orbits/invariant-manifold/)
+- [微分修正](/glossary/dynamics/numerical-methods/differential-correction/)

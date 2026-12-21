@@ -36,6 +36,6 @@ In cislunar space, the gravity of Earth, the Moon, and the Sun jointly determine
 
 - [Differential Correction Method](/en/glossary/dynamics/numerical-methods/differential-correction/)
 - Laval Nozzle
-- [Lagrange Point](/en/glossary/fundamentals/libration-point/)
+- [Lagrange Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)
 - Orbital Elements
 - [Cislunar Space](/en/glossary/fundamentals/cislunar-space/)

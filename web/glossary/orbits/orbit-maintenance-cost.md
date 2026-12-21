@@ -32,7 +32,7 @@ related:
 ## 相关概念
 
 - [参考轨道（Reference Orbit）](/glossary/navigation/reference-orbit/)
-- [月球同步共振（Lunar Synodic Resonance, LSR）](/glossary/orbits/lsr/)
+- [月球同步共振（Lunar Synodic Resonance, LSR）](/glossary/dynamics/libration-point-orbits/lsr/)
 - [GRAIL重力场模型（GRAIL Gravity Field Model）](/glossary/observation/grgm660prim/)
 - [相切（Tangential）](/glossary/orbits/tangential/)
 - [低月球轨道（Low Lunar Orbit, LLO）](/glossary/orbits/llo/)

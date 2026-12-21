@@ -64,7 +64,7 @@ $$
 
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [平动点（Libration Point）](/glossary/fundamentals/libration-point/)
+- [平动点（Libration Point）](/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [三角平动点周期轨道族](/glossary/dynamics/libration-point-orbits/periodic-orbit-family-at-triangular-libration-point/)
 

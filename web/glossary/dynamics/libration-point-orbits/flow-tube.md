@@ -29,7 +29,7 @@ aliases:
 related:
   - ref: dynamics/libration-point-orbits/invariant-manifold
     relation: broader
-  - ref: dynamics/libration-point-orbits/low-energy-transfer
+  - ref: orbits/low-energy-transfer
     relation: related
   - ref: dynamics/libration-point-orbits/conley-mcgehee-tube
     relation: related
@@ -120,7 +120,7 @@ $C$ 接近 $C_i$ 时，颈部收缩，Lyapunov 轨道与管的截面尺寸随之
 
 - [不变流形（Invariant Manifold）](/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 
-- [低能转移（Low-Energy Transfer）](/glossary/dynamics/libration-point-orbits/low-energy-transfer/)
+- [低能转移（Low-Energy Transfer）](/glossary/orbits/low-energy-transfer/)
 
 - [Conley-McGehee 管（Conley-McGehee Tube）](/glossary/dynamics/libration-point-orbits/conley-mcgehee-tube/)
 

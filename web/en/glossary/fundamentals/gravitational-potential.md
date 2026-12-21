@@ -93,7 +93,7 @@ The irregularity of the lunar gravity field is a key constraint in cislunar miss
 
 - [CR3BP](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [Libration Point](/en/glossary/fundamentals/libration-point/)
+- [Libration Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)
 
 ## References
 

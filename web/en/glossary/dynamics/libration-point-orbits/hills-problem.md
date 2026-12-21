@@ -133,7 +133,7 @@ As the $\mu\to 0$ limit of the CR3BP, Hill's problem is a good approximation for
 - [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 - [Synodic Frame](/en/glossary/fundamentals/synodic-frame/)
 - [Jacobi Integral](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)
-- [Libration Point](/en/glossary/fundamentals/libration-point/)
+- [Libration Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)
 - [Spacecraft Formation Flying](/en/glossary/dynamics/relative-guidance-control/spacecraft-formation-flying/)
 - [Distant Retrograde Orbit (DRO)](/en/glossary/orbits/distant-retrograde-orbit-dro/)
 - [Hill-Clohessy-Wiltshire Equations](/en/glossary/dynamics/libration-point-orbits/hill-clohessy-wiltshire-equations/)

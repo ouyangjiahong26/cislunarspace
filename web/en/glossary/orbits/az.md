@@ -31,4 +31,4 @@ In nonlinear libration point dynamics, the out-of-plane amplitude is a core char
 - [Halo Orbit Rendezvous](/en/glossary/navigation/halo-orbit-rendezvous/)
 - [Trajectory Section Width](/en/glossary/orbits/trajectory-section-width/)
 - [Transfer Family](/en/glossary/orbits/transfer-family/)
-- [Lunar Synodic Resonance, LSR](/en/glossary/orbits/lsr/)
+- [Lunar Synodic Resonance, LSR](/en/glossary/dynamics/libration-point-orbits/lsr/)

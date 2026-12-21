@@ -73,7 +73,7 @@ Hiten (arrived at the Moon in October 1991; the midcourse maneuver was in practi
 
 - [Indirect Transfer](/en/glossary/orbits/indirect-transfer/)
 - [Low-Energy Transfer](/en/glossary/orbits/low-energy-transfer/)
-- [Ballistic Capture](/en/glossary/orbits/ballistic-capture/)
+- [Ballistic Capture](/en/glossary/dynamics/foundations/ballistic-capture/)
 - [Lyapunov Orbit](/en/glossary/orbits/lyapunov-orbit/)
 - [Distant Retrograde Orbit (DRO)](/en/glossary/orbits/distant-retrograde-orbit-dro/)
 - [Ballistic Lunar Transfer](/en/glossary/orbits/ballistic-lunar-transfer/)

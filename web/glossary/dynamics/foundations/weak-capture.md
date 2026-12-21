@@ -28,7 +28,7 @@ related:
     relation: related
   - ref: dynamics/libration-point-orbits/resonance-transition
     relation: related
-  - ref: orbits/ballistic-capture
+  - ref: dynamics/foundations/ballistic-capture
     relation: related
   - ref: dynamics/libration-point-orbits/survival-map
     relation: related
@@ -72,7 +72,7 @@ Topputo 等用新的 WSB 定义和不同能级上的庞加莱截面研究地月�
 
 ## 相关概念
 
-- [弹道捕获（Ballistic Capture）](/glossary/orbits/ballistic-capture/)
+- [弹道捕获（Ballistic Capture）](/glossary/dynamics/foundations/ballistic-capture/)
 - [弱稳定边界（Weak Stability Boundary, WSB）](/glossary/dynamics/libration-point-orbits/wsb/)
 - [共振跃迁（Resonance Transition）](/glossary/dynamics/libration-point-orbits/resonance-transition/)
 - [生存图（Survival Map）](/glossary/dynamics/libration-point-orbits/survival-map/)

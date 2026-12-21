@@ -172,7 +172,7 @@ Under this model framework, prediction accuracy of up to 2 years is achieved for
 
 - [Variation of Parameters (VOP)](/en/glossary/fundamentals/method-of-variation-of-constants/)
 
-- [Libration Point](/en/glossary/fundamentals/libration-point/)
+- [Libration Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [Synodic Frame](/en/glossary/fundamentals/synodic-frame/)
 

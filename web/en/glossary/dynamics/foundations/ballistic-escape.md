@@ -29,7 +29,7 @@ related:
     relation: related
   - ref: dynamics/libration-point-orbits/wsb
     relation: related
-  - ref: dynamics/libration-point-orbits/low-energy-transfer
+  - ref: orbits/low-energy-transfer
     relation: broader
   - ref: dynamics/libration-point-orbits/resonance-transition
     relation: related
@@ -94,7 +94,7 @@ In the circular restricted three-body problem, the Jacobi constant is conserved,
 
 - [Weak Stability Boundary (WSB)](/en/glossary/dynamics/libration-point-orbits/wsb/)
 
-- [Low-Energy Transfer](/en/glossary/dynamics/libration-point-orbits/low-energy-transfer/)
+- [Low-Energy Transfer](/en/glossary/orbits/low-energy-transfer/)
 
 - [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
@@ -102,4 +102,4 @@ In the circular restricted three-body problem, the Jacobi constant is conserved,
 
 - [Earth-Escape Spiral](/en/glossary/orbits/earth-escape-spiral/)
 
-- [Libration Point](/en/glossary/fundamentals/libration-point/)
+- [Libration Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)

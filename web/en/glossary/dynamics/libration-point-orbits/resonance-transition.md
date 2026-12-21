@@ -69,7 +69,7 @@ From the orbital-element viewpoint: each time the spacecraft passes through the 
 
 - [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [Libration Point](/en/glossary/fundamentals/libration-point/)
+- [Libration Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [DRO Low-energy Capture](/en/glossary/dynamics/foundations/ballistic-capture/)
 

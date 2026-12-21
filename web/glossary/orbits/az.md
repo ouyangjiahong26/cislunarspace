@@ -31,4 +31,4 @@ permalink: /glossary/orbits/az/
 - [Halo轨道交会（Halo Orbit Rendezvous）](/glossary/navigation/halo-orbit-rendezvous/)
 - [截面宽度（Trajectory Section Width）](/glossary/orbits/trajectory-section-width/)
 - [转移轨道族（Transfer Family）](/glossary/orbits/transfer-family/)
-- [月球同步共振（Lunar Synodic Resonance, LSR）](/glossary/orbits/lsr/)
+- [月球同步共振（Lunar Synodic Resonance, LSR）](/glossary/dynamics/libration-point-orbits/lsr/)

@@ -20,6 +20,12 @@ twitter:
   description: 圆型限制性三体问题中由雅可比常数决定的等势面 Ω = C/2，将位形空间分为可达区与禁飞区。
   image: /logo.png
 permalink: /glossary/dynamics/libration-point-orbits/zero-velocity-surface/
+aliases:
+  - Zero-Velocity Surface
+  - 零速度面
+  - 零速度曲面
+  - Hill 曲面
+  - Surfaces of Zero Velocity
 ---
 
 # 零速度曲面（Zero-Velocity Surface, ZVS）

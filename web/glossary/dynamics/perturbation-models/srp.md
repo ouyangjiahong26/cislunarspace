@@ -103,6 +103,6 @@ SRP 不光是被消除的扰动力，也可通过太阳帆（solar sail）主动
 
 - [大气阻力摄动](/glossary/dynamics/perturbation-models/atmospheric-drag/)
 
-- [平动点](/glossary/fundamentals/libration-point/)
+- [平动点](/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)

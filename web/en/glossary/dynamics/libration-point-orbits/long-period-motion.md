@@ -64,7 +64,7 @@ The above analysis is based on the CR3BP. In the real Earth-Moon system, solar g
 
 - [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [Libration Point](/en/glossary/fundamentals/libration-point/)
+- [Libration Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [Periodic Orbit Family at Triangular Libration Point](/en/glossary/dynamics/libration-point-orbits/periodic-orbit-family-at-triangular-libration-point/)
 

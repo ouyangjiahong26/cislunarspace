@@ -30,7 +30,7 @@ related:
     relation: related
   - ref: dynamics/libration-point-orbits/wsb
     relation: related
-  - ref: dynamics/libration-point-orbits/low-energy-transfer
+  - ref: orbits/low-energy-transfer
     relation: broader
   - ref: dynamics/libration-point-orbits/resonance-transition
     relation: related
@@ -95,7 +95,7 @@ Topputo 等在不同能级的庞加莱截面上同时绘出弱稳定边界与共
 
 - [弱稳定边界（Weak Stability Boundary）](/glossary/dynamics/libration-point-orbits/wsb/)
 
-- [低能转移（Low-Energy Transfer）](/glossary/dynamics/libration-point-orbits/low-energy-transfer/)
+- [低能转移（Low-Energy Transfer）](/glossary/orbits/low-energy-transfer/)
 
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
@@ -103,4 +103,4 @@ Topputo 等在不同能级的庞加莱截面上同时绘出弱稳定边界与共
 
 - [逃逸螺旋（Earth-Escape Spiral）](/glossary/orbits/earth-escape-spiral/)
 
-- [平动点（Libration Point）](/glossary/fundamentals/libration-point/)
+- [平动点（Libration Point）](/glossary/dynamics/libration-point-orbits/libration-point/)

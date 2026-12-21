@@ -83,7 +83,7 @@ Lindstedt-Poincaré 近似通常不是最终产物，其作用是为数值精化
 
 - [会合坐标系（Synodic Frame）](/glossary/fundamentals/synodic-frame/)
 
-- [平动点（Libration Point）](/glossary/fundamentals/libration-point/)
+- [平动点（Libration Point）](/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [微分修正（Differential Correction）](/glossary/dynamics/numerical-methods/differential-correction/)
 

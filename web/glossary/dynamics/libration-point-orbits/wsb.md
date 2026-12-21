@@ -94,7 +94,7 @@ WSB 定理与不变流形理论是看待低能转移的两种互补框架。不�
 
 - [圆形限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [平动点（Libration Point）](/glossary/fundamentals/libration-point/)
+- [平动点（Libration Point）](/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [KAM理论与长期稳定性](/glossary/dynamics/libration-point-orbits/kam-theory/)
 

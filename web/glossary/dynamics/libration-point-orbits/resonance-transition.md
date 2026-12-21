@@ -69,7 +69,7 @@ related:
 
 - [圆型限制性三体问题（CR3BP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [天平动点（Libration Point）](/glossary/fundamentals/libration-point/)
+- [天平动点（Libration Point）](/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [DRO低能捕获（DRO Low-energy Capture）](/glossary/dynamics/foundations/ballistic-capture/)
 

@@ -94,7 +94,7 @@ In engineering, the advantage of the WSB method is that it models ephemeris pert
 
 - [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [Libration Point](/en/glossary/fundamentals/libration-point/)
+- [Libration Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [KAM Theory and Long-Term Stability](/en/glossary/dynamics/libration-point-orbits/kam-theory/)
 

@@ -4,7 +4,7 @@ description: A dynamical mechanism by which a spacecraft is naturally captured b
 keywords: ballistic capture, temporary capture, permanent capture, weak stability boundary, low-energy capture, Ballistic Capture, Temporary Capture, Permanent Capture, WSB, Weak Stability Boundary, Belbruno, Earth-Moon capture, lunar capture energy, invariant manifold
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-11-07
+lastUpdated: 2026-12-21
 wechatShare:
   title: Ballistic Capture
   desc: A dynamical mechanism by which a spacecraft can be captured by lunar gravity without a deceleration impulse
@@ -32,6 +32,8 @@ related:
 ## Definition
 
 Ballistic capture refers to the mechanism by which a spacecraft, without applying an active deceleration impulse and relying solely on the natural dynamics of the multi-body gravitational environment, is captured into the gravitationally bound region of a target body (the Moon in the context of this article)\cite{belbrunoSunperturbedEarthtomoonTransfers1993,parker2014low,belbrunoCaptureDynamicsChaotic2004}. Within the classical two-body orbit transfer framework, changing from a hyperbolic orbit to an elliptic orbit requires applying a braking impulse (lunar capture requires a $\Delta v$ of the order of 0.6--0.8 km/s). Ballistic capture instead exploits solar gravitational perturbations or the natural structure of invariant manifolds, allowing the spacecraft to enter the vicinity of the target body without consuming additional propellant.
+
+Operationally, under natural dynamics, entering within the lunar Hill radius (about 60,000 km) and making at least one revolution around the Moon counts as ballistic capture by the Moon, after which a small ΔV achieves stable capture \cite{rossDynamicalSystemsThreebody2022}. The captured orbit has no hyperbolic excess velocity at perilune, so the energy needed to stabilize the capture is greatly reduced.
 
 Ballistic capture is not a definite orbit type but a dynamical phenomenon: the Jacobi constant of the spacecraft changes slowly due to third-body perturbations, gradually reducing its energy until it transitions from an escapable state to a bound state\cite{koonDynamicalSystemsThreeBody2000}. In the restricted three-body problem framework, this transition corresponds to the spacecraft crossing the neck region of the zero-velocity surface (ZVS), i.e., the energy gateway near the libration point $L_1$ or $L_2$; see the work of Koon et al. 2000\cite{conleyLowEnergyTransit1968,szebehelyTheoryOrbitRestricted1967}.
 
@@ -89,6 +91,8 @@ By implementation means, it can be divided into:
 
 - Thrust-assisted permanent capture: ballistic mechanisms are first used to place the spacecraft in the Moon region (where $C_2 < C < C_1$), and low thrust is then used to gradually reduce energy and increase $C$ until the neck closes, such as the end-of-life lunar disposal scheme for GEO satellites proposed by Liang et al.\cite{liangClassificationCislunarTrajectories2016}.
 
+In terms of the two-body energy H₂ relative to the secondary body, temporary ballistic capture means H₂≤0 over a time interval and positive outside it, while permanent capture means H₂≤0 from some finite time onward \cite{topputoOptimalTwoimpulseEarth2013a}. Within the circular restricted three-body model, Earth-Moon transfers produce only temporary ballistic capture, and the cost of stabilizing ballistic capture into permanent capture is significantly lower than that of a Hohmann transfer \cite{XuMingDiYueDiNengZhuanYiDeFaShengTiaoJianJiGuiJiGouZao2010}.
+
 ### Ballistic capture residence time
 
 The residence time of temporary capture (time of permanence in ballistic capture) is a core indicator for measuring capture depth. Through a Poincaré section grid scan, initial conditions can be classified into five categories according to capture behavior\cite{sousa-silvaFastEarthMoon2018}:
@@ -105,6 +109,8 @@ The residence time of temporary capture (time of permanence in ballistic capture
 
 Capture energy (capture $\Delta v$) is defined as the minimum velocity increment required to bring the spacecraft from an uncaptured trajectory into a captured state. The lunar capture $\Delta v$ given by different gravitational models differs significantly: about 695.7 m/s for the two-body model, about 656.8 m/s for the Hill model, about 649.2 m/s for the CR3BP, and about 642.9 m/s for the spatial bicircular model (SBCM)\cite{XuMingDiYueDiNengZhuanYiDeFaShengTiaoJianJiGuiJiGouZao2010}. Multi-body model estimates are lower because they account for third-body gravity-assist effects.
 
+For a WSB transfer passing through LL2-Halo, the capture/escape window is jointly determined by the solar phase angle β and the Halo orbit phase τ, and the usable set is very small \cite{XuMingDiYueDiNengZhuanYiDeFaShengTiaoJianJiGuiJiGouZao2010}.
+
 ## Escape and Non-escape Directions
 
 The linear dynamics near a collinear libration point are characterized by four eigen-directions\cite{renk2010exploration}:
@@ -115,8 +121,34 @@ The linear dynamics near a collinear libration point are characterized by four e
 
 In the numerical construction of ballistic capture, applying a small perturbation along the escape direction $\mathbf{u}$ from a libration-point orbit yields the initial condition of the unstable manifold. Applying the perturbation in the opposite direction yields the stable manifold. These two directions are the mathematical basis for constructing capture/escape channels.
 
+## Spectrum and Missions
+
+- Lunar surface ballistic spectrum \cite{andersonSurveyBallisticTransfers2012}: Earth-to-lunar-surface ballistic trajectories form a continuum, with flight times from 3.4 days for Apollo-style direct transfers to 101 days for low-energy transfers. Solar perturbations allow Earth-originating trajectories to exist up to a Jacobi constant C≈3.16; without the Sun none exist above C=2.8. Most of the lunar surface is physically reachable.
+- Missions: Hiten (1991, the first ballistic capture transfer). GRAIL (2011, twin spacecraft inserted directly into lunar orbit from low-energy transfers one after the other). ARTEMIS (2010, near-ballistic transfer including orbit-raising maneuvers, lunar gravity assists, and correction maneuvers, not strictly thrust-free \cite{foltaApplicationsMultibodyDynamical2012}).
+
+## Non-ballistic Comparisons
+
+- Low-thrust spiral capture \cite{klueverOptimalLowthrustThreedimensional1995}: the final segment of the optimal low-thrust LEO-to-LLO transfer, using continuous low-thrust braking along a gradually shrinking spiral into the target perilune orbit. It is low-thrust capture, not ballistic capture.
+- Non-ballistic capture \cite{wangMechanismCharacteristicsAnalysis2025}: a capture mode in DRO capture trajectories in which the two-body energy is greater than zero: when the Jacobi energy is low, the trajectory lingers outside the DRO for a while before final capture and enters in a non-ballistic manner.
+
+## Terminology Variants
+
+| Term | Meaning | Source |
+|------|---------|--------|
+| ballistic capture transfer | Earth-Moon transfer ending with ballistic capture | \cite{belbrunoSunperturbedEarthtomoonTransfers1993} |
+| capture orbit | a class in Conley's long-term behavior classification | \cite{conleyLowEnergyTransit1968} |
+| temporary / permanent ballistic capture | finite / infinite time interval with H₂≤0 | \cite{topputoOptimalTwoimpulseEarth2013a} |
+| capture arc / escape arc | arc entering along the L2 stable manifold / leaving along the L1 unstable manifold | \cite{pergolaThreebodyInvariantManifold2010} |
+| lunar surface ballistic trajectory | Earth-to-lunar-surface ballistic trajectory spectrum (3.4~101 days) | \cite{andersonSurveyBallisticTransfers2012} |
+| lunar capture window | set of capture opportunities determined by solar phase and Halo phase | \cite{XuMingDiYueDiNengZhuanYiDeFaShengTiaoJianJiGuiJiGouZao2010} |
+| non-ballistic capture | DRO capture mode with positive two-body energy | \cite{wangMechanismCharacteristicsAnalysis2025} |
+
 ## Related Concepts
 
+- [Low-Energy Transfer](/en/glossary/orbits/low-energy-transfer/)
+- [Weak Stability Boundary Transfer Trajectory](/en/glossary/orbits/weak-stability-boundary-transfer-trajectory/)
+- [Lyapunov Orbit](/en/glossary/orbits/lyapunov-orbit/)
+- [Ballistic Lunar Transfer](/en/glossary/orbits/ballistic-lunar-transfer/)
 - [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
 - [Invariant Manifold](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/)
@@ -131,7 +163,7 @@ In the numerical construction of ballistic capture, applying a small perturbatio
 
 - [Poincaré Section](/en/glossary/dynamics/libration-point-orbits/poincare-section/)
 
-- [Libration Point](/en/glossary/fundamentals/libration-point/)
+- [Libration Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [Synodic Frame](/en/glossary/fundamentals/synodic-frame/)
 

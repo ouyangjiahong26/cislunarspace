@@ -92,7 +92,7 @@ ToF 不随 $C$ 平滑增长，而是呈阶梯状：$C \le 2.78$ 时约 3–5 天
 
 - [弹道捕获（Ballistic Capture）](/glossary/dynamics/foundations/ballistic-capture/)
 
-- [低能转移（Low-Energy Transfer）](/glossary/dynamics/libration-point-orbits/low-energy-transfer/)
+- [低能转移（Low-Energy Transfer）](/glossary/orbits/low-energy-transfer/)
 
 - [雅可比常数（Jacobi Constant）](/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 

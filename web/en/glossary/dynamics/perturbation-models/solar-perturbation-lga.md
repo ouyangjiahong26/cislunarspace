@@ -70,7 +70,7 @@ Within the Earth-Moon sphere of influence, the spacecraft's two-body energy rela
 
 - [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [Low-Energy Transfer Gateway (LEGT)](/en/glossary/dynamics/libration-point-orbits/low-energy-transfer/)
+- [Low-Energy Transfer Gateway (LEGT)](/en/glossary/orbits/low-energy-transfer/)
 
 - [Distant Retrograde Orbit (DRO)](/en/glossary/programs/dro/)
 

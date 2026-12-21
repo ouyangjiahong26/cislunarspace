@@ -85,7 +85,7 @@ permalink: /glossary/dynamics/libration-point-orbits/three-body-lambert-problem/
 
 - [雅可比常数（Jacobi Constant）](/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 
-- [平动点（Libration Point）](/glossary/fundamentals/libration-point/)
+- [平动点（Libration Point）](/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [Halo 轨道计算（Halo Orbit Computation）](/glossary/dynamics/libration-point-orbits/halo-orbit-computation/)
 

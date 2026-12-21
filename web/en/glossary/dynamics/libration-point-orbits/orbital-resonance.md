@@ -86,7 +86,7 @@ where $T_{P_2}$ is the orbital period of the secondary body relative to the prim
 
 - [Circular Restricted Three-Body Problem (CR3BP)](/en/glossary/dynamics/libration-point-orbits/cr3bp/)
 
-- [Libration Point](/en/glossary/fundamentals/libration-point/)
+- [Libration Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)
 
 - [Jacobi Integral](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)
 

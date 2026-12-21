@@ -63,7 +63,7 @@ $$
 4. 计算 $\sigma_i=(1/\Delta t)\ln\sqrt{\lambda_1}$。
 5. 把 $\sigma_i$ 在网格上以色场或等高线显示，脊线即为 LCS。
 
-正向时间积分得到的是排斥型 LCS（repelling LCS），脊线近似稳定流形。反向时间积分得到的是吸引型 LCS（attracting LCS），脊线近似不稳定流形。两类近似都要求充分长的积分时间\cite{shaddenDefinitionPropertiesLagrangian2005,farazmandErratumAddendumVariational2012,karraschAttractionBasedComputation2015}。两者交叉点常与 [天平动点](/glossary/fundamentals/libration-point/) $L_1/L_2$ 邻域的颈口几何对应。
+正向时间积分得到的是排斥型 LCS（repelling LCS），脊线近似稳定流形。反向时间积分得到的是吸引型 LCS（attracting LCS），脊线近似不稳定流形。两类近似都要求充分长的积分时间\cite{shaddenDefinitionPropertiesLagrangian2005,farazmandErratumAddendumVariational2012,karraschAttractionBasedComputation2015}。两者交叉点常与 [天平动点](/glossary/dynamics/libration-point-orbits/libration-point/) $L_1/L_2$ 邻域的颈口几何对应。
 
 ## 工程要点
 
@@ -87,4 +87,4 @@ $$
 - [不变流形（Invariant Manifold）](/glossary/dynamics/libration-point-orbits/invariant-manifold/)
 - [有限时间李雅普诺夫指数（Finite-Time Lyapunov Exponent）](/glossary/dynamics/libration-point-orbits/finite-time-lyapunov-exponent/)
 - [庞加莱截面（Poincaré Section）](/glossary/dynamics/libration-point-orbits/poincare-section/)
-- [天平动点（Libration Point）](/glossary/fundamentals/libration-point/)
+- [天平动点（Libration Point）](/glossary/dynamics/libration-point-orbits/libration-point/)
