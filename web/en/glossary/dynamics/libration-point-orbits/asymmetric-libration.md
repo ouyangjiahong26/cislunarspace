@@ -40,6 +40,8 @@ related:
     relation: related
   - ref: dynamics/libration-point-orbits/second-fundamental-model-for-resonance
     relation: related
+  - ref: dynamics/libration-point-orbits/andoyer-hamiltonian
+    relation: related
 ---
 
 # Asymmetric Libration
@@ -93,6 +95,7 @@ The phase-space structure of an exterior mean-motion resonance is therefore not 
 - [Resonant Orbit Family](/en/glossary/orbits/resonant-orbit-family/)
 - [Tadpole Orbit](/en/glossary/orbits/tadpole-orbit/)
 - [Horseshoe Orbit](/en/glossary/orbits/horseshoe-orbit/)
+- [Andoyer Hamiltonian](/en/glossary/dynamics/libration-point-orbits/andoyer-hamiltonian/)
 
 ## References
 

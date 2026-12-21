@@ -30,6 +30,8 @@ aliases:
 related:
   - ref: dynamics/libration-point-orbits/second-fundamental-model-for-resonance
     relation: related
+  - ref: dynamics/libration-point-orbits/andoyer-hamiltonian
+    relation: related
 ---
 
 # 轨道共振
@@ -97,3 +99,4 @@ $$p\,T_{\text{sc}} \approx q\,T_{P_2}$$
 - [共振跃迁（Resonance Transition）](/glossary/dynamics/libration-point-orbits/resonance-transition/)
 
 - [第二基本共振模型（Second Fundamental Model for Resonance）](/glossary/dynamics/libration-point-orbits/second-fundamental-model-for-resonance/)
+- [Andoyer 哈密顿量（Andoyer Hamiltonian）](/glossary/dynamics/libration-point-orbits/andoyer-hamiltonian/)

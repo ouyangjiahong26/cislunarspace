@@ -35,6 +35,8 @@ related:
     relation: related
   - ref: dynamics/libration-point-orbits/resonance-transition
     relation: related
+  - ref: dynamics/libration-point-orbits/andoyer-hamiltonian
+    relation: related
 ---
 
 # Second Fundamental Model for Resonance
@@ -77,3 +79,4 @@ The SFMR describes the first-order mean motion resonance within [orbital resonan
 - [Separatrix](/en/glossary/dynamics/libration-point-orbits/separatrix/)
 - [Resonance Transition / Resonance Hopping](/en/glossary/dynamics/libration-point-orbits/resonance-transition/)
 - [Near Resonance Theorem](/en/glossary/dynamics/libration-point-orbits/near-resonance-theorem/)
+- [Andoyer Hamiltonian](/en/glossary/dynamics/libration-point-orbits/andoyer-hamiltonian/)
