@@ -88,7 +88,7 @@ lastUpdated: 2026-12-21
 - `check-links.ts`：站内链接、图片与 `\cite` 引用键校验
 - `check-glossary-frontmatter.ts`：词条 frontmatter 的 aliases / related 字段校验
 - `check-glossary-index.ts`：术语词典分类索引页与首页分类条目数校验
-- `check-glossary-depth.ts`：术语词条正文篇幅审计，列出过短词条并写报告到 `docs/audits/glossary-depth-report.md`，默认不阻断，`--fail-under` 可设阈值
+- `check-glossary-depth.ts`：术语词条正文篇幅审计，列出过短词条并写报告到 `docs/audits/glossary-depth-report.md`；`npm run check` 以 `--fail-under 150` 运行它，中文词条正文低于 150 字时检查失败
 
 ### Deployment
 

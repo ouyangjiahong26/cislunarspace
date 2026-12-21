@@ -52,10 +52,10 @@ npm run build
 ```bash
 npm run lint    # markdownlint、ESLint 与 Prettier 检查
 npm test        # Vitest
-npm run check   # 站内链接、引用键、词条 frontmatter、分类索引、首页计数与词条深度审计
+npm run check   # 站内链接、引用键、词条 frontmatter、分类索引、首页计数与词条深度审计（中文词条正文低于 150 字时失败）
 ```
 
-`npm run check` 直接读取 markdown 源文件，不依赖构建产物。提交前至少运行与改动相关的检查，涉及站点内容或结构时三项都跑。
+`npm run check` 读取 markdown 源文件，其中引用键校验依赖 `npm run gen-artifacts` 生成的 `bibliography.json`，新增 `\cite` 键后要先重新生成再跑检查。提交前至少运行与改动相关的检查，涉及站点内容或结构时三项都跑。
 
 内容管理器可选：
 

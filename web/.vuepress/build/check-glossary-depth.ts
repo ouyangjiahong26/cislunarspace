@@ -10,6 +10,8 @@
 //   tsx .vuepress/build/check-glossary-depth.ts --json     # 只输出 JSON
 //   tsx .vuepress/build/check-glossary-depth.ts --fail-under 150   # 存在中文低于 150 字的词条时退出 1
 //
+// `npm run check` 以 --fail-under 150 运行本脚本，新合入的中文词条正文低于 150 字会使检查失败。
+//
 // Exit codes:
 //   0  没有低于 --fail-under 阈值的词条（未给阈值时恒为 0）
 //   1  存在低于阈值的词条

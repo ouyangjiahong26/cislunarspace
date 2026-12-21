@@ -11,7 +11,7 @@
     "lint:md": "markdownlint-cli2 \"**/*.md\" \"#node_modules\" \"#dist\"",
     "lint:code": "eslint .",
     "format:check": "prettier --check .",
-    "check": "tsx .vuepress/build/check-links.ts && tsx .vuepress/build/check-glossary-frontmatter.ts && tsx .vuepress/build/check-glossary-index.ts && tsx .vuepress/build/check-glossary-depth.ts"
+    "check": "tsx .vuepress/build/check-links.ts && tsx .vuepress/build/check-glossary-frontmatter.ts && tsx .vuepress/build/check-glossary-index.ts && tsx .vuepress/build/check-glossary-depth.ts --fail-under 150"
   },
   "license": "MIT",
   "devDependencies": {
