@@ -52,5 +52,8 @@
     "esbuild@0.28.1": true,
     "esbuild@0.28.2": true,
     "citation-js@0.9.0": true
+  },
+  "overrides": {
+    "katex": "^0.19.1"
   }
 }
