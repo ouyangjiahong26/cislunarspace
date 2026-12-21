@@ -29,7 +29,7 @@ related:
 
 ## Definition
 
-The departure time is the instant at which the spacecraft applies the departure impulse on its departure orbit, such as a low Earth parking orbit. It fixes the phase of the spacecraft relative to the Moon and the Sun at departure, so it affects whether a transfer solution exists and how large the insertion impulse is. In pseudo-arclength continuation it is often fixed or used as the continuation parameter \cite{ZhangChenJiYuShuZhiYanTuoDeRiYueZongHeJieLiDRORuGuiCeLue2024}.
+The departure time is the instant at which the spacecraft applies the departure impulse on its departure orbit, such as a low Earth parking orbit. It fixes the phase of the spacecraft relative to the Moon and the Sun at departure, so it affects whether a transfer solution exists and how large the insertion impulse is. In pseudo-arclength continuation, which takes the arc length of the continuation curve as its parameter, it is often fixed or used as the continuation parameter \cite{ZhangChenJiYuShuZhiYanTuoDeRiYueZongHeJieLiDRORuGuiCeLue2024}.
 
 ## Physical Mechanism and Engineering Value
 

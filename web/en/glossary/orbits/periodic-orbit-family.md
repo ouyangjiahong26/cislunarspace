@@ -1,6 +1,6 @@
 ---
 title: Periodic Orbit Family
-description: A set of periodic orbits that vary continuously with a certain parameter, such as the Halo orbit family .
+description: A set of periodic orbits that vary continuously with a certain parameter, such as the Halo orbit family.
 keywords: Periodic Orbit Family, transfer orbit, periodic orbit, Halo orbit
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: Periodic Orbit Family Explained | Terminology Definition
-  description: A set of periodic orbits that vary continuously with a certain parameter, such as the Halo orbit family .
+  description: A set of periodic orbits that vary continuously with a certain parameter, such as the Halo orbit family.
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: Periodic Orbit Family Explained | Terminology Definition
-  description: A set of periodic orbits that vary continuously with a certain parameter, such as the Halo orbit family .
+  description: A set of periodic orbits that vary continuously with a certain parameter, such as the Halo orbit family.
   image: /logo.png
 permalink: /en/glossary/orbits/periodic-orbit-family/
 ---

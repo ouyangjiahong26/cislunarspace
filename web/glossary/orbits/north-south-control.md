@@ -1,6 +1,6 @@
 ---
 title: 南北控制（North-South Control）
-description: 卫星定点保持中的纬度方向控制策略。通过在轨道面法向施加小推力修正轨道倾角，从而控制航天器相对轨道面的法向漂移。文中三角平动点保持的法向推力取为4×10⁻⁹(i_Moon - i) 。
+description: 卫星定点保持中的纬度方向控制策略。通过在轨道面法向施加小推力修正轨道倾角，从而控制航天器相对轨道面的法向漂移。文中三角平动点保持的法向推力取为4×10⁻⁹(i_Moon - i)。
 keywords: 南北控制, North-South Control, 轨道设计, 转移轨道, 周期轨道
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: 南北控制详解 | 术语定义
-  description: 卫星定点保持中的纬度方向控制策略。通过在轨道面法向施加小推力修正轨道倾角，从而控制航天器相对轨道面的法向漂移。文中三角平动点保持的法向推力取为4×10⁻⁹(i_Moon - i) 。
+  description: 卫星定点保持中的纬度方向控制策略。通过在轨道面法向施加小推力修正轨道倾角，从而控制航天器相对轨道面的法向漂移。文中三角平动点保持的法向推力取为4×10⁻⁹(i_Moon - i)。
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: 南北控制详解 | 术语定义
-  description: 卫星定点保持中的纬度方向控制策略。通过在轨道面法向施加小推力修正轨道倾角，从而控制航天器相对轨道面的法向漂移。文中三角平动点保持的法向推力取为4×10⁻⁹(i_Moon - i) 。
+  description: 卫星定点保持中的纬度方向控制策略。通过在轨道面法向施加小推力修正轨道倾角，从而控制航天器相对轨道面的法向漂移。文中三角平动点保持的法向推力取为4×10⁻⁹(i_Moon - i)。
   image: /logo.png
 permalink: /glossary/orbits/north-south-control/
 related:

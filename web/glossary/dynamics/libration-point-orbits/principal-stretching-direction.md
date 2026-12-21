@@ -1,6 +1,6 @@
 ---
 title: 主拉伸方向（principal stretching direction）
-description: 对 Cauchy-Green 张量作特征值分解，最大奇异值对应的特征向量即主拉伸方向。沿该方向施加脉冲，对末状态的改变最显著，可用于替代不稳定流形来设计地月低能转移轨迹。
+description: 对 Cauchy-Green 张量作特征值分解，最大特征值对应的特征向量即主拉伸方向，该特征值等于状态转移矩阵最大奇异值的平方。沿该方向施加脉冲，对末状态的改变最显著，可用于替代不稳定流形来设计地月低能转移轨迹。
 keywords: 主拉伸方向, principal stretching direction, , 轨道动力学, 三体问题, 平动点
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: 主拉伸方向详解 | 术语定义
-  description: 对 Cauchy-Green 张量作特征值分解，最大奇异值对应的特征向量即主拉伸方向。沿该方向施加脉冲，对末状态的改变最显著，可用于替代不稳定流形来设计地月低能转移轨迹。
+  description: 对 Cauchy-Green 张量作特征值分解，最大特征值对应的特征向量即主拉伸方向，该特征值等于状态转移矩阵最大奇异值的平方。沿该方向施加脉冲，对末状态的改变最显著，可用于替代不稳定流形来设计地月低能转移轨迹。
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: 主拉伸方向详解 | 术语定义
-  description: 对 Cauchy-Green 张量作特征值分解，最大奇异值对应的特征向量即主拉伸方向。沿该方向施加脉冲，对末状态的改变最显著，可用于替代不稳定流形来设计地月低能转移轨迹。
+  description: 对 Cauchy-Green 张量作特征值分解，最大特征值对应的特征向量即主拉伸方向，该特征值等于状态转移矩阵最大奇异值的平方。沿该方向施加脉冲，对末状态的改变最显著，可用于替代不稳定流形来设计地月低能转移轨迹。
   image: /logo.png
 permalink: /glossary/dynamics/libration-point-orbits/principal-stretching-direction/
 ---
@@ -26,7 +26,7 @@ permalink: /glossary/dynamics/libration-point-orbits/principal-stretching-direct
 
 ## 定义
 
-主拉伸方向是对 Cauchy-Green 张量作特征值分解后，最大特征值对应的特征向量，该特征值等于单值矩阵最大奇异值的平方，方向与最大奇异值对应的左奇异向量一致。沿该方向施加脉冲，对末状态的改变最显著，可用于替代不稳定流形来设计地月低能转移轨迹 \cite{PengLeiJiYuSanTiWenTiDeDiYueKongJianZhongZhuanZhanGuiDaoSheJi2024}。
+主拉伸方向是对 Cauchy-Green 张量作特征值分解后，最大特征值对应的特征向量，该特征值等于状态转移矩阵最大奇异值的平方，方向与该奇异值对应的右奇异向量一致。沿该方向施加脉冲，对末状态的改变最显著，可用于替代不稳定流形来设计地月低能转移轨迹 \cite{PengLeiJiYuSanTiWenTiDeDiYueKongJianZhongZhuanZhanGuiDaoSheJi2024}。
 
 ## 物理机制与工程价值
 

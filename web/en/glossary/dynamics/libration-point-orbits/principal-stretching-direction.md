@@ -1,6 +1,6 @@
 ---
 title: Principal Stretching Direction
-description: Eigenvalue decomposition of the Cauchy-Green tensor yields the principal stretching direction as the eigenvector corresponding to the largest singular value. Applying an impulse along this direction changes the terminal state most significantly, and it can be used instead of the unstable manifold to design cislunar low-energy transfer trajectories.
+description: Eigenvalue decomposition of the Cauchy-Green tensor yields the principal stretching direction as the eigenvector corresponding to the largest eigenvalue, which equals the square of the largest singular value of the state transition matrix. Applying an impulse along this direction changes the terminal state most significantly, and it can be used instead of the unstable manifold to design cislunar low-energy transfer trajectories.
 keywords: principal stretching direction, Principal Stretching Direction, orbital dynamics, three-body problem, libration points
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: Principal Stretching Direction Explained | Term Definition
-  description: Eigenvalue decomposition of the Cauchy-Green tensor yields the principal stretching direction as the eigenvector corresponding to the largest singular value. Applying an impulse along this direction changes the terminal state most significantly, and it can be used instead of the unstable manifold to design cislunar low-energy transfer trajectories.
+  description: Eigenvalue decomposition of the Cauchy-Green tensor yields the principal stretching direction as the eigenvector corresponding to the largest eigenvalue, which equals the square of the largest singular value of the state transition matrix. Applying an impulse along this direction changes the terminal state most significantly, and it can be used instead of the unstable manifold to design cislunar low-energy transfer trajectories.
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: Principal Stretching Direction Explained | Term Definition
-  description: Eigenvalue decomposition of the Cauchy-Green tensor yields the principal stretching direction as the eigenvector corresponding to the largest singular value. Applying an impulse along this direction changes the terminal state most significantly, and it can be used instead of the unstable manifold to design cislunar low-energy transfer trajectories.
+  description: Eigenvalue decomposition of the Cauchy-Green tensor yields the principal stretching direction as the eigenvector corresponding to the largest eigenvalue, which equals the square of the largest singular value of the state transition matrix. Applying an impulse along this direction changes the terminal state most significantly, and it can be used instead of the unstable manifold to design cislunar low-energy transfer trajectories.
   image: /logo.png
 permalink: /en/glossary/dynamics/libration-point-orbits/principal-stretching-direction/
 ---
@@ -26,7 +26,7 @@ permalink: /en/glossary/dynamics/libration-point-orbits/principal-stretching-dir
 
 ## Definition
 
-The principal stretching direction is the eigenvector corresponding to the largest eigenvalue of the Cauchy-Green tensor obtained by eigenvalue decomposition, an eigenvalue equal to the square of the largest singular value of the state transition matrix and aligned with its left singular vector. Applying an impulse along this direction changes the terminal state most significantly, and it can be used instead of the unstable manifold to design cislunar low-energy transfer trajectories \cite{PengLeiJiYuSanTiWenTiDeDiYueKongJianZhongZhuanZhanGuiDaoSheJi2024}.
+The principal stretching direction is the eigenvector corresponding to the largest eigenvalue of the Cauchy-Green tensor obtained by eigenvalue decomposition, an eigenvalue equal to the square of the largest singular value of the state transition matrix and aligned with its right singular vector. Applying an impulse along this direction changes the terminal state most significantly, and it can be used instead of the unstable manifold to design cislunar low-energy transfer trajectories \cite{PengLeiJiYuSanTiWenTiDeDiYueKongJianZhongZhuanZhanGuiDaoSheJi2024}.
 
 ## Physical Mechanism and Engineering Value
 

@@ -1,6 +1,6 @@
 ---
 title: 周期轨道族（Periodic Orbit Family）
-description: 随某一参数连续变化的周期轨道集合，如晕轨道族 。
+description: 随某一参数连续变化的周期轨道集合，如晕轨道族。
 keywords: 周期轨道族, Periodic Orbit Family, 转移轨道, 周期轨道, 晕轨道
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: 周期轨道族详解 | 术语定义
-  description: 随某一参数连续变化的周期轨道集合，如晕轨道族 。
+  description: 随某一参数连续变化的周期轨道集合，如晕轨道族。
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: 周期轨道族详解 | 术语定义
-  description: 随某一参数连续变化的周期轨道集合，如晕轨道族 。
+  description: 随某一参数连续变化的周期轨道集合，如晕轨道族。
   image: /logo.png
 permalink: /glossary/orbits/periodic-orbit-family/
 ---

@@ -26,7 +26,7 @@ permalink: /glossary/dynamics/libration-point-orbits/sticky-region/
 
 ## 定义
 
-黏附区是动力系统里黏附现象所在的相空间区域：混沌轨道在逃离之前会沿着 KAM 环面或共振岛的分层边界徘徊很长时间。在远距离逆行轨道研究中，DRO 稳定区与 P3DRO 周围的黏附区一起构成一道稳定屏障，既阻止航天器从 DRO 附近偏离，也阻止外来轨迹直接进入 DRO。黏附区内轨迹的停留时间很长，航天器可在附近长期停留 \cite{wangMechanismAnalysisDRO2025}。
+黏附区是动力系统里黏附现象所在的相空间区域：混沌轨道在逃离之前会沿着 KAM 环面或共振岛的分层边界徘徊很长时间。在远距离逆行轨道研究中，DRO 稳定区与 P3DRO 周围的黏附区一起构成一道稳定屏障，使航天器难以从 DRO 附近偏离，也使外来轨迹难以直接进入 DRO。黏附区内轨迹的停留时间很长，航天器可在附近长期停留 \cite{wangMechanismAnalysisDRO2025}。
 
 ## 物理机制与工程价值
 

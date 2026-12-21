@@ -1,6 +1,6 @@
 ---
 title: P2HO2 Orbit
-description: A periodic orbit family used as a servicing hub, whose specific characteristics are related to the butterfly orbit family .
+description: A periodic orbit family used as a servicing hub, whose specific characteristics are related to the butterfly orbit family.
 keywords: P2HO2 Orbit, P2HO2, orbit, transfer, periodic orbit
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: P2HO2 Orbit Explained | Terminology Definition
-  description: A periodic orbit family used as a servicing hub, whose specific characteristics are related to the butterfly orbit family .
+  description: A periodic orbit family used as a servicing hub, whose specific characteristics are related to the butterfly orbit family.
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: P2HO2 Orbit Explained | Terminology Definition
-  description: A periodic orbit family used as a servicing hub, whose specific characteristics are related to the butterfly orbit family .
+  description: A periodic orbit family used as a servicing hub, whose specific characteristics are related to the butterfly orbit family.
   image: /logo.png
 permalink: /en/glossary/orbits/p2ho2/
 ---

@@ -1,6 +1,6 @@
 ---
 title: Prograde in Perigee and Retrograde in Perilune
-description: 'One of the classifications of Earth-Moon transfer orbits by direction of motion: the spacecraft moves in the direction of Earth''s rotation in the geocentric leg (prograde), and moves opposite to the Moon''s orbital revolution after reaching the lunar vicinity (retrograde). Free-return orbits for crewed lunar exploration missions usually adopt this orbit type .'
+description: 'One of the classifications of Earth-Moon transfer orbits by direction of motion: the spacecraft moves in the direction of Earth''s rotation in the geocentric leg (prograde), and moves opposite to the Moon''s orbital revolution after reaching the lunar vicinity (retrograde). Free-return orbits for crewed lunar exploration missions usually adopt this orbit type.'
 keywords: Prograde in Perigee and Retrograde in Perilune, orbit design, periodic orbit, transfer orbit
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: Prograde in Perigee and Retrograde in Perilune Explained | Terminology Definition
-  description: 'One of the classifications of Earth-Moon transfer orbits by direction of motion: the spacecraft moves in the direction of Earth''s rotation in the geocentric leg (prograde), and moves opposite to the Moon''s orbital revolution after reaching the lunar vicinity (retrograde). Free-return orbits for crewed lunar exploration missions usually adopt this orbit type .'
+  description: 'One of the classifications of Earth-Moon transfer orbits by direction of motion: the spacecraft moves in the direction of Earth''s rotation in the geocentric leg (prograde), and moves opposite to the Moon''s orbital revolution after reaching the lunar vicinity (retrograde). Free-return orbits for crewed lunar exploration missions usually adopt this orbit type.'
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: Prograde in Perigee and Retrograde in Perilune Explained | Terminology Definition
-  description: 'One of the classifications of Earth-Moon transfer orbits by direction of motion: the spacecraft moves in the direction of Earth''s rotation in the geocentric leg (prograde), and moves opposite to the Moon''s orbital revolution after reaching the lunar vicinity (retrograde). Free-return orbits for crewed lunar exploration missions usually adopt this orbit type .'
+  description: 'One of the classifications of Earth-Moon transfer orbits by direction of motion: the spacecraft moves in the direction of Earth''s rotation in the geocentric leg (prograde), and moves opposite to the Moon''s orbital revolution after reaching the lunar vicinity (retrograde). Free-return orbits for crewed lunar exploration missions usually adopt this orbit type.'
   image: /logo.png
 permalink: /en/glossary/orbits/prograde-in-perigee-and-retrograde-in-perilune/
 ---

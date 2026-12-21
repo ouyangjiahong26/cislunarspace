@@ -1,6 +1,6 @@
 ---
 title: P2HO2 轨道（P2HO2 Orbit）
-description: 一种周期轨道家族，用于作为服务 hub，具体特性与蝴蝶轨道族相关 。
+description: 一种周期轨道家族，用于作为服务 hub，具体特性与蝴蝶轨道族相关。
 keywords: P2HO2 轨道, P2HO2 Orbit, P2HO2, 轨道, 转移, 周期轨道
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: P2HO2 轨道详解 | 术语定义
-  description: 一种周期轨道家族，用于作为服务 hub，具体特性与蝴蝶轨道族相关 。
+  description: 一种周期轨道家族，用于作为服务 hub，具体特性与蝴蝶轨道族相关。
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: P2HO2 轨道详解 | 术语定义
-  description: 一种周期轨道家族，用于作为服务 hub，具体特性与蝴蝶轨道族相关 。
+  description: 一种周期轨道家族，用于作为服务 hub，具体特性与蝴蝶轨道族相关。
   image: /logo.png
 permalink: /glossary/orbits/p2ho2/
 ---

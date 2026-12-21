@@ -26,7 +26,7 @@ permalink: /en/glossary/dynamics/optimal-control/ocs/
 
 ## Definition
 
-The Optimal Continuation Strategy (OCS) is a station-keeping maneuver algorithm for libration point orbits. It does not rely on a precomputed reference trajectory. Instead, through differential correction and nonlinear optimization, it applies position or velocity constraints at the x-z plane crossing points within the next one or two orbital periods so that the spacecraft stays near the libration point orbit \cite{foltaEarthMoonLibration2014}. The ARTEMIS mission measured an annual station-keeping velocity increment of roughly five to seven meters per second \cite{foltaStationkeepingFirstEarthmoon2012}.
+The Optimal Continuation Strategy (OCS) is a station-keeping maneuver algorithm for libration point orbits. It does not rely on a precomputed reference trajectory. Instead, through differential correction and nonlinear optimization, it applies position or velocity constraints at the x-z plane crossing points within the next one or two orbital periods so that the spacecraft stays near the libration point orbit \cite{foltaEarthMoonLibration2014}. The ARTEMIS mission measured an annual station-keeping velocity increment of roughly 5 to 7 m/s \cite{foltaStationkeepingFirstEarthmoon2012}.
 
 ## Physical Mechanism and Engineering Value
 

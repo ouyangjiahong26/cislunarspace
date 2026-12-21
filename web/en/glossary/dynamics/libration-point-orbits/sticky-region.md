@@ -26,7 +26,7 @@ permalink: /en/glossary/dynamics/libration-point-orbits/sticky-region/
 
 ## Definition
 
-A sticky region is the phase space region where stickiness occurs: chaotic trajectories linger for long times along the layered boundaries of KAM tori or resonance islands before escaping. In distant retrograde orbit (DRO) studies, the DRO stable region and the sticky region around the P3DRO together form a stability barrier that keeps spacecraft from drifting away from, and prevents incoming trajectories from directly entering, the DRO. Trajectories in the sticky region remain there for long durations, so a spacecraft can stay nearby for a long time \cite{wangMechanismAnalysisDRO2025}.
+A sticky region is the phase space region where stickiness occurs: chaotic trajectories linger for long times along the layered boundaries of KAM tori or resonance islands before escaping. In distant retrograde orbit (DRO) studies, the DRO stable region and the sticky region around the P3DRO In distant retrograde orbit (DRO) studies, the DRO stable region and the sticky region around the P3DRO together form a stability barrier that makes it hard for spacecraft to drift away from the DRO and hard for incoming trajectories to enter it directly. Trajectories in the sticky region remain there for long durations, so a spacecraft can stay nearby for a long time \cite{wangMechanismAnalysisDRO2025}.
 
 ## Physical Mechanism and Engineering Value
 

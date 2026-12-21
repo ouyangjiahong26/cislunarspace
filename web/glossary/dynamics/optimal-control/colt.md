@@ -1,7 +1,7 @@
 ---
 title: 低推力配点优化工具
 description: 基于直接配点法的低推力轨道设计与优化工具，集成了IPOPT优化器、网格细化策略和多种约束条件，用于求解连续最优控制问题。
-keywords: 低推力配点优化工具, Collocation with Optimization for Low-Thrust, COLT, dynamics
+keywords: 低推力配点优化工具, COLT, dynamics
 author: 天疆说
 date: 2026-07-31
 lastUpdated: 2026-12-22

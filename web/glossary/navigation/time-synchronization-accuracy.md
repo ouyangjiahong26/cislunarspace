@@ -1,6 +1,6 @@
 ---
 title: 时间同步精度（Time Synchronization Accuracy）
-description: 卫星间通过测距信号实现的时间对齐精度，本文研究表明基于DRO卫星的LiAISON系统可达到优于100纳秒的时间同步精度。
+description: 卫星间通过测距信号实现的时间对齐精度，基于 DRO 卫星的 LiAISON 系统可达到优于100纳秒的时间同步精度。
 keywords: 时间同步精度, Time Synchronization Accuracy, 自主导航, 轨道确定, 测距
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: 时间同步精度详解 | 术语定义
-  description: 卫星间通过测距信号实现的时间对齐精度，本文研究表明基于DRO卫星的LiAISON系统可达到优于100纳秒的时间同步精度。
+  description: 卫星间通过测距信号实现的时间对齐精度，基于 DRO 卫星的 LiAISON 系统可达到优于100纳秒的时间同步精度。
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: 时间同步精度详解 | 术语定义
-  description: 卫星间通过测距信号实现的时间对齐精度，本文研究表明基于DRO卫星的LiAISON系统可达到优于100纳秒的时间同步精度。
+  description: 卫星间通过测距信号实现的时间对齐精度，基于 DRO 卫星的 LiAISON 系统可达到优于100纳秒的时间同步精度。
   image: /logo.png
 permalink: /glossary/navigation/time-synchronization-accuracy/
 related:

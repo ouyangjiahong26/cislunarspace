@@ -1,6 +1,6 @@
 ---
 title: Minimum Parking Orbit (MPO)
-description: The circular orbit corresponding to the maximum perigee radius reachable by the stable manifold of an L₁ Lyapunov orbit, with radius about 0.20 (nondimensional units, about 80,000 km). It is the Earth-side starting point of low-energy cislunar transfers, and the intersection of the stable manifold with this orbit determines the minimum flight time .
+description: The circular orbit corresponding to the maximum perigee radius reachable by the stable manifold of an L₁ Lyapunov orbit, with radius about 0.20 (nondimensional units, about 80,000 km). It is the Earth-side starting point of low-energy cislunar transfers, and the intersection of the stable manifold with this orbit determines the minimum flight time.
 keywords: Minimum Parking Orbit, MPO, orbits
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: Minimum Parking Orbit (MPO) Explained | Term Definition
-  description: The circular orbit corresponding to the maximum perigee radius reachable by the stable manifold of an L₁ Lyapunov orbit, with radius about 0.20 (nondimensional units, about 80,000 km). It is the Earth-side starting point of low-energy cislunar transfers, and the intersection of the stable manifold with this orbit determines the minimum flight time .
+  description: The circular orbit corresponding to the maximum perigee radius reachable by the stable manifold of an L₁ Lyapunov orbit, with radius about 0.20 (nondimensional units, about 80,000 km). It is the Earth-side starting point of low-energy cislunar transfers, and the intersection of the stable manifold with this orbit determines the minimum flight time.
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: Minimum Parking Orbit (MPO) Explained | Term Definition
-  description: The circular orbit corresponding to the maximum perigee radius reachable by the stable manifold of an L₁ Lyapunov orbit, with radius about 0.20 (nondimensional units, about 80,000 km). It is the Earth-side starting point of low-energy cislunar transfers, and the intersection of the stable manifold with this orbit determines the minimum flight time .
+  description: The circular orbit corresponding to the maximum perigee radius reachable by the stable manifold of an L₁ Lyapunov orbit, with radius about 0.20 (nondimensional units, about 80,000 km). It is the Earth-side starting point of low-energy cislunar transfers, and the intersection of the stable manifold with this orbit determines the minimum flight time.
   image: /logo.png
 permalink: /en/glossary/orbits/mpo/
 ---

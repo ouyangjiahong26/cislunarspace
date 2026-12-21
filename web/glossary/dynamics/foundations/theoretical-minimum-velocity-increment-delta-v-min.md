@@ -1,6 +1,6 @@
 ---
 title: 理论最小速度增量
-description: 根据两条轨道之间的雅可比常数差计算的速度增量下限。用两轨道在近月点的速度和雅可比常数差表示，给出任意转移所需的能量下界。论文中PRM的总速度增量（365 m/s）比LFM（459.6 m/s）更接近理论最小值（279.2 m/s）。
+description: 根据两条轨道之间的雅可比常数差计算的速度增量下限。用两轨道在近月点的速度和雅可比常数差表示，给出任意转移所需的能量下界。相关研究中 PRM 的总速度增量（365 m/s）比LFM（459.6 m/s）更接近理论最小值（279.2 m/s）。
 keywords: 理论最小速度增量, Theoretical Minimum Velocity Increment, delta-V min
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: 理论最小速度增量详解 | 术语定义
-  description: 根据两条轨道之间的雅可比常数差计算的速度增量下限。用两轨道在近月点的速度和雅可比常数差表示，给出任意转移所需的能量下界。论文中PRM的总速度增量（365 m/s）比LFM（459.6 m/s）更接近理论最小值（279.2 m/s）。
+  description: 根据两条轨道之间的雅可比常数差计算的速度增量下限。用两轨道在近月点的速度和雅可比常数差表示，给出任意转移所需的能量下界。相关研究中 PRM 的总速度增量（365 m/s）比LFM（459.6 m/s）更接近理论最小值（279.2 m/s）。
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: 理论最小速度增量详解 | 术语定义
-  description: 根据两条轨道之间的雅可比常数差计算的速度增量下限。用两轨道在近月点的速度和雅可比常数差表示，给出任意转移所需的能量下界。论文中PRM的总速度增量（365 m/s）比LFM（459.6 m/s）更接近理论最小值（279.2 m/s）。
+  description: 根据两条轨道之间的雅可比常数差计算的速度增量下限。用两轨道在近月点的速度和雅可比常数差表示，给出任意转移所需的能量下界。相关研究中 PRM 的总速度增量（365 m/s）比LFM（459.6 m/s）更接近理论最小值（279.2 m/s）。
   image: /logo.png
 permalink: /glossary/dynamics/foundations/theoretical-minimum-velocity-increment-delta-v-min/
 ---

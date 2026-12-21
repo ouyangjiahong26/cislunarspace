@@ -1,6 +1,6 @@
 ---
 title: Super-Geostationary Transfer Orbit (sGTO)
-description: A highly elliptical transfer orbit whose apogee is far above geostationary altitude (usually several times the geostationary orbit radius or more). In cislunar missions, sGTO is often used as the departure orbit for low-thrust transfers; its apogee approaches or exceeds the boundary of Earth's gravitational sphere of influence, facilitating low-energy Earth-Moon transfer using invariant manifolds.
+description: A highly elliptical transfer orbit whose apogee is far above geostationary altitude (usually several times the geostationary orbit radius or more). In cislunar missions, sGTO is often used as the departure orbit for low-thrust transfers; its apogee approaches the neck region near Earth-Moon L1, facilitating low-energy Earth-Moon transfer using invariant manifolds.
 keywords: super-geostationary transfer orbit, Super-Geostationary Transfer Orbit, sGTO, orbits
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: Super-Geostationary Transfer Orbit Explained | Term Definition
-  description: A highly elliptical transfer orbit whose apogee is far above geostationary altitude (usually several times the geostationary orbit radius or more). In cislunar missions, sGTO is often used as the departure orbit for low-thrust transfers; its apogee approaches or exceeds the boundary of Earth's gravitational sphere of influence, facilitating low-energy Earth-Moon transfer using invariant manifolds.
+  description: A highly elliptical transfer orbit whose apogee is far above geostationary altitude (usually several times the geostationary orbit radius or more). In cislunar missions, sGTO is often used as the departure orbit for low-thrust transfers; its apogee approaches the neck region near Earth-Moon L1, facilitating low-energy Earth-Moon transfer using invariant manifolds.
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: Super-Geostationary Transfer Orbit Explained | Term Definition
-  description: A highly elliptical transfer orbit whose apogee is far above geostationary altitude (usually several times the geostationary orbit radius or more). In cislunar missions, sGTO is often used as the departure orbit for low-thrust transfers; its apogee approaches or exceeds the boundary of Earth's gravitational sphere of influence, facilitating low-energy Earth-Moon transfer using invariant manifolds.
+  description: A highly elliptical transfer orbit whose apogee is far above geostationary altitude (usually several times the geostationary orbit radius or more). In cislunar missions, sGTO is often used as the departure orbit for low-thrust transfers; its apogee approaches the neck region near Earth-Moon L1, facilitating low-energy Earth-Moon transfer using invariant manifolds.
   image: /logo.png
 permalink: /en/glossary/orbits/sgto/
 related:

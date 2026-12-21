@@ -1,6 +1,6 @@
 ---
 title: Nominal Orbit
-description: The designed reference orbit state, such as a nominal Halo orbit, serving as the baseline for actual manifold deviations and optimization .
+description: The designed reference orbit state, such as a nominal Halo orbit, serving as the baseline for actual manifold deviations and optimization.
 keywords: Nominal Orbit, orbit design, periodic orbit, transfer orbit
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: Nominal Orbit Explained | Term Definition
-  description: The designed reference orbit state, such as a nominal Halo orbit, serving as the baseline for actual manifold deviations and optimization .
+  description: The designed reference orbit state, such as a nominal Halo orbit, serving as the baseline for actual manifold deviations and optimization.
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: Nominal Orbit Explained | Term Definition
-  description: The designed reference orbit state, such as a nominal Halo orbit, serving as the baseline for actual manifold deviations and optimization .
+  description: The designed reference orbit state, such as a nominal Halo orbit, serving as the baseline for actual manifold deviations and optimization.
   image: /logo.png
 permalink: /en/glossary/orbits/nominal-orbit/
 ---

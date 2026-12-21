@@ -1,6 +1,6 @@
 ---
 title: North-South Control
-description: A latitude-direction control strategy in satellite stationkeeping. Small thrust applied normal to the orbital plane corrects orbital inclination, thereby controlling the normal drift of the spacecraft relative to the orbital plane. In the cited work, the normal thrust for triangular libration point stationkeeping is taken as 4×10⁻⁹(i_Moon - i) .
+description: A latitude-direction control strategy in satellite stationkeeping. Small thrust applied normal to the orbital plane corrects orbital inclination, thereby controlling the normal drift of the spacecraft relative to the orbital plane. In the cited work, the normal thrust for triangular libration point stationkeeping is taken as 4×10⁻⁹(i_Moon - i).
 keywords: North-South Control, orbit design, transfer orbit, periodic orbit
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: North-South Control Explained | Term Definition
-  description: A latitude-direction control strategy in satellite stationkeeping. Small thrust applied normal to the orbital plane corrects orbital inclination, thereby controlling the normal drift of the spacecraft relative to the orbital plane. In the cited work, the normal thrust for triangular libration point stationkeeping is taken as 4×10⁻⁹(i_Moon - i) .
+  description: A latitude-direction control strategy in satellite stationkeeping. Small thrust applied normal to the orbital plane corrects orbital inclination, thereby controlling the normal drift of the spacecraft relative to the orbital plane. In the cited work, the normal thrust for triangular libration point stationkeeping is taken as 4×10⁻⁹(i_Moon - i).
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: North-South Control Explained | Term Definition
-  description: A latitude-direction control strategy in satellite stationkeeping. Small thrust applied normal to the orbital plane corrects orbital inclination, thereby controlling the normal drift of the spacecraft relative to the orbital plane. In the cited work, the normal thrust for triangular libration point stationkeeping is taken as 4×10⁻⁹(i_Moon - i) .
+  description: A latitude-direction control strategy in satellite stationkeeping. Small thrust applied normal to the orbital plane corrects orbital inclination, thereby controlling the normal drift of the spacecraft relative to the orbital plane. In the cited work, the normal thrust for triangular libration point stationkeeping is taken as 4×10⁻⁹(i_Moon - i).
   image: /logo.png
 permalink: /en/glossary/orbits/north-south-control/
 related:

@@ -26,7 +26,7 @@ permalink: /glossary/dynamics/foundations/system-translation/
 
 ## 定义
 
-系统平移是把在一个三体系统中算出的周期轨道和转移轨迹通过质量参数的连续延拓直接迁移到另一个三体系统的方法，迁移过程中不必在新系统中重新生成轨道和流形 \cite{vaqueroLeveragingResonantorbitManifolds2014}。
+系统平移是把在一个三体系统中算出的周期轨道和转移轨迹通过质量参数的连续延拓直接迁移到另一个三体系统的方法，迁移过程中不必在新系统中从头求解轨道，但稳定性与流形要在新系统中重新计算 \cite{vaqueroLeveragingResonantorbitManifolds2014}。
 
 ## 物理机制与工程价值
 

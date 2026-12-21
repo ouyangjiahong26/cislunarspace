@@ -1,6 +1,6 @@
 ---
 title: Orbit Chaining
-description: A technique that forms an initial guess by connecting intermediate orbits within a Halo orbit family. The Jacobi constant varies continuously along the family, and inserting intermediate Halo orbits between the departure point and the target orbit yields an initial guess with a smooth energy transition .
+description: A technique that forms an initial guess by connecting intermediate orbits within a Halo orbit family. The Jacobi constant varies continuously along the family, and inserting intermediate Halo orbits between the departure point and the target orbit yields an initial guess with a smooth energy transition.
 keywords: Orbit Chaining, orbit, periodic orbit, Halo orbit
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: Orbit Chaining Explained | Terminology Definition
-  description: A technique that forms an initial guess by connecting intermediate orbits within a Halo orbit family. The Jacobi constant varies continuously along the family, and inserting intermediate Halo orbits between the departure point and the target orbit yields an initial guess with a smooth energy transition .
+  description: A technique that forms an initial guess by connecting intermediate orbits within a Halo orbit family. The Jacobi constant varies continuously along the family, and inserting intermediate Halo orbits between the departure point and the target orbit yields an initial guess with a smooth energy transition.
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: Orbit Chaining Explained | Terminology Definition
-  description: A technique that forms an initial guess by connecting intermediate orbits within a Halo orbit family. The Jacobi constant varies continuously along the family, and inserting intermediate Halo orbits between the departure point and the target orbit yields an initial guess with a smooth energy transition .
+  description: A technique that forms an initial guess by connecting intermediate orbits within a Halo orbit family. The Jacobi constant varies continuously along the family, and inserting intermediate Halo orbits between the departure point and the target orbit yields an initial guess with a smooth energy transition.
   image: /logo.png
 permalink: /en/glossary/orbits/orbit-chaining/
 ---

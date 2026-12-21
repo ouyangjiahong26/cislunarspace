@@ -1,6 +1,6 @@
 ---
 title: Time Synchronization Accuracy
-description: The accuracy of time alignment between satellites achieved through ranging signals; this study shows that a LiAISON system based on DRO satellites can achieve time synchronization accuracy better than 100 nanoseconds.
+description: The accuracy of time alignment between satellites achieved through ranging signals; a LiAISON system based on DRO satellites can achieve time synchronization accuracy better than 100 nanoseconds.
 keywords: time synchronization accuracy, Time Synchronization Accuracy, autonomous navigation, orbit determination, ranging
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: Time Synchronization Accuracy Explained | Term Definition
-  description: The accuracy of time alignment between satellites achieved through ranging signals; this study shows that a LiAISON system based on DRO satellites can achieve time synchronization accuracy better than 100 nanoseconds.
+  description: The accuracy of time alignment between satellites achieved through ranging signals; a LiAISON system based on DRO satellites can achieve time synchronization accuracy better than 100 nanoseconds.
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: Time Synchronization Accuracy Explained | Term Definition
-  description: The accuracy of time alignment between satellites achieved through ranging signals; this study shows that a LiAISON system based on DRO satellites can achieve time synchronization accuracy better than 100 nanoseconds.
+  description: The accuracy of time alignment between satellites achieved through ranging signals; a LiAISON system based on DRO satellites can achieve time synchronization accuracy better than 100 nanoseconds.
   image: /logo.png
 permalink: /en/glossary/navigation/time-synchronization-accuracy/
 related:

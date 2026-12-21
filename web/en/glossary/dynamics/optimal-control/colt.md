@@ -1,7 +1,7 @@
 ---
 title: Collocation with Optimization for Low-Thrust (COLT)
 description: A low-thrust orbit design and optimization tool based on direct collocation, integrating the IPOPT optimizer, mesh refinement strategies, and multiple constraints to solve continuous optimal control problems.
-keywords: Collocation with Optimization for Low-Thrust, Collocation with Optimization for Low-Thrust, COLT, dynamics
+keywords: COLT, dynamics
 author: 天疆说
 date: 2026-07-31
 lastUpdated: 2026-12-22

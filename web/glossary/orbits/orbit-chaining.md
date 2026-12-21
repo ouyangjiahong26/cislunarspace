@@ -1,6 +1,6 @@
 ---
 title: 轨道链式法（Orbit Chaining）
-description: 利用晕轨道族内中间轨道连接形成初始猜测的技术。轨道族中雅可比常数连续变化，通过在出发点与目标轨道之间插入中间晕轨道，可构造能量光滑过渡的初始猜测 。
+description: 利用晕轨道族内中间轨道连接形成初始猜测的技术。轨道族中雅可比常数连续变化，通过在出发点与目标轨道之间插入中间晕轨道，可构造能量光滑过渡的初始猜测。
 keywords: 轨道链式法, Orbit Chaining, 轨道, 周期轨道, Halo轨道
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: 轨道链式法详解 | 术语定义
-  description: 利用晕轨道族内中间轨道连接形成初始猜测的技术。轨道族中雅可比常数连续变化，通过在出发点与目标轨道之间插入中间晕轨道，可构造能量光滑过渡的初始猜测 。
+  description: 利用晕轨道族内中间轨道连接形成初始猜测的技术。轨道族中雅可比常数连续变化，通过在出发点与目标轨道之间插入中间晕轨道，可构造能量光滑过渡的初始猜测。
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: 轨道链式法详解 | 术语定义
-  description: 利用晕轨道族内中间轨道连接形成初始猜测的技术。轨道族中雅可比常数连续变化，通过在出发点与目标轨道之间插入中间晕轨道，可构造能量光滑过渡的初始猜测 。
+  description: 利用晕轨道族内中间轨道连接形成初始猜测的技术。轨道族中雅可比常数连续变化，通过在出发点与目标轨道之间插入中间晕轨道，可构造能量光滑过渡的初始猜测。
   image: /logo.png
 permalink: /glossary/orbits/orbit-chaining/
 ---

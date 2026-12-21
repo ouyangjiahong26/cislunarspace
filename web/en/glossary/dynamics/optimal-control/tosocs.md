@@ -1,7 +1,7 @@
 ---
 title: Sparse Optimal Control Trajectory Optimization Software
 description: An open three-degree-of-freedom trajectory design and optimization tool developed by Lockheed Martin, built on the commercial optimization engine SOCS, and used for DRO transfer orbit optimization design under high-fidelity full-ephemeris models.
-keywords: Sparse Optimal Control Trajectory Optimization Software, Trajectory Optimization with Sparse Optimal Control Software, TOSOCS, orbital optimization, particle swarm, genetic algorithm, control theory
+keywords: Sparse Optimal Control Trajectory Optimization Software, TOSOCS, orbital optimization, particle swarm, genetic algorithm, control theory
 author: 天疆说
 date: 2026-07-31
 lastUpdated: 2026-12-22

@@ -1,6 +1,6 @@
 ---
 title: 地心段（Geocentric Segment）
-description: 地月转移轨道中从地球轨道出发、在EML1平动点与月心段衔接的地心动力学飞行段。
+description: 地月转移轨道中从地球轨道出发、在约定的拼接边界处与月心段衔接的地心动力学飞行段。
 keywords: 地心段, Geocentric Segment, 转移轨道, 周期轨道, 晕轨道
 author: 天疆说
 date: 2026-07-31
@@ -11,13 +11,13 @@ wechatShare:
   image: /logo.png
 og:
   title: 地心段详解 | 术语定义
-  description: 地月转移轨道中从地球轨道出发、在EML1平动点与月心段衔接的地心动力学飞行段。
+  description: 地月转移轨道中从地球轨道出发、在约定的拼接边界处与月心段衔接的地心动力学飞行段。
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: 地心段详解 | 术语定义
-  description: 地月转移轨道中从地球轨道出发、在EML1平动点与月心段衔接的地心动力学飞行段。
+  description: 地月转移轨道中从地球轨道出发、在约定的拼接边界处与月心段衔接的地心动力学飞行段。
   image: /logo.png
 permalink: /glossary/orbits/geocentric-segment/
 related:
@@ -29,11 +29,11 @@ related:
 
 ## 定义
 
-地心段是地月转移轨道中从地球轨道出发、以地球引力为主、在 EML1 平动点处与月心段衔接的飞行段 \cite{yoonMinimumfuelLowthrustTrajectories2023}。
+地心段是地月转移轨道中从地球轨道出发、以地球引力为主、在约定的拼接边界处与月心段衔接的飞行段 \cite{yoonMinimumfuelLowthrustTrajectories2023}。
 
 ## 物理机制与工程价值
 
-地心段内的运动可以用以地球为中心的二体模型或受摄二体模型近似，推力弧段与滑行弧段交替。低推力转移在这一段用许多圈螺旋逐步抬升远地点，直到远地点接近 L1。月球影响球或 L1 附近的颈状通道是常用的分界：地心段的终端状态和质量就是月心段的初始条件，两段在拼接处的状态与协方差必须连续 \cite{yoonMinimumfuelLowthrustTrajectories2023}。
+地心段内的运动可以用以地球为中心的二体模型或受摄二体模型近似，推力弧段与滑行弧段交替。低推力转移在这一段用许多圈螺旋逐步抬升远地点，直到远地点接近 L1。月球影响球或 L1 附近的颈状通道是常用的分界：地心段的终端状态和质量就是月心段的初始条件，两段在拼接处的状态必须连续，做协方差分析时协方差也要一并传递 \cite{yoonMinimumfuelLowthrustTrajectories2023}。
 
 分段的价值在于把一个长时域、多圈的最优控制问题拆成两个较短的问题：地心段在二体近似下有解析或半解析的代价估计，月心段在三体模型下求解，两段各自优化后再联合修正。限制是 L1 附近地球与月球引力相当，二体近似失效，拼接点附近必须用三体或星历模型。分界点的选择影响两段的收敛性与整体最优性，所以分段点通常作为设计变量参与优化。
 
