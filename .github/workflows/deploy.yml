@@ -24,6 +24,9 @@ jobs:
       url: https://cislunarspace.cn
     env:
       CISLUNSPACE_SSH_TARGET: ${{ secrets.CISLUNSPACE_SSH_TARGET }}
+      # npm 缓存指到作业临时目录，setup-node 的缓存保存只打包本次安装的依赖，
+      # 不把 self-hosted runner 所在用户数 GB 的 ~/.npm 上传到 Actions 缓存。
+      npm_config_cache: ${{ runner.temp }}/npm-cache
     steps:
       - name: 检出仓库
         uses: actions/checkout@v7
