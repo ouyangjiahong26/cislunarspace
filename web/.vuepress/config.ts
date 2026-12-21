@@ -9,6 +9,7 @@ import theme from './theme/index.js';
 import navbar from './navbar.ts';
 import { buildNavbar } from './taxonomy/adapters/navbar.ts';
 import ogMetaPlugin from './og-meta-plugin.ts';
+import seoPlugin from './seo-plugin.ts';
 import { citePlugin, loadBibliography } from './cite-plugin.ts';
 import { katexPlugin } from './katex-plugin.ts';
 import { rawContentPlugin } from './raw-content-plugin.ts';
@@ -23,6 +24,21 @@ dotenv.config({ path: path.resolve(__configDir, '../.env.local'), override: true
 
 const domain = 'https://cislunarspace.cn';
 
+// sitemap 的 lastmod 取页面 frontmatter 中的 lastUpdated 或 date。
+// 构建时间对全站页面相同，会让搜索引擎把每次部署都当成全站更新。
+function sitemapLastmod(page: { frontmatter?: Record<string, unknown> }): string {
+  const fm = page.frontmatter ?? {};
+  const raw = fm.lastUpdated ?? fm.date;
+  if (raw instanceof Date) {
+    return Number.isNaN(raw.getTime()) ? '' : raw.toISOString();
+  }
+  if (typeof raw === 'string' && /^\d{4}-\d{2}-\d{2}/.test(raw)) {
+    const date = new Date(`${raw.slice(0, 10)}T00:00:00.000Z`);
+    return Number.isNaN(date.getTime()) ? '' : date.toISOString();
+  }
+  return '';
+}
+
 if (!process.env.DEEPSEEK_API_KEY && process.env.NODE_ENV !== 'production') {
   console.warn(
     '[config] DEEPSEEK_API_KEY not set，本地 /api/ai 代理将无法请求 DeepSeek。请复制 web/.env.example 为 web/.env 并填入密钥。',
@@ -32,19 +48,21 @@ if (!process.env.DEEPSEEK_API_KEY && process.env.NODE_ENV !== 'production') {
 export default defineUserConfig({
   lang: 'zh-CN',
   title: '地月空间入门指南',
-  description: '系统掌握地月空间科学、技术与工程实践',
+  description:
+    '面向中文读者的地月空间知识库，梳理地月空间定义、轨道力学、平动点轨道、探月工程与航天任务，提供术语词典、研究前沿与工具资源。',
 
   locales: {
     '/': {
       lang: 'zh-CN',
       title: '地月空间入门指南',
-      description: '系统掌握地月空间科学、技术与工程实践',
+      description:
+        '面向中文读者的地月空间知识库，梳理地月空间定义、轨道力学、平动点轨道、探月工程与航天任务，提供术语词典、研究前沿与工具资源。',
     },
     '/en/': {
       lang: 'en-US',
       title: 'Cislunar Space Guide',
       description:
-        'A systematic guide to cislunar space science, technology, and engineering practice',
+        'A systematic guide to cislunar space science, orbital mechanics, libration point orbits, and lunar exploration, with a glossary, research frontiers, and tool resources.',
     },
   },
 
@@ -70,14 +88,6 @@ export default defineUserConfig({
     [
       'link',
       { rel: 'stylesheet', href: 'https://cdn.jsdelivr.net/npm/katex@0.16.44/dist/katex.min.css' },
-    ],
-    [
-      'meta',
-      {
-        name: 'keywords',
-        content:
-          '地月空间，航天，轨道动力学，拉格朗日点，NRHO, 阿耳忒弥斯，月球探测，航天器轨道，CR3BP，GNC',
-      },
     ],
     ...headScripts,
   ],
@@ -173,8 +183,13 @@ export default defineUserConfig({
     },
     katexPlugin,
     ogMetaPlugin,
+    seoPlugin,
     googleAnalyticsPlugin({ id: 'G-0PLJ56MK80' }),
-    sitemapPlugin({ hostname: domain }),
+    sitemapPlugin({
+      hostname: domain,
+      changefreq: 'weekly',
+      modifyTimeGetter: sitemapLastmod,
+    }),
     readingTemplatePlugin,
   ],
 });

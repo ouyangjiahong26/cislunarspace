@@ -58,10 +58,16 @@ parentPort.on("message", async (msg) => {
       await router.push(msg.path);
       await router.isReady();
       delete app._context.provides[ssrContextKey];
-      const ssrContext = { lang: "en", head: [] };
+      const ssrContext = { lang: "zh-CN", head: [] };
       app.provide(ssrContextKey, ssrContext);
       const ssrString = await renderToString(app, ssrContext);
-      parentPort.postMessage({ type: "rendered", id: msg.id, ssrString: ssrString, head: ssrContext.head || [] });
+      parentPort.postMessage({
+        type: "rendered",
+        id: msg.id,
+        ssrString: ssrString,
+        head: ssrContext.head || [],
+        lang: ssrContext.lang || "zh-CN",
+      });
     }
   } catch (e) {
     parentPort.postMessage({ type: "error", id: msg.id, message: (e && e.message) || String(e), stack: e && e.stack });
@@ -93,6 +99,11 @@ const POOL_SIZE = (Number(process.env.SSR_WORKERS) > 0)
 // ── 缓存状态（每页一文件，内存里只留当前页）──
 let _buildKey = null;
 const _stats = { hits: 0, misses: 0 };
+const _CACHE_VERSION = 2;
+
+function _pageLang(pagePath) {
+  return pagePath === "/en" || pagePath.startsWith("/en/") ? "en-US" : "zh-CN";
+}
 
 function _cacheFileFor(pagePath) {
   const h = createHash("md5").update(pagePath).digest("hex");
@@ -138,7 +149,7 @@ function _onWorkerMessage(workerIdx, msg) {
       _pending.delete(msg.id);
       _free.push(workerIdx);
       if (msg.type === "error") req.reject(new Error(msg.message));
-      else req.resolve({ ssrString: msg.ssrString, head: msg.head || [] });
+      else req.resolve({ ssrString: msg.ssrString, head: msg.head || [], lang: msg.lang || "" });
     }
     _pump();
   }
@@ -201,7 +212,7 @@ const getSsrTemplate = async (app) => fs.readFile(app.options.templateBuild, { e
 const renderPageToString = async ({ page, vueApp, vueRouter, ssrContextInit }) => {
   const fm = JSON.stringify(page.frontmatter || {});
   const hash = createHash("md5")
-    .update(_buildKey + "|" + (page.filePath || page.path) + (page.content || "") + fm)
+    .update(_CACHE_VERSION + "|" + _buildKey + "|" + (page.filePath || page.path) + (page.content || "") + fm)
     .digest("hex");
   const file = _cacheFileFor(page.path);
   try {
@@ -209,20 +220,21 @@ const renderPageToString = async ({ page, vueApp, vueRouter, ssrContextInit }) =
     if (cached && cached.hash === hash) {
       _stats.hits++;
       return {
-        ssrContext: { lang: "en", head: cached.head, ...(ssrContextInit || {}) },
+        ssrContext: { lang: cached.lang || _pageLang(page.path), head: cached.head, ...(ssrContextInit || {}) },
         ssrString: cached.ssrString,
       };
     }
   } catch (e) {} // ENOENT 或解析失败按 miss 处理
   _stats.misses++;
   const r = await _dispatch(page.path);
+  const lang = r.lang || _pageLang(page.path);
   try {
     mkdirSync(path.dirname(file), { recursive: true });
-    writeFileSync(file, JSON.stringify({ hash: hash, ssrString: r.ssrString, head: r.head }));
+    writeFileSync(file, JSON.stringify({ hash: hash, ssrString: r.ssrString, head: r.head, lang: lang }));
   } catch (e) {
     process.stderr.write("[ssr-render-cache] write fail " + page.path + ": " + (e && e.message) + "\\n");
   }
-  return { ssrContext: { lang: "en", head: r.head, ...(ssrContextInit || {}) }, ssrString: r.ssrString };
+  return { ssrContext: { lang: lang, head: r.head, ...(ssrContextInit || {}) }, ssrString: r.ssrString };
 };
 
 export { createVueServerApp, getSsrTemplate, renderPageToString };

@@ -1,3 +1,10 @@
+---
+title: GLOSSARY：Web（VuePress）
+description: 站点工程词汇表，记录 VuePress 配置、主题、插件、生成器与构建部署相关术语。
+keywords: 站点工程, VuePress, 主题, 插件, 生成器, 构建部署
+lastUpdated: 2026-12-21
+---
+
 # GLOSSARY：Web（VuePress）
 
 本文件记录 web 上下文域词汇：VuePress 配置、主题、插件与构建工具链。
