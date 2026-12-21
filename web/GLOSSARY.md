@@ -91,4 +91,4 @@ lastUpdated: 2026-12-21
 
 ### Deployment
 
-Nginx 从 `/srv/www/cislunarspace/current` 伺服静态文件。`/api/ai/` 由边缘 vhost 转发到 WorkBuddy 网关，配置示例见 `deploy/nginx-ai-proxy.conf`。不存在的页面路径由边缘 vhost 返回 302 跳转到 `https://cislunarspace.cn/`，缺失的静态资源与接口路径保持原响应，见 [ADR 0018](https://github.com/ouyangjiahong26/cislunarspace/blob/master/docs/adr/0018-unknown-page-redirect-home.md)。
+Nginx 从 `/srv/www/cislunarspace/current` 伺服静态文件。`/api/ai/` 由边缘 vhost 转发到 WorkBuddy 网关，配置示例见 `deploy/nginx-ai-proxy.conf`。静态源站关闭绝对重定向并设置 `error_page 404 /404.html`，不存在的页面路径返回 404 状态码与站点 404 页面，边缘 vhost 不再拦截 404 做首页跳转。www 子域名 301 到主域，旧 `.html` 地址 301 到带尾斜杠的规范地址，配置示例见 `deploy/nginx-seo-example.conf`，背景见 [ADR 0021](https://github.com/ouyangjiahong26/cislunarspace/blob/master/docs/adr/0021-unknown-page-404-response.md)。
