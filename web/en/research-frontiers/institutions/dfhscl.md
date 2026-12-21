@@ -1,14 +1,14 @@
 ---
 title: DFH Satellite Co., Ltd.
-description: Overview of major cislunar research institutions, key laboratories, research teams, and their research directions in China and abroad as a reference for cooperation and exchange
-keywords: cislunar research institutions, key laboratories, research teams, domestic and international institutions, cooperation and exchange, research directions
+description: Overview of DFH Satellite Co., Ltd. (China Spacesat), its small satellite platforms, and research on intelligent simulation architectures for cislunar situational awareness.
+keywords: DFH Satellite, China Spacesat, small satellite platforms, cislunar simulation, situational awareness
 author: 天疆说
 date: 2026-03-07
-lastUpdated: 2026-09-30
+lastUpdated: 2026-12-21
 permalink: /en/research-frontiers/institutions/dfhscl/
 wechatShare:
   title: Overview of Cislunar Research Institutions and Teams | DFH Satellite Co., Ltd.
-  desc: A one-stop resource for cislunar research frontiers, terminology definitions, and tools.
+  desc: Overview of DFH Satellite Co., Ltd. (China Spacesat), its small satellite platforms, and research on intelligent simulation architectures for cislunar situational awareness.
   image: /logo.png
 og:
   title: Overview of Cislunar Research Institutions and Teams | DFH Satellite Co., Ltd.

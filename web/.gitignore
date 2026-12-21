@@ -13,3 +13,6 @@
 .vuepress/public/glossary-dictionary-en.json
 .vuepress/public/glossary-dictionary-en.json.etag
 .vuepress/public/site-search-index.json
+.vuepress/public/llms.txt
+.vuepress/public/llms-full.txt
+.vuepress/public/llms-en.txt

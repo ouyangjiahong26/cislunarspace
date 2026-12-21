@@ -1,14 +1,14 @@
 ---
 title: Space Engineering University
-description: Overview of major cislunar research institutions, key laboratories, research teams, and their research directions in China and abroad as a reference for cooperation and exchange
-keywords: cislunar research institutions, key laboratories, research teams, domestic and international institutions, cooperation and exchange, research directions
+description: Space Engineering University disciplines and research on intelligent simulation architectures for cislunar situational awareness and resonant-orbit surveillance evaluation.
+keywords: Space Engineering University, cislunar situational awareness, intelligent simulation, resonant orbits
 author: 天疆说
 date: 2026-03-07
-lastUpdated: 2026-09-30
+lastUpdated: 2026-12-21
 permalink: /en/research-frontiers/institutions/seu/
 wechatShare:
   title: Overview of Cislunar Research Institutions and Teams | Space Engineering University
-  desc: A one-stop resource for cislunar research frontiers, terminology definitions, and tools.
+  desc: Space Engineering University disciplines and research on intelligent simulation architectures for cislunar situational awareness and resonant-orbit surveillance evaluation.
   image: /logo.png
 og:
   title: Overview of Cislunar Research Institutions and Teams | Space Engineering University

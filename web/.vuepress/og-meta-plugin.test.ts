@@ -103,4 +103,13 @@ describe('ogMetaPlugin', () => {
       'https://cislunarspace.cn/space-news/2026/05/figures/wechat.jpg',
     );
   });
+
+  test('emits og:type article for long-article pages', () => {
+    const page = createMockPage('/cislunar-orbits/dro/mechanics/', {
+      title: 'DRO 动力学',
+      description: '远距离逆行轨道的逆行几何与稳定性分析。',
+    });
+    const head = captureHead(page);
+    expect(getMetaContent(head, 'og:type')).toBe('article');
+  });
 });

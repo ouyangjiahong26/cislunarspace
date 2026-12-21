@@ -1,14 +1,14 @@
 ---
 title: 西北工业大学
-description: 盘点国内外地月空间研究的主要机构、重点实验室、研究团队及其研究方向，为合作与交流提供参考
-keywords: 地月空间研究机构, 重点实验室, 研究团队, 国内外机构, 合作交流, 研究方向
+description: 西北工业大学航天学科平台及党朝辉团队在地月空间轨道博弈、编队飞行与引力波探测方向的研究进展。
+keywords: 西北工业大学, NPU, 航天学院, 轨道博弈, 航天器编队飞行, 地月空间
 author: 天疆说
 date: 2026-03-07
-lastUpdated: 2026-09-30
+lastUpdated: 2026-12-21
 permalink: /research-frontiers/institutions/npu/
 wechatShare:
   title: 地月空间研究机构与团队盘点 | 西北工业大学
-  desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
+  desc: 西北工业大学航天学科平台及党朝辉团队在地月空间轨道博弈、编队飞行与引力波探测方向的研究进展。
   image: /logo.png
 og:
   title: 地月空间研究机构与团队盘点 | 西北工业大学

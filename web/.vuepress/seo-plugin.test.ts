@@ -15,8 +15,12 @@ const ALL_PATHS = new Set([
   '/en/cislunar-orbits/dro/mechanics/',
   '/glossary/fundamentals/synodic-period/',
   '/en/glossary/fundamentals/synodic-period/',
+  '/glossary/',
+  '/en/glossary/',
   '/references/',
-  '/ai-chat.html',
+  '/ai-chat/',
+  '/GLOSSARY/',
+  '/en/GLOSSARY/',
   '/404.html',
 ]);
 
@@ -221,7 +225,7 @@ describe('buildSeoHead', () => {
   test('缺少 keywords 时回退到站点默认关键词', () => {
     const zhHead = buildSeoHead(
       {
-        path: '/ai-chat.html',
+        path: '/ai-chat/',
         title: 'AI问答',
         frontmatter: {
           title: 'AI问答',
@@ -236,7 +240,7 @@ describe('buildSeoHead', () => {
 
     const enHead = buildSeoHead(
       {
-        path: '/en/GLOSSARY.html',
+        path: '/en/GLOSSARY/',
         title: 'Glossary',
         frontmatter: {
           title: 'Glossary',
@@ -253,12 +257,12 @@ describe('buildSeoHead', () => {
   test('非文章的普通页面输出 WebPage 与 BreadcrumbList 结构', () => {
     const head = buildSeoHead(
       {
-        path: '/ai-chat.html',
-        title: 'AI问答',
+        path: '/references/',
+        title: '参考文献',
         frontmatter: {
-          title: 'AI问答',
-          description: '使用 AI 助手了解地月空间知识。',
-          keywords: 'AI问答, 地月空间',
+          title: '参考文献',
+          description: '全站正文引用的地月空间文献汇总。',
+          keywords: '参考文献, 地月空间',
         },
       },
       ALL_PATHS,
@@ -269,8 +273,8 @@ describe('buildSeoHead', () => {
     );
     expect(page).toMatchObject({
       '@type': 'WebPage',
-      name: 'AI问答',
-      url: `${SITE_BASE_URL}/ai-chat.html`,
+      name: '参考文献',
+      url: `${SITE_BASE_URL}/references/`,
       inLanguage: 'zh-CN',
     });
     expect(page.isPartOf).toMatchObject({
@@ -282,6 +286,116 @@ describe('buildSeoHead', () => {
     );
     expect(breadcrumb).toBeDefined();
     expect(breadcrumb.itemListElement.length).toBeGreaterThanOrEqual(2);
+  });
+
+  test('术语词典首页输出 DefinedTermSet，AI 问答页输出 WebApplication，内部工程词汇表输出 noindex', () => {
+    const glossaryHead = buildSeoHead(
+      {
+        path: '/glossary/',
+        title: '地月空间术语词典',
+        frontmatter: {
+          title: '地月空间术语词典',
+          description: '地月空间专业术语体系。',
+        },
+      },
+      ALL_PATHS,
+    );
+    const termSet = findJsonLd(glossaryHead)['@graph'].find(
+      (node: Record<string, unknown>) => node['@type'] === 'DefinedTermSet',
+    );
+    expect(termSet).toMatchObject({
+      '@type': 'DefinedTermSet',
+      '@id': `${SITE_BASE_URL}/glossary/#termset`,
+      isAccessibleForFree: true,
+    });
+
+    const aiHead = buildSeoHead(
+      {
+        path: '/ai-chat/',
+        title: 'AI问答',
+        frontmatter: {
+          title: 'AI问答',
+          description: '使用 AI 助手了解地月空间知识。',
+        },
+      },
+      ALL_PATHS,
+    );
+    const app = findJsonLd(aiHead)['@graph'].find(
+      (node: Record<string, unknown>) => node['@type'] === 'WebApplication',
+    );
+    expect(app).toMatchObject({
+      '@type': 'WebApplication',
+      applicationCategory: 'EducationalApplication',
+      isAccessibleForFree: true,
+    });
+
+    const internalHead = buildSeoHead(
+      {
+        path: '/GLOSSARY/',
+        title: 'GLOSSARY',
+        frontmatter: { title: 'GLOSSARY', description: '内部词汇表。' },
+      },
+      ALL_PATHS,
+    );
+    expect(findMeta(internalHead, 'name', 'robots')[0]?.[1].content).toBe('noindex,follow');
+  });
+
+  test('首页与长文输出 Organization sameAs、license 与关键词等实体字段', () => {
+    const homeLd = findJsonLd(
+      buildSeoHead(
+        {
+          path: '/',
+          title: '地月空间入门指南',
+          frontmatter: { title: '地月空间入门指南', description: '地月空间知识库。' },
+        },
+        ALL_PATHS,
+      ),
+    );
+    expect(homeLd.alternateName).toContain('Cislunar Space Guide');
+    expect(homeLd.publisher.sameAs).toContain('https://github.com/ouyangjiahong26/cislunarspace');
+    expect(homeLd.isAccessibleForFree).toBe(true);
+
+    const articleLd = findJsonLd(
+      buildSeoHead(
+        {
+          path: '/cislunar-orbits/dro/mechanics/',
+          title: 'DRO 动力学',
+          frontmatter: {
+            title: 'DRO 动力学',
+            description: '远距离逆行轨道的逆行几何与稳定性分析。',
+            keywords: 'DRO, 远距离逆行轨道',
+          },
+        },
+        ALL_PATHS,
+      ),
+    );
+    const article = articleLd['@graph'].find(
+      (node: Record<string, unknown>) => node['@type'] === 'Article',
+    );
+    expect(article.keywords).toEqual(['DRO', '远距离逆行轨道']);
+    expect(article.image).toBe(`${SITE_BASE_URL}/logo.png`);
+    expect(article.isAccessibleForFree).toBe(true);
+    expect(article.publisher.sameAs).toContain('https://github.com/ouyangjiahong26/cislunarspace');
+  });
+
+  test('术语词条从别名或标题括号提取 termCode', () => {
+    const head = buildSeoHead(
+      {
+        path: '/glossary/fundamentals/synodic-period/',
+        title: '近直线晕轨道（Near-Rectilinear Halo Orbit, NRHO）',
+        frontmatter: {
+          title: '近直线晕轨道（Near-Rectilinear Halo Orbit, NRHO）',
+          description: '近稳定的晕轨道族子集。',
+          aliases: ['9:2 NRHO', 'NRHO'],
+        },
+      },
+      ALL_PATHS,
+    );
+    const term = findJsonLd(head)['@graph'].find(
+      (node: Record<string, unknown>) => node['@type'] === 'DefinedTerm',
+    );
+    expect(term.termCode).toBe('NRHO');
+    expect(term.inDefinedTermSet['@id']).toBe(`${SITE_BASE_URL}/glossary/#termset`);
   });
 
   test('404 页面只输出 noindex', () => {

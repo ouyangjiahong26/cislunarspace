@@ -258,12 +258,17 @@ export function checkSeoMetadata(html: string, rel: string): string[] {
     );
   }
 
-  if (
-    !/<meta\s+name=["']robots["']\s+content=["']index,follow,max-image-preview:large["']/i.test(
-      html,
-    )
-  ) {
-    issues.push(`${normalizedRel}: missing index robots meta`);
+  const isInternalNoindex =
+    normalizedRel === 'GLOSSARY/index.html' || normalizedRel === 'en/GLOSSARY/index.html';
+  const expectedRobots = isInternalNoindex
+    ? 'noindex,follow'
+    : 'index,follow,max-image-preview:large';
+  const robotsRe = new RegExp(
+    `<meta\\s+name=["']robots["']\\s+content=["']${expectedRobots}["']`,
+    'i',
+  );
+  if (!robotsRe.test(html)) {
+    issues.push(`${normalizedRel}: missing ${expectedRobots} robots meta`);
   }
 
   if (!/<meta\s+name=["']keywords["']\s+content=["'][^"']+["']/i.test(html)) {
@@ -618,6 +623,9 @@ function verifyCurrent(distRoot: string): void {
     '404.html',
     'sitemap.xml',
     'robots.txt',
+    'llms.txt',
+    'llms-full.txt',
+    'llms-en.txt',
   ];
   const missingKeys = keyPages.filter((rel) => !exists(path.join(distRoot, rel)));
   record({

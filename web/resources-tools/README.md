@@ -2,6 +2,7 @@
 permalink: /resources-tools/
 title: 地月空间资源与工具
 description: 仿真软件、核心算法库、数据资源与计算平台索引。
+keywords: 地月空间工具, GMAT, STK, ATK, Cesium, 轨道仿真软件, 开源算法库, 星历数据集
 lastUpdated: 2026-12-19
 wechatShare:
   title: 地月空间资源与工具

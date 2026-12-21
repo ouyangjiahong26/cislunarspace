@@ -47,7 +47,9 @@ wechatShare:
 
 ## 搜索引擎元数据的生成
 
-canonical、hreflang、robots、keywords、author、og:locale 与 JSON-LD 在构建时由 `web/.vuepress/seo-plugin.ts` 生成，不需要手写。canonical 使用页面 permalink 的绝对地址。hreflang 只在对应语言的页面实际存在时输出，并以中文页面作为 x-default。首页输出 WebSite 结构，长文页输出 Article 结构，术语词条输出 DefinedTerm 结构，其余页面输出 WebPage 结构，非首页页面同时输出 BreadcrumbList 结构。404 页面只输出 noindex。
+canonical、hreflang、robots、keywords、author、og:locale 与 JSON-LD 在构建时由 `web/.vuepress/seo-plugin.ts` 生成，不需要手写。canonical 使用页面 permalink 的绝对地址。hreflang 只在对应语言的页面实际存在时输出，并以中文页面作为 x-default。首页输出 WebSite 结构（含 Organization、alternateName、license 与 about），术语词典首页输出 DefinedTermSet 结构，AI 问答页输出 WebApplication 结构，长文页输出 Article 结构（含 image、keywords、license 与 Organization），术语词条输出 DefinedTerm 结构（在可识别时补充 termCode），其余页面输出 WebPage 结构，非首页页面同时输出 BreadcrumbList 结构。404 页面只输出 noindex。内部工程词汇表（`/GLOSSARY/` 与 `/en/GLOSSARY/`）输出 noindex,follow 并从 sitemap 排除。
+
+构建期生成器 `web/.vuepress/generators/llms.ts` 会同时产出 `llms.txt`、`llms-full.txt` 与 `llms-en.txt`，为检索增强与大模型引用提供站点导览与清理后的知识摘要。
 
 页面关键词取 `keywords` 字段，缺失时使用站点默认关键词。sitemap 的 `lastmod` 取 `lastUpdated`，缺失时取 `date`，两者都没有的页面不输出 `lastmod`。修改内容后同步更新 `lastUpdated`，搜索引擎才能据此判断页面确实更新过。
 

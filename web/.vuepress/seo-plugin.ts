@@ -3,6 +3,10 @@ import { buildBreadcrumbs, classifyPageTemplate } from './theme/navigation/page-
 import { localeFromPath, stripLocalePrefix, type SiteLocale } from './utils/locale';
 
 export const SITE_BASE_URL = 'https://cislunarspace.cn';
+const REPO_URL = 'https://github.com/ouyangjiahong26/cislunarspace';
+const LICENSE_URL = 'https://www.apache.org/licenses/LICENSE-2.0';
+const INTERNAL_NOINDEX_PATHS = new Set(['/GLOSSARY/', '/en/GLOSSARY/']);
+const ACRONYM_RE = /^[A-Z][A-Z0-9-]{1,11}$/;
 
 type HeadEntry = [string, Record<string, string>, string?];
 
@@ -17,9 +21,11 @@ interface LocaleMeta {
   lang: string;
   ogLocale: string;
   siteName: string;
+  alternateSiteName: string;
   siteDescription: string;
   glossaryName: string;
   defaultKeywords: string;
+  aboutTopics: string[];
 }
 
 const LOCALE_META: Record<SiteLocale, LocaleMeta> = {
@@ -28,23 +34,73 @@ const LOCALE_META: Record<SiteLocale, LocaleMeta> = {
     lang: 'zh-CN',
     ogLocale: 'zh_CN',
     siteName: '地月空间入门指南',
+    alternateSiteName: 'Cislunar Space Guide',
     siteDescription:
       '面向中文读者的地月空间知识库，梳理地月空间定义、轨道力学、平动点轨道、探月工程与航天任务，提供术语词典、研究前沿与工具资源。',
     glossaryName: '地月空间术语词典',
     defaultKeywords: '地月空间, 轨道力学, 平动点轨道, NRHO, 探月工程, 术语词典',
+    aboutTopics: ['地月空间', '轨道力学', '三体问题', '平动点轨道', '探月工程'],
   },
   en: {
     prefix: '/en/',
     lang: 'en-US',
     ogLocale: 'en_US',
     siteName: 'Cislunar Space Guide',
+    alternateSiteName: '地月空间入门指南',
     siteDescription:
       'A systematic guide to cislunar space science, orbital mechanics, libration point orbits, and lunar exploration, with a glossary, research frontiers, and tool resources.',
     glossaryName: 'Cislunar Space Glossary',
     defaultKeywords:
       'cislunar space, orbital mechanics, libration point orbits, NRHO, lunar exploration, glossary',
+    aboutTopics: [
+      'Cislunar Space',
+      'Orbital Mechanics',
+      'Three-Body Problem',
+      'Libration Point Orbits',
+      'Lunar Exploration',
+    ],
   },
 };
+
+function buildOrganizationNode(meta: LocaleMeta): Record<string, unknown> {
+  return {
+    '@type': 'Organization',
+    '@id': `${SITE_BASE_URL}/#organization`,
+    name: meta.siteName,
+    alternateName: meta.alternateSiteName,
+    url: `${SITE_BASE_URL}/`,
+    logo: { '@type': 'ImageObject', url: `${SITE_BASE_URL}/logo.png` },
+    sameAs: [REPO_URL],
+  };
+}
+
+function resolvePageImageUrl(fm: Record<string, unknown>, pagePath: string): string {
+  const wechatShare = fm.wechatShare as Record<string, unknown> | undefined;
+  const raw = toText(wechatShare?.image) || toText(fm.image);
+  if (!raw) return `${SITE_BASE_URL}/logo.png`;
+  if (/^https?:\/\//i.test(raw)) return raw;
+  if (raw.startsWith('/')) return `${SITE_BASE_URL}${raw}`;
+  if (raw.startsWith('./')) {
+    const dir = pagePath.replace(/[^/]+\/?$/, '');
+    return `${SITE_BASE_URL}${dir}${raw.slice(2)}`;
+  }
+  return `${SITE_BASE_URL}/logo.png`;
+}
+
+function extractTermCode(title: string, aliases: readonly string[]): string | undefined {
+  for (const alias of aliases) {
+    const trimmed = alias.trim();
+    if (ACRONYM_RE.test(trimmed)) return trimmed;
+  }
+  const paren = /[（(]([^）)]+)[）)]\s*$/.exec(title)?.[1];
+  if (paren) {
+    const parts = paren.split(/[,，/]/).map((part) => part.trim());
+    for (let i = parts.length - 1; i >= 0; i -= 1) {
+      if (ACRONYM_RE.test(parts[i]!)) return parts[i];
+    }
+  }
+  return undefined;
+}
 
 const DATE_RE = /^\d{4}-\d{2}-\d{2}/;
 
@@ -154,6 +210,8 @@ export function buildJsonLd(
     url: siteRoot,
   };
 
+  const organizationNode = buildOrganizationNode(meta);
+
   if (route === '/') {
     return {
       '@context': 'https://schema.org',
@@ -161,8 +219,13 @@ export function buildJsonLd(
       '@id': websiteId,
       url: siteRoot,
       name: meta.siteName,
+      alternateName: [meta.alternateSiteName, 'cislunarspace.cn'],
       description,
       inLanguage: meta.lang,
+      isAccessibleForFree: true,
+      license: LICENSE_URL,
+      about: meta.aboutTopics.map((topic) => ({ '@type': 'Thing', name: topic })),
+      publisher: organizationNode,
     };
   }
 
@@ -171,8 +234,36 @@ export function buildJsonLd(
   const templateKind = classifyPageTemplate(page.path, fm);
   const graph: Array<Record<string, unknown>> = [];
 
-  if (templateKind === 'glossary-entry') {
+  if (route === '/glossary/') {
+    graph.push({
+      '@type': 'DefinedTermSet',
+      '@id': `${siteRoot}glossary/#termset`,
+      name: meta.glossaryName,
+      description,
+      url,
+      inLanguage: meta.lang,
+      isAccessibleForFree: true,
+      license: LICENSE_URL,
+      isPartOf: websiteRef,
+      publisher: organizationNode,
+    });
+  } else if (route === '/ai-chat/') {
+    graph.push({
+      '@type': 'WebApplication',
+      '@id': `${url}#app`,
+      name: title,
+      description,
+      url,
+      applicationCategory: 'EducationalApplication',
+      operatingSystem: 'All',
+      inLanguage: meta.lang,
+      isAccessibleForFree: true,
+      provider: organizationNode,
+      isPartOf: websiteRef,
+    });
+  } else if (templateKind === 'glossary-entry') {
     const aliases = parseKeywordList(fm.aliases);
+    const termCode = extractTermCode(title, aliases);
     graph.push({
       '@type': 'DefinedTerm',
       '@id': `${url}#term`,
@@ -180,8 +271,10 @@ export function buildJsonLd(
       description,
       url,
       inLanguage: meta.lang,
+      ...(termCode ? { termCode } : {}),
       inDefinedTermSet: {
         '@type': 'DefinedTermSet',
+        '@id': `${siteRoot}glossary/#termset`,
         name: meta.glossaryName,
         url: `${SITE_BASE_URL}${locale === 'en' ? '/en/glossary/' : '/glossary/'}`,
       },
@@ -192,6 +285,7 @@ export function buildJsonLd(
     const published = toDateOnly(fm.date);
     const modified = toDateOnly(fm.lastUpdated) ?? published;
     const authorName = toText(fm.author);
+    const keywords = parseKeywordList(fm.keywords);
     graph.push({
       '@type': 'Article',
       '@id': `${url}#article`,
@@ -199,16 +293,15 @@ export function buildJsonLd(
       description,
       url,
       mainEntityOfPage: url,
+      image: resolvePageImageUrl(fm, page.path),
       inLanguage: meta.lang,
+      isAccessibleForFree: true,
+      license: LICENSE_URL,
+      ...(keywords.length > 0 ? { keywords } : {}),
       ...(published ? { datePublished: published } : {}),
       ...(modified ? { dateModified: modified } : {}),
       ...(authorName ? { author: { '@type': 'Organization', name: authorName } } : {}),
-      publisher: {
-        '@type': 'Organization',
-        name: meta.siteName,
-        url: `${SITE_BASE_URL}/`,
-        logo: { '@type': 'ImageObject', url: `${SITE_BASE_URL}/logo.png` },
-      },
+      publisher: organizationNode,
       isPartOf: websiteRef,
     });
   } else {
@@ -244,7 +337,10 @@ export function buildSeoHead(page: SeoPage, allPaths: ReadonlySet<string>): Head
 
   head.push(['link', { rel: 'canonical', href: SITE_BASE_URL + page.path }]);
   head.push(...buildHreflangLinks(page.path, allPaths));
-  head.push(['meta', { name: 'robots', content: 'index,follow,max-image-preview:large' }]);
+  const robotsDirective = INTERNAL_NOINDEX_PATHS.has(page.path)
+    ? 'noindex,follow'
+    : 'index,follow,max-image-preview:large';
+  head.push(['meta', { name: 'robots', content: robotsDirective }]);
 
   const keywords = parseKeywordList(fm.keywords);
   const keywordList = keywords.length > 0 ? keywords : parseKeywordList(meta.defaultKeywords);

@@ -1,14 +1,14 @@
 ---
 title: Northwestern Polytechnical University
-description: Overview of major cislunar research institutions, key laboratories, research teams, and their research directions in China and abroad as a reference for cooperation and exchange
-keywords: cislunar research institutions, key laboratories, research teams, domestic and international institutions, cooperation and exchange, research directions
+description: Northwestern Polytechnical University (NPU) aerospace research platforms and Professor Dang Zhaohui's team work on cislunar orbital games, formation flying, and gravitational-wave detection.
+keywords: Northwestern Polytechnical University, NPU, orbital games, spacecraft formation flying, cislunar space
 author: 天疆说
 date: 2026-03-07
-lastUpdated: 2026-09-30
+lastUpdated: 2026-12-21
 permalink: /en/research-frontiers/institutions/npu/
 wechatShare:
   title: Overview of Cislunar Research Institutions and Teams | Northwestern Polytechnical University
-  desc: A one-stop resource for cislunar research frontiers, terminology definitions, and tools.
+  desc: Northwestern Polytechnical University (NPU) aerospace research platforms and Professor Dang Zhaohui's team work on cislunar orbital games, formation flying, and gravitational-wave detection.
   image: /logo.png
 og:
   title: Overview of Cislunar Research Institutions and Teams | Northwestern Polytechnical University

@@ -188,6 +188,7 @@ export default defineUserConfig({
     sitemapPlugin({
       hostname: domain,
       changefreq: 'weekly',
+      excludePaths: ['/GLOSSARY/', '/en/GLOSSARY/', '/404.html'],
       modifyTimeGetter: sitemapLastmod,
     }),
     readingTemplatePlugin,

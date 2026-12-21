@@ -1,6 +1,7 @@
 ---
 title: Publication Board
 description: Browse cislunar literature cited on this site by publication venue, year, and month, and view publication records and count distributions.
+keywords: cislunar literature, academic papers, journals and conferences, publication board, citations
 author: 天疆说
 date: 2026-10-31
 lastUpdated: 2026-10-31

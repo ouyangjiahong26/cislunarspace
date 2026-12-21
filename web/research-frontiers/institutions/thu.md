@@ -1,14 +1,14 @@
 ---
 title: 清华大学
-description: 盘点国内外地月空间研究的主要机构、重点实验室、研究团队及其研究方向，为合作与交流提供参考
-keywords: 地月空间研究机构, 重点实验室, 研究团队, 国内外机构, 合作交流, 研究方向
+description: 清华大学及其宝音贺西团队在地月空间 DRO 航班化往返转移多脉冲轨迹优化与拟 Halo 轨道设计方向的研究成果。
+keywords: 清华大学, THU, 宝音贺西, DRO, 航班化转移, 拟 Halo 轨道, 轨迹优化
 author: 天疆说
 date: 2026-03-07
-lastUpdated: 2026-09-30
+lastUpdated: 2026-12-21
 permalink: /research-frontiers/institutions/thu/
 wechatShare:
   title: 地月空间研究机构与团队盘点 | 清华大学
-  desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
+  desc: 清华大学及其宝音贺西团队在地月空间 DRO 航班化往返转移多脉冲轨迹优化与拟 Halo 轨道设计方向的研究成果。
   image: /logo.png
 og:
   title: 地月空间研究机构与团队盘点 | 清华大学

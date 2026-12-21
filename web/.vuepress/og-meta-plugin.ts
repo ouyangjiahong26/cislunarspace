@@ -1,4 +1,5 @@
 import { normalizePageMetadata } from './utils/page-metadata';
+import { classifyPageTemplate } from './theme/navigation/page-navigation';
 
 const ogMetaPlugin = {
   name: 'plugin-og-meta',
@@ -24,7 +25,9 @@ const ogMetaPlugin = {
       addMeta({ name: 'twitter:description', content: metadata.description });
     }
 
-    addMeta({ property: 'og:type', content: metadata.type });
+    const ogType =
+      classifyPageTemplate(page.path, fm) === 'long-article' ? 'article' : metadata.type;
+    addMeta({ property: 'og:type', content: ogType });
     addMeta({ property: 'og:site_name', content: metadata.siteName });
     addMeta({ property: 'og:url', content: metadata.url });
     addMeta({ property: 'og:image', content: metadata.image });
