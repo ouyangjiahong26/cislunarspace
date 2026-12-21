@@ -62,7 +62,7 @@
   - 如何验证：跑了哪些命令和测试，结果是什么。只报事实：数字、命令、截图。既存失败如实标注 pre-existing，与本体改动关联不明也要说明。不写应当通过。
   - 从哪里继续读：关键文件和后续工作在哪。
 - 与 issue 方案不一致的落法，单独一段交代原因，不混进改动清单。说不清对账的，Closes 改 Refs。
-- 仓库没有自动审查 bot。提交 PR 后，除等待 lint 检查外，还要等待 CODEOWNERS 指定的维护者批准。意见为需要修改时，直接修改并重新推送，不必等检查。
+- 仓库配置了 cislunarspace-bot 自动审查。提交 PR 后，除等待 lint 检查外还要等待 bot 审查。bot 结论为可合并时，继续等待 lint 检查。结论为需要修改时，直接修改并重新推送，不必等检查。
 
 ### 评论
 
@@ -91,7 +91,7 @@
 
 本仓库工程技能的配置入口。`triage`、`code-review`、`open-pr`、`merge-pr` 等技能运行时读取：
 
-- `docs/agents/issue-tracker.md`：GitHub issue 与 pull request（`gh` CLI）的全部约定，外部 PR 也作为分诊入口，含状态与优先级标签、看板视图、评审与检查契约、合并方式、分支规则、CI、Release 命令、产品验证和平台侧一次性初始化清单。消费者：`/open-pr`、`/merge-pr`、`/issue-pipeline`、`/triage`。
+- `docs/agents/issue-tracker.md`：GitHub issue 与 pull request（`gh` CLI）的全部约定，外部 PR 也作为分诊入口，含状态与优先级标签、看板视图、bot 评审与 CI 读取约定、合并方式、分支规则、CI、Release 命令、产品验证和平台侧一次性初始化清单。消费者：`/open-pr`、`/merge-pr`、`/issue-pipeline`、`/triage`。
 - `docs/agents/triage-labels.md`：两个分诊分类角色（bug / enhancement）与五个状态角色（needs-triage / needs-info / ready-for-agent / ready-for-human / wontfix）到本仓标签字符串的映射。消费者：`/triage`。wontfix 映射到 `status::no-action` 标签，关闭前打上。
 - `docs/agents/domain.md`：工程技能探索前先读根 `GLOSSARY.md`（或按 `GLOSSARY-MAP.md` 选上下文）与 `docs/adr/`，输出按术语表用词、与 ADR 冲突须标注。消费者：`/domain-modeling`、`/grill-with-docs`、`/tdd`、`/diagnosing-bugs`、`/triage`。
 
