@@ -41,11 +41,6 @@ export default {
   social: [{ label: 'GitHub', href: SITE_REPO_URL, icon: 'github' }],
   friendLinks: [
     {
-      label: '智慧学习助手 UStudy',
-      labelEn: 'UStudy Smart Learning Assistant',
-      href: 'https://ustudy.top/',
-    },
-    {
       label: '航天任务工具箱 ATK',
       labelEn: 'ATK Mission Toolkit',
       href: 'https://www.osredm.com/atknudt/atk/about',
