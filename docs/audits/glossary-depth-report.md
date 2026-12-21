@@ -4,42 +4,22 @@
 
 ## 中文词条
 
-共 829 条，中位数 215 字，低于 150 字的 188 条，低于 200 字的 372 条，低于 100 字的 13 条。
+共 829 条，中位数 225 字，低于 150 字的 163 条，低于 200 字的 347 条，低于 100 字的 2 条。
 
 低于 150 字的词条按篇幅升序：
 
 | 篇幅 | 词条 | 小节数 |
 | ---: | --- | ---: |
-| 85 | `web/glossary/navigation/u-ocbe.md` | 3 |
-| 89 | `web/glossary/navigation/transfer-cost-heat-map.md` | 3 |
-| 91 | `web/glossary/orbits/earth-moon-triangular-libration-point-transfer-network.md` | 3 |
-| 91 | `web/glossary/orbits/grouping-of-transfers.md` | 3 |
-| 92 | `web/glossary/dynamics/foundations/control-curve-ui.md` | 3 |
-| 93 | `web/glossary/dynamics/foundations/spherical-pendulum.md` | 3 |
-| 97 | `web/glossary/dynamics/foundations/power-limited-engine.md` | 3 |
-| 97 | `web/glossary/dynamics/numerical-methods/pseudo-inverse-newton-update.md` | 3 |
-| 97 | `web/glossary/dynamics/numerical-methods/sampling-based-reachable-set-approximation-algorithm.md` | 3 |
-| 97 | `web/glossary/orbits/family-curve-of-transfers.md` | 3 |
 | 97 | `web/glossary/orbits/fmr-2.md` | 3 |
 | 98 | `web/glossary/dynamics/foundations/vsi.md` | 3 |
-| 99 | `web/glossary/dynamics/foundations/endpoint-mapping.md` | 3 |
-| 100 | `web/glossary/dynamics/relative-guidance-control/im.md` | 3 |
 | 101 | `web/glossary/dynamics/foundations/third-order-richardson-expansion.md` | 3 |
-| 101 | `web/glossary/dynamics/numerical-methods/mcts.md` | 3 |
 | 101 | `web/glossary/dynamics/optimal-control/colt.md` | 4 |
-| 101 | `web/glossary/observation/dro-capture-projection-surface.md` | 3 |
-| 101 | `web/glossary/orbits/low-thrust-trajectory.md` | 3 |
 | 101 | `web/glossary/orbits/p2ho2.md` | 3 |
-| 102 | `web/glossary/orbits/phasing-loop-transfer.md` | 3 |
 | 103 | `web/glossary/dynamics/foundations/connection.md` | 3 |
-| 103 | `web/glossary/dynamics/numerical-methods/numerical-integration-orbit-propagation.md` | 3 |
 | 103 | `web/glossary/dynamics/optimal-control/lagrange-relaxation.md` | 4 |
 | 103 | `web/glossary/dynamics/optimal-control/lm.md` | 3 |
-| 104 | `web/glossary/dynamics/libration-point-orbits/lagrange-stability.md` | 3 |
 | 105 | `web/glossary/dynamics/foundations/de.md` | 3 |
-| 105 | `web/glossary/dynamics/foundations/non-gaussian-distribution.md` | 3 |
 | 105 | `web/glossary/dynamics/libration-point-orbits/quasi-random-process-for-periodic-orbit-generation.md` | 3 |
-| 105 | `web/glossary/dynamics/relative-guidance-control/arrival-deflection-angle.md` | 3 |
 | 105 | `web/glossary/navigation/ocbe.md` | 3 |
 | 105 | `web/glossary/orbits/el1-orbit.md` | 3 |
 | 106 | `web/glossary/dynamics/optimal-control/opt-mi.md` | 3 |
@@ -48,8 +28,6 @@
 | 107 | `web/glossary/dynamics/foundations/matching-conditions.md` | 3 |
 | 108 | `web/glossary/dynamics/foundations/weierstrass-erdmann-corner-conditions.md` | 4 |
 | 108 | `web/glossary/orbits/aro.md` | 4 |
-| 109 | `web/glossary/dynamics/libration-point-orbits/c-m.md` | 3 |
-| 109 | `web/glossary/observation/kordylewski-clouds.md` | 3 |
 | 109 | `web/glossary/orbits/circular-orbit-boundary-conditions.md` | 3 |
 | 109 | `web/glossary/orbits/zm.md` | 3 |
 | 110 | `web/glossary/communication/lunar-relay-communication-satellite-architecture.md` | 3 |
@@ -64,12 +42,9 @@
 | 111 | `web/glossary/orbits/departure-time.md` | 3 |
 | 112 | `web/glossary/navigation/libration-point-navigation.md` | 3 |
 | 112 | `web/glossary/orbits/drift-trajectory.md` | 3 |
-| 113 | `web/glossary/dynamics/libration-point-orbits/lagrange-jacobi-identity.md` | 3 |
-| 113 | `web/glossary/dynamics/numerical-methods/newton-raphson-method.md` | 3 |
 | 114 | `web/glossary/dynamics/foundations/conservative-system.md` | 3 |
 | 114 | `web/glossary/dynamics/foundations/focal-distance.md` | 3 |
 | 114 | `web/glossary/dynamics/foundations/symbolic-manipulator.md` | 3 |
-| 114 | `web/glossary/dynamics/libration-point-orbits/arnold-diffusion.md` | 3 |
 | 114 | `web/glossary/dynamics/libration-point-orbits/equilateral-triangle-libration-point.md` | 3 |
 | 114 | `web/glossary/dynamics/optimal-control/tosocs.md` | 3 |
 | 114 | `web/glossary/dynamics/relative-guidance-control/lie-transformation.md` | 3 |
@@ -201,53 +176,30 @@
 
 ## 英文词条
 
-共 829 条，中位数 140 词，低于 150 词的 448 条，低于 200 词的 520 条，低于 100 词的 204 条。
+共 829 条，中位数 148 词，低于 150 词的 423 条，低于 200 词的 514 条，低于 100 词的 179 条。
 
 低于 150 词的词条按篇幅升序：
 
 | 篇幅 | 词条 | 小节数 |
 | ---: | --- | ---: |
-| 45 | `web/en/glossary/navigation/u-ocbe.md` | 3 |
-| 52 | `web/en/glossary/dynamics/foundations/endpoint-mapping.md` | 3 |
-| 53 | `web/en/glossary/navigation/transfer-cost-heat-map.md` | 3 |
 | 55 | `web/en/glossary/dynamics/optimal-control/colt.md` | 4 |
-| 55 | `web/en/glossary/orbits/grouping-of-transfers.md` | 3 |
 | 56 | `web/en/glossary/dynamics/foundations/connection.md` | 3 |
-| 57 | `web/en/glossary/dynamics/foundations/control-curve-ui.md` | 3 |
-| 57 | `web/en/glossary/dynamics/numerical-methods/sampling-based-reachable-set-approximation-algorithm.md` | 3 |
-| 58 | `web/en/glossary/dynamics/foundations/power-limited-engine.md` | 3 |
 | 58 | `web/en/glossary/dynamics/foundations/vsi.md` | 3 |
-| 58 | `web/en/glossary/orbits/family-curve-of-transfers.md` | 3 |
-| 59 | `web/en/glossary/dynamics/numerical-methods/mcts.md` | 3 |
-| 59 | `web/en/glossary/orbits/earth-moon-triangular-libration-point-transfer-network.md` | 3 |
-| 59 | `web/en/glossary/orbits/phasing-loop-transfer.md` | 3 |
 | 60 | `web/en/glossary/dynamics/foundations/de.md` | 3 |
-| 60 | `web/en/glossary/dynamics/foundations/non-gaussian-distribution.md` | 3 |
-| 60 | `web/en/glossary/dynamics/foundations/spherical-pendulum.md` | 3 |
-| 60 | `web/en/glossary/dynamics/numerical-methods/numerical-integration-orbit-propagation.md` | 3 |
 | 60 | `web/en/glossary/navigation/ocbe.md` | 3 |
-| 60 | `web/en/glossary/orbits/low-thrust-trajectory.md` | 3 |
-| 61 | `web/en/glossary/dynamics/numerical-methods/pseudo-inverse-newton-update.md` | 3 |
 | 61 | `web/en/glossary/dynamics/relative-guidance-control/elliptic-linearized-equations-of-relative-motion.md` | 4 |
 | 61 | `web/en/glossary/orbits/p2ho2.md` | 3 |
 | 62 | `web/en/glossary/orbits/fmr-2.md` | 3 |
 | 63 | `web/en/glossary/communication/lunar-relay-communication-satellite-architecture.md` | 3 |
 | 63 | `web/en/glossary/dynamics/foundations/matching-conditions.md` | 3 |
 | 63 | `web/en/glossary/dynamics/optimal-control/lagrange-relaxation.md` | 4 |
-| 63 | `web/en/glossary/dynamics/relative-guidance-control/im.md` | 3 |
 | 64 | `web/en/glossary/orbits/circular-orbit-boundary-conditions.md` | 3 |
-| 65 | `web/en/glossary/dynamics/libration-point-orbits/arnold-diffusion.md` | 3 |
 | 66 | `web/en/glossary/dynamics/foundations/focal-distance.md` | 3 |
 | 66 | `web/en/glossary/dynamics/foundations/third-order-richardson-expansion.md` | 3 |
-| 66 | `web/en/glossary/dynamics/libration-point-orbits/c-m.md` | 3 |
 | 66 | `web/en/glossary/dynamics/libration-point-orbits/quasi-random-process-for-periodic-orbit-generation.md` | 3 |
-| 67 | `web/en/glossary/dynamics/libration-point-orbits/lagrange-stability.md` | 3 |
 | 67 | `web/en/glossary/dynamics/optimal-control/cmdp.md` | 3 |
 | 67 | `web/en/glossary/dynamics/optimal-control/lm.md` | 3 |
 | 67 | `web/en/glossary/dynamics/optimal-control/opt-mi.md` | 3 |
-| 67 | `web/en/glossary/dynamics/relative-guidance-control/arrival-deflection-angle.md` | 3 |
-| 67 | `web/en/glossary/observation/dro-capture-projection-surface.md` | 3 |
-| 67 | `web/en/glossary/observation/kordylewski-clouds.md` | 3 |
 | 67 | `web/en/glossary/orbits/smoothed-trajectory.md` | 3 |
 | 68 | `web/en/glossary/dynamics/relative-guidance-control/lie-transformation.md` | 3 |
 | 68 | `web/en/glossary/orbits/low-thrust-orbit-transfer.md` | 3 |
@@ -273,7 +225,6 @@
 | 71 | `web/en/glossary/orbits/heterogeneous-orbits.md` | 3 |
 | 71 | `web/en/glossary/orbits/qpo.md` | 3 |
 | 71 | `web/en/glossary/orbits/slpo.md` | 3 |
-| 72 | `web/en/glossary/dynamics/numerical-methods/newton-raphson-method.md` | 3 |
 | 72 | `web/en/glossary/dynamics/perturbation-models/real-force-model.md` | 3 |
 | 72 | `web/en/glossary/orbits/isp.md` | 3 |
 | 73 | `web/en/glossary/dynamics/foundations/weierstrass-erdmann-corner-conditions.md` | 4 |
@@ -288,7 +239,6 @@
 | 76 | `web/en/glossary/dynamics/foundations/cross-product-control.md` | 3 |
 | 76 | `web/en/glossary/dynamics/foundations/heterospace-system.md` | 3 |
 | 76 | `web/en/glossary/dynamics/foundations/nonlinear-tuning.md` | 3 |
-| 76 | `web/en/glossary/dynamics/libration-point-orbits/lagrange-jacobi-identity.md` | 3 |
 | 76 | `web/en/glossary/orbits/inclination-change.md` | 3 |
 | 76 | `web/en/glossary/orbits/zm.md` | 3 |
 | 77 | `web/en/glossary/dynamics/foundations/zero-radial-velocity-condition.md` | 3 |

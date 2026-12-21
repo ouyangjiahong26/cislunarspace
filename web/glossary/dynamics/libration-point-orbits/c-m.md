@@ -1,36 +1,34 @@
 ---
 title: C-M管（Conley-McGehee Tube, C-M Tube）
-description: Conley和McGehee提出的周期轨道稳定和不稳定不变流形形成的二维超曲面，将转移轨道分为穿的和非穿的两类。
+description: 共线平动点附近周期轨道的稳定与不稳定流形构成的管状曲面，把附近轨道分为穿越与非穿越两类。
 keywords: C-M管, Conley-McGehee Tube, C-M Tube, C-M管, 轨道力学, 动力学, 控制
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-07-31
+lastUpdated: 2026-12-21
 wechatShare:
   title: C-M管（Conley-McGehee Tube, C-M Tube）
   desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
   image: /logo.png
 og:
   title: C-M管详解 | 术语定义
-  description: Conley和McGehee提出的周期轨道稳定和不稳定不变流形形成的二维超曲面，将转移轨道分为穿的和非穿的两类。
+  description: 共线平动点附近周期轨道的稳定与不稳定流形构成的管状曲面，把附近轨道分为穿越与非穿越两类。
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: C-M管详解 | 术语定义
-  description: Conley和McGehee提出的周期轨道稳定和不稳定不变流形形成的二维超曲面，将转移轨道分为穿的和非穿的两类。
+  description: 共线平动点附近周期轨道的稳定与不稳定流形构成的管状曲面，把附近轨道分为穿越与非穿越两类。
   image: /logo.png
 permalink: /glossary/dynamics/libration-point-orbits/c-m/
 ---
 
-# C-M管（Conley-McGehee Tube, C-M Tube）
-
 ## 定义
 
-Conley和McGehee提出的周期轨道稳定和不稳定不变流形形成的二维超曲面，将转移轨道分为穿的和非穿的两类\cite{xuConstructionLowenergyCislunar2013}。
+C-M 管是 Conley 与 McGehee 在研究共线平动点附近动力学时提出的管状不变流形：周期轨道的稳定流形与不稳定流形在四维能量面上各形成三维管状曲面，管内的轨道在能量面上可以穿越颈部，管外的轨道被反射回原区域，管壁上的轨道渐近地趋向周期轨道 \cite{xuConstructionLowenergyCislunar2013}。在平面问题中能量面是三维的，管退化为二维曲面。
 
-## 应用价值
+## 物理机制与工程价值
 
-该概念在地月空间研究和工程实践中具有应用价值，有助于理解该领域的核心原理。
+C-M 管是低能转移的几何语言：从地球区域进入月球区域的轨道必须位于 L1 或 L2 的 C-M 管内部，转移设计就是让出发轨道的末端落在目标管内。管在庞加莱截面上的投影是一个圆盘，两管的交叠区域给出异宿连接与零脉冲转移。管的位置与形状随雅可比常数变化，能量越高管越细，因此捕获窗口也随能量变化。工程上用 C-M 管的截面位置确定插入脉冲与发射窗口，在日地与地月系统的拼接中管更是跨系统转移的基础。
 
 ## 相关概念
 
@@ -38,3 +36,6 @@ Conley和McGehee提出的周期轨道稳定和不稳定不变流形形成的二�
 - 有动力月球借力（Powered Lunar Flyby, PLF）
 - [平面圆形限制性三体问题（Planar Circular Restricted Three-Body Problem, PCRTBP）](/glossary/dynamics/libration-point-orbits/cr3bp/)
 - 插入速度增量（Insertion Delta-V）
+- [不变流形](/glossary/dynamics/libration-point-orbits/invariant-manifold/)
+- [低能转移（Low-Energy Transfer）](/glossary/orbits/low-energy-transfer/)
+- [不变流形管（Invariant Manifold Tube）](/glossary/dynamics/libration-point-orbits/flow-tube/)
