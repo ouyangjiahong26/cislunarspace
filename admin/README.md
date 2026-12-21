@@ -15,6 +15,8 @@
 
 ## 启动
 
+需要 Node.js 20.19 及以上的 20.x 版本，或 Node.js 22.12 及以上版本，与 Vite 8 的 `engines` 要求 `^20.19.0 || >=22.12.0` 一致。
+
 ```bash
 cd admin
 npm install
