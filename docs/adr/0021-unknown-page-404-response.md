@@ -2,6 +2,7 @@
 
 状态：已接受
 日期：2026-12-21
+取代：ADR 0018 的全部决策
 关联：GitHub issue #269、#270、#271、[ADR 0018](0018-unknown-page-redirect-home.md)
 
 ## 背景
@@ -13,7 +14,7 @@ ADR 0018 让边缘 vhost 拦截源站返回的页面 404 并跳转到首页，�
 1. 静态源站 `cislunarspace-origin` 的 server 块设置 `absolute_redirect off`，目录缺少尾斜杠时返回相对路径的 301，不暴露回源地址与端口。
 2. 静态源站 `cislunarspace-origin` 设置 `error_page 404 /404.html`，未知页面返回 404 状态码和 VuePress 构建的 `404.html`。该页面由 SEO 插件输出 `noindex,follow`，带有站点导航。
 3. 边缘 vhost `cislunarspace-main` 的 `location /` 去掉 `proxy_intercept_errors` 与 `error_page 404` 跳转，404 响应和状态码原样透传。带扩展名的缺失资源与独立 location 的 404 继续保持原响应。
-4. 边缘 vhost 为 `www.cislunarspace.cn` 单独设置 80 与 443 server，统一 301 到 `https://cislunarspace.cn$request_uri`，保留路径与查询参数。主域 443 server 只声明 `cislunarspace.cn`。
+4. 边缘 vhost 的 80 server 同时处理主域与 `www.cislunarspace.cn` 的 http 跳转，443 server 为 `www.cislunarspace.cn` 单独设置 301 到 `https://cislunarspace.cn$request_uri`，保留路径与查询参数。主域 443 server 只声明 `cislunarspace.cn`。
 5. `ai-chat` 与 `GLOSSARY` 页面统一为带尾斜杠的 permalink，旧的 `.html` 地址在边缘 vhost 精确匹配 301 到新地址，不带扩展名的旧地址由源站目录规则 301 到带斜杠地址。
 6. 配置行为同步记录在 `docs/internal/develop.md` 的部署一节与 `deploy/nginx-seo-example.conf`。线上 vhost 改动前备份到 `/home/ubuntu/nginx-backups/`，通过 `nginx -t` 校验后 reload。
 

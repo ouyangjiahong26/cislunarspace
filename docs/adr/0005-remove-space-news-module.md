@@ -6,7 +6,7 @@
 - Supersedes: 无
 - Superseded by: 无
 
-后续变更：[ADR 0018](0018-unknown-page-redirect-home.md) 把不存在的页面路径改为服务端跳转首页，本 ADR 中旧新闻 URL 直接 404 的约定不再适用，新闻模块的删除范围不变。
+后续变更：[ADR 0018](0018-unknown-page-redirect-home.md) 曾把不存在的页面路径改为服务端跳转首页，[ADR 0021](0021-unknown-page-404-response.md) 已取代 ADR 0018，旧新闻 URL 恢复按 404 处理，新闻模块的删除范围不变。
 
 ## Context
 
