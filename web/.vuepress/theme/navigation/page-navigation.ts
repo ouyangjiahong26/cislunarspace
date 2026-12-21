@@ -291,8 +291,8 @@ export function buildBreadcrumbs(
 
   const fallback: Record<string, string> =
     locale === 'en'
-      ? { '/references/': 'References', '/GLOSSARY.html': 'GLOSSARY' }
-      : { '/references/': '参考文献', '/GLOSSARY.html': 'GLOSSARY' };
+      ? { '/references/': 'References', '/GLOSSARY/': 'GLOSSARY' }
+      : { '/references/': '参考文献', '/GLOSSARY/': 'GLOSSARY' };
   const label = fallback[route] ?? pageTitle;
   if (label) crumbs.push({ label, path: localizePath(route, locale, routeExists) });
   return dedupeBreadcrumbs(crumbs);
@@ -327,7 +327,13 @@ export function buildSectionNavigation(
   const route = normalizeRoute(stripLocalePrefix(path));
   if (route.startsWith('/glossary/')) {
     const categories = categoriesFor(locale, glossaryCategories);
-    const topLevel = categories.filter((category) => !category.parentSlug);
+    const categoryExists = (slug: string) => {
+      if (!routeExists) return true;
+      return routeExists(localizePath(`/glossary/${slug}/`, locale, routeExists));
+    };
+    const topLevel = categories.filter(
+      (category) => !category.parentSlug && categoryExists(category.slug),
+    );
     return {
       label: locale === 'en' ? 'Glossary' : '术语词典',
       path: localizePath('/glossary/', locale, routeExists),
@@ -338,7 +344,7 @@ export function buildSectionNavigation(
         depth: 0,
         current: route.startsWith(`/glossary/${category.slug}/`),
         children: categories
-          .filter((child) => child.parentSlug === category.slug)
+          .filter((child) => child.parentSlug === category.slug && categoryExists(child.slug))
           .map((child) => ({
             id: `glossary/${child.slug}`,
             label: child.label,

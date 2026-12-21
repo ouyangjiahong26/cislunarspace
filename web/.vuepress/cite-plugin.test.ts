@@ -23,15 +23,15 @@ describe('applyCiteRule', () => {
     const result = md.render('Deep space \\cite{vallado2001} exploration.');
     expect(result).toContain('class="cite-ref"');
     expect(result).toContain('[1]');
-    expect(result).toContain('href="/references#vallado2001"');
+    expect(result).toContain('href="/references/#vallado2001"');
   });
 
   test('renders multi-key citation as separate links', () => {
     const result = md.render('See \\cite{vallado2001,montenbruck2000} for details.');
     expect(result).toContain('[1]');
     expect(result).toContain('[2]');
-    expect(result).toContain('href="/references#vallado2001"');
-    expect(result).toContain('href="/references#montenbruck2000"');
+    expect(result).toContain('href="/references/#vallado2001"');
+    expect(result).toContain('href="/references/#montenbruck2000"');
   });
 
   test('renders unmatched key as red question mark', () => {

@@ -57,7 +57,7 @@ const navbarChildren: TaxonomyNode[] = [
     kind: 'page',
     label: 'AI问答',
     labelEn: 'AI Q&A',
-    path: '/ai-chat',
+    path: '/ai-chat/',
     order: 70,
     parentId: NAVBAR_ROOT_ID,
   },

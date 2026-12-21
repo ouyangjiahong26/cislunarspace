@@ -1,5 +1,6 @@
 ---
 title: AI Q&A
+permalink: /en/ai-chat/
 description: Use the AI assistant to quickly learn cislunar space basic concepts, research frontiers, terminology definitions and tool resources.
 keywords: AI Q&A, cislunar space, CR3BP, NRHO, Lagrange point, terminology glossary, research frontiers
 author: 天疆说

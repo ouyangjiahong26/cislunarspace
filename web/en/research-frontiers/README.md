@@ -44,8 +44,8 @@ flowchart TD
 | :--- | :--- | :--- |
 | Research Frontier Directions | Core topics including modern multibody orbit dynamics, wide-area situational awareness, autonomous navigation and constellation formations, and space governance | [Browse Frontier Directions](/en/research-frontiers/directions/) |
 | Major Research Institutions | Major domestic universities (Beihang, Tsinghua, HIT, Nanjing University, etc.), CASC and CASIC institutes, and top international laboratories | [View Research Institutions](/en/research-frontiers/institutions/) |
-| Academic Journals and Conferences | Authoritative publication and tracking channels such as Journal of Astronautics, AAS/AIAA conferences, and Advances in Space Research | [Browse Journals and Conferences](/en/research-frontiers/journals-conferences) |
-| Major Engineering Projects | Progress on China's lunar exploration program (Chang'e series, Queqiao relay), ILRS, Artemis, and other strategic projects | [Track Major Projects](/en/research-frontiers/major-projects) |
+| Academic Journals and Conferences | Authoritative publication and tracking channels such as Journal of Astronautics, AAS/AIAA conferences, and Advances in Space Research | [Browse Journals and Conferences](/en/research-frontiers/journals-conferences/) |
+| Major Engineering Projects | Progress on China's lunar exploration program (Chang'e series, Queqiao relay), ILRS, Artemis, and other strategic projects | [Track Major Projects](/en/research-frontiers/major-projects/) |
 
 ## Cross-Reference Advice
 

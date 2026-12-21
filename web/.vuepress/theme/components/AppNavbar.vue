@@ -40,7 +40,7 @@
       </div>
 
       <div class="site-header-end">
-        <a class="header-link" :href="path('/ai-chat')">{{ t('AI 问答', 'AI Q&A') }}</a>
+        <a class="header-link" :href="path('/ai-chat/')">{{ t('AI 问答', 'AI Q&A') }}</a>
         <LanguageSwitch />
         <a class="header-link" :href="repoUrl" target="_blank" rel="noopener noreferrer">GitHub</a>
         <VPToggleColorModeButton v-if="themeLocale.colorModeSwitch" />

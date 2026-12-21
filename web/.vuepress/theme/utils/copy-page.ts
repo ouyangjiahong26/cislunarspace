@@ -1,4 +1,4 @@
-const HIDDEN_PATHS = new Set(['/', '/ai-chat', '/ai-chat/']);
+const HIDDEN_PATHS = new Set(['/', '/ai-chat', '/ai-chat/', '/en/ai-chat', '/en/ai-chat/']);
 
 export function shouldShowCopyButton(path: string, frontmatter: Record<string, unknown>): boolean {
   if (HIDDEN_PATHS.has(path)) return false;

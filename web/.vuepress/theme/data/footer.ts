@@ -15,7 +15,6 @@ export default {
       title: '导航',
       links: [
         { label: '首页', labelEn: 'Home', href: '/' },
-        { label: '关于本站', labelEn: 'About', href: '/about' },
         { label: '术语表', labelEn: 'Glossary', href: '/glossary/' },
       ],
     },

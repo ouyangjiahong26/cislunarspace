@@ -1,5 +1,6 @@
 ---
 title: Space Radiation Environment
+permalink: /en/research-frontiers/directions/radiation-environment/
 description: Modeling, measurement, and protection technologies for the cislunar radiation environment
 keywords: space radiation environment, galactic cosmic rays, solar energetic particles, radiation dose, cislunar space, GCR
 author: 天疆说

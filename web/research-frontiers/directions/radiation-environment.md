@@ -1,5 +1,6 @@
 ---
 title: 空间辐射环境
+permalink: /research-frontiers/directions/radiation-environment/
 description: 地月空间辐射环境建模、测量与防护技术
 keywords: 空间辐射环境, 银河宇宙射线, 太阳能量粒子, 辐射剂量, 地月空间, GCR
 author: 天疆说

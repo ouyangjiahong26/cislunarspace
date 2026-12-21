@@ -243,6 +243,30 @@ describe('buildSectionNavigation', () => {
       },
     ]);
   });
+
+  it('filters glossary categories without an index page from section navigation', () => {
+    const categories = [
+      ...glossaryCategories,
+      {
+        slug: 'doctrine',
+        label: '军事太空条令',
+        order: 30,
+        parentSlug: null,
+      },
+    ];
+    const routeExists = (path: string) =>
+      path === '/glossary/fundamentals/' || path === '/glossary/dynamics/';
+    const nav = buildSectionNavigation(
+      '/glossary/fundamentals/inertial-reference-frames/',
+      taxonomy,
+      categories,
+      routeExists,
+    );
+    expect(nav?.items.map((item) => item.id)).toEqual([
+      'glossary/fundamentals',
+      'glossary/dynamics',
+    ]);
+  });
 });
 
 describe('buildAdjacentPages', () => {

@@ -10,7 +10,7 @@
           }}</a>
         </li>
         <li>
-          <a :href="path('/ai-chat')">{{ t('AI 问答', 'AI Q&A') }}</a>
+          <a :href="path('/ai-chat/')">{{ t('AI 问答', 'AI Q&A') }}</a>
         </li>
       </ul>
 
