@@ -17,6 +17,7 @@ ADR 0018 让边缘 vhost 拦截源站返回的页面 404 并跳转到首页，�
 4. 边缘 vhost 的 80 server 同时处理主域与 `www.cislunarspace.cn` 的 http 跳转，443 server 为 `www.cislunarspace.cn` 单独设置 301 到 `https://cislunarspace.cn$request_uri`，保留路径与查询参数。主域 443 server 只声明 `cislunarspace.cn`。
 5. `ai-chat` 与 `GLOSSARY` 页面统一为带尾斜杠的 permalink，旧的 `.html` 地址在边缘 vhost 精确匹配 301 到新地址，不带扩展名的旧地址由源站目录规则 301 到带斜杠地址。
 6. 配置行为同步记录在 `docs/internal/develop.md` 的部署一节与 `deploy/nginx-seo-example.conf`。线上 vhost 改动前备份到 `/home/ubuntu/nginx-backups/`，通过 `nginx -t` 校验后 reload。
+7. 有明确替代页面的旧地址用 301 指向规范地址：术语目录迁入子分类前的 `/glossary/dynamics/<slug>/`、重复词条合并前的路径，以及 `ai-chat` 与 `GLOSSARY` 的旧 `.html` 地址。映射由 `scripts/gen-legacy-redirects.mjs` 从 `deploy/legacy-redirects.json` 与词条目录生成到 `deploy/cislunarspace-legacy-redirects.conf`，边缘 vhost 用 `map $uri` 匹配。已删除且没有替代内容的栏目旧 URL（如 `/space-news/`）不做映射，按第 2 条返回 404。
 
 本决策取代 ADR 0018 的全部决策。ADR 0005、ADR 0006 与 ADR 0017 中关于已删模块旧 URL 的处理仍以本决策为准，不再跳转首页。
 
