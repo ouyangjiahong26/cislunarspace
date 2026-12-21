@@ -4,6 +4,7 @@
 日期：2026-12-14
 取代：ADR 0010 的全部决策
 关联：[CONTRIBUTING.md](../../CONTRIBUTING.md)、[docs/agents/issue-tracker.md](../agents/issue-tracker.md)、[ADR 0007](0007-contribution-workflow.md)
+修订：2026-12-21 决策 7 关于自动审查 bot 不恢复的判断不再成立，GitHub 侧已恢复 cislunarspace-bot 自动审查，合并门槛改为 bot 批准加 lint 检查通过。决策 3 中保留 CODEOWNERS 的安排同时取消，仓库不再使用 CODEOWNERS。见 [docs/agents/issue-tracker.md](../agents/issue-tracker.md) 的 bot 评审与 CI 读取约定一节。
 
 ## 背景
 
