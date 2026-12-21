@@ -1,36 +1,34 @@
 ---
 title: Collinear Libration Points
-description: The three libration points located on the line joining the two primary bodies, denoted L₁, L₂, and L₃. L₁ lies between the two bodies, L₂ outside the smaller body, and L₃ outside the larger body. These points are unstable saddle points.
+description: L1, L2, and L3, the three libration points on the line joining the two primaries, saddle times center times center equilibria with periodic orbits and transfer necks nearby.
 keywords: orbit, dynamics, control, stability
 author: 天疆说
 date: 2026-07-31
-lastUpdated: 2026-07-31
+lastUpdated: 2026-12-21
 wechatShare:
   title: Collinear Libration Points
   desc: A one-stop resource for cislunar space research frontiers, term definitions, and tools.
   image: /logo.png
 og:
   title: Collinear Libration Points Explained | Term Definition
-  description: The three libration points located on the line joining the two primary bodies, denoted L₁, L₂, and L₃. L₁ lies between the two bodies, L₂ outside the smaller body, and L₃ outside the larger body. These points are unstable saddle points.
+  description: L1, L2, and L3, the three libration points on the line joining the two primaries, saddle times center times center equilibria with periodic orbits and transfer necks nearby.
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: Collinear Libration Points Explained | Term Definition
-  description: The three libration points located on the line joining the two primary bodies, denoted L₁, L₂, and L₃. L₁ lies between the two bodies, L₂ outside the smaller body, and L₃ outside the larger body. These points are unstable saddle points.
+  description: L1, L2, and L3, the three libration points on the line joining the two primaries, saddle times center times center equilibria with periodic orbits and transfer necks nearby.
   image: /logo.png
 permalink: /en/glossary/dynamics/libration-point-orbits/collinear-libration-points/
 ---
 
-# Collinear Libration Points
-
 ## Definition
 
-The three libration points located on the line joining the two primary bodies, denoted L₁, L₂, and L₃ respectively. L₁ lies between the two bodies, L₂ lies outside the smaller body, and L₃ lies outside the larger body. These points are unstable saddle points\cite{szebehelyTheoryOrbitRestricted1967}.
+The collinear libration points are L1, L2, and L3, the three libration points lying on the line joining the two primary bodies, found by Euler in 1767. In the Earth-Moon system L1 lies between Earth and Moon about 58,000 km from the Moon, L2 lies beyond the Moon on the side away from Earth about 64,000 km from the Moon, and L3 lies on the side of Earth opposite the Moon. Their positions are determined by Euler's quintic equation, with the first-order series approximation $x_{1,2}\approx\pm(1\mp(\mu/3)^{1/3})$ \cite{szebehelyTheoryOrbitRestricted1967}.
 
-## Application Value
+## Physical Mechanism and Engineering Value
 
-This theory provides a mathematical foundation for orbit design and can be used to analyze the motion characteristics of spacecraft in gravitational fields.
+All three points share the same linearized eigenvalue structure: one real pair and two pure imaginary pairs, that is, a saddle times center times center. The equilibria are unstable, but periodic and quasi-periodic families exist in the center directions, including planar Lyapunov orbits, three-dimensional halo orbits, and Lissajous orbits. The saddle directions produce invariant manifolds that, where energy allows, form necks connecting the Earth region, the Moon region, and exterior space, and Conley's classification of the neck region gives the boundary between transit and non-transit orbits \cite{conleyLowEnergyTransit1968}. Operationally L1 and L2 serve as transfer waypoints and observation sites, while L3 sees little use. The stable and unstable manifolds of the three points form the skeleton of low-energy transfer design.
 
 ## Related Concepts
 
@@ -38,3 +36,6 @@ This theory provides a mathematical foundation for orbit design and can be used 
 - In-Plane Component
 - Hill's Equations
 - [Jacobi Energy](/en/glossary/dynamics/libration-point-orbits/jacobi-integral/)
+- [Libration Point / Lagrange Point](/en/glossary/dynamics/libration-point-orbits/libration-point/)
+- [Invariant Manifold](/en/glossary/dynamics/libration-point-orbits/invariant-manifold/)
+- [Low-Energy Transfer](/en/glossary/orbits/low-energy-transfer/)

@@ -83,11 +83,12 @@ lastUpdated: 2026-12-21
 
 ### Checks
 
-`npm run check` 三个检查器：
+`npm run check` 四个检查器：
 
 - `check-links.ts`：站内链接、图片与 `\cite` 引用键校验
 - `check-glossary-frontmatter.ts`：词条 frontmatter 的 aliases / related 字段校验
 - `check-glossary-index.ts`：术语词典分类索引页与首页分类条目数校验
+- `check-glossary-depth.ts`：术语词条正文篇幅审计，列出过短词条并写报告到 `docs/audits/glossary-depth-report.md`，默认不阻断，`--fail-under` 可设阈值
 
 ### Deployment
 
