@@ -19,10 +19,10 @@ function routePathFor(relPath: string, frontmatter: Frontmatter): string {
   }
   if (relPath === 'README.md') return '/';
   if (relPath.endsWith('/README.md')) return `/${relPath.slice(0, -'/README.md'.length)}/`;
-  if (relPath === 'ai-chat.md') return '/ai-chat';
-  if (relPath === 'GLOSSARY.md') return '/GLOSSARY.html';
-  if (relPath === 'en/ai-chat.md') return '/en/ai-chat';
-  if (relPath === 'en/GLOSSARY.md') return '/en/GLOSSARY.html';
+  if (relPath === 'ai-chat.md') return '/ai-chat/';
+  if (relPath === 'GLOSSARY.md') return '/GLOSSARY/';
+  if (relPath === 'en/ai-chat.md') return '/en/ai-chat/';
+  if (relPath === 'en/GLOSSARY.md') return '/en/GLOSSARY/';
   return `/${relPath.replace(/\.md$/i, '')}/`;
 }
 

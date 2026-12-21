@@ -32,7 +32,7 @@ export function applyCiteRule(md: MarkdownIt, bibData: BibliographyData): void {
       const token = state.push('html_inline', '', 0);
 
       if (entry) {
-        token.content = `<a class="cite-ref" href="/references#${key}">[${entry.number}]</a>`;
+        token.content = `<a class="cite-ref" href="/references/#${key}">[${entry.number}]</a>`;
       } else {
         token.content = `<span class="cite-ref cite-missing">[?]</span>`;
       }

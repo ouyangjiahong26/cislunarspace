@@ -35,7 +35,7 @@ describe('buildSiteSearchIndex', () => {
 
     expect(entries.map((entry) => entry.path)).toEqual([
       '/',
-      '/ai-chat',
+      '/ai-chat/',
       '/cislunar-orbits/nrho/',
       '/glossary/fundamentals/halo/',
     ]);
@@ -94,14 +94,14 @@ describe('buildSiteSearchIndex', () => {
     expect(entries.map((entry) => entry.path)).toEqual(
       expect.arrayContaining([
         '/en/',
-        '/en/GLOSSARY.html',
-        '/en/ai-chat',
+        '/en/GLOSSARY/',
+        '/en/ai-chat/',
         '/en/cislunar-orbits/nrho/',
         '/en/glossary/dynamics/foo/',
       ]),
     );
     expect(entries.find((entry) => entry.path === '/en/')).toMatchObject({ section: 'Home' });
-    expect(entries.find((entry) => entry.path === '/en/ai-chat')).toMatchObject({
+    expect(entries.find((entry) => entry.path === '/en/ai-chat/')).toMatchObject({
       section: 'Site tools',
     });
     expect(entries.find((entry) => entry.path === '/en/cislunar-orbits/nrho/')).toMatchObject({

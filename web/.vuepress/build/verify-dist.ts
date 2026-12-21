@@ -606,7 +606,7 @@ function verifyCurrent(distRoot: string): void {
   const keyPages = [
     'index.html',
     'glossary/index.html',
-    'ai-chat.html',
+    'ai-chat/index.html',
     '404.html',
     'sitemap.xml',
     'robots.txt',
@@ -639,7 +639,7 @@ function verifyCurrent(distRoot: string): void {
       mustExclude: ['社区论坛'],
     },
     {
-      rel: 'ai-chat.html',
+      rel: 'ai-chat/index.html',
       mustInclude: ['AI问答', '地月空间'],
     },
   ];

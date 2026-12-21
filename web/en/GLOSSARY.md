@@ -1,5 +1,6 @@
 ---
 title: "GLOSSARY: Web (VuePress)"
+permalink: /en/GLOSSARY/
 description: Engineering glossary for the site, recording vocabulary about VuePress configuration, theme, plugins, generators, and deployment.
 keywords: site engineering, VuePress, theme, plugins, generators, deployment
 lastUpdated: 2026-12-21
