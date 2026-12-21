@@ -10,6 +10,13 @@ describe('createChatUIManager', () => {
     expect(ui.suggestedQuestions.value).toHaveLength(4);
   });
 
+  it('populates English suggested questions when locale is en', () => {
+    const ui = createChatUIManager();
+    ui.updateSuggestedQuestions('en');
+    expect(ui.suggestedQuestions.value[0]).toBe('What is cislunar space?');
+    expect(ui.suggestedQuestions.value).toHaveLength(4);
+  });
+
   it('scrolls a container to the bottom', () => {
     const ui = createChatUIManager();
     const container = document.createElement('div');

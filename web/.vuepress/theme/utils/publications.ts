@@ -1,5 +1,44 @@
 // 文献发表看板的共享类型与纯函数：生成器与前端组件共用同一份数据形状，
 // 查询、分组、统计与 URL 状态逻辑全部为纯函数，不在模块顶层访问浏览器 API。
+import type { SiteLocale } from '../../utils/locale';
+
+const MONTHS_EN = [
+  'January',
+  'February',
+  'March',
+  'April',
+  'May',
+  'June',
+  'July',
+  'August',
+  'September',
+  'October',
+  'November',
+  'December',
+];
+
+function yearLabel(year: number, locale: SiteLocale): string {
+  return locale === 'en' ? String(year) : `${year} 年`;
+}
+
+function monthLabel(month: number, locale: SiteLocale): string {
+  return locale === 'en' ? MONTHS_EN[month - 1] : `${month} 月`;
+}
+
+export function formatPublicationWhen(
+  entry: Pick<PublicationEntry, 'year' | 'month'>,
+  locale: SiteLocale = 'zh',
+): string {
+  const en = locale === 'en';
+  if (entry.year !== null && entry.month !== null) {
+    return en
+      ? `${monthLabel(entry.month, locale)} ${entry.year}`
+      : `${entry.year} 年 ${entry.month} 月`;
+  }
+  if (entry.year !== null) return yearLabel(entry.year, locale);
+  if (entry.month !== null) return monthLabel(entry.month, locale);
+  return en ? 'Date not specified' : '发表时间未注明';
+}
 
 export interface PublicationEntry {
   id: string;
@@ -116,7 +155,7 @@ export function filterPublications(
 /**
  * 载体展示名：同组中出现次数最多的原始写法，平票取按 localeCompare('en') 的最小值。
  */
-function venueDisplayLabel(entries: PublicationEntry[]): string {
+function venueDisplayLabel(entries: PublicationEntry[], locale: SiteLocale = 'zh'): string {
   const counts = new Map<string, number>();
   for (const entry of entries) {
     const name = entry.venue ?? '';
@@ -131,7 +170,7 @@ function venueDisplayLabel(entries: PublicationEntry[]): string {
       bestCount = count;
     }
   }
-  return best || '未注明载体';
+  return best || unknownLabel('venue', locale);
 }
 
 function bucketBy(entries: PublicationEntry[], keyOf: (entry: PublicationEntry) => string) {
@@ -148,22 +187,32 @@ function bucketBy(entries: PublicationEntry[], keyOf: (entry: PublicationEntry) 
   return buckets;
 }
 
-const UNKNOWN_GROUP_LABELS: Record<PublicationGroup, string> = {
-  venue: '未注明载体',
-  year: '未注明年份',
-  month: '未注明月份',
+const UNKNOWN_GROUP_LABELS: Record<PublicationGroup, { zh: string; en: string }> = {
+  venue: { zh: '未注明载体', en: 'Unknown venue' },
+  year: { zh: '未注明年份', en: 'Unknown year' },
+  month: { zh: '未注明月份', en: 'Unknown month' },
 };
+
+function unknownLabel(group: PublicationGroup, locale: SiteLocale): string {
+  return UNKNOWN_GROUP_LABELS[group][locale];
+}
 
 export function groupPublications(
   entries: PublicationEntry[],
   group: PublicationGroup,
+  locale: SiteLocale = 'zh',
 ): PublicationGroupResult[] {
   if (group === 'venue') {
     const buckets = bucketBy(entries, (entry) => entry.venueKey ?? PUBLICATION_UNKNOWN);
     const known: PublicationVenueGrouping[] = [];
     for (const [key, list] of buckets) {
       if (key === PUBLICATION_UNKNOWN) continue;
-      known.push({ key, label: venueDisplayLabel(list), entries: list, count: list.length });
+      known.push({
+        key,
+        label: venueDisplayLabel(list, locale),
+        entries: list,
+        count: list.length,
+      });
     }
     known.sort((a, b) => {
       if (b.count !== a.count) return b.count - a.count;
@@ -178,7 +227,7 @@ export function groupPublications(
     if (unknown) {
       results.push({
         key: PUBLICATION_UNKNOWN,
-        label: UNKNOWN_GROUP_LABELS.venue,
+        label: unknownLabel('venue', locale),
         entries: unknown,
       });
     }
@@ -195,13 +244,13 @@ export function groupPublications(
       .sort((a, b) => b - a);
     const results = years.map((year) => {
       const list = buckets.get(String(year)) ?? [];
-      return { key: String(year), label: `${year} 年`, entries: list };
+      return { key: String(year), label: yearLabel(year, locale), entries: list };
     });
     const unknown = buckets.get(PUBLICATION_UNKNOWN);
     if (unknown) {
       results.push({
         key: PUBLICATION_UNKNOWN,
-        label: UNKNOWN_GROUP_LABELS.year,
+        label: unknownLabel('year', locale),
         entries: unknown,
       });
     }
@@ -216,11 +265,15 @@ export function groupPublications(
   for (let month = 1; month <= 12; month += 1) {
     const list = buckets.get(String(month));
     if (!list) continue;
-    results.push({ key: String(month), label: `${month} 月`, entries: list });
+    results.push({ key: String(month), label: monthLabel(month, locale), entries: list });
   }
   const unknown = buckets.get(PUBLICATION_UNKNOWN);
   if (unknown) {
-    results.push({ key: PUBLICATION_UNKNOWN, label: UNKNOWN_GROUP_LABELS.month, entries: unknown });
+    results.push({
+      key: PUBLICATION_UNKNOWN,
+      label: unknownLabel('month', locale),
+      entries: unknown,
+    });
   }
   return results;
 }
@@ -232,6 +285,7 @@ export function groupPublications(
 export function buildPublicationCounts(
   entries: PublicationEntry[],
   dimension: PublicationCountDimension,
+  locale: SiteLocale = 'zh',
 ): PublicationCount[] {
   if (dimension === 'year') {
     const buckets = bucketBy(entries, (entry) =>
@@ -243,14 +297,14 @@ export function buildPublicationCounts(
       .sort((a, b) => b - a);
     const counts = years.map((year) => ({
       key: String(year),
-      label: `${year} 年`,
+      label: yearLabel(year, locale),
       count: buckets.get(String(year))?.length ?? 0,
     }));
     const unknown = buckets.get(PUBLICATION_UNKNOWN);
     if (unknown) {
       counts.push({
         key: PUBLICATION_UNKNOWN,
-        label: UNKNOWN_GROUP_LABELS.year,
+        label: unknownLabel('year', locale),
         count: unknown.length,
       });
     }
@@ -264,7 +318,7 @@ export function buildPublicationCounts(
   for (let month = 1; month <= 12; month += 1) {
     counts.push({
       key: String(month),
-      label: `${month} 月`,
+      label: monthLabel(month, locale),
       count: buckets.get(String(month))?.length ?? 0,
     });
   }
@@ -272,7 +326,7 @@ export function buildPublicationCounts(
   if (unknown) {
     counts.push({
       key: PUBLICATION_UNKNOWN,
-      label: UNKNOWN_GROUP_LABELS.month,
+      label: unknownLabel('month', locale),
       count: unknown.length,
     });
   }
@@ -280,19 +334,28 @@ export function buildPublicationCounts(
 }
 
 /** 载体下拉选项：按条目数降序，同数按展示名排序，缺失组只在存在时追加。 */
-export function venueOptions(entries: PublicationEntry[]): PublicationOption[] {
-  const groups = groupPublications(entries, 'venue');
+export function venueOptions(
+  entries: PublicationEntry[],
+  locale: SiteLocale = 'zh',
+): PublicationOption[] {
+  const groups = groupPublications(entries, 'venue', locale);
   return groups.map(({ key, label }) => ({ key, label }));
 }
 
 /** 年份下拉选项：按年份降序，缺失组只在存在时追加。 */
-export function yearOptions(entries: PublicationEntry[]): PublicationOption[] {
-  return groupPublications(entries, 'year').map(({ key, label }) => ({ key, label }));
+export function yearOptions(
+  entries: PublicationEntry[],
+  locale: SiteLocale = 'zh',
+): PublicationOption[] {
+  return groupPublications(entries, 'year', locale).map(({ key, label }) => ({ key, label }));
 }
 
 /** 月份下拉选项：固定 1 至 12 顺序，只保留数据中出现的月份，缺失组存在时追加。 */
-export function monthOptions(entries: PublicationEntry[]): PublicationOption[] {
-  return groupPublications(entries, 'month').map(({ key, label }) => ({ key, label }));
+export function monthOptions(
+  entries: PublicationEntry[],
+  locale: SiteLocale = 'zh',
+): PublicationOption[] {
+  return groupPublications(entries, 'month', locale).map(({ key, label }) => ({ key, label }));
 }
 
 const VIEWS: readonly PublicationView[] = ['board', 'table', 'charts'];

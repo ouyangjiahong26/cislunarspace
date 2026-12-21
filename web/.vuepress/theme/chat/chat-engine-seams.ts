@@ -9,6 +9,7 @@
 import type { ChatAnswerEngine } from './chat-answer-engine';
 import type { ChatContextManager } from './chat-context-manager';
 import type { ChatRouter } from './chat-router';
+import type { SiteLocale } from '../../utils/locale';
 
 export interface ChatRequestOptions {
   /** 等待响应头的最长时间，不设则不额外超时，只响应调用方取消。 */
@@ -98,4 +99,5 @@ export interface ChatSessionDeps {
   answerEngine?: ChatAnswerEngine;
   transport?: ChatTransport;
   contextManager?: ChatContextManager;
+  locale?: SiteLocale;
 }

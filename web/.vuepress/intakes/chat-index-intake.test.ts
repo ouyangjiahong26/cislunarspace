@@ -1,6 +1,6 @@
 import { describe, expect, it } from 'vitest';
 import { buildChatIndexIntake } from './chat-index-intake';
-import { glossaryCategories } from '../taxonomy/adapters/glossary-categories';
+import { glossaryCategories, glossaryCategoriesEn } from '../taxonomy/adapters/glossary-categories';
 import type { GlossaryScan } from '../sidebar/types.ts';
 
 const fundamentals = glossaryCategories.find((c) => c.slug === 'fundamentals')!;
@@ -44,5 +44,32 @@ describe('buildChatIndexIntake', () => {
     const json = JSON.stringify(index);
 
     expect(json).toContain('/research-frontiers/institutions/npu/');
+  });
+});
+
+describe('buildChatIndexIntake English locale', () => {
+  it('builds English glossary categories and English section categories', () => {
+    const fundamentalsEn = glossaryCategoriesEn.find((c) => c.slug === 'fundamentals')!;
+    const scanEn: GlossaryScan = {
+      entries: [
+        {
+          slug: 'cr3bp',
+          title: 'CR3BP',
+          path: '/en/glossary/fundamentals/cr3bp/',
+          category: fundamentalsEn,
+        },
+      ],
+    };
+    const index = buildChatIndexIntake(scanEn, 'en');
+    expect(index[0]).toEqual({
+      category: 'Fundamentals',
+      entries: [{ path: '/en/glossary/fundamentals/cr3bp/', title: 'CR3BP' }],
+    });
+    const section = index.find((c) =>
+      c.entries.some((e) => e.path.startsWith('/en/cislunar-orbits/')),
+    );
+    expect(section).toBeDefined();
+    expect(section!.category).toMatch(/[A-Za-z]/);
+    expect(section!.entries.every((e) => e.path.startsWith('/en/'))).toBe(true);
   });
 });

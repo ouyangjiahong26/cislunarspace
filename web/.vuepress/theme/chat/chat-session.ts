@@ -17,6 +17,7 @@ import { createAnswerEngine, readMessage } from './chat-answer-engine';
 import type { ChatContextManager } from './chat-context-manager';
 import { createFetchContextManager } from './chat-context-manager';
 import type { ChatTransport } from './chat-engine-seams';
+import type { SiteLocale } from '../../utils/locale';
 import { createFetchTransport, type ChatSessionDeps } from './chat-engine-seams';
 import { createLLMRouter, flatIndexFor, type ChatRouter, type RouterStepKey } from './chat-router';
 import { runAnswerStream } from './chat-stream';
@@ -37,10 +38,12 @@ export class ChatSession {
   private readonly answerEngine: ReturnType<typeof createAnswerEngine>;
   private readonly transport: ChatTransport;
   private readonly contextManager: ChatContextManager;
+  private readonly locale: SiteLocale;
 
   constructor(cfg: NormalizedConfig, siteIndex: HierarchicalSiteIndex, deps: ChatSessionDeps = {}) {
     this.cfg = cfg;
     this.siteIndex = siteIndex;
+    this.locale = deps.locale ?? 'zh';
     this.flatIndex = flatIndexFor(siteIndex);
     this.transport = deps.transport ?? createFetchTransport();
     this.contextManager = deps.contextManager ?? createFetchContextManager();
@@ -74,6 +77,7 @@ export class ChatSession {
       siteIndex: this.siteIndex,
       flatIndex: this.flatIndex,
       router: this.router,
+      locale: this.locale,
       readingContext,
     });
     if (paths === null) return; // router-level abort, already surfaced
@@ -87,6 +91,7 @@ export class ChatSession {
       siteIndex: this.siteIndex,
       answerEngine: this.answerEngine,
       transport: this.transport,
+      locale: this.locale,
     });
   }
 }
@@ -137,6 +142,7 @@ interface RoutingPhaseInput {
   siteIndex: HierarchicalSiteIndex;
   flatIndex: { path: string; title: string }[];
   router: ChatRouter;
+  locale: SiteLocale;
   readingContext?: ReadingContext;
 }
 
@@ -158,6 +164,7 @@ async function runRoutingPhase(input: RoutingPhaseInput): Promise<string[] | nul
       siteIndex: input.siteIndex,
       flatIndex,
       config: cfg,
+      locale: input.locale,
       readingContext,
       callbacks: toRouterCallbacks(callbacks),
       signal: input.signal,
@@ -165,7 +172,10 @@ async function runRoutingPhase(input: RoutingPhaseInput): Promise<string[] | nul
     return mergeReadingContextPath(decision.paths, readingContext, flatIndex);
   } catch (err) {
     if (err instanceof Error && err.name === 'AbortError') throw err;
-    callbacks.onProcessStepComplete('stepNav', '导览未成功');
+    callbacks.onProcessStepComplete(
+      'stepNav',
+      input.locale === 'en' ? 'Navigation failed' : '导览未成功',
+    );
     return mergeReadingContextPath([], readingContext, flatIndex);
   }
 }
@@ -179,6 +189,7 @@ interface AnswerPhaseInput {
   siteIndex: HierarchicalSiteIndex;
   answerEngine: ReturnType<typeof createAnswerEngine>;
   transport: ChatTransport;
+  locale: SiteLocale;
 }
 
 /** Run the answer phase: build the prompt payload, dispatch to the transport
@@ -189,6 +200,7 @@ async function runAnswerPhase(input: AnswerPhaseInput): Promise<void> {
     history: input.history,
     siteIndex: input.siteIndex,
     config: input.cfg,
+    locale: input.locale,
     callbacks: toAnswerEngineCallbacks(input.callbacks),
     signal: input.signal,
   });

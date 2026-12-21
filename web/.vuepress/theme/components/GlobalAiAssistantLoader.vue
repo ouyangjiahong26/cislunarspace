@@ -3,8 +3,8 @@
     <button
       class="assistant-fab"
       type="button"
-      title="打开 AI 助手"
-      aria-label="打开 AI 助手"
+      :title="t('打开 AI 助手', 'Open AI assistant')"
+      :aria-label="t('打开 AI 助手', 'Open AI assistant')"
       @click="load"
     >
       <svg
@@ -24,7 +24,7 @@
         <circle cx="9" cy="14" r="1" fill="currentColor" />
         <circle cx="15" cy="14" r="1" fill="currentColor" />
       </svg>
-      <span class="assistant-fab-label">AI 助手</span>
+      <span class="assistant-fab-label">{{ t('AI 助手', 'AI Assistant') }}</span>
     </button>
   </div>
   <GlobalAiAssistant v-else :start-open="true" />
@@ -32,9 +32,11 @@
 
 <script setup lang="ts">
 import { defineAsyncComponent, ref } from 'vue';
+import { useSiteI18n } from '../i18n';
 
 const GlobalAiAssistant = defineAsyncComponent(() => import('./GlobalAiAssistant.vue'));
 const loaded = ref(false);
+const { t } = useSiteI18n();
 
 function load(): void {
   loaded.value = true;

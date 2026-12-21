@@ -18,7 +18,7 @@ export function runGenerationCli(): void {
   generateGlossaryDictionary(allFiles, glossaryScan, __dirname, 'zh');
   const glossaryScanEn = generateGlossaryArtifacts(allFiles, 'en');
   generateGlossaryDictionary(allFiles, glossaryScanEn, __dirname, 'en');
-  generateAiChatArtifacts(allFiles, glossaryScan, __dirname);
+  generateAiChatArtifacts(allFiles, glossaryScan, __dirname, glossaryScanEn);
   generateSiteSearchIndex(allFiles, __dirname);
 
   const bibPath = path.join(webRoot, '.vuepress', 'ref.bib');

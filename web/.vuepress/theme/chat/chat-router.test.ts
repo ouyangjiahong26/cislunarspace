@@ -172,6 +172,48 @@ describe('chat-router', () => {
       expect(cb.onProcessStepComplete).toHaveBeenCalledWith('stepNav', '导览未成功');
     });
 
+    it('uses English prompts and failure details when locale is en', async () => {
+      const transport = createTransport({
+        choices: [{ message: { content: '{"paths": ["/cislunar-orbits/"]}' } }],
+      });
+      const router = createLLMRouter({ transport });
+
+      await router.route({
+        ...routerParams,
+        locale: 'en',
+        callbacks: createCallbacks(),
+        signal: new AbortController().signal,
+      });
+
+      const payload = (transport.completeJson as ReturnType<typeof vi.fn>).mock.calls[0][1];
+      const systemMessage = payload.messages[0].content as string;
+      const userMessage = payload.messages.at(-1).content as string;
+      expect(systemMessage).not.toContain('站点地图');
+      expect(systemMessage).toContain('site map');
+      expect(userMessage).toContain('Site map: each line path<tab>title');
+      expect(userMessage).toContain('Current question:');
+    });
+
+    it('reports English navigation failure detail when locale is en', async () => {
+      const transport: ChatTransport = {
+        completeJson: vi.fn(async () => {
+          throw new Error('boom');
+        }),
+        completeStream: vi.fn(),
+      };
+      const router = createLLMRouter({ transport });
+      const cb = createCallbacks();
+
+      await router.route({
+        ...routerParams,
+        locale: 'en',
+        callbacks: cb,
+        signal: new AbortController().signal,
+      });
+
+      expect(cb.onProcessStepComplete).toHaveBeenCalledWith('stepNav', 'Navigation failed');
+    });
+
     it('rethrows AbortError without falling back', async () => {
       const abortError = new DOMException('Aborted', 'AbortError');
       const transport: ChatTransport = {

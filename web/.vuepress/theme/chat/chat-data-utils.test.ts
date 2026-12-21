@@ -3,6 +3,7 @@ import {
   parseRouterResponse,
   normalizeAndValidatePaths,
   buildContextBlob,
+  filterCategoriesByLocale,
 } from './chat-data-utils';
 import type { SiteContext } from './chat-types';
 
@@ -145,5 +146,42 @@ describe('buildContextBlob', () => {
     };
     const result = buildContextBlob(bigCtx, ['/x/'], 500);
     expect(result).toContain('已截断');
+  });
+});
+
+describe('filterCategoriesByLocale', () => {
+  const mixed = [
+    {
+      category: '基础概念',
+      entries: [{ path: '/glossary/fundamentals/cr3bp/', title: 'CR3BP' }],
+    },
+    {
+      category: 'Fundamentals',
+      entries: [{ path: '/en/glossary/fundamentals/cr3bp/', title: 'CR3BP' }],
+    },
+    {
+      category: '混合',
+      entries: [
+        { path: '/cislunar-orbits/', title: '地月轨道' },
+        { path: '/en/cislunar-orbits/', title: 'Cislunar Orbits' },
+      ],
+    },
+  ];
+
+  it('keeps only entries matching the requested locale and drops empty categories', () => {
+    expect(filterCategoriesByLocale(mixed, 'zh')).toEqual([
+      {
+        category: '基础概念',
+        entries: [{ path: '/glossary/fundamentals/cr3bp/', title: 'CR3BP' }],
+      },
+      { category: '混合', entries: [{ path: '/cislunar-orbits/', title: '地月轨道' }] },
+    ]);
+    expect(filterCategoriesByLocale(mixed, 'en')).toEqual([
+      {
+        category: 'Fundamentals',
+        entries: [{ path: '/en/glossary/fundamentals/cr3bp/', title: 'CR3BP' }],
+      },
+      { category: '混合', entries: [{ path: '/en/cislunar-orbits/', title: 'Cislunar Orbits' }] },
+    ]);
   });
 });

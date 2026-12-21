@@ -2,8 +2,15 @@
   <div class="publication-board">
     <template v-if="error">
       <div class="pub-error" role="alert">
-        <p>文献数据加载失败，请稍后重试。</p>
-        <button type="button" class="pub-btn" @click="load">重新加载</button>
+        <p>
+          {{
+            t(
+              '文献数据加载失败，请稍后重试。',
+              'Failed to load publication data. Please try again later.',
+            )
+          }}
+        </p>
+        <button type="button" class="pub-btn" @click="load">{{ t('重新加载', 'Reload') }}</button>
       </div>
     </template>
 
@@ -11,25 +18,25 @@
       v-else-if="!ready"
       class="pub-skeleton"
       aria-busy="true"
-      aria-label="正在加载文献数据"
+      :aria-label="t('正在加载文献数据', 'Loading publication data')"
     ></div>
 
     <template v-else>
       <div v-if="filtered.length" class="stat-grid">
         <div class="stat">
-          <span class="stat-label">文献总数</span>
+          <span class="stat-label">{{ t('文献总数', 'Publications') }}</span>
           <span class="stat-value">{{ filtered.length }}</span>
         </div>
         <div class="stat">
-          <span class="stat-label">出版载体</span>
+          <span class="stat-label">{{ t('出版载体', 'Venues') }}</span>
           <span class="stat-value">{{ venueCount }}</span>
         </div>
         <div class="stat">
-          <span class="stat-label">覆盖年份</span>
+          <span class="stat-label">{{ t('覆盖年份', 'Years covered') }}</span>
           <span class="stat-value">{{ yearCount }}</span>
         </div>
         <div class="stat">
-          <span class="stat-label">字段完整率</span>
+          <span class="stat-label">{{ t('字段完整率', 'Field completeness') }}</span>
           <span class="stat-value">{{ completenessPercent }}%</span>
         </div>
       </div>
@@ -39,11 +46,11 @@
           <div
             role="tablist"
             class="seg pub-view-tabs"
-            aria-label="视图切换"
+            :aria-label="t('视图切换', 'View mode')"
             @keydown="onTablistKeydown"
           >
             <button
-              v-for="tab in VIEW_TABS"
+              v-for="tab in viewTabs"
               :id="`pub-view-${tab.value}`"
               :key="tab.value"
               ref="tabButtons"
@@ -62,10 +69,10 @@
             v-if="state.view === 'board'"
             class="seg pub-group-tabs"
             role="group"
-            aria-label="分组方式"
+            :aria-label="t('分组方式', 'Group by')"
           >
             <button
-              v-for="option in GROUP_TABS"
+              v-for="option in groupTabs"
               :key="option.value"
               type="button"
               :class="{ active: state.group === option.value }"
@@ -77,53 +84,60 @@
           </div>
           <span class="spacer"></span>
           <p class="pub-summary">
-            共 <span class="pub-count">{{ filtered.length }}</span> 条文献
+            {{ t('共 ', 'Total: ') }}<span class="pub-count">{{ filtered.length }}</span
+            >{{ t(' 条文献', ' publications') }}
           </p>
         </div>
 
         <div class="pub-filters">
           <label class="pub-filter pub-filter-query">
-            <span class="pub-filter-label">关键词</span>
+            <span class="pub-filter-label">{{ t('关键词', 'Keywords') }}</span>
             <input
               type="search"
               :value="state.query"
-              placeholder="标题、作者、载体、DOI"
+              :placeholder="t('标题、作者、载体、DOI', 'Title, author, venue, DOI')"
               @input="setFilter({ query: ($event.target as HTMLInputElement).value })"
             />
           </label>
           <label class="pub-filter">
-            <span class="pub-filter-label">出版载体</span>
+            <span class="pub-filter-label">{{ t('出版载体', 'Venue') }}</span>
             <select :value="state.venue" @change="setFilter({ venue: readSelect($event) })">
-              <option value="">全部载体</option>
+              <option value="">{{ t('全部载体', 'All venues') }}</option>
               <option v-for="opt in venueOptList" :key="opt.key" :value="opt.key">
                 {{ opt.label }}
               </option>
             </select>
           </label>
           <label class="pub-filter">
-            <span class="pub-filter-label">年份</span>
+            <span class="pub-filter-label">{{ t('年份', 'Year') }}</span>
             <select :value="state.year" @change="setFilter({ year: readSelect($event) })">
-              <option value="">全部年份</option>
+              <option value="">{{ t('全部年份', 'All years') }}</option>
               <option v-for="opt in yearOptList" :key="opt.key" :value="opt.key">
                 {{ opt.label }}
               </option>
             </select>
           </label>
           <label class="pub-filter">
-            <span class="pub-filter-label">月份</span>
+            <span class="pub-filter-label">{{ t('月份', 'Month') }}</span>
             <select :value="state.month" @change="setFilter({ month: readSelect($event) })">
-              <option value="">全部月份</option>
+              <option value="">{{ t('全部月份', 'All months') }}</option>
               <option v-for="opt in monthOptList" :key="opt.key" :value="opt.key">
                 {{ opt.label }}
               </option>
             </select>
           </label>
-          <button type="button" class="pub-btn" @click="clearFilters">清除筛选</button>
+          <button type="button" class="pub-btn" @click="clearFilters">
+            {{ t('清除筛选', 'Clear filters') }}
+          </button>
         </div>
 
         <div v-if="!filtered.length" class="empty-state pub-empty">
-          <p>没有符合当前筛选条件的文献。</p>
-          <button type="button" class="pub-btn" @click="clearFilters">清除筛选</button>
+          <p>
+            {{ t('没有符合当前筛选条件的文献。', 'No publications match the current filters.') }}
+          </p>
+          <button type="button" class="pub-btn" @click="clearFilters">
+            {{ t('清除筛选', 'Clear filters') }}
+          </button>
         </div>
 
         <div
@@ -140,10 +154,10 @@
               <button
                 type="button"
                 class="pub-column-filter"
-                :aria-label="`只看${group.label}`"
+                :aria-label="t(`只看${group.label}`, `Only ${group.label}`)"
                 @click="applyGroupFilter(group.key)"
               >
-                筛选
+                {{ t('筛选', 'Filter') }}
               </button>
             </header>
             <article v-for="entry in visibleEntries(group)" :key="entry.id" class="pub-card">
@@ -152,11 +166,11 @@
                 {{ displayAuthors(entry) }}
               </p>
               <p class="pub-card-meta">
-                <span>{{ formatWhen(entry) }}</span>
+                <span>{{ formatPublicationWhen(entry, locale) }}</span>
                 <span v-if="entry.venue">{{ entry.venue }}</span>
               </p>
               <details class="pub-card-record">
-                <summary>著录信息（GB/T 7714）</summary>
+                <summary>{{ t('著录信息（GB/T 7714）', 'Citation record (GB/T 7714)') }}</summary>
                 <p>{{ entry.formatted }}</p>
               </details>
               <p v-if="entry.doi || entry.url" class="pub-card-links">
@@ -167,9 +181,9 @@
                   rel="noopener noreferrer"
                   >DOI</a
                 >
-                <a v-if="entry.url" :href="entry.url" target="_blank" rel="noopener noreferrer"
-                  >原文链接</a
-                >
+                <a v-if="entry.url" :href="entry.url" target="_blank" rel="noopener noreferrer">{{
+                  t('原文链接', 'Original link')
+                }}</a>
               </p>
             </article>
             <button
@@ -178,7 +192,12 @@
               class="pub-column-more"
               @click="showMore(group.key)"
             >
-              再显示 12 条（剩余 {{ group.entries.length - visibleCount(group.key) }} 条）
+              {{
+                t(
+                  `再显示 12 条（剩余 ${group.entries.length - visibleCount(group.key)} 条）`,
+                  `Show 12 more (${group.entries.length - visibleCount(group.key)} remaining)`,
+                )
+              }}
             </button>
           </section>
         </div>
@@ -194,11 +213,11 @@
             <table class="board-table pub-table">
               <thead>
                 <tr>
-                  <th scope="col">题名</th>
-                  <th scope="col">作者</th>
-                  <th scope="col">出版载体</th>
-                  <th scope="col">发表时间</th>
-                  <th scope="col">操作</th>
+                  <th scope="col">{{ t('题名', 'Title') }}</th>
+                  <th scope="col">{{ t('作者', 'Authors') }}</th>
+                  <th scope="col">{{ t('出版载体', 'Venue') }}</th>
+                  <th scope="col">{{ t('发表时间', 'Published') }}</th>
+                  <th scope="col">{{ t('操作', 'Actions') }}</th>
                 </tr>
               </thead>
               <tbody>
@@ -208,8 +227,8 @@
                     <p class="pub-table-type">{{ typeLabel(entry.type) }}</p>
                   </td>
                   <td>{{ displayAuthors(entry) }}</td>
-                  <td>{{ entry.venue ?? '未注明载体' }}</td>
-                  <td>{{ formatWhen(entry) }}</td>
+                  <td>{{ entry.venue ?? t('未注明载体', 'Unknown venue') }}</td>
+                  <td>{{ formatPublicationWhen(entry, locale) }}</td>
                   <td>
                     <p class="pub-card-links">
                       <a
@@ -224,7 +243,7 @@
                         :href="entry.url"
                         target="_blank"
                         rel="noopener noreferrer"
-                        >原文链接</a
+                        >{{ t('原文链接', 'Original link') }}</a
                       >
                     </p>
                   </td>
@@ -240,7 +259,7 @@
                 {{ displayAuthors(entry) }}
               </p>
               <p class="pub-card-meta">
-                <span>{{ formatWhen(entry) }}</span>
+                <span>{{ formatPublicationWhen(entry, locale) }}</span>
                 <span v-if="entry.venue">{{ entry.venue }}</span>
               </p>
               <p v-if="entry.doi || entry.url" class="pub-card-links">
@@ -251,29 +270,31 @@
                   rel="noopener noreferrer"
                   >DOI</a
                 >
-                <a v-if="entry.url" :href="entry.url" target="_blank" rel="noopener noreferrer"
-                  >原文链接</a
-                >
+                <a v-if="entry.url" :href="entry.url" target="_blank" rel="noopener noreferrer">{{
+                  t('原文链接', 'Original link')
+                }}</a>
               </p>
             </li>
           </ul>
-          <nav class="pub-pagination" aria-label="表格分页">
+          <nav class="pub-pagination" :aria-label="t('表格分页', 'Table pagination')">
             <button
               type="button"
               class="pub-btn"
               :disabled="state.page <= 1"
               @click="goPage(state.page - 1)"
             >
-              上一页
+              {{ t('上一页', 'Previous') }}
             </button>
-            <span class="pub-pagination-status"> 第 {{ state.page }} / {{ totalPages }} 页 </span>
+            <span class="pub-pagination-status">
+              {{ t(`第 ${state.page} / ${totalPages} 页`, `Page ${state.page} / ${totalPages}`) }}
+            </span>
             <button
               type="button"
               class="pub-btn"
               :disabled="state.page >= totalPages"
               @click="goPage(state.page + 1)"
             >
-              下一页
+              {{ t('下一页', 'Next') }}
             </button>
           </nav>
         </div>
@@ -285,8 +306,8 @@
           aria-labelledby="pub-view-charts"
           class="pub-charts"
         >
-          <section class="pub-chart" aria-label="按年份发表数量">
-            <h3 class="pub-chart-title">按年份发表数量</h3>
+          <section class="pub-chart" :aria-label="t('按年份发表数量', 'Publications by year')">
+            <h3 class="pub-chart-title">{{ t('按年份发表数量', 'Publications by year') }}</h3>
             <ul class="pub-chart-list">
               <li v-for="row in yearCounts" :key="row.key" class="pub-chart-row">
                 <span class="pub-chart-label">{{ row.label }}</span>
@@ -299,13 +320,13 @@
                   ></span>
                 </span>
                 <button type="button" class="pub-btn" @click="viewBy('year', row.key)">
-                  查看文献
+                  {{ t('查看文献', 'View publications') }}
                 </button>
               </li>
             </ul>
           </section>
-          <section class="pub-chart" aria-label="按月份发表数量">
-            <h3 class="pub-chart-title">按月份发表数量</h3>
+          <section class="pub-chart" :aria-label="t('按月份发表数量', 'Publications by month')">
+            <h3 class="pub-chart-title">{{ t('按月份发表数量', 'Publications by month') }}</h3>
             <ul class="pub-chart-list">
               <li v-for="row in monthCounts" :key="row.key" class="pub-chart-row">
                 <span class="pub-chart-label">{{ row.label }}</span>
@@ -323,7 +344,7 @@
                   class="pub-btn"
                   @click="viewBy('month', row.key)"
                 >
-                  查看文献
+                  {{ t('查看文献', 'View publications') }}
                 </button>
               </li>
             </ul>
@@ -341,6 +362,7 @@ import type { LocationQuery } from 'vue-router';
 import {
   buildPublicationCounts,
   filterPublications,
+  formatPublicationWhen,
   groupPublications,
   monthOptions,
   publicationDoiUrl,
@@ -356,22 +378,25 @@ import type {
   PublicationGroupResult,
   PublicationView,
 } from '../utils/publications.ts';
+import { useSiteI18n } from '../i18n';
 
 const PAGE_SIZE = 12;
 const TABLE_PAGE_SIZE = 50;
 
-const VIEW_TABS: { value: PublicationView; label: string }[] = [
-  { value: 'board', label: '看板' },
-  { value: 'table', label: '表格' },
-  { value: 'charts', label: '统计图' },
-];
-const GROUP_TABS: { value: PublicationGroup; label: string }[] = [
-  { value: 'venue', label: '按载体' },
-  { value: 'year', label: '按年份' },
-  { value: 'month', label: '按月份' },
-];
+const { locale, t } = useSiteI18n();
 
-const TYPE_LABELS: Record<string, string> = {
+const viewTabs = computed<{ value: PublicationView; label: string }[]>(() => [
+  { value: 'board', label: t('看板', 'Board') },
+  { value: 'table', label: t('表格', 'Table') },
+  { value: 'charts', label: t('统计图', 'Charts') },
+]);
+const groupTabs = computed<{ value: PublicationGroup; label: string }[]>(() => [
+  { value: 'venue', label: t('按载体', 'By venue') },
+  { value: 'year', label: t('按年份', 'By year') },
+  { value: 'month', label: t('按月份', 'By month') },
+]);
+
+const TYPE_LABELS_ZH: Record<string, string> = {
   'article-journal': '期刊论文',
   'article-magazine': '杂志文章',
   'paper-conference': '会议论文',
@@ -383,7 +408,18 @@ const TYPE_LABELS: Record<string, string> = {
   patent: '专利',
   document: '文献',
 };
-
+const TYPE_LABELS_EN: Record<string, string> = {
+  'article-journal': 'Journal article',
+  'article-magazine': 'Magazine article',
+  'paper-conference': 'Conference paper',
+  book: 'Book',
+  chapter: 'Book chapter',
+  thesis: 'Thesis',
+  report: 'Report',
+  webpage: 'Webpage',
+  patent: 'Patent',
+  document: 'Document',
+};
 const route = useRoute();
 const router = useRouter();
 
@@ -440,9 +476,9 @@ onBeforeUnmount(() => {
 });
 
 const filtered = computed(() => filterPublications(entries.value, state));
-const venueOptList = computed(() => venueOptions(entries.value));
-const yearOptList = computed(() => yearOptions(entries.value));
-const monthOptList = computed(() => monthOptions(entries.value));
+const venueOptList = computed(() => venueOptions(entries.value, locale.value));
+const yearOptList = computed(() => yearOptions(entries.value, locale.value));
+const monthOptList = computed(() => monthOptions(entries.value, locale.value));
 
 const venueCount = computed(
   () => new Set(filtered.value.map((entry) => entry.venueKey).filter(Boolean)).size,
@@ -460,7 +496,7 @@ const completenessPercent = computed(() => {
 });
 
 const boardGroups = computed<PublicationGroupResult[]>(() =>
-  groupPublications(filtered.value, state.group),
+  groupPublications(filtered.value, state.group, locale.value),
 );
 
 const totalPages = computed(() => Math.max(1, Math.ceil(filtered.value.length / TABLE_PAGE_SIZE)));
@@ -469,8 +505,8 @@ const pageEntries = computed(() => {
   return filtered.value.slice(start, start + TABLE_PAGE_SIZE);
 });
 
-const yearCounts = computed(() => buildPublicationCounts(filtered.value, 'year'));
-const monthCounts = computed(() => buildPublicationCounts(filtered.value, 'month'));
+const yearCounts = computed(() => buildPublicationCounts(filtered.value, 'year', locale.value));
+const monthCounts = computed(() => buildPublicationCounts(filtered.value, 'month', locale.value));
 const maxYearCount = computed(() => Math.max(...yearCounts.value.map((row) => row.count), 1));
 const maxMonthCount = computed(() => Math.max(...monthCounts.value.map((row) => row.count), 1));
 
@@ -526,26 +562,25 @@ function onTablistKeydown(event: KeyboardEvent) {
   if (event.key !== 'ArrowRight' && event.key !== 'ArrowLeft') return;
   event.preventDefault();
   const delta = event.key === 'ArrowRight' ? 1 : -1;
-  const index = VIEW_TABS.findIndex((tab) => tab.value === state.view);
-  const next = (index + delta + VIEW_TABS.length) % VIEW_TABS.length;
-  setView(VIEW_TABS[next].value);
+  const tabs = viewTabs.value;
+  const index = tabs.findIndex((tab) => tab.value === state.view);
+  const next = (index + delta + tabs.length) % tabs.length;
+  setView(tabs[next].value);
   tabButtons.value[next]?.focus();
 }
 
 function displayAuthors(entry: PublicationEntry): string {
+  if (locale.value === 'en') {
+    const head = entry.authors.slice(0, 3).join(', ');
+    return entry.authors.length > 3 || entry.authorsTruncated ? `${head} et al.` : head;
+  }
   const head = entry.authors.slice(0, 3).join('、');
   return entry.authors.length > 3 || entry.authorsTruncated ? `${head} 等` : head;
 }
 
-function formatWhen(entry: PublicationEntry): string {
-  if (entry.year !== null && entry.month !== null) return `${entry.year} 年 ${entry.month} 月`;
-  if (entry.year !== null) return `${entry.year} 年`;
-  if (entry.month !== null) return `${entry.month} 月`;
-  return '发表时间未注明';
-}
-
 function typeLabel(type: string): string {
-  return TYPE_LABELS[type] ?? type;
+  const labels = locale.value === 'en' ? TYPE_LABELS_EN : TYPE_LABELS_ZH;
+  return labels[type] ?? type;
 }
 
 function percentOf(count: number): string {
