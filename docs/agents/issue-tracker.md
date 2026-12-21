@@ -27,11 +27,11 @@ gh pr list -R ouyangjiahong26/cislunarspace
 - 评论：`gh issue comment <n> --body "..."`。
 - 改标签：`gh issue edit <n> --add-label "status::ready" --remove-label "status::inbox"`。GitHub 不自动移除同 scope 的旧标签，换牌必须显式移除旧值，漏掉会出现两个 `status::*`，以标签筛选的视图就会失准。标签不存在时 gh 报错，新建用 `gh label create`。
 - 关闭：`gh issue close <n>` 不带评论，先用 `gh issue comment` 发说明再关闭。正常完成先把状态换成 `status::done`，不处理换 `status::no-action` 再关闭。重开用 `gh issue reopen` 并把状态换回 `status::inbox`。
-- 正文写作风格：Issue 与 PR 正文、AI 生成的评论和 commit body 的写作约定（完整叙述回答固定问题集、平实句子、少特殊符号、细节不进折叠区）见 `CONTRIBUTING.md` 的正文写作约定一节。开单模板在 `.github/ISSUE_TEMPLATE/`，正文内联问题集，frontmatter 的 labels 字段预填 type 标签与 `status::inbox`。
+- 正文写作风格：Issue 与 PR 正文、AI 生成的评论和 commit body 的写作约定（完整叙述回答固定问题集、平实句子、少特殊符号、细节不进折叠区）见 `CONTRIBUTING.zh-CN.md` 的正文写作约定一节。开单模板在 `.github/ISSUE_TEMPLATE/`，正文内联问题集，frontmatter 的 labels 字段预填 type 标签与 `status::inbox`。
 
 ## 状态与优先级标签
 
-状态用 scoped 标签 `status::inbox`、`status::backlog`、`status::ready`、`status::in-progress`、`status::in-review`、`status::done`、`status::no-action`，同一 issue 任一时刻最多一个状态。优先级用 `priority::p0` 到 `priority::p3`，可不设。语义与流转规则见 CONTRIBUTING.md 的推进看板一节。分诊角色（needs-triage 等）到标签字符串的映射见 [triage-labels.md](triage-labels.md)，wontfix 角色就是 `status::no-action`，关闭前打上。
+状态用 scoped 标签 `status::inbox`、`status::backlog`、`status::ready`、`status::in-progress`、`status::in-review`、`status::done`、`status::no-action`，同一 issue 任一时刻最多一个状态。优先级用 `priority::p0` 到 `priority::p3`，可不设。语义与流转规则见 CONTRIBUTING.zh-CN.md 的推进看板一节。分诊角色（needs-triage 等）到标签字符串的映射见 [triage-labels.md](triage-labels.md)，wontfix 角色就是 `status::no-action`，关闭前打上。
 
 ## PR 作为请求渠道
 

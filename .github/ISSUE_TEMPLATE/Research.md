@@ -5,7 +5,7 @@ title: "[RESEARCH] "
 labels: ["type/research", "status::inbox"]
 ---
 <!-- 标题以 [RESEARCH] 开头，AI 生成的前面加 [AI Generated]。说清对象和目的，不写方案。发帖前先检索站点文档与既有 issue / PR，搜得到的评论到既有帖子里。 -->
-<!-- 正文按 CONTRIBUTING.md 的正文写作约定写：完整叙述，细节不收折叠区，逐段回答下面的问题，不必抄问题本身。 -->
+<!-- 正文按 CONTRIBUTING.zh-CN.md 的正文写作约定写：完整叙述，细节不收折叠区，逐段回答下面的问题，不必抄问题本身。 -->
 
 要回答的核心问题（为什么现在需要答案）：
 
