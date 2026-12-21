@@ -91,6 +91,19 @@ describe('normalizePageMetadata', () => {
 
     expect(metadata.image).toBe('https://cislunarspace.cn/logo.png');
   });
+
+  test('uses the English site name for pages under /en/', () => {
+    const metadata = normalizePageMetadata({
+      path: '/en/what-is-cislunarspace/',
+      frontmatter: {
+        title: 'What is cislunar space?',
+        description: 'Scope and definition of cislunar space.',
+      },
+      siteBaseUrl: 'https://cislunarspace.cn',
+    });
+
+    expect(metadata.siteName).toBe('Cislunar Space Guide');
+  });
 });
 
 describe('resolveWechatShareFields (WeChat CLI consumer)', () => {

@@ -1,5 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { evalFiguresSync, isFigureAsset, selectAssetSamples } from './verify-dist';
+import {
+  checkSeoMetadata,
+  evalFiguresSync,
+  isFigureAsset,
+  selectAssetSamples,
+} from './verify-dist';
 
 // ── selectAssetSamples ──────────────────────────────────────────────────────
 
@@ -39,6 +44,64 @@ describe('selectAssetSamples', () => {
   it('falls back to the homepage only when no article pages exist', () => {
     const samples = selectAssetSamples(['index.html', 'ai-chat.html'], distRoot);
     expect(samples).toEqual(['/dist/index.html']);
+  });
+});
+
+// ── checkSeoMetadata ────────────────────────────────────────────────────────
+
+describe('checkSeoMetadata', () => {
+  const head = (lang: string, route: string, hreflang: string) =>
+    `<html lang="${lang}"><head>` +
+    `<link rel="canonical" href="https://cislunarspace.cn${route}">` +
+    `<link rel="alternate" hreflang="${hreflang}" href="https://cislunarspace.cn${route}">` +
+    `<meta name="robots" content="index,follow,max-image-preview:large">` +
+    `<meta name="keywords" content="地月空间, 轨道力学">` +
+    `<script type="application/ld+json">{"@context":"https://schema.org","@type":"WebPage"}</script>` +
+    `</head></html>`;
+
+  it('接受完整的中文页面 head', () => {
+    expect(
+      checkSeoMetadata(
+        head('zh-CN', '/glossary/dynamics/', 'zh-CN'),
+        'glossary/dynamics/index.html',
+      ),
+    ).toEqual([]);
+  });
+
+  it('接受完整的英文页面 head', () => {
+    expect(
+      checkSeoMetadata(
+        head('en-US', '/en/glossary/dynamics/', 'en-US'),
+        'en/glossary/dynamics/index.html',
+      ),
+    ).toEqual([]);
+  });
+
+  it('拒绝写错语言标记的页面', () => {
+    const issues = checkSeoMetadata(head('en', '/', 'zh-CN'), 'index.html');
+    expect(issues.some((issue) => issue.includes('html lang is en'))).toBe(true);
+  });
+
+  it('拒绝缺少 canonical 或 JSON-LD 损坏的页面', () => {
+    const noCanonical = head('zh-CN', '/', 'zh-CN').replace(/<link rel="canonical"[^>]*>/, '');
+    expect(
+      checkSeoMetadata(noCanonical, 'index.html').some((issue) => issue.includes('canonical')),
+    ).toBe(true);
+
+    const badJson = head('zh-CN', '/', 'zh-CN').replace('{"@context"', '{bad');
+    expect(
+      checkSeoMetadata(badJson, 'index.html').some((issue) => issue.includes('invalid JSON-LD')),
+    ).toBe(true);
+  });
+
+  it('要求 404 页面只输出 noindex', () => {
+    expect(
+      checkSeoMetadata(
+        '<html lang="zh-CN"><meta name="robots" content="noindex,follow"></html>',
+        '404.html',
+      ),
+    ).toEqual([]);
+    expect(checkSeoMetadata('<html lang="zh-CN"></html>', '404.html')).toHaveLength(1);
   });
 });
 

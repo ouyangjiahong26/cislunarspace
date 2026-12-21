@@ -225,6 +225,76 @@ function checkMetadata(html: string): { ok: boolean; missing: string[] } {
   return { ok: missing.length === 0, missing };
 }
 
+/** 校验单页的搜索引擎元数据，rel 为相对 dist 根的 HTML 文件路径。 */
+export function checkSeoMetadata(html: string, rel: string): string[] {
+  const normalizedRel = rel.split(path.sep).join('/');
+  const isEn = normalizedRel.startsWith('en/');
+  const expectedLang = isEn ? 'en-US' : 'zh-CN';
+  const issues: string[] = [];
+
+  const lang = /<html[^>]*\blang=["']([^"']+)["']/i.exec(html)?.[1];
+  if (lang !== expectedLang) {
+    issues.push(`${normalizedRel}: html lang is ${lang ?? 'missing'}, expected ${expectedLang}`);
+  }
+
+  if (normalizedRel === '404.html') {
+    if (!/<meta\s+name=["']robots["']\s+content=["']noindex,follow["']/i.test(html)) {
+      issues.push(`${normalizedRel}: missing noindex robots meta`);
+    }
+    return issues;
+  }
+
+  const route =
+    normalizedRel === 'index.html'
+      ? '/'
+      : normalizedRel.endsWith('/index.html')
+        ? `/${normalizedRel.slice(0, -'index.html'.length)}`
+        : `/${normalizedRel}`;
+  const expectedCanonical = `https://cislunarspace.cn${route}`;
+  const canonical = /<link\s+rel=["']canonical["']\s+href=["']([^"']+)["']/i.exec(html)?.[1];
+  if (canonical !== expectedCanonical) {
+    issues.push(
+      `${normalizedRel}: canonical is ${canonical ?? 'missing'}, expected ${expectedCanonical}`,
+    );
+  }
+
+  if (
+    !/<meta\s+name=["']robots["']\s+content=["']index,follow,max-image-preview:large["']/i.test(
+      html,
+    )
+  ) {
+    issues.push(`${normalizedRel}: missing index robots meta`);
+  }
+
+  if (!/<meta\s+name=["']keywords["']\s+content=["'][^"']+["']/i.test(html)) {
+    issues.push(`${normalizedRel}: missing keywords meta`);
+  }
+
+  const selfHreflang = new RegExp(
+    `<link\\s+rel=["']alternate["']\\s+hreflang=["']${expectedLang}["']`,
+    'i',
+  );
+  if (!selfHreflang.test(html)) {
+    issues.push(`${normalizedRel}: missing ${expectedLang} hreflang link`);
+  }
+
+  const ld = /<script\s+type=["']application\/ld\+json["']>([\s\S]*?)<\/script>/i.exec(html);
+  if (!ld) {
+    issues.push(`${normalizedRel}: missing JSON-LD script`);
+  } else {
+    try {
+      const parsed = JSON.parse(ld[1] ?? '');
+      if (parsed['@context'] !== 'https://schema.org') {
+        issues.push(`${normalizedRel}: JSON-LD @context is not schema.org`);
+      }
+    } catch (error) {
+      issues.push(`${normalizedRel}: invalid JSON-LD (${(error as Error).message})`);
+    }
+  }
+
+  return issues;
+}
+
 // ── Asset sanity (no broken local hrefs on sampled pages) ───────────────────
 
 function checkLocalRefs(html: string, file: string, distRoot: string): string[] {
@@ -464,6 +534,19 @@ function verifyCurrent(distRoot: string): void {
     severity: metaIssues.length === 0 ? 'ok' : 'fail',
     summary: `${metaSamples.length} pages sampled, ${metaIssues.length} pages incomplete`,
     details: metaIssues,
+  });
+
+  // 4. SEO metadata: scan every html page for lang, canonical, hreflang,
+  // robots, keywords and valid JSON-LD.
+  const seoIssues: string[] = [];
+  for (const f of htmlFiles) {
+    seoIssues.push(...checkSeoMetadata(readSafe(f), path.relative(distRoot, f)));
+  }
+  record({
+    name: 'seo metadata',
+    severity: seoIssues.length === 0 ? 'ok' : 'fail',
+    summary: `${htmlFiles.length} html files scanned, ${seoIssues.length} issues`,
+    details: seoIssues,
   });
 
   // 5. Figures sync: referenced figures must reach dist by content hash. The

@@ -1,3 +1,10 @@
+---
+title: "GLOSSARY: Web (VuePress)"
+description: Engineering glossary for the site, recording vocabulary about VuePress configuration, theme, plugins, generators, and deployment.
+keywords: site engineering, VuePress, theme, plugins, generators, deployment
+lastUpdated: 2026-12-21
+---
+
 # GLOSSARY: Web (VuePress)
 
 This file records the vocabulary of the web context domain: VuePress configuration, theme, plugins, and build toolchain.

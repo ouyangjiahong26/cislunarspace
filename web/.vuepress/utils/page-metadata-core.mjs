@@ -13,6 +13,11 @@
 const DEFAULT_SITE_BASE_URL = 'https://cislunarspace.cn';
 const DEFAULT_IMAGE_PATH = '/logo.png';
 
+/** @param {string} path */
+function isEnglishPath(path) {
+  return path === '/en' || path.startsWith('/en/');
+}
+
 /** @param {unknown} value */
 function toStringValue(value) {
   return typeof value === 'string' ? value : '';
@@ -71,7 +76,7 @@ export function normalizePageMetadata(input) {
     title,
     description,
     image,
-    siteName: '地月空间入门指南',
+    siteName: isEnglishPath(input.path) ? 'Cislunar Space Guide' : '地月空间入门指南',
     url,
     type,
     share: { title, description, image, url },
