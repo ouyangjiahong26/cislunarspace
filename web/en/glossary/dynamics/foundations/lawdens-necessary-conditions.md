@@ -26,7 +26,7 @@ permalink: /en/glossary/dynamics/foundations/lawdens-necessary-conditions/
 
 ## Definition
 
-Four necessary conditions proposed by Lawden in 1963 for judging the fuel optimality of impulsive transfer orbits: (1) the primer vector and its time derivative are continuous during the transfer. (2) The magnitude of the primer vector does not exceed 1 and equals 1 only at impulse times. (3) The impulse direction is aligned with the primer vector. (4) The above conditions hold for all interior impulses\cite{grossiOptimalThreeimpulseEarth2024}. The primer vector is also called the adjoint vector in some Chinese literature.
+Four necessary conditions proposed by Lawden in 1963 for judging the fuel optimality of impulsive transfer orbits: (1) the primer vector and its time derivative are continuous during the transfer. (2) The magnitude of the primer vector does not exceed 1 and equals 1 only at impulse times. (3) The impulse direction is aligned with the primer vector. (4) The above conditions hold for all interior impulses\cite{grossiOptimalThreeimpulseEarth2024}. The primer vector is also called the precursor vector (先驱向量) in some Chinese literature.
 
 ## Application Value
 

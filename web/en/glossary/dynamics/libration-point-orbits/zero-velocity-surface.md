@@ -20,6 +20,9 @@ twitter:
   description: The equipotential surface Ω = C/2 in the circular restricted three-body problem determined by the Jacobi constant, dividing configuration space into accessible and forbidden regions.
   image: /logo.png
 permalink: /en/glossary/dynamics/libration-point-orbits/zero-velocity-surface/
+aliases:
+  - Zero-Velocity Surface
+  - 零速度面
 ---
 
 # Zero-Velocity Surface (ZVS)
