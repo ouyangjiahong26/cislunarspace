@@ -24,7 +24,7 @@ permalink: /en/glossary/fundamentals/l3-point/
 
 ## Definition
 
-L3 is one of the collinear libration points. It lies on the side of the primary opposite the secondary, collinear with the two bodies, and was found by Euler in 1772 together with L1 and L2. In the Earth-Moon system it is on the side of Earth opposite the Moon, slightly farther from Earth than the Earth-Moon distance, about 386,000 km. The positions of the three collinear points follow from Euler's quintic equation and can be approximated by series in the mass ratio $\mu$ \cite{szebehelyTheoryOrbitRestricted1967}.
+L3 is one of the collinear libration points. It lies on the side of the primary opposite the secondary, collinear with the two bodies, and was found by Euler in 1767 together with L1 and L2. In the Earth-Moon system it is on the side of Earth opposite the Moon, slightly farther from Earth than the Earth-Moon distance, about 386,000 km. The positions of the three collinear points follow from Euler's quintic equation and can be approximated by series in the mass ratio $\mu$ \cite{szebehelyTheoryOrbitRestricted1967}.
 
 ## Physical Mechanism and Engineering Value
 

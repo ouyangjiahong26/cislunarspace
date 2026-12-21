@@ -24,7 +24,7 @@ permalink: /glossary/fundamentals/l3-point/
 
 ## 定义
 
-L3 点是共线平动点之一，位于主天体背向次天体的一侧，与两天体共线，由 Euler 在 1772 年与 L1、L2 一同求出。在地月系统中，它在地球背向月球的一侧，距地心略大于地月距离，约 38.6 万公里。三个共线点的位置由 Euler 的五次方程给出，可用质量比 $\mu$ 的级数展开近似 \cite{szebehelyTheoryOrbitRestricted1967}。
+L3 点是共线平动点之一，位于主天体背向次天体的一侧，与两天体共线，由 Euler 在 1767 年与 L1、L2 一同求出。在地月系统中，它在地球背向月球的一侧，距地心略大于地月距离，约 38.6 万公里。三个共线点的位置由 Euler 的五次方程给出，可用质量比 $\mu$ 的级数展开近似 \cite{szebehelyTheoryOrbitRestricted1967}。
 
 ## 物理机制与工程价值
 
@@ -38,4 +38,4 @@ L3 与 L1、L2 一样是鞍点乘中心乘中心的平衡点，线性化系统�
 - 连分式（Continued Fraction）
 - [平动点（Libration Point / Lagrange Point）](/glossary/dynamics/libration-point-orbits/libration-point/)
 - [共线平动点（Collinear Libration Points）](/glossary/dynamics/libration-point-orbits/collinear-libration-points/)
-- [共线平动点（Collinear Libration Points）](/glossary/dynamics/libration-point-orbits/collinear-libration-points/)
+- [L1 点空间站（L1 Point Space Station）](/glossary/programs/l1-point-space-station/)

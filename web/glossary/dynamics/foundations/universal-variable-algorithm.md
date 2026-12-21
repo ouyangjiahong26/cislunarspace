@@ -37,5 +37,5 @@ permalink: /glossary/dynamics/foundations/universal-variable-algorithm/
 - [变长设计空间（Variable-Size Design Space, VSDS）](/glossary/fundamentals/variable-size-design-space/)
 - 分析梯度（Analytical Gradient）
 - [Lambert问题（Lambert Problem）](/glossary/orbits/lambert-problem/)
-- [Lambert问题（Lambert Problem）](/glossary/orbits/lambert-problem/)
+- [数值方法与定轨（Numerical Methods and Orbit Determination）](/glossary/dynamics/numerical-methods/)
 - [吻切轨道根数（Osculating Orbital Elements）](/glossary/fundamentals/osculating-orbital-elements/)

@@ -1,5 +1,10 @@
 import { describe, expect, it } from 'vitest';
-import { formatDepthReport, scanGlossaryDepth } from './check-glossary-depth';
+import {
+  formatDepthReport,
+  parseArgs,
+  scanGlossaryDepth,
+  thinZhEntries,
+} from './check-glossary-depth';
 import type { MarkdownFile } from '../utils/markdown-walker';
 
 function file(relPath: string, content: string): MarkdownFile {
@@ -42,6 +47,54 @@ describe('scanGlossaryDepth', () => {
       file('glossary/orbits/short.md', '---\ntitle: 短词条\n---\n\n## 定义\n\n一二\n'),
     ]);
     expect(result.entries.map((entry) => entry.title)).toEqual(['短词条', '长词条']);
+  });
+});
+
+describe('thinZhEntries', () => {
+  const result = {
+    thresholds: { zh: 150, en: 150 },
+    entries: [
+      { file: 'glossary/orbits/a.md', locale: 'zh' as const, title: '甲', length: 80, sections: 3 },
+      {
+        file: 'glossary/orbits/b.md',
+        locale: 'zh' as const,
+        title: '乙',
+        length: 160,
+        sections: 3,
+      },
+      {
+        file: 'en/glossary/orbits/a.md',
+        locale: 'en' as const,
+        title: 'A',
+        length: 20,
+        sections: 3,
+      },
+    ],
+  };
+
+  it('阈值只筛中文词条，低于阈值才算', () => {
+    expect(thinZhEntries(result, 150).map((entry) => entry.file)).toEqual(['glossary/orbits/a.md']);
+    expect(thinZhEntries(result, 80)).toEqual([]);
+    expect(thinZhEntries(result, 60)).toEqual([]);
+  });
+});
+
+describe('parseArgs', () => {
+  it('解析 --json、--help 与 --fail-under', () => {
+    expect(parseArgs(['--json'])).toEqual({ json: true, help: false });
+    expect(parseArgs(['--fail-under', '150'])).toEqual({
+      json: false,
+      help: false,
+      failUnder: 150,
+    });
+    expect(parseArgs(['-h'])).toEqual({ json: false, help: true });
+  });
+
+  it('拒绝缺值、非正数与未知参数', () => {
+    expect(() => parseArgs(['--fail-under', 'abc'])).toThrow();
+    expect(() => parseArgs(['--fail-under', '0'])).toThrow();
+    expect(() => parseArgs(['--fail-under'])).toThrow();
+    expect(() => parseArgs(['--unknown'])).toThrow();
   });
 });
 

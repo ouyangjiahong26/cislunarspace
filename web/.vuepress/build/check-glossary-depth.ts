@@ -127,7 +127,15 @@ export function formatDepthReport(result: GlossaryDepthResult): string {
   return lines.join('\n');
 }
 
-function parseArgs(argv: string[]): { json: boolean; failUnder?: number; help: boolean } {
+/** 低于阈值的中文词条，按篇幅升序。阈值只作用于中文，英文阈值另行约定。 */
+export function thinZhEntries(
+  result: GlossaryDepthResult,
+  threshold: number,
+): GlossaryDepthEntry[] {
+  return result.entries.filter((entry) => entry.locale === 'zh' && entry.length < threshold);
+}
+
+export function parseArgs(argv: string[]): { json: boolean; failUnder?: number; help: boolean } {
   const args = { json: false, help: false } as { json: boolean; failUnder?: number; help: boolean };
   for (let i = 0; i < argv.length; i += 1) {
     const arg = argv[i];
@@ -191,9 +199,7 @@ if (isMain) {
         console.log(`报告写入 ${path.relative(webRoot, reportPath)}`);
       }
       if (args.failUnder !== undefined) {
-        const thin = result.entries.filter(
-          (entry) => entry.locale === 'zh' && entry.length < args.failUnder!,
-        );
+        const thin = thinZhEntries(result, args.failUnder);
         if (thin.length > 0) {
           console.error(
             `${thin.length} 条中文词条正文低于 ${args.failUnder} 个汉字，最短的是 ${thin[0]!.file}（${thin[0]!.length} 个汉字）`,

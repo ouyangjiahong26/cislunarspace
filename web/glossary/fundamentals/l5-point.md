@@ -1,6 +1,6 @@
 ---
 title: L5点（L5 Point）
-description: 领先月球公转方向 60° 的三角平动点，与 L4 镜像，线性稳定条件满足但受太阳摄动与轨道偏心率影响。
+description: 落后月球公转方向 60° 的三角平动点，与 L4 镜像，线性稳定条件满足但受太阳摄动与轨道偏心率影响。
 keywords: 坐标系, 轨道, 物理, 天文
 author: 天疆说
 date: 2026-07-31
@@ -11,20 +11,20 @@ wechatShare:
   image: /logo.png
 og:
   title: L5点详解 | 术语定义
-  description: 领先月球公转方向 60° 的三角平动点，与 L4 镜像，线性稳定条件满足但受太阳摄动与轨道偏心率影响。
+  description: 落后月球公转方向 60° 的三角平动点，与 L4 镜像，线性稳定条件满足但受太阳摄动与轨道偏心率影响。
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: L5点详解 | 术语定义
-  description: 领先月球公转方向 60° 的三角平动点，与 L4 镜像，线性稳定条件满足但受太阳摄动与轨道偏心率影响。
+  description: 落后月球公转方向 60° 的三角平动点，与 L4 镜像，线性稳定条件满足但受太阳摄动与轨道偏心率影响。
   image: /logo.png
 permalink: /glossary/fundamentals/l5-point/
 ---
 
 ## 定义
 
-L5 点是三角平动点之一，与地球、月球构成等边三角形，位于月球公转方向上领先月球 60° 的位置，L4 点则落后 60°。两点由 Lagrange 于 1772 年求得，线性稳定条件为质量比 $\mu<\mu_1\approx0.03852$，地月系 $\mu\approx0.01215$ 满足条件 \cite{szebehelyTheoryOrbitRestricted1967}。
+L5 点是三角平动点之一，与地球、月球构成等边三角形，位于月球公转方向上落后月球 60° 的位置，L4 点则领先 60°。两点由 Lagrange 于 1772 年求得，线性稳定条件为质量比 $\mu<\mu_1\approx0.03852$，地月系 $\mu\approx0.01215$ 满足条件 \cite{szebehelyTheoryOrbitRestricted1967}。按国际天文学联合会的约定，L4 在次天体公转方向前方 60°，L5 在后方 60°。
 
 ## 物理机制与工程价值
 

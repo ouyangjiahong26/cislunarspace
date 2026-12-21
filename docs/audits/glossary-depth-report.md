@@ -4,14 +4,13 @@
 
 ## 中文词条
 
-共 829 条，中位数 225 字，低于 150 字的 163 条，低于 200 字的 347 条，低于 100 字的 2 条。
+共 819 条，中位数 225 字，低于 150 字的 159 条，低于 200 字的 341 条，低于 100 字的 1 条。
 
 低于 150 字的词条按篇幅升序：
 
 | 篇幅 | 词条 | 小节数 |
 | ---: | --- | ---: |
 | 97 | `web/glossary/orbits/fmr-2.md` | 3 |
-| 98 | `web/glossary/dynamics/foundations/vsi.md` | 3 |
 | 101 | `web/glossary/dynamics/foundations/third-order-richardson-expansion.md` | 3 |
 | 101 | `web/glossary/dynamics/optimal-control/colt.md` | 4 |
 | 101 | `web/glossary/orbits/p2ho2.md` | 3 |
@@ -76,7 +75,6 @@
 | 123 | `web/glossary/orbits/smoothed-trajectory.md` | 3 |
 | 124 | `web/glossary/communication/far-side-communication.md` | 3 |
 | 124 | `web/glossary/dynamics/foundations/heterospace-system.md` | 3 |
-| 124 | `web/glossary/dynamics/numerical-methods/ukf.md` | 3 |
 | 124 | `web/glossary/fundamentals/gamma.md` | 3 |
 | 124 | `web/glossary/orbits/prograde-in-perigee-and-retrograde-in-perilune.md` | 3 |
 | 124 | `web/glossary/orbits/qpo.md` | 3 |
@@ -88,7 +86,6 @@
 | 125 | `web/glossary/orbits/low-thrust-orbit-transfer.md` | 3 |
 | 126 | `web/glossary/dynamics/foundations/dual-actor-network.md` | 3 |
 | 126 | `web/glossary/dynamics/foundations/inner-frequencies.md` | 3 |
-| 126 | `web/glossary/dynamics/foundations/lnc.md` | 3 |
 | 126 | `web/glossary/dynamics/libration-point-orbits/jacobi-decomposition.md` | 3 |
 | 127 | `web/glossary/dynamics/foundations/angle-distance-section-method.md` | 3 |
 | 127 | `web/glossary/orbits/fast-transfer-trajectory.md` | 3 |
@@ -138,7 +135,6 @@
 | 138 | `web/glossary/dynamics/foundations/ps-section.md` | 3 |
 | 138 | `web/glossary/dynamics/optimal-control/pseudospectral-convex-optimization.md` | 3 |
 | 138 | `web/glossary/dynamics/perturbation-models/zonal-harmonic.md` | 3 |
-| 138 | `web/glossary/fundamentals/libration-point.md` | 3 |
 | 139 | `web/glossary/dynamics/foundations/birkhoff-equations.md` | 3 |
 | 139 | `web/glossary/dynamics/libration-point-orbits/principal-stretching-direction.md` | 3 |
 | 139 | `web/glossary/dynamics/optimal-control/dlqr.md` | 3 |
@@ -176,7 +172,7 @@
 
 ## 英文词条
 
-共 829 条，中位数 148 词，低于 150 词的 423 条，低于 200 词的 514 条，低于 100 词的 179 条。
+共 819 条，中位数 148 词，低于 150 词的 416 条，低于 200 词的 507 条，低于 100 词的 176 条。
 
 低于 150 词的词条按篇幅升序：
 
@@ -184,7 +180,6 @@
 | ---: | --- | ---: |
 | 55 | `web/en/glossary/dynamics/optimal-control/colt.md` | 4 |
 | 56 | `web/en/glossary/dynamics/foundations/connection.md` | 3 |
-| 58 | `web/en/glossary/dynamics/foundations/vsi.md` | 3 |
 | 60 | `web/en/glossary/dynamics/foundations/de.md` | 3 |
 | 60 | `web/en/glossary/navigation/ocbe.md` | 3 |
 | 61 | `web/en/glossary/dynamics/relative-guidance-control/elliptic-linearized-equations-of-relative-motion.md` | 4 |
@@ -234,7 +229,6 @@
 | 74 | `web/en/glossary/dynamics/relative-guidance-control/misg.md` | 3 |
 | 75 | `web/en/glossary/dynamics/foundations/allowed-region.md` | 3 |
 | 75 | `web/en/glossary/dynamics/libration-point-orbits/near-resonance-theorem.md` | 3 |
-| 75 | `web/en/glossary/dynamics/numerical-methods/ukf.md` | 3 |
 | 75 | `web/en/glossary/dynamics/perturbation-models/force-function.md` | 3 |
 | 76 | `web/en/glossary/dynamics/foundations/cross-product-control.md` | 3 |
 | 76 | `web/en/glossary/dynamics/foundations/heterospace-system.md` | 3 |
@@ -251,7 +245,6 @@
 | 78 | `web/en/glossary/dynamics/foundations/asymmetry.md` | 3 |
 | 78 | `web/en/glossary/dynamics/foundations/interior-interval.md` | 3 |
 | 79 | `web/en/glossary/dynamics/foundations/high-fidelity-dynamics.md` | 4 |
-| 79 | `web/en/glossary/dynamics/foundations/lnc.md` | 3 |
 | 79 | `web/en/glossary/dynamics/foundations/reparameterized-bounded-solution.md` | 3 |
 | 79 | `web/en/glossary/dynamics/numerical-methods/targeting-threshold.md` | 3 |
 | 79 | `web/en/glossary/dynamics/perturbation-models/spherical-harmonic-gravity.md` | 3 |
@@ -366,7 +359,6 @@
 | 100 | `web/en/glossary/dynamics/numerical-methods/nekhorosev-estimates.md` | 3 |
 | 100 | `web/en/glossary/dynamics/optimal-control/convex-cone.md` | 3 |
 | 100 | `web/en/glossary/dynamics/optimal-control/optimal-maneuver-beyond-perilune.md` | 3 |
-| 100 | `web/en/glossary/fundamentals/libration-point.md` | 3 |
 | 100 | `web/en/glossary/fundamentals/slack-variable.md` | 3 |
 | 100 | `web/en/glossary/orbits/energy-to-fuel-homotopy-continuation.md` | 3 |
 | 100 | `web/en/glossary/orbits/perigee-point-scenario.md` | 3 |
@@ -396,7 +388,6 @@
 | 105 | `web/en/glossary/fundamentals/global-search.md` | 3 |
 | 105 | `web/en/glossary/navigation/dro-gnss-shadowing-by-moon.md` | 3 |
 | 105 | `web/en/glossary/orbits/central-elliptical-arc.md` | 3 |
-| 105 | `web/en/glossary/orbits/hoi.md` | 3 |
 | 106 | `web/en/glossary/fundamentals/gaio.md` | 4 |
 | 107 | `web/en/glossary/dynamics/foundations/projection-functional.md` | 3 |
 | 107 | `web/en/glossary/dynamics/foundations/universal-variable-method.md` | 3 |
@@ -411,7 +402,6 @@
 | 109 | `web/en/glossary/navigation/batch-least-squares-differential-correction.md` | 3 |
 | 109 | `web/en/glossary/navigation/virtual-trajectory.md` | 3 |
 | 110 | `web/en/glossary/dynamics/foundations/eigenmotion-method.md` | 3 |
-| 110 | `web/en/glossary/dynamics/foundations/richardson-third-order-analytical-solution.md` | 3 |
 | 110 | `web/en/glossary/dynamics/libration-point-orbits/center-subspace.md` | 3 |
 | 110 | `web/en/glossary/fundamentals/position-angle.md` | 3 |
 | 110 | `web/en/glossary/fundamentals/precomputed-variational-data.md` | 3 |
@@ -596,7 +586,6 @@
 | 147 | `web/en/glossary/orbits/fixed-point.md` | 3 |
 | 148 | `web/en/glossary/dynamics/foundations/atd.md` | 4 |
 | 148 | `web/en/glossary/dynamics/foundations/mass-leak-technique.md` | 3 |
-| 148 | `web/en/glossary/dynamics/libration-point-orbits/hoi.md` | 3 |
 | 148 | `web/en/glossary/navigation/ekf.md` | 3 |
 | 148 | `web/en/glossary/observation/solar-suppression-angle.md` | 3 |
 | 148 | `web/en/glossary/programs/lunar-segment-constellation.md` | 3 |

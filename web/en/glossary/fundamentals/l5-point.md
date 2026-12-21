@@ -1,6 +1,6 @@
 ---
 title: L5 Point
-description: The triangular libration point leading the Moon by 60 degrees, the mirror of L4, linearly stable when the mass-ratio condition holds but affected by solar perturbations and lunar eccentricity.
+description: The triangular libration point trailing the Moon by 60 degrees, the mirror of L4, linearly stable when the mass-ratio condition holds but affected by solar perturbations and lunar eccentricity.
 keywords: coordinate systems, orbits, physics, astronomy
 author: 天疆说
 date: 2026-07-31
@@ -11,20 +11,20 @@ wechatShare:
   image: /logo.png
 og:
   title: L5 Point Explained | Term Definition
-  description: The triangular libration point leading the Moon by 60 degrees, the mirror of L4, linearly stable when the mass-ratio condition holds but affected by solar perturbations and lunar eccentricity.
+  description: The triangular libration point trailing the Moon by 60 degrees, the mirror of L4, linearly stable when the mass-ratio condition holds but affected by solar perturbations and lunar eccentricity.
   image: /logo.png
   type: article
 twitter:
   card: summary_large_image
   title: L5 Point Explained | Term Definition
-  description: The triangular libration point leading the Moon by 60 degrees, the mirror of L4, linearly stable when the mass-ratio condition holds but affected by solar perturbations and lunar eccentricity.
+  description: The triangular libration point trailing the Moon by 60 degrees, the mirror of L4, linearly stable when the mass-ratio condition holds but affected by solar perturbations and lunar eccentricity.
   image: /logo.png
 permalink: /en/glossary/fundamentals/l5-point/
 ---
 
 ## Definition
 
-L5 is one of the triangular libration points. Together with Earth and Moon it forms an equilateral triangle, located 60 degrees ahead of the Moon in its direction of revolution, while L4 trails by 60 degrees. Both were found by Lagrange in 1772. The linear stability condition is a mass ratio $\mu<\mu_1\approx0.03852$, which the Earth-Moon system with $\mu\approx0.01215$ satisfies \cite{szebehelyTheoryOrbitRestricted1967}.
+L5 is one of the triangular libration points. Together with Earth and Moon it forms an equilateral triangle, located 60 degrees behind the Moon in its direction of revolution, while L4 leads by 60 degrees. Both were found by Lagrange in 1772. The linear stability condition is a mass ratio $\mu<\mu_1\approx0.03852$, which the Earth-Moon system with $\mu\approx0.01215$ satisfies \cite{szebehelyTheoryOrbitRestricted1967}. By the IAU convention, L4 lies 60 degrees ahead of the secondary in its direction of motion and L5 lies 60 degrees behind.
 
 ## Physical Mechanism and Engineering Value
 

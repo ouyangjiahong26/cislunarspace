@@ -24,7 +24,7 @@ permalink: /glossary/dynamics/libration-point-orbits/collinear-libration-points/
 
 ## 定义
 
-共线平动点是 L1、L2、L3 三个位于两个主天体连线上的平动点，由 Euler 于 1772 年求得。地月系统中 L1 位于地球与月球之间，距月心约 5.8 万公里，L2 位于月球背向地球一侧，距月心约 6.4 万公里，L3 位于地球背向月球一侧。位置由 Euler 五次方程确定，级数解为 $x_{1,2}\approx\pm(1\mp(\mu/3)^{1/3})$ 的一阶近似 \cite{szebehelyTheoryOrbitRestricted1967}。
+共线平动点是 L1、L2、L3 三个位于两个主天体连线上的平动点，由 Euler 于 1767 年求得。地月系统中 L1 位于地球与月球之间，距月心约 5.8 万公里，L2 位于月球背向地球一侧，距月心约 6.4 万公里，L3 位于地球背向月球一侧。位置由 Euler 五次方程确定，级数解为 $x_{1,2}\approx\pm(1\mp(\mu/3)^{1/3})$ 的一阶近似 \cite{szebehelyTheoryOrbitRestricted1967}。
 
 ## 物理机制与工程价值
 

@@ -24,7 +24,7 @@ permalink: /en/glossary/dynamics/libration-point-orbits/collinear-libration-poin
 
 ## Definition
 
-The collinear libration points are L1, L2, and L3, the three libration points lying on the line joining the two primary bodies, found by Euler in 1772. In the Earth-Moon system L1 lies between Earth and Moon about 58,000 km from the Moon, L2 lies beyond the Moon on the side away from Earth about 64,000 km from the Moon, and L3 lies on the side of Earth opposite the Moon. Their positions are determined by Euler's quintic equation, with the first-order series approximation $x_{1,2}\approx\pm(1\mp(\mu/3)^{1/3})$ \cite{szebehelyTheoryOrbitRestricted1967}.
+The collinear libration points are L1, L2, and L3, the three libration points lying on the line joining the two primary bodies, found by Euler in 1767. In the Earth-Moon system L1 lies between Earth and Moon about 58,000 km from the Moon, L2 lies beyond the Moon on the side away from Earth about 64,000 km from the Moon, and L3 lies on the side of Earth opposite the Moon. Their positions are determined by Euler's quintic equation, with the first-order series approximation $x_{1,2}\approx\pm(1\mp(\mu/3)^{1/3})$ \cite{szebehelyTheoryOrbitRestricted1967}.
 
 ## Physical Mechanism and Engineering Value
 
