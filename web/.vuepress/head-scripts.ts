@@ -57,9 +57,16 @@ function clarityAnalyticsScript(): HeadScript | null {
   ];
 }
 
-/** All client-side head scripts. */
-export const headScripts: HeadScript[] = [
-  baiduAnalyticsScript(),
-  clarityAnalyticsScript(),
-  // Google Analytics loaded via googleAnalyticsPlugin, no manual script needed
-].filter((script): script is HeadScript => script !== null);
+/**
+ * All client-side head scripts.
+ *
+ * 用函数而不是模块级常量导出，确保 config.ts 先执行 dotenv.config()，
+ * 再让脚本读取环境变量。
+ */
+export function buildHeadScripts(): HeadScript[] {
+  return [
+    baiduAnalyticsScript(),
+    clarityAnalyticsScript(),
+    // Google Analytics loaded via googleAnalyticsPlugin, no manual script needed
+  ].filter((script): script is HeadScript => script !== null);
+}

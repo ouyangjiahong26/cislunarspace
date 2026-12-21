@@ -13,7 +13,7 @@ import seoPlugin from './seo-plugin.ts';
 import { citePlugin, loadBibliography } from './cite-plugin.ts';
 import { katexPlugin } from './katex-plugin.ts';
 import { rawContentPlugin } from './raw-content-plugin.ts';
-import { headScripts } from './head-scripts.ts';
+import { buildHeadScripts } from './head-scripts.ts';
 import readingTemplatePlugin from './reading-template-plugin.ts';
 
 const __configDir = path.dirname(fileURLToPath(import.meta.url));
@@ -89,7 +89,7 @@ export default defineUserConfig({
       'link',
       { rel: 'stylesheet', href: 'https://cdn.jsdelivr.net/npm/katex@0.19.1/dist/katex.min.css' },
     ],
-    ...headScripts,
+    ...buildHeadScripts(),
   ],
 
   // 站点页面 800+，默认 prefetch 会往每页 HTML 注入全站 chunk 的
