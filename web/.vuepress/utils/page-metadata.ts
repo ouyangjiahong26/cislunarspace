@@ -1,5 +1,6 @@
 // @ts-expect-error: .mjs sibling provides the runtime implementation; this file owns the types.
 import { normalizePageMetadata as normalizePageMetadataImpl } from './page-metadata-core.mjs';
+import { classifyPageTemplate } from '../theme/navigation/page-navigation';
 
 export interface PageMetadataFrontmatter {
   title?: unknown;
@@ -42,5 +43,11 @@ export interface NormalizedPageMetadata {
 }
 
 export function normalizePageMetadata(input: NormalizePageMetadataInput): NormalizedPageMetadata {
-  return normalizePageMetadataImpl(input) as NormalizedPageMetadata;
+  const normalized = normalizePageMetadataImpl(input) as NormalizedPageMetadata;
+  const type: PageMetadataType =
+    classifyPageTemplate(input.path, input.frontmatter as Record<string, unknown>) ===
+    'long-article'
+      ? 'article'
+      : normalized.type;
+  return { ...normalized, type };
 }

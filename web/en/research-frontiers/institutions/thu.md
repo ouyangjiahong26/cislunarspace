@@ -1,14 +1,14 @@
 ---
 title: Tsinghua University
-description: Overview of major cislunar research institutions, key laboratories, research teams, and their research directions in China and abroad as a reference for cooperation and exchange
-keywords: cislunar research institutions, key laboratories, research teams, domestic and international institutions, cooperation and exchange, research directions
+description: Tsinghua University and Professor Baoyin Hexi's team research on multi-impulse scheduled DRO round-trip transfer optimization and quasi-halo orbit design in cislunar space.
+keywords: Tsinghua University, Baoyin Hexi, DRO, quasi-halo orbits, trajectory optimization
 author: 天疆说
 date: 2026-03-07
-lastUpdated: 2026-09-30
+lastUpdated: 2026-12-21
 permalink: /en/research-frontiers/institutions/thu/
 wechatShare:
   title: Overview of Cislunar Research Institutions and Teams | Tsinghua University
-  desc: A one-stop resource for cislunar research frontiers, terminology definitions, and tools.
+  desc: Tsinghua University and Professor Baoyin Hexi's team research on multi-impulse scheduled DRO round-trip transfer optimization and quasi-halo orbit design in cislunar space.
   image: /logo.png
 og:
   title: Overview of Cislunar Research Institutions and Teams | Tsinghua University

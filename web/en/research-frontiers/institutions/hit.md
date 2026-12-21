@@ -1,14 +1,14 @@
 ---
 title: Harbin Institute of Technology
-description: Overview of major cislunar research institutions, key laboratories, research teams, and their research directions in China and abroad as a reference for cooperation and exchange
-keywords: cislunar research institutions, key laboratories, research teams, domestic and international institutions, cooperation and exchange, research directions
+description: Harbin Institute of Technology (HIT) School of Astronautics, the Longjiang-2 and Tiandu-2 lunar missions, ground space simulator, and cislunar low-energy transfer research.
+keywords: Harbin Institute of Technology, HIT, Longjiang-2, Tiandu-2, low-energy transfer
 author: 天疆说
 date: 2026-03-15
-lastUpdated: 2026-09-30
+lastUpdated: 2026-12-21
 permalink: /en/research-frontiers/institutions/hit/
 wechatShare:
   title: Overview of Cislunar Research Institutions and Teams | Harbin Institute of Technology
-  desc: A one-stop resource for cislunar research frontiers, terminology definitions, and tools.
+  desc: Harbin Institute of Technology (HIT) School of Astronautics, the Longjiang-2 and Tiandu-2 lunar missions, ground space simulator, and cislunar low-energy transfer research.
   image: /logo.png
 og:
   title: Overview of Cislunar Research Institutions and Teams | Harbin Institute of Technology

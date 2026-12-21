@@ -111,6 +111,14 @@ describe('checkSeoMetadata', () => {
     ).toEqual([]);
     expect(checkSeoMetadata('<html lang="zh-CN"></html>', '404.html')).toHaveLength(1);
   });
+
+  it('要求内部工程词汇表 GLOSSARY/index.html 输出 noindex,follow', () => {
+    const internalHtml = head('zh-CN', '/GLOSSARY/', 'zh-CN').replace(
+      'index,follow,max-image-preview:large',
+      'noindex,follow',
+    );
+    expect(checkSeoMetadata(internalHtml, 'GLOSSARY/index.html')).toEqual([]);
+  });
 });
 
 // ── evalFiguresSync ──────────────────────────────────────────────────────────

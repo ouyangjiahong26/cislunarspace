@@ -1,14 +1,14 @@
 ---
 title: 哈尔滨工业大学
-description: 盘点国内外地月空间研究的主要机构、重点实验室、研究团队及其研究方向，为合作与交流提供参考
-keywords: 地月空间研究机构, 重点实验室, 研究团队, 国内外机构, 合作交流, 研究方向
+description: 哈尔滨工业大学航天学院、龙江二号与天都二号环月任务、地面空间站及地月低能转移与自主导航研究概览。
+keywords: 哈尔滨工业大学, HIT, 龙江二号, 天都二号, 地月低能转移
 author: 天疆说
 date: 2026-03-15
-lastUpdated: 2026-09-30
+lastUpdated: 2026-12-21
 permalink: /research-frontiers/institutions/hit/
 wechatShare:
   title: 地月空间研究机构与团队盘点 | 哈尔滨工业大学
-  desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
+  desc: 哈尔滨工业大学航天学院、龙江二号与天都二号环月任务、地面空间站及地月低能转移与自主导航研究概览。
   image: /logo.png
 og:
   title: 地月空间研究机构与团队盘点 | 哈尔滨工业大学

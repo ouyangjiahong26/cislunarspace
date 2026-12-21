@@ -1,14 +1,14 @@
 ---
 title: 航天工程大学
-description: 盘点国内外地月空间研究的主要机构、重点实验室、研究团队及其研究方向，为合作与交流提供参考
-keywords: 地月空间研究机构, 重点实验室, 研究团队, 国内外机构, 合作交流, 研究方向
+description: 航天工程大学学科布局及其在地月空间感知智能仿真系统架构与共振轨道感知性能评估方面的研究工作。
+keywords: 航天工程大学, Space Engineering University, 地月空间态势感知, 智能仿真系统, 共振轨道
 author: 天疆说
 date: 2026-03-07
-lastUpdated: 2026-09-30
+lastUpdated: 2026-12-21
 permalink: /research-frontiers/institutions/seu/
 wechatShare:
   title: 地月空间研究机构与团队盘点 | 航天工程大学
-  desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
+  desc: 航天工程大学学科布局及其在地月空间感知智能仿真系统架构与共振轨道感知性能评估方面的研究工作。
   image: /logo.png
 og:
   title: 地月空间研究机构与团队盘点 | 航天工程大学

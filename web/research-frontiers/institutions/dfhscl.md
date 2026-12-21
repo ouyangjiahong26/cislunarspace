@@ -1,14 +1,14 @@
 ---
 title: 航天东方红卫星有限公司
-description: 盘点国内外地月空间研究的主要机构、重点实验室、研究团队及其研究方向，为合作与交流提供参考
-keywords: 地月空间研究机构, 重点实验室, 研究团队, 国内外机构, 合作交流, 研究方向
+description: 航天东方红卫星有限公司简介及其在地月空间感知任务智能仿真系统架构等领域的研究成果。
+keywords: 航天东方红卫星有限公司, 中国卫星, 小卫星平台, 地月空间仿真, 态势感知
 author: 天疆说
 date: 2026-03-07
-lastUpdated: 2026-09-30
+lastUpdated: 2026-12-21
 permalink: /research-frontiers/institutions/dfhscl/
 wechatShare:
   title: 地月空间研究机构与团队盘点 | 航天东方红卫星有限公司
-  desc: 地月空间研究前沿、术语定义与工具资源一站式学习。
+  desc: 航天东方红卫星有限公司简介及其在地月空间感知任务智能仿真系统架构等领域的研究成果。
   image: /logo.png
 og:
   title: 地月空间研究机构与团队盘点 | 航天东方红卫星有限公司
