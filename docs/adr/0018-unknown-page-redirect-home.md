@@ -1,7 +1,8 @@
 # ADR 0018：不存在页面路径服务端跳转首页
 
-状态：已接受
+状态：已被取代
 日期：2026-12-15
+被取代：ADR 0021（2026-12-21，不存在页面路径返回 404 状态与站点 404 页）
 关联：GitHub issue #169、[ADR 0005](0005-remove-space-news-module.md)、[ADR 0006](0006-remove-english-site.md)、[ADR 0013](0013-remove-internal-portal.md)、[ADR 0017](0017-redesign-site-navigation-and-reading.md)
 
 ## 背景

@@ -4,7 +4,7 @@
 - Date: 2026-09-04
 - 关联：ADR 0001（统一分类法模块，含 LocalePath/语言门控模型，本 ADR 收缩其模型）、ADR 0005（删除 Space News 模块，同类整体拆除的先例）、ADR 0007（贡献流程，本仓后续文档一律中文单语的起点）、[ADR 0018](0018-unknown-page-redirect-home.md)（不存在页面路径服务端跳转首页）
 
-后续变更：[ADR 0018](0018-unknown-page-redirect-home.md) 把不存在的页面路径改为服务端跳转首页，本 ADR 中 `/en/*` 直接 404 的约定不再适用，英文站的删除范围不变。
+后续变更：[ADR 0018](0018-unknown-page-redirect-home.md) 曾把不存在的页面路径改为服务端跳转首页，[ADR 0021](0021-unknown-page-404-response.md) 已取代 ADR 0018，`/en/*` 旧路径恢复按 404 处理，英文站的删除范围不变。
 
 ## Context
 

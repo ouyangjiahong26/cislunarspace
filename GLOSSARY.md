@@ -134,7 +134,7 @@ kind 为 `glossary-category` 的 `TaxonomyNode`（今日：`glossary-meta.ts` �
 
 ### 页面路径（page path）
 
-站点上由 VuePress 生成的 HTML 页面地址，路径最后一段不带文件扩展名，可带尾斜杠，如 `/ai-chat` 与 `/glossary/dynamics/libration-point-orbits/cr3bp/`。带扩展名的地址是静态资源或生成工件，`/api/ai/` 等前缀是代理接口，不属于页面路径。不存在页面路径的服务端跳转规则见 [ADR 0018](docs/adr/0018-unknown-page-redirect-home.md)。
+站点上由 VuePress 生成的 HTML 页面地址，路径最后一段不带文件扩展名，可带尾斜杠，如 `/ai-chat/` 与 `/glossary/dynamics/libration-point-orbits/cr3bp/`。带扩展名的地址是静态资源或生成工件，`/api/ai/` 等前缀是代理接口，不属于页面路径。不存在页面路径返回 404 状态码与站点 404 页，见 [ADR 0021](docs/adr/0021-unknown-page-404-response.md)。
 
 ### 地月空间（cislunar space）
 
