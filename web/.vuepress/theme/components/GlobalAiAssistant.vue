@@ -25,14 +25,14 @@
         <circle cx="9" cy="14" r="1" fill="currentColor" />
         <circle cx="15" cy="14" r="1" fill="currentColor" />
       </svg>
-      <span class="assistant-fab-label">AI 助手</span>
+      <span class="assistant-fab-label">{{ t('assistantFab') }}</span>
     </button>
 
     <div v-else class="assistant-panel" role="dialog" :aria-label="t('assistantTitle')">
       <header class="assistant-header">
         <div class="assistant-header-title">
           <span class="assistant-header-name">{{ t('assistantTitle') }}</span>
-          <span class="assistant-header-sub">结合本站内容回答</span>
+          <span class="assistant-header-sub">{{ t('assistantSubtitle') }}</span>
         </div>
         <div class="assistant-header-actions">
           <button
@@ -113,12 +113,16 @@
           class="assistant-history-item"
           @click="actions.switchChat(idx)"
         >
-          {{ chat.title || '对话' }}
+          {{ chat.title || t('chatFallbackTitle') }}
         </button>
       </div>
 
       <p v-if="readingContext" class="assistant-reading" :title="readingContext.path">
-        {{ t('readingLabel') }}：《{{ readingContext.title }}》
+        {{
+          surface.locale.value === 'en'
+            ? `${t('readingLabel')}: ${readingContext.title}`
+            : `${t('readingLabel')}：《${readingContext.title}》`
+        }}
       </p>
 
       <div ref="messagesContainer" class="assistant-messages" @click="onMessagesClick">
@@ -208,7 +212,7 @@
             <polygon points="22 2 15 22 11 13 2 9 22 2" />
           </svg>
         </button>
-        <p v-if="inputTooLong.value" class="assistant-input-hint">消息已截断至 2000 字符。</p>
+        <p v-if="inputTooLong.value" class="assistant-input-hint">{{ t('truncatedHint') }}</p>
       </div>
     </div>
   </div>

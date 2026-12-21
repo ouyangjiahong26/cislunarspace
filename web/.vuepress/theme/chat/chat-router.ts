@@ -18,6 +18,7 @@ import {
   parseRouterResponse,
 } from './chat-data-utils';
 import type { ChatTransport } from './chat-engine-seams';
+import type { SiteLocale } from '../../utils/locale';
 import type {
   HierarchicalSiteIndex,
   IndexRow,
@@ -46,6 +47,7 @@ export interface ChatRouter {
     siteIndex: HierarchicalSiteIndex;
     flatIndex: IndexRow[];
     config: NormalizedConfig;
+    locale?: SiteLocale;
     readingContext?: ReadingContext;
     callbacks: RouterCallbacks;
     signal: AbortSignal;
@@ -63,12 +65,15 @@ const ROUTER_TIMEOUT_MS = 30000;
  *  fallback when the LLM router fails or returns no usable paths. */
 export function createKeywordRouter(): ChatRouter {
   return {
-    async route({ question, flatIndex, config, callbacks }) {
+    async route({ question, flatIndex, config, locale = 'zh', callbacks }) {
       const maxPaths = config.routerMaxPaths ?? 8;
       const chosen = fallbackKeywordPaths(question, flatIndex, maxPaths);
       if (chosen.length) {
         callbacks.onPathsChosen(chosen);
-        callbacks.onProcessStepComplete('stepNav', formatPathList(chosen, flatIndex) || '已选');
+        callbacks.onProcessStepComplete(
+          'stepNav',
+          formatPathList(chosen, flatIndex) || (locale === 'en' ? 'Selected' : '已选'),
+        );
       }
       return { paths: chosen };
     },
@@ -85,14 +90,16 @@ export function createLLMRouter(deps: LLMRouterDeps): ChatRouter {
       siteIndex,
       flatIndex,
       config,
+      locale = 'zh',
       readingContext,
       callbacks,
       signal,
     }) {
       const maxPaths = config.routerMaxPaths ?? 8;
+      const en = locale === 'en';
 
       const mapText = buildSiteMapText(siteIndex);
-      const routerUser = buildRouterUserMessage(history, question, readingContext);
+      const routerUser = buildRouterUserMessage(history, question, readingContext, locale);
       const routerReasoningEffort = config.routerReasoningEffort ?? config.reasoningEffort;
 
       callbacks.onProcessStep('stepNav');
@@ -107,10 +114,10 @@ export function createLLMRouter(deps: LLMRouterDeps): ChatRouter {
             max_tokens: 800,
             temperature: config.routerTemperature ?? 0.2,
             messages: [
-              { role: 'system', content: buildRouterSystemPrompt(maxPaths) },
+              { role: 'system', content: buildRouterSystemPrompt(maxPaths, locale) },
               {
                 role: 'user',
-                content: `站点地图：每行 path<tab>title\n\n${mapText}\n\n---\n\n${routerUser}`,
+                content: `${en ? 'Site map: each line path<tab>title' : '站点地图：每行 path<tab>title'}\n\n${mapText}\n\n---\n\n${routerUser}`,
               },
             ],
             stream: false,
@@ -121,13 +128,14 @@ export function createLLMRouter(deps: LLMRouterDeps): ChatRouter {
         rawRouter = data?.choices?.[0]?.message?.content || '';
       } catch (err) {
         if (err instanceof Error && err.name === 'AbortError') throw err;
-        callbacks.onProcessStepComplete('stepNav', '导览未成功');
+        callbacks.onProcessStepComplete('stepNav', en ? 'Navigation failed' : '导览未成功');
         return createKeywordRouter().route({
           question,
           history,
           siteIndex,
           flatIndex,
           config,
+          locale,
           readingContext,
           callbacks,
           signal,
@@ -148,6 +156,7 @@ export function createLLMRouter(deps: LLMRouterDeps): ChatRouter {
           siteIndex,
           flatIndex,
           config,
+          locale,
           readingContext,
           callbacks,
           signal,
@@ -155,7 +164,10 @@ export function createLLMRouter(deps: LLMRouterDeps): ChatRouter {
       }
 
       callbacks.onPathsChosen(chosen);
-      callbacks.onProcessStepComplete('stepNav', formatPathList(chosen, flatIndex) || '已选');
+      callbacks.onProcessStepComplete(
+        'stepNav',
+        formatPathList(chosen, flatIndex) || (en ? 'Selected' : '已选'),
+      );
       callbacks.onProcessStep('stepExcerpt');
 
       return { paths: chosen };

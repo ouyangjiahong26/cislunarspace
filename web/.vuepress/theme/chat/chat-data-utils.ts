@@ -5,6 +5,7 @@
  * and response parsing. No side effects, no Vue, no network calls.
  */
 import type { ChatIndexCategory, IndexRow, SiteContext } from './chat-types';
+import { localeFromPath, type SiteLocale } from '../../utils/locale';
 
 export function buildSiteMapText(categories: ChatIndexCategory[]): string {
   if (!categories?.length) return '';
@@ -17,6 +18,19 @@ export function buildSiteMapText(categories: ChatIndexCategory[]): string {
     parts.push('');
   }
   return parts.join('\n').trim();
+}
+
+/** Keep only entries matching the requested locale, dropping empty categories. */
+export function filterCategoriesByLocale(
+  categories: ChatIndexCategory[],
+  locale: SiteLocale,
+): ChatIndexCategory[] {
+  const out: ChatIndexCategory[] = [];
+  for (const category of categories) {
+    const entries = category.entries.filter((entry) => localeFromPath(entry.path) === locale);
+    if (entries.length) out.push({ category: category.category, entries });
+  }
+  return out;
 }
 
 /** Flatten hierarchical categories into a flat IndexRow array. */
@@ -32,6 +46,7 @@ export function buildContextBlob(
   ctx: SiteContext,
   paths: string[],
   charBudget: number,
+  locale: SiteLocale = 'zh',
 ): string | null {
   const parts: string[] = [];
   let used = 0;
@@ -43,7 +58,7 @@ export function buildContextBlob(
     if (used + block.length > charBudget) {
       const left = Math.max(0, charBudget - used - 50);
       if (left < 200) break;
-      parts.push(`${block.slice(0, left)}…\n[已截断]`);
+      parts.push(`${block.slice(0, left)}…\n${locale === 'en' ? '[truncated]' : '[已截断]'}`);
       break;
     }
     used += block.length;

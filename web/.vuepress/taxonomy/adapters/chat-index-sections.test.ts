@@ -89,3 +89,20 @@ describe('chat-index-sections adapter', () => {
     expect(category.entries.map((e) => e.title)).toEqual(['轨道', 'NRHO', '子页', '深空']);
   });
 });
+
+describe('chat-index-sections adapter English locale', () => {
+  it('uses English labels and /en/ paths when requested', () => {
+    const enNodes: TaxonomyNode[] = fixtureNodes.map((node) => ({
+      ...node,
+      labelEn: `EN ${node.label}`,
+    }));
+    const categories = buildSectionChatIndexCategories(createTaxonomyModule(enNodes), 'en');
+    expect(categories).toHaveLength(1);
+    expect(categories[0].category).toBe('EN 轨道');
+    expect(categories[0].entries).toContainEqual({
+      path: '/en/orbits/nrho/',
+      title: 'EN NRHO',
+    });
+    expect(categories[0].entries.map((e) => e.title)).not.toContain('EN 轨道总览');
+  });
+});

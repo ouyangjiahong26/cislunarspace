@@ -401,6 +401,33 @@ describe('ChatSession', () => {
     expect(buildSpy).toHaveBeenCalledWith(expect.objectContaining({ history: longHistory }));
   });
 
+  it('passes the locale to the router and answer engine', async () => {
+    const router = createRouterStub({ paths: ['/en/cislunar-orbits/'] });
+    const { engine, buildSpy } = createAnswerEngineStub();
+    const transport = createTransportStub();
+
+    const session = new ChatSession(
+      config,
+      [
+        {
+          category: 'Cislunar Orbits',
+          entries: [{ path: '/en/cislunar-orbits/', title: 'Orbits' }],
+        },
+      ],
+      {
+        router,
+        answerEngine: engine,
+        transport,
+        contextManager: createContextManagerStub(),
+        locale: 'en',
+      },
+    );
+    await session.route('question', [], createCallbacks(), new AbortController().signal);
+
+    expect(router.route).toHaveBeenCalledWith(expect.objectContaining({ locale: 'en' }));
+    expect(buildSpy).toHaveBeenCalledWith(expect.objectContaining({ locale: 'en' }));
+  });
+
   describe('reading context injection', () => {
     function createSessionWithRouter(
       router: ChatRouter,

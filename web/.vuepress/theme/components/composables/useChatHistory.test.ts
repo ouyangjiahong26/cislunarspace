@@ -52,6 +52,13 @@ describe('useChatHistory', () => {
     expect(surfaceB.activeChatIndex.value).toBe(0);
   });
 
+  it('uses the provided fallback title when a chat has no user message', async () => {
+    const useChatHistory = await freshUseChatHistory();
+    const surface = useChatHistory(() => 'New chat');
+    surface.saveCurrentChat([{ role: 'assistant', content: 'hello' }]);
+    expect(surface.chatHistory.value[0].title).toBe('New chat');
+  });
+
   it('persists saves to localStorage capped at MAX_SAVED', async () => {
     const useChatHistory = await freshUseChatHistory();
 

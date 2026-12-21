@@ -9,10 +9,14 @@ export function generateAiChatArtifacts(
   files: MarkdownFile[],
   glossaryScan: GlossaryScan,
   outDir: string,
+  glossaryScanEn?: GlossaryScan,
 ): void {
   generateAiChatContext(files);
 
-  const chatIndex = buildChatIndex(glossaryScan);
+  const chatIndex = [
+    ...buildChatIndex(glossaryScan, 'zh'),
+    ...(glossaryScanEn ? buildChatIndex(glossaryScanEn, 'en') : []),
+  ];
   const chatIndexPath = path.join(outDir, 'public', 'ai-chat-index.json');
   if (!fs.existsSync(path.dirname(chatIndexPath))) {
     fs.mkdirSync(path.dirname(chatIndexPath), { recursive: true });

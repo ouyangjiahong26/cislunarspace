@@ -7,6 +7,7 @@ import { createChatActions } from './useChatActions';
 import { useChatHistory } from './useChatHistory';
 import { useChatI18n } from './useChatI18n';
 import { ensureKatex } from '../../utils/markdown-renderer';
+import { filterCategoriesByLocale } from '../../chat/chat-data-utils';
 import type { HierarchicalSiteIndex, NormalizedConfig } from '../../chat/chat-types';
 
 const MAX_INPUT_LENGTH = 2000;
@@ -19,7 +20,7 @@ const MAX_INPUT_LENGTH = 2000;
  * wiring.
  */
 export function useChatSurface(messagesContainer: Ref<HTMLDivElement | null>) {
-  const { t } = useChatI18n();
+  const { t, locale } = useChatI18n();
 
   const state = createChatStateMachine();
   const theme = createChatThemeController(ref(false));
@@ -33,7 +34,7 @@ export function useChatSurface(messagesContainer: Ref<HTMLDivElement | null>) {
     switchChat: switchChatRaw,
     deleteChat: deleteChatRaw,
     startNewChat: startNewChatRaw,
-  } = useChatHistory();
+  } = useChatHistory(() => t('newChat'));
 
   const historyApi = {
     saveCurrentChat: saveCurrentChatRaw,
@@ -47,7 +48,9 @@ export function useChatSurface(messagesContainer: Ref<HTMLDivElement | null>) {
   const sendDeps = computed(() => ({
     t,
     createSession: (cfg: NormalizedConfig, siteIndex: HierarchicalSiteIndex) =>
-      new ChatSession(cfg, siteIndex),
+      new ChatSession(cfg, filterCategoriesByLocale(siteIndex, locale.value), {
+        locale: locale.value,
+      }),
     onChunk: () => ui.scrollToBottom(messagesContainer.value, 'auto'),
     onComplete: () => {
       actions.saveCurrentChat();
@@ -81,7 +84,7 @@ export function useChatSurface(messagesContainer: Ref<HTMLDivElement | null>) {
 
   onMounted(async () => {
     theme.loadTheme();
-    ui.updateSuggestedQuestions();
+    ui.updateSuggestedQuestions(locale.value);
     // 后台加载 katex（消息公式渲染依赖）：不阻塞界面，就绪后消息自动重渲染。
     void ensureKatex();
     await state.loadConfig(t);
@@ -92,6 +95,7 @@ export function useChatSurface(messagesContainer: Ref<HTMLDivElement | null>) {
   });
 
   watch(theme.isDark, theme.applyTheme);
+  watch(locale, () => ui.updateSuggestedQuestions(locale.value));
 
   onBeforeUnmount(() => {
     state.abortRequest();
@@ -103,6 +107,7 @@ export function useChatSurface(messagesContainer: Ref<HTMLDivElement | null>) {
 
   return {
     t,
+    locale,
     state,
     theme,
     ui,

@@ -46,13 +46,13 @@ function saveToStorage(history: ChatHistoryEntry[]): void {
  */
 const sharedChatHistory = ref<ChatHistoryEntry[]>(loadFromStorage());
 
-export function useChatHistory() {
+export function useChatHistory(newChatTitle: () => string = () => '新对话') {
   const chatHistory = sharedChatHistory;
   const activeChatIndex = ref(-1);
 
   function getChatTitle(messages: Message[]): string {
     const first = messages.find((m) => m.role === 'user');
-    if (!first) return '新对话';
+    if (!first) return newChatTitle();
     const text = first.content.slice(0, 30);
     return text.length < first.content.length ? text + '...' : text;
   }

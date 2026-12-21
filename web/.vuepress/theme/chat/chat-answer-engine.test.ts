@@ -142,6 +142,24 @@ describe('chat-answer-engine', () => {
       expect(cb.onExcerptsLoaded).toHaveBeenCalledWith(null);
     });
 
+    it('uses English prompts when locale is en', async () => {
+      const engine = createAnswerEngine({ contextManager: createContextManager() });
+      const phase = await engine.buildAnswerPhase({
+        paths: ['/cislunar-orbits/'],
+        history: [],
+        siteIndex,
+        config,
+        locale: 'en',
+        callbacks: createCallbacks(),
+        signal: new AbortController().signal,
+      });
+
+      expect(phase.systemPrompt).toContain('English');
+      expect(phase.systemPrompt).toContain('Site index');
+      expect(phase.systemPrompt).toContain('Excerpts from this site');
+      expect(phase.systemPrompt).not.toContain('站点索引');
+    });
+
     it('reflects stream config in the payload', async () => {
       const engine = createAnswerEngine({ contextManager: createContextManager() });
       const cb = createCallbacks();

@@ -9,9 +9,11 @@
 import { engine as defaultEngine, createViewEngine } from '..';
 import type { TaxonomyModule } from '../types';
 import type { ChatIndexCategory, ChatIndexEntry } from '../../sidebar/types.ts';
+import { localizedLabel, localizePath, type SiteLocale } from '../../utils/locale';
 
 export function buildSectionChatIndexCategories(
   taxonomyModule?: TaxonomyModule,
+  locale: SiteLocale = 'zh',
 ): ChatIndexCategory[] {
   const viewEngine = taxonomyModule ? createViewEngine(taxonomyModule) : defaultEngine;
   return viewEngine
@@ -19,11 +21,17 @@ export function buildSectionChatIndexCategories(
     .filter((vn) => vn.node.kind === 'section')
     .list()
     .map((section) => ({
-      category: section.label,
+      category: localizedLabel(section.node, locale),
       entries: viewEngine
         .fromRoot(section.node.id)
         .walk()
         .filter((vn) => vn.path !== null && vn.node.kind !== 'index')
-        .map((vn) => ({ path: vn.path!, title: vn.label }) satisfies ChatIndexEntry),
+        .map(
+          (vn) =>
+            ({
+              path: localizePath(vn.path!, locale),
+              title: localizedLabel(vn.node, locale),
+            }) satisfies ChatIndexEntry,
+        ),
     }));
 }

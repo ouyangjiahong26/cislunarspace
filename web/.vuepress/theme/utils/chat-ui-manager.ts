@@ -8,6 +8,7 @@ import type { Ref } from 'vue';
 import { ref } from 'vue';
 import { renderLinkedHtml } from './markdown-renderer';
 import type { Message } from '../chat/chat-types';
+import type { SiteLocale } from '../../utils/locale';
 
 const DEFAULT_SUGGESTED_QUESTIONS = [
   '什么是地月空间？',
@@ -16,11 +17,18 @@ const DEFAULT_SUGGESTED_QUESTIONS = [
   '地月空间研究前沿是什么？',
 ];
 
+const DEFAULT_SUGGESTED_QUESTIONS_EN = [
+  'What is cislunar space?',
+  'What is the CR3BP model?',
+  'Who studies cislunar space?',
+  'What are the research frontiers of cislunar space?',
+];
+
 export interface ChatUIManager {
   sidebarOpen: Ref<boolean>;
   userInput: Ref<string>;
-  /** Reset suggested questions to the default list. */
-  updateSuggestedQuestions(): void;
+  /** Reset suggested questions to the default list for the current locale. */
+  updateSuggestedQuestions(locale?: SiteLocale): void;
 
   /** Scroll a container to the bottom. */
   scrollToBottom(container: HTMLElement | null, behavior?: ScrollBehavior): void;
@@ -40,8 +48,9 @@ export function createChatUIManager(): ChatUIManager {
   const userInput = ref('');
   const suggestedQuestions = ref<string[]>([]);
 
-  function updateSuggestedQuestions() {
-    suggestedQuestions.value = DEFAULT_SUGGESTED_QUESTIONS;
+  function updateSuggestedQuestions(locale: SiteLocale = 'zh') {
+    suggestedQuestions.value =
+      locale === 'en' ? DEFAULT_SUGGESTED_QUESTIONS_EN : DEFAULT_SUGGESTED_QUESTIONS;
   }
 
   function scrollToBottom(container: HTMLElement | null, behavior: ScrollBehavior = 'smooth') {

@@ -49,6 +49,32 @@ describe('buildRouterSystemPrompt', () => {
   });
 });
 
+describe('English prompts', () => {
+  it('builds English answer and router prompts without Chinese instructions', () => {
+    const rules = buildAnswerRulesBlock('en');
+    expect(rules).toContain('English');
+    expect(rules).not.toContain('中文');
+    expect(buildSystemPrompt(rules, 'INDEX', 'en')).toContain('Site index');
+    expect(buildAnswerSystemWithRetrieved(rules, 'EXCERPT', 'INDEX', 'en')).toContain(
+      'Excerpts from this site',
+    );
+    const routerPrompt = buildRouterSystemPrompt(5, 'en');
+    expect(routerPrompt).toContain('site map');
+    expect(routerPrompt).toContain('JSON');
+    expect(routerPrompt).not.toContain('站点');
+    const user = buildRouterUserMessage(
+      [{ role: 'user', content: 'hi' }],
+      'question',
+      { path: '/en/glossary/orbits/halo-orbit/', title: 'Halo Orbit' },
+      'en',
+    );
+    expect(user).toContain('Currently reading');
+    expect(user).toContain('Halo Orbit');
+    expect(user).toContain('Current question:');
+    expect(user).not.toContain('当前用户问题');
+  });
+});
+
 describe('buildRouterUserMessage', () => {
   it('includes current question', () => {
     const result = buildRouterUserMessage([], '问题');

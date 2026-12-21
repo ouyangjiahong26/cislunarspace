@@ -14,6 +14,7 @@ import {
   buildSystemPrompt,
 } from './chat-prompts';
 import { buildContextBlob } from './chat-data-utils';
+import type { SiteLocale } from '../../utils/locale';
 import type { ChatContextManager } from './chat-context-manager';
 import type { RouterStepKey } from './chat-router';
 import type {
@@ -55,6 +56,7 @@ export interface ChatAnswerEngine {
     history: Message[];
     siteIndex: HierarchicalSiteIndex;
     config: NormalizedConfig;
+    locale?: SiteLocale;
     callbacks: AnswerEngineCallbacks;
     signal: AbortSignal;
   }): Promise<AnswerPhase>;
@@ -102,45 +104,48 @@ export async function buildSystemPromptForPaths(params: {
   siteIndex: HierarchicalSiteIndex;
   flatIndex: IndexRow[];
   config: NormalizedConfig;
+  locale?: SiteLocale;
   contextManager: ChatContextManager;
   callbacks: AnswerEngineCallbacks;
   signal: AbortSignal;
 }): Promise<{ systemPrompt: string; usedTwoPhase: boolean }> {
   const { paths, siteIndex, config, contextManager, callbacks, signal } = params;
+  const locale = params.locale ?? 'zh';
   const indexText = buildIndexText(siteIndex);
-  const rules = buildAnswerRulesBlock();
+  const rules = buildAnswerRulesBlock(locale);
 
   if (!paths.length) {
-    return { systemPrompt: buildSystemPrompt(rules, indexText), usedTwoPhase: false };
+    return { systemPrompt: buildSystemPrompt(rules, indexText, locale), usedTwoPhase: false };
   }
 
   const ctx = await contextManager.loadContext(signal);
   if (!ctx) {
     callbacks.onExcerptsLoaded(null);
-    return { systemPrompt: buildSystemPrompt(rules, indexText), usedTwoPhase: false };
+    return { systemPrompt: buildSystemPrompt(rules, indexText, locale), usedTwoPhase: false };
   }
 
-  const blob = buildContextBlob(ctx, paths, config.twoPhaseContextCharBudget ?? 45000);
+  const blob = buildContextBlob(ctx, paths, config.twoPhaseContextCharBudget ?? 45000, locale);
   callbacks.onExcerptsLoaded(blob);
 
   if (!blob) {
-    return { systemPrompt: buildSystemPrompt(rules, indexText), usedTwoPhase: false };
+    return { systemPrompt: buildSystemPrompt(rules, indexText, locale), usedTwoPhase: false };
   }
 
   return {
-    systemPrompt: buildAnswerSystemWithRetrieved(rules, blob, indexText),
+    systemPrompt: buildAnswerSystemWithRetrieved(rules, blob, indexText, locale),
     usedTwoPhase: true,
   };
 }
 
 export function createAnswerEngine(deps: AnswerEngineDeps): ChatAnswerEngine {
   return {
-    async buildAnswerPhase({ paths, history, siteIndex, config, callbacks, signal }) {
+    async buildAnswerPhase({ paths, history, siteIndex, config, locale, callbacks, signal }) {
       const { systemPrompt, usedTwoPhase } = await buildSystemPromptForPaths({
         paths,
         siteIndex,
         flatIndex: [],
         config,
+        locale,
         contextManager: deps.contextManager,
         callbacks,
         signal,

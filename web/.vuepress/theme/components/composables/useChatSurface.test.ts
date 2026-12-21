@@ -109,6 +109,42 @@ describe('useChatSurface', () => {
     app.unmount();
   });
 
+  it('uses English strings and suggested questions on /en/ routes', async () => {
+    mockGlobals();
+    const { createRouter, createMemoryHistory } = await import('vue-router');
+    const router = createRouter({
+      history: createMemoryHistory(),
+      routes: [
+        { path: '/', component: { render: () => null } },
+        { path: '/en/', component: { render: () => null } },
+      ],
+    });
+    await router.push('/en/');
+    await router.isReady();
+
+    const TestComponent = defineComponent({
+      setup() {
+        const surface = useChatSurface(ref(null));
+        return { surface };
+      },
+      render() {
+        return null;
+      },
+    });
+
+    const { createApp } = await import('vue');
+    const app = createApp(TestComponent);
+    app.use(router);
+    const vm = app.mount(document.createElement('div'));
+    await waitForMountedAsync();
+
+    expect((vm as any).surface.locale.value).toBe('en');
+    expect((vm as any).surface.t('newChat')).toBe('New chat');
+    expect((vm as any).surface.t('inputPlaceholder')).toBe('Ask your question...');
+    expect((vm as any).surface.ui.suggestedQuestions.value[0]).toBe('What is cislunar space?');
+    app.unmount();
+  });
+
   it('registers and removes escape key handler', async () => {
     const { listeners } = mockGlobals();
     const TestComponent = defineComponent({

@@ -1,18 +1,8 @@
-import { computed } from 'vue';
-import { useRoute } from 'vue-router';
 import { useRoutes } from 'vuepress/client';
-import {
-  localeFromPath,
-  localizePath,
-  type RouteExists,
-  type SiteLocale,
-} from '../../utils/locale';
+import { localizePath, type RouteExists } from '../../utils/locale';
+import { useSiteLocale } from './locale';
 
-/** 当前路由对应的站点语言。 */
-export function useSiteLocale() {
-  const route = useRoute();
-  return computed<SiteLocale>(() => localeFromPath(route.path));
-}
+export { useSiteLocale } from './locale';
 
 /** 判断路由表中是否存在目标英文页面，用于未翻译页面的中文回退。 */
 export function useRouteExists(): RouteExists {

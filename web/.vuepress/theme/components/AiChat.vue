@@ -24,7 +24,9 @@
         </button>
       </div>
       <div class="sidebar-history">
-        <div v-if="surface.chatHistory.value.length === 0" class="sidebar-empty">暂无对话记录</div>
+        <div v-if="surface.chatHistory.value.length === 0" class="sidebar-empty">
+          {{ surface.t('historySidebarEmpty') }}
+        </div>
         <div
           v-for="(chat, idx) in surface.chatHistory.value"
           :key="idx"
@@ -48,11 +50,11 @@
           >
             <path d="M21 15a2 2 0 0 1-2 2H7l-4 4V5a2 2 0 0 1 2-2h14a2 2 0 0 1 2 2z" />
           </svg>
-          <span class="sidebar-item-title">{{ chat.title || '对话' }}</span>
+          <span class="sidebar-item-title">{{ chat.title || surface.t('chatFallbackTitle') }}</span>
           <button
             class="sidebar-item-delete"
             @click.stop="surface.actions.deleteChat(idx)"
-            :title="删除"
+            :title="surface.t('delete')"
           >
             <svg
               width="14"
@@ -73,7 +75,7 @@
       <div class="sidebar-footer">
         <button
           class="sidebar-icon-btn"
-          :title="surface.theme.isDark.value ? '浅色模式' : '深色模式'"
+          :title="surface.theme.isDark.value ? surface.t('lightMode') : surface.t('darkMode')"
           @click="surface.theme.toggleTheme"
         >
           <svg
@@ -124,7 +126,7 @@
       <header class="chat-header">
         <button
           class="header-menu-btn"
-          title="菜单"
+          :title="surface.t('menu')"
           @click="surface.ui.sidebarOpen.value = !surface.ui.sidebarOpen.value"
         >
           <svg
@@ -156,7 +158,7 @@
           <p class="header-desc">{{ surface.t('welcomeDesc') }}</p>
         </div>
         <div class="header-actions">
-          <button class="header-icon-btn" title="返回主页" @click="goHome">
+          <button class="header-icon-btn" :title="surface.t('goHome')" @click="goHome">
             <svg
               width="18"
               height="18"
@@ -173,7 +175,7 @@
           </button>
           <button
             class="header-icon-btn"
-            :title="surface.theme.isDark.value ? '浅色模式' : '深色模式'"
+            :title="surface.theme.isDark.value ? surface.t('lightMode') : surface.t('darkMode')"
             @click="surface.theme.toggleTheme"
           >
             <svg
@@ -449,8 +451,10 @@
               </svg>
             </button>
           </div>
-          <p class="input-hint">AI 可能产生不准确的信息，按 Enter 发送</p>
-          <p v-if="surface.inputTooLong.value" class="input-too-long">消息已截断至 2000 字符。</p>
+          <p class="input-hint">{{ surface.t('disclaimer') }}</p>
+          <p v-if="surface.inputTooLong.value" class="input-too-long">
+            {{ surface.t('truncatedHint') }}
+          </p>
         </div>
       </div>
     </main>
@@ -463,12 +467,14 @@ import { useRouter } from 'vue-router';
 import { withBase } from '@vuepress/client';
 import { useChatSurface } from './composables/useChatSurface';
 import { useDocumentThemeSync } from '../composables/useDocumentThemeSync';
+import { useSiteI18n } from '../i18n';
 import ChatReasoning from './ChatReasoning.vue';
 
 const messagesContainer = ref<HTMLDivElement | null>(null);
 const surface = useChatSurface(messagesContainer);
 
 const router = useRouter();
+const { path } = useSiteI18n();
 
 function hasRunningStep(steps: Array<{ status?: string }> = []) {
   return steps.some((step) => step.status === 'running');
@@ -479,7 +485,7 @@ function isMessagePending(index: number) {
 }
 
 function goHome() {
-  router.push(withBase('/'));
+  router.push(withBase(path('/')));
 }
 
 // 聊天页使用独立明暗开关，同步到文档根让站点令牌跟随切换，离开时恢复站点主题

@@ -3,9 +3,13 @@ import {
   PUBLICATION_UNKNOWN,
   buildPublicationCounts,
   filterPublications,
+  formatPublicationWhen,
   groupPublications,
+  monthOptions,
   readPublicationState,
+  venueOptions,
   writePublicationState,
+  yearOptions,
 } from './publications.ts';
 import type { PublicationEntry } from './publications.ts';
 
@@ -145,6 +149,40 @@ describe('groupPublications', () => {
       const groups = groupPublications(DATA, group);
       expect(groups.reduce((n, g) => n + g.entries.length, 0)).toBe(DATA.length);
     }
+  });
+
+  test('formats English group labels when locale is en', () => {
+    expect(groupPublications(DATA, 'venue', 'en').map((g) => g.label)).toEqual([
+      'Acta Astronautica',
+      'Journal of Guidance',
+      'Unknown venue',
+    ]);
+    expect(groupPublications(DATA, 'year', 'en').map((g) => g.label)).toEqual([
+      '2024',
+      '2022',
+      'Unknown year',
+    ]);
+    expect(groupPublications(DATA, 'month', 'en').map((g) => g.label)).toEqual([
+      'January',
+      'July',
+      'December',
+      'Unknown month',
+    ]);
+  });
+});
+
+describe('English publication counts and options', () => {
+  test('formats English counts and option labels when locale is en', () => {
+    const counts = buildPublicationCounts(DATA, 'month', 'en');
+    expect(counts[0]).toEqual({ key: '1', label: 'January', count: 1 });
+    expect(counts.find((c) => c.key === '7')?.label).toBe('July');
+    expect(counts.at(-1)).toEqual({ key: PUBLICATION_UNKNOWN, label: 'Unknown month', count: 1 });
+    expect(yearOptions(DATA, 'en').map((o) => o.label)).toEqual(['2024', '2022', 'Unknown year']);
+    expect(monthOptions(DATA, 'en')[0]?.label).toBe('January');
+    expect(venueOptions(DATA, 'en').at(-1)?.label).toBe('Unknown venue');
+    expect(formatPublicationWhen(DATA[0]!, 'en')).toBe('July 2024');
+    expect(formatPublicationWhen(DATA[3]!, 'en')).toBe('Date not specified');
+    expect(formatPublicationWhen(DATA[0]!, 'zh')).toBe('2024 年 7 月');
   });
 });
 
