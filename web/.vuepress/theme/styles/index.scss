@@ -1495,6 +1495,13 @@ a.stat:hover {
   font-size: 12px;
 }
 
+[vp-content] .portal-entry-desc {
+  flex-basis: 100%;
+  color: var(--vp-c-text-mute);
+  font-size: 12px;
+  line-height: 1.5;
+}
+
 [vp-content] .portal-body p {
   margin: 0;
   font-size: 14px;

@@ -14,6 +14,21 @@
         <a :href="github.href" target="_blank" rel="noopener noreferrer">{{ github.label }}</a
         >{{ locale === 'en' ? '.' : '。' }}
       </li>
+      <li>
+        {{ t('贡献流程见', 'See') }}
+        <a :href="contribute.workflow.href" target="_blank" rel="noopener noreferrer">{{
+          contribute.workflow.label
+        }}</a
+        >{{
+          locale === 'en'
+            ? ' for the contribution workflow, and follow '
+            : '，使用 AI 生成内容时按 '
+        }}
+        <a :href="contribute.aiLabel.href" target="_blank" rel="noopener noreferrer">{{
+          contribute.aiLabel.label
+        }}</a
+        >{{ locale === 'en' ? ' when labeling AI-generated content.' : ' 的要求添加标识。' }}
+      </li>
     </ul>
     <ul class="footer-places">
       <li v-for="link in placeLinks" :key="link.href">
@@ -53,6 +68,7 @@ const friendLinks = computed(() =>
   })),
 );
 const copyright = footerConfig.copyright;
+const contribute = footerConfig.contribute;
 const github = footerConfig.social.find((item) => item.icon === 'github') ?? {
   label: 'GitHub',
   href: '#',
