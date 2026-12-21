@@ -1,7 +1,7 @@
 ---
 title: 轨道设计与优化
 description: 地月空间各类轨道的设计方法、优化算法与应用研究
-keywords: 地月空间轨道设计, 低能转移, 平动点轨道, DRO, NRHO, 轨道优化, 轨道保持
+keywords: 地月空间轨道设计, 低能转移, 平动点轨道, DRO, NRHO
 author: 天疆说
 date: 2026-09-14
 lastUpdated: 2026-10-06

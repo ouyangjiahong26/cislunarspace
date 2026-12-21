@@ -1,7 +1,7 @@
 ---
 title: Orbit Design and Optimization
 description: Design methods, optimization algorithms, and application research for various cislunar orbits
-keywords: cislunar orbit design, low-energy transfer, libration point orbits, DRO, NRHO, trajectory optimization, station-keeping
+keywords: cislunar orbit design, low-energy transfer, libration point orbits, DRO, NRHO
 author: 天疆说
 date: 2026-09-14
 lastUpdated: 2026-10-06

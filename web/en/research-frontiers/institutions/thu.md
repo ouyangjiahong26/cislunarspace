@@ -1,7 +1,7 @@
 ---
 title: Tsinghua University
 description: Tsinghua University and Professor Baoyin Hexi's team research on multi-impulse scheduled DRO round-trip transfer optimization and quasi-halo orbit design in cislunar space.
-keywords: Tsinghua University, Baoyin Hexi, DRO, scheduled round-trip transfer, quasi-halo orbits, trajectory optimization
+keywords: Tsinghua University, Baoyin Hexi, DRO, quasi-halo orbits, trajectory optimization
 author: 天疆说
 date: 2026-03-07
 lastUpdated: 2026-12-21

@@ -1,7 +1,7 @@
 ---
 title: Harbin Institute of Technology
 description: Harbin Institute of Technology (HIT) School of Astronautics, the Longjiang-2 and Tiandu-2 lunar missions, ground space simulator, and cislunar low-energy transfer research.
-keywords: Harbin Institute of Technology, HIT, Longjiang-2, Tiandu-2, lunar microsatellites, low-energy transfer
+keywords: Harbin Institute of Technology, HIT, Longjiang-2, Tiandu-2, low-energy transfer
 author: 天疆说
 date: 2026-03-15
 lastUpdated: 2026-12-21

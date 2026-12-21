@@ -1,7 +1,7 @@
 ---
 title: 清华大学
 description: 清华大学及其宝音贺西团队在地月空间 DRO 航班化往返转移多脉冲轨迹优化与拟 Halo 轨道设计方向的研究成果。
-keywords: 清华大学, THU, 宝音贺西, DRO, 航班化转移, 拟 Halo 轨道, 轨迹优化
+keywords: 清华大学, THU, 宝音贺西, DRO, 轨迹优化
 author: 天疆说
 date: 2026-03-07
 lastUpdated: 2026-12-21
