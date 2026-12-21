@@ -24,7 +24,7 @@ permalink: /glossary/dynamics/foundations/power-limited-engine/
 
 ## 定义
 
-功率受限发动机是输出功率有上限的推进系统，典型代表是电推进。推力 $F$、排气速度 $v_e$ 与功率 
+功率受限发动机是输出功率有上限的推进系统，典型代表是电推进。推力 $F$、排气速度 $v_e$ 与功率
 $P$ 满足 $P=\dfrac{1}{2}\dot{m}v_e^2=\dfrac{1}{2}Fv_e$，因此功率一定时推力与排气速度成反比：提高比冲就得降低推力。由这一关系导出的最优控制问题称为功率受限（LES）问题，与比冲固定的低推力问题不同 \cite{conwaySpacecraftTrajectoryOptimization2010}。
 
 ## 物理机制与工程价值
