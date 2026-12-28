@@ -34,7 +34,7 @@
     "katex": "^0.19.1",
     "markdownlint-cli2": "^0.25.0",
     "prettier": "^3.10.3",
-    "sass-embedded": "^1.100.0",
+    "sass-embedded": "^2.3.0",
     "tsx": "^4.23.16",
     "typescript-eslint": "^8.76.0",
     "vitest": "^5.1.2",
