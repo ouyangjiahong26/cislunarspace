@@ -23,7 +23,7 @@
     "@vuepress/plugin-google-analytics": "2.0.0-rc.130",
     "@vuepress/plugin-medium-zoom": "2.0.0-rc.131",
     "@vuepress/plugin-prismjs": "2.0.0-rc.132",
-    "@vuepress/plugin-sitemap": "2.0.0-rc.132",
+    "@vuepress/plugin-sitemap": "2.0.0-rc.144",
     "@vuepress/theme-default": "2.0.0-rc.132",
     "dotenv": "^18.0.10",
     "eslint": "^10.17.0",
